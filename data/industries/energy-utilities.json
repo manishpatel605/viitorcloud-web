@@ -1,0 +1,226 @@
+{
+  "head": {
+    "title": "Energy and Utilities Tech Services & Solutions | ViitorCloud",
+    "content": "ViitorCloud provides reliable energy solutions through advanced technological services to help you achieve your sustainability objectives in the Energy and Utilities sector.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries/energy-utilities",
+    "ogTitle": "Energy and Utilities Tech Services & Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries/energy-utilities",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud provides reliable energy solutions through advanced technological services to help you achieve your sustainability objectives in the Energy and Utilities sector.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Energy and Utilities Tech Services & Solutions | ViitorCloud",
+    "twitterDescription": "ViitorCloud provides reliable energy solutions through advanced technological services to help you achieve your sustainability objectives in the Energy and Utilities sector. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Energy and utilities ViitorCloud Technologies",
+      "ratingValue": "4.2",
+      "ratingCount": 1264
+    },
+    "hero": {
+      "title": "Energy and Utilities Technological Solutions",
+      "description": "Manage sustainable energy and utilities with our support",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/industry-solution/detail-pages/energy-and-utilities/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/detail-pages/energy-and-utilities/new-banner-m.webp",
+      "alt": "technology-consulting"
+    },
+    "pageHeader": {
+      "title": "Industries",
+      "subTitle": "Energy and utilities",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Set up your initial industry milestones - Energy and utilities",
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#challenges",
+          "label": "Challenges"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        },
+        {
+          "path": "#technology",
+          "label": "Technology"
+        },
+        {
+          "path": "#testimonial",
+          "label": "Testimonial"
+        }
+      ]
+    },
+    "requestQuote": {
+      "content": [
+        "Leveraging advanced technology and strategic partnerships, to help organizations empowering to navigate the complexities of the energy landscape with confidence and agility.",
+        "Our approach to energy and utilities revolves around a commitment to sustainability, reliability, and efficiency for sustainable energy production, distribution, and management.",
+        "With our expertise and commitment to innovation, we aim to address the evolving challenges of the industry while driving positive environmental and societal impact."
+      ]
+    },
+    "goals": {
+      "title": "Accelerate Your Business with Our Innovative Solutions",
+      "description": "Overcome your unique challenges with our custom consultative approach",
+      "list": [
+        {
+          "listTitle": "Integration of advanced sensors, communication networks, and intelligent control systems",
+          "path": "#logistics"
+        },
+        {
+          "listTitle": "Integrating with and managing diverse and intricate systems is a significant challenge.",
+          "path": "#streamlineOperations"
+        },
+        {
+          "listTitle": "Customized control through quick and intuitive interfaces",
+          "path": "#bridgeSkillsGap"
+        }
+      ],
+      "popupTitle": "Set up your initial industry milestones - Energy and utilities",
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "listDetails": [
+        {
+          "id": "logistics",
+          "card": {
+            "listTitle": "Integration of advanced sensors, communication networks, and intelligent control systems",
+            "img": "/media/images/case-study/colibird.webp",
+            "alt": "card-1",
+            "title": "Smart energy management solutions",
+            "description": "Built an energy management solution for low powered long distance data transmission and support integration with existing solutions.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Energy and utilities"
+          }
+        },
+        {
+          "id": "streamlineOperations",
+          "card": {
+            "listTitle": "Integrating with and managing diverse and intricate systems is a significant challenge.",
+            "img": "/media/images/case-study/gc-home.webp",
+            "alt": "card-1",
+            "title": "Enhancing Home Automation Experience",
+            "description": "Developed a comprehensive smart home automation application to connect and control smart devices to enhance convenience, comfort, and security.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Energy and utilities"
+          }
+        },
+        {
+          "id": "bridgeSkillsGap",
+          "card": {
+            "listTitle": "Customized control through quick and intuitive interfaces",
+            "img": "/media/images/case-study/greenfield.webp",
+            "alt": "card-1",
+            "title": "GreNext-gen home automation innovation enfield",
+            "description": "Developed a mobile app to manage Greenfield smart solutions for the residential, commercial, hospitality, and industrial sectors.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Energy and utilities"
+          }
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Approach",
+      "subTitle": "Our client-centric, consultative approach sets us apart in the industry",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "Expert consultation",
+          "step": "1",
+          "content": "We offer expert guidance and recommendations to ensure that our clients make well-informed decisions that align with their goals."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Personalized solutions",
+          "step": "2",
+          "content": "We prioritize understanding our clients' unique needs and challenges to tailor solutions that perfectly fit their requirements."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Proactive communication",
+          "step": "3",
+          "content": "We believe in open and transparent communication throughout the project lifecycle, keeping our clients informed and involved every step of the way."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Continuous support",
+          "step": "4",
+          "content": "Our continuous support and assistance even after project completion ensures that our clients always have a reliable partner to turn to for any IT-related needs."
+        }
+      ]
+    },
+    "technologies": {
+      "title": "Technology We Use",
+      "card": [
+        {
+          "title": "Geographic information systems (GIS)",
+          "description": "Mapping and analyzing spatial data related to energy infrastructure, helping in planning and decision-making processes.",
+          "button": "Know more",
+          "linkPath": "/capabilities/data-analytics",
+          "path": "/media/images/partner/partner-1.svg"
+        },
+        {
+          "title": "Cybersecurity solutions",
+          "description": "Given the critical nature of energy infrastructure, robust cybersecurity measures are essential to protect against cyber threats and ensure data integrity.",
+          "button": "Know more",
+          "linkPath": "/capabilities/technology-consulting",
+          "path": "/media/images/partner/partner-2.svg"
+        },
+        {
+          "title": "Data and analytics",
+          "description": "Using big data technologies to process and analyze large volumes of data generated by energy systems to derive valuable insights for decision-making.",
+          "button": "Know more",
+          "linkPath": "/capabilities/data-analytics",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "title": "Mobile applications",
+          "description": "Development of mobile apps for energy management, monitoring consumption, and providing real-time data to customers and employees.",
+          "button": "Know more",
+          "linkPath": "/capabilities/technology-consulting",
+          "path": "/media/images/partner/partner-4.svg"
+        },
+        {
+          "title": "Artificial intelligence (AI) ",
+          "description": "AI and machine learning algorithms are implemented to predict energy demand, optimize energy distribution, and automate various processes in the industry.",
+          "button": "Know more",
+          "linkPath": "/capabilities/artificial-intelligence",
+          "path": "/media/images/partner/partner-5.svg"
+        }
+      ]
+    },
+    "employeeSpeaks": {
+      "title": "Client Testimonials ",
+      "employeeInfo": [
+        {
+          "name": "GC Home",
+          "role": "",
+          "content": "GC Home's smart home automation application has made it effortless to control and monitor all our smart devices through our TVs and mobile devices, bringing unparalleled convenience and comfort to daily lives.",
+          "img": "/media/images/industry-solution/detail-pages/logos/greencloud.svg"
+        },
+        {
+          "name": "Greenfield",
+          "role": "",
+          "content": "The quick and intuitive interfaces of Greenfield have made it a breeze to customize controls for our different industrial needs. The app's user-friendly design and functionality have greatly enhanced our operational efficiency.",
+          "img": "/media/images/industry-solution/detail-pages/logos/greenfield.svg"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Speak directly with our industry expert and give your challenges a destination to find advice and solutions",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

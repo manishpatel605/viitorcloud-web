@@ -1,0 +1,250 @@
+{
+  "head": {
+    "title": "JNI Immersive Experiences for Health Education | ViitorCloud ",
+    "content": "Experience health and wellness education with JNI's immersive 3D and LED screen displays, developed by ViitorCloud, promoting holistic well-being interactively.  ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "JNI Immersive Experiences for Health Education | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Experience health and wellness education with JNI's immersive 3D and LED screen displays, developed by ViitorCloud, promoting holistic well-being interactively.  ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "JNI Immersive Experiences for Health Education | ViitorCloud ",
+    "twitterDescription": "Experience health and wellness education with JNI's immersive 3D and LED screen displays, developed by ViitorCloud, promoting holistic well-being interactively.  "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "JNI Immersive Experiences to Promote Health and Wellness",
+      "bgImage": "/media/images/case-study/jni-immersive-experiences.webp",
+      "bgImageMobile": "/media/images/case-study/jni-immersive-experiences.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud collaborated with Jindal Naturecure Institute (JNI) through Opezee to create immersive digital experiences aimed at promoting health and wellness. The project was structured in two phases: ",
+              "points": [
+                {
+                  "title": "Phase 1: ",
+                  "description": "Development of 15 LED screen experiences focused on educating visitors about various human biological systems. "
+                },
+                {
+                  "title": "Phase 2: ",
+                  "description": "Creation of a 3D holographic experience dedicated to gut health."
+                }
+              ],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "The JNI Immersive Experiences enrich the visitor journey by combining education with engagement, showcasing JNI’s commitment to holistic health through advanced interactive technology. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project’s objectives were to: ",
+              "points": [
+                {
+                  "title": "",
+                  "description": "Educate visitors on the human body and the benefits of healthy living. " 
+                },
+                {
+                  "title": "",
+                  "description": "Engage visitors in learning about holistic health through interactive experiences. " 
+                },
+                {
+                  "title": "",
+                  "description": "Establish JNI as a premier destination for holistic health and wellness.  " 
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary challenge was developing experiences that were both educational and engaging, striking a balance between visual appeal and comprehensibility. The experiences needed to be intuitive and visually captivating while effectively communicating valuable health information. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a suite of interactive, multimedia-rich experiences using cutting-edge technologies. Key elements included:",
+              "points": [
+                {
+                  "title": "Realistic 3D Graphics: ",
+                  "description": "Lifelike representations of biological systems. "
+                },
+                {
+                  "title": "Engaging Animations: ",
+                  "description": " Dynamic visuals to capture and retain visitor attention."
+                },
+                {
+                  "title": "Voiceovers:  ",
+                  "description": " Professional narrations to guide users through complex information."
+                },
+                {
+                  "title": "Interactive Quizzes: ",
+                  "description": " Fun, engaging quizzes to reinforce learning and promote interaction. "
+                },
+                {
+                  "title": "Phase Execution: ",
+                  "description": " Successfully delivered two phases, incorporating LED screen displays and holographic 3D experiences to meet the project’s objectives and enhance the visitor journey. "
+                }
+              ],
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "This combination provided a unique, immersive learning experience that helped visitors understand the human body and the benefits of healthy living in a highly engaging format. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "JNI, a pioneer in modern drugless treatment, specializes in naturopathy and yoga. With a holistic, evidence-based approach to medicine, JNI integrates traditional Indian wisdom with modern wellness techniques to promote natural health. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The JNI Immersive Experiences offer a novel way for visitors to learn about the human body and healthy living. The visually engaging and easy-to-navigate experiences provide valuable insights and help solidify JNI’s reputation as a leader in holistic health. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Design: ",
+                  "description": " 3D and 2D Design, Video Creation"
+                },
+                {
+                  "title": "Frontend: ",
+                  "description": "Unity, Unreal, Axiom Holographics"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "JNI now offers a visually captivating experience for its visitors, transforming complex health topics into interactive, understandable insights: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement:  ",
+                  "description": " Increased interest and participation from visitors of all ages. "
+                },
+                {
+                  "title": "Improved Health Education:  ",
+                  "description": " Positioning JNI as a premier destination for advanced holistic health education.  "
+                },
+                {
+                  "title": "Reinforced JNI’s Brand as a Health Leader:",
+                  "description": " Simplified data handling and visualization for a holistic view of customer journeys. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "JNI Immersive Experiences demonstrate how advanced digital technology can make a profound impact in health education. Through this collaboration, ViitorCloud has helped JNI offer an interactive, educational, and enjoyable experience for visitors, solidifying its position as a leader in holistic health."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " 3D Design " },
+            { "title": " 2D Design " },
+            { "title": " Video Creation " },
+            { "title": " Frontend Development " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Healthcare, Fitness & Sports, Public Sector, Entertainment, Gaming  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

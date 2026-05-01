@@ -1,0 +1,246 @@
+{
+  "head": {
+    "title": "SAPA Holographic Experience | ViitorCloud",
+    "content": "Explore how Viitorcloud created a stunning holographic showcase for SAPA at the Stanford Seed Summit, celebrating Indian arts and culture. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "SAPA Holographic Experience | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Explore how Viitorcloud created a stunning holographic showcase for SAPA at the Stanford Seed Summit, celebrating Indian arts and culture. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "SAPA Holographic Experience | ViitorCloud",
+    "twitterDescription": "Explore how Viitorcloud created a stunning holographic showcase for SAPA at the Stanford Seed Summit, celebrating Indian arts and culture. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Stanford Event Holographic Experience for SAPA ",
+      "bgImage": "/media/images/case-study/sapa.webp",
+      "bgImageMobile": "/media/images/case-study/sapa.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud collaborated with the Subramaniam Academy of Performing Arts (SAPA) to create an engaging and immersive holographic experience for the Stanford Seed Global Summit 2023. The event, held on March 12th in Mumbai, featured a holographic stage showcasing SAPA's theme song with 3D holograms of renowned Indian musicians, including Dr. L. Subramaniam, Kavita Krishnamurti Subramaniam, Bindu Subramaniam, and violinist Ambi Subramaniam. The goal was to celebrate Indian culture through a stunning fusion of music and visual art, promoting SAPA's mission and captivating the Summit's audience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Create a Captivating Holographic Experience: ",
+                  "description": "Showcase SAPA's theme song through a holographic stage presentation. "
+                },
+                {
+                  "title": "Feature 3D Holograms of Prominent Musicians: ",
+                  "description": " Include performances by Dr. L. Subramaniam, Kavita Krishnamurti Subramaniam, Bindu Subramaniam, and Ambi Subramaniam. "
+                },
+                {
+                  "title": "Incorporate Cultural Artifacts in 3D: ",
+                  "description": "Add elements such as Nataraja and Saraswati to emphasize India's rich heritage."
+                },
+                {
+                  "title": "Seamlessly Integrate Technology and Art: ",
+                  "description": "Ensure a flawless and immersive experience that aligns with SAPA's cultural objectives."
+                },
+                {
+                  "title": "Educate and Engage the Audience: ",
+                  "description": "Promote a deeper appreciation for Indian arts and music through technology. "
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Blending Music and Holography: ",
+                  "description": "Creating an experience that combined holography with live music elements required precise synchronization to maintain authenticity. "
+                },
+                {
+                  "title": "Bringing Cultural Artifacts to Life: ",
+                  "description": "The project demanded realistic 3D representations of artifacts that would resonate with the audience and align with India's cultural heritage. "
+                },
+                {
+                  "title": "Ensuring Seamless Technology Integration: ",
+                  "description": "Managing the technology behind holography to provide a glitch-free, immersive experience was critical for the event's success. "
+                },
+                {
+                  "title": "Reflecting SAPA's Mission and Values: ",
+                  "description": "Aligning the holographic presentation with SAPA's vision of promoting Indian classical music and culture to a global audience. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud used its expertise in holographic technology, multimedia design, and cultural representation to deliver an extraordinary experience: ",
+              "points": [
+                {
+                  "title": "Immersive Holographic Performance : ",
+                  "description": "The holographic stage featured synchronized 3D holograms of renowned musicians performing SAPA's theme song, creating a visually striking experience. "
+                },
+                {
+                  "title": "Inclusion of Cultural Artifacts: ",
+                  "description": "3D models of Nataraja and Saraswati were integrated into the holographic presentation, showcasing India's cultural symbols and enhancing the overall aesthetic. "
+                },
+                {
+                  "title": "Technological Prowess: ",
+                  "description": "Leveraged Euclideon Holographic Technology for a seamless and realistic presentation. Ensured the synchronization of all holographic elements with the live musical performance.  "
+                },
+                {
+                  "title": "Collaborative Development Process:  ",
+                  "description": "Worked closely with SAPA to ensure that the holographic experience reflected their mission of promoting Indian arts and culture. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Founded in 2007 by Dr. L. Subramaniam and Kavita Krishnamurti Subramaniam, SAPA aims to teach Indian classical music and global music styles to young learners. The Academy incorporates unique teaching methods, including using baby characters and toy instruments. For the Stanford Seed Global Summit, SAPA wanted to highlight India's cultural heritage through an innovative and engaging approach. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Heightened Engagement: ",
+                  "description": "The holographic presentation left a lasting impression, increasing interest in Indian arts among Summit attendees."
+                },
+                {
+                  "title": "Cultural Promotion: ",
+                  "description": "The experience effectively communicated SAPA's mission of celebrating Indian arts and music."
+                },
+                {
+                  "title": "Memorable Performance: ",
+                  "description": "Kavita Krishnamurti Subramaniam's holographic rendition of \"Limbuda Limbuda\" was a highlight of the Summit."
+                },
+                {
+                  "title": "Educational Component: ",
+                  "description": "The inclusion of cultural artifacts provided an educational aspect, offering insights into India's heritage."
+                },
+                {
+                  "title": "Showcasing Technological Innovation: ",
+                  "description": "Demonstrated the power of holographic technology to create engaging and culturally relevant experiences."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Holography Platform: ",
+                  "description": "Axiom Holographic Technology"
+                },
+                {
+                  "title": "Design: ",
+                  "description": "3D Design"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Stanford Event Holographic Experience successfully showcased India's cultural richness through innovative technology. It not only entertained the audience but also educated them about the country's cultural symbols and musical heritage, leaving a profound impact. ",
+              "points": []
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Axiom Holographic Technology " },
+            { "title": " Multimedia Design " },
+            { "title": " 3D Design " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Entertainment, Culture and Heritage  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

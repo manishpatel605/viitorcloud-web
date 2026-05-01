@@ -1,0 +1,810 @@
+{
+  "head": {
+    "title": "Hire PHP Developer | Custom PHP Web Development Services",
+    "content": "Hire PHP developer for custom solutions to fulfill your enterprise requirements. Call us now for scalable, secure & affordable php web development service.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-php-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-php-developer",
+    "ogTitle": "Hire PHP Developer | Custom PHP Web Development Services",
+    "ogUrl": "https://viitorcloud.com/hire-php-developer",
+    "ogDescription": "Hire PHP developer for custom solutions to fulfill your enterprise requirements. Call us now for scalable, secure & affordable php web development service.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire PHP Developer | Custom PHP Web Development Services",
+    "twitterDescription": "Hire PHP developer for custom solutions to fulfill your enterprise requirements. Call us now for scalable, secure & affordable php web development service."
+  },
+  "body": {
+    "schema": {
+      "name": "Hire PHP Developer",
+      "ratingValue": "4.8",
+      "ratingCount": 1047
+    },
+    "palette": {
+      "textPrimary": "text-lightBlue400",
+      "bgPrimary": "bg-lightBlue400",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-lightBlue400",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-lightBlue200"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-purple.svg",
+    "contentListLogoAlt": "Hiring Bullet Point purple Image ",
+    "hero": {
+      "title": {
+        "first": "Hire PHP Developer",
+        "second": ""
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Hire Experienced Developers for Your Project",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "To get innovative & potent PHP web/app solutions we can help you for the same! We offer top-class PHP web development services which ideally comply with the organizational structure, business objectives and workflow management of your organization.Hire our skilled Dedicated PHP developers to transform your business."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Why Hire PHP Developer from ",
+        "second": "ViitorCloud for your PHP Web Development needs"
+      },
+      "content": [
+        "One of the most pertinent options for the feature rich web development, PHP is a widely accepted and preferred server side language. Its user-friendliness, growing popularity and capability of delivering the astounding web solutions is the prime reason that around 70% of the websites worldwide are empowered by PHP.",
+        " At ViitorCloud, use the most advanced PHP development tools, development models and application architectures while leveraging the diverse methodologies for creating responsive and scalable PHP web solutions with a secure foundation.",
+        "With ViitorCloud, you can hastily hire PHP developers to develop agile PHP solutions with a multitude of astonishing functionalities. We use PHP with the revolutionary LAMP architecture for creating customized high performance driven solutions considering the user's perspective for offering complete satisfaction.",
+        " Our PHP developers' strong expertise and unmatched technical proficiency enable us to serve our clients with excellent services and innovative solutions exhibiting flawless core PHP development with a  robust infrastructure. Unparalleled quality and highly competitive pricing differentiate our services and enable us to proffer an unmatched array of offerings."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our PHP Development ",
+        "second": "Service Includes"
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "OpenSource",
+          "title": "Open Source CMS development"
+        },
+        {
+          "img": "CartIcon",
+          "title": "PHP Oriented eCommerce Development"
+        },
+        {
+          "img": "ProtalDevelopment",
+          "title": "Customised PHP based Portal Development"
+        },
+        {
+          "img": "PhpMaintenance",
+          "title": "PHP application Maintenance and Testing"
+        },
+        {
+          "img": "PhpWebDevelopment",
+          "title": "PHP web development"
+        },
+        {
+          "img": "PhpDatabase",
+          "title": "PHP/MySQL Website development"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of  ",
+        "second": "Our PHP Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Social Networking",
+          "tabImg": "Social",
+          "logo": "/images/hire-inner/hire-php-developer/gopib-match me-logo.svg",
+          "logoAlt": "Gopib match  logo",
+          "content": [
+            "Match-Me™ is a relationship platform (professional and otherwise), based on ethics and value. Each of us has used social networks and portals for years, realizing the many limitations: waste of time, a threat to privacy, misappropriation of personal information, subliminal conditioning, excessive advertising, etc. Precisely for this reason, many define themselves as 'not very social'.",
+            "Match-Me™ is unique. It is designed to find the right person or company, at the right time and for the right reason, offering great value in an ethical way: you create a profile and decide, with ease, who can see what, creating a perfect information ecosystem, compliant with the GDPR (privacy by design). Furthermore, it guarantees the best results, quickly.",
+            ""
+          ],
+
+          "contentList1": [
+            "360° Profile Creation",
+            "Dynamic Search",
+            "Nearby MAP - GEO"
+          ],
+          "contentList2": [
+            "A.I. based Profile Matching",
+            "In Depth Privacy Management",
+            "Live Dashboard"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#matchme " },
+            { "bgColor": "bg-lightBlueB", "name": "#360profile" },
+            { "bgColor": "bg-pinkB", "name": "#geo" },
+            { "bgColor": "bg-blueB", "name": "#eshop" },
+            { "bgColor": "bg-orangeB", "name": "#contactdirectory" },
+            { "bgColor": "bg-skyB", "name": "#mmpeople" },
+            { "bgColor": "bg-yellowB", "name": "#mmpro" },
+            { "bgColor": "bg-purpleB", "name": "#mmloyalty" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Human Capital",
+          "tabImg": "HumanCapital",
+          "logo": "/images/hire-inner/hire-php-developer/globe-logo.svg",
+          "logoAlt": "Globe logo",
+          "content": [
+            "Globe 24-7 initially provided HR Consulting services to Australian mining companies in 2003. Within 2 years, the firm expanded to offer these services in international markets, with an emphasis on developing markets. The company has acquired a global footprint across 15 countries and employs professional HR Consultants and Recruitment staff.",
+            "A website designed by ViitorCloud perfectly blended corporate aesthetics with modern features. The dashboard is filled with tools designed to optimize employee search performance."
+          ],
+
+          "contentList1": [
+            "Quick search feature",
+            "Responsive Design",
+            "Global database access.",
+            "Rapid deployment model"
+          ],
+          "contentList2": [
+            "International networking",
+            "Multiple language support",
+            "Social media integration",
+            "Quick search feature"
+          ],
+          "contentList3": [
+            "Reporting metrics for corporate and site",
+            "Supports multiple currencies",
+            "Real-time updates",
+            "Dynamic email content feature"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#humanresourcemanagement" },
+            { "bgColor": "bg-lightBlueB", "name": "#recruitingagencies" },
+            { "bgColor": "bg-pinkB", "name": "#JobSearch" },
+            { "bgColor": "bg-blueB", "name": "#miningindustrye" },
+            { "bgColor": "bg-yellowB", "name": "#hrconsulting" },
+            { "bgColor": "bg-skyB", "name": "#laravel" },
+            { "bgColor": "bg-orangeB", "name": "#myssql" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Gaming",
+          "tabImg": "Gaming",
+          "logo": "/images/hire-inner/hire-php-developer/innovation-esports-logo.png",
+          "logoAlt": "Innovation esports logo",
+          "content": [
+            "Innovation Gaming technology advances have made E-Sports more popular around the world. Electronic gaming has developed into a multi-billion dollar industry, bringing people and nations together. It has reached millions of people from around the globe and expanded social networking borders to include spectators, earning a new category in sports called innovation e-sports.",
+            "This project aims to develop a platform to host and organize e-sport leagues and tournaments. The project is divided into two topics, the player interface, and the admin interface. Specifically, this report concentrates on the design and implementation of the player and admin interfaces."
+          ],
+
+          "contentList1": [
+            "User management",
+            "Tournament management",
+            "Subscription management"
+          ],
+          "contentList2": [
+            "Schedule matches",
+            "Brackets generation",
+            "Stripe payment gateway"
+          ],
+          "contentList3": ["Wallet setup", "Scene builder", "Streaming"],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#gllightstream" },
+            { "bgColor": "bg-lightBlueB", "name": "#Vuejs" },
+            { "bgColor": "bg-pinkB", "name": "#challange" },
+            { "bgColor": "bg-blueB", "name": "#Redis" },
+            { "bgColor": "bg-orangeB", "name": "#socketio " },
+            { "bgColor": "bg-skyB", "name": "#tournament" },
+            { "bgColor": "bg-yellowB", "name": "#livestreaming" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "News & Media",
+          "tabImg": "NewsMedia",
+          "logoText": "Eventiz ",
+          "content": [
+            "It's a highly secured online accounting platform that has all the tools to manage your money, from invoicing to expense tracking to accounting. It provides all the financial accountability in one place and the user (owner/admin) can see the monthly reports and build the financial strategy for the events and tourism business.",
+            "  Through an internet connection, you can access instantly from any time anywhere from any device: computer, tablet, or phone."
+          ],
+
+          "contentList1": [
+            "User Management",
+            "Company Management",
+            "Items Management",
+            "Global Settings",
+            "Credit Note Management"
+          ],
+
+          "contentList2": [
+            "Reports Management",
+            "Quotation Management",
+            "Invoice Management",
+            "Revenue Management",
+            "Banking Management"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#mediagroups " },
+            { "bgColor": "bg-lightBlueB", "name": "#finance " },
+            { "bgColor": "bg-pinkB", "name": "#analytics " },
+            { "bgColor": "bg-blueB", "name": "#seller " },
+            { "bgColor": "bg-orangeB", "name": "#buyer" },
+            { "bgColor": "bg-skyB", "name": "#accounting " },
+            { "bgColor": "bg-yellowB", "name": "#events " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "E-Commerce",
+          "tabImg": "ECommerce",
+          "logo": "/images/hire-inner/hire-php-developer/rollup-logo.png",
+          "logoAlt": "Rollup logo",
+          "content": [
+            "The space management solution enables you to transform your workplace into a connected and inspiring community.",
+            "A core objective of the middleware platform is to provide features and comfort to the users and the managers in a way they can get everything related to coworking space from this solution.",
+            "The development areas of the project are Access Control with Smart Bio-metric System and Video Security."
+          ],
+
+          "contentList1": [
+            "User Management",
+            "Role Management",
+            "Room Management",
+            "Event Management",
+            "Book Room Management"
+          ],
+          "contentList2": [
+            "Door Management",
+            "Access Management",
+            "Camera Management",
+            "Schedule Management",
+            "Customer Summary"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#optixapp " },
+            { "bgColor": "bg-lightBlueB", "name": "#optixwebhook " },
+            { "bgColor": "bg-pinkB", "name": "#biometricintegration " },
+            { "bgColor": "bg-blueB", "name": "#cctv " },
+            { "bgColor": "bg-orangeB", "name": "#graphql " },
+            { "bgColor": "bg-skyB", "name": "#canvas" },
+            { "bgColor": "bg-yellowB", "name": "#vuetify " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Sports",
+          "tabImg": "Sports",
+          "logo": "/images/hire-inner/hire-php-developer/ampify-logo.svg",
+          "logoAlt": "Ampify logo",
+          "content": [
+            "It provides end-to-end solutions, starting with Infrastructure & Management Consultancy to Facility Management services in the field of sports & fitness.",
+            "This project range from sports & fitness centers for educational institutes, to large-scale Sports Academies in conjunction with State governments & Municipal authorities, to commercial lifestyle & fitness centers.",
+            "This is a technology platform, designed to assist sports and fitness professionals in implementing key processes and thereby enhancing the quality & scalability."
+          ],
+
+          "contentList1": [
+            "User Management",
+            "Test Management",
+            "Diet Management",
+            "Multi-Tenancy Feature with different database"
+          ],
+          "contentList2": [
+            "Nested Role Management",
+            "Event Management",
+            "Book Room Management",
+            "Schedule Management"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Fitness " },
+            { "bgColor": "bg-lightBlueB", "name": "#WeightLoss  " },
+            { "bgColor": "bg-pinkB", "name": "#StrengthTraining  " },
+            { "bgColor": "bg-blueB", "name": "#HealthyMeals  " },
+            { "bgColor": "bg-orangeB", "name": "#GymLife  " },
+            { "bgColor": "bg-skyB", "name": "#laravel " },
+            { "bgColor": "bg-yellowB", "name": "#mysql " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated PHP developers today. Lets' start your PHP development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+
+    "keyBenefits": {
+      "title": {
+        "first": "Remarkable Benefits of Getting Our Custom ",
+        "second": "PHP Development Services"
+      },
+      "content": "",
+      "listIcon": "#777bb4",
+      "benefits": [
+        {
+          "title": "Vast Experience ",
+          "content": "Backed by a strong and qualified workforce, ViitorCloud excels at providing scalable and high-performance custom PHP solutions with unsurpassed competence."
+        },
+        {
+          "title": "Stringent No Time Zone Restriction Measures",
+          "content": "Our strict No Time Zone Restriction process based on global standards enable us to deliver flawless solutions equipped with superior performance and comprehensive set of functionalities."
+        },
+        {
+          "title": "Proven Methodologies ",
+          "content": "The development processes and methodologies followed by our PHP developers ensure the high-performance and productive execution of the plan prepared for the end-to-end completion of the project."
+        },
+        {
+          "title": "Competitive Pricing",
+          "content": "At ViitorCloud, we offer advanced, robust and scalable solutions at highly competitive prices. Backed by the performance guarantee, our products and services ensure high ROI to our clients."
+        },
+        {
+          "title": "ViitorCloud PHP Development Company ",
+
+          "content": "ViitorCloud, a leading PHP development company India delivers exceptional PHP solutions, both in terms of outstanding quality and faster turnaround time. We have a team of Indian PHP experts who leverage their profound domain expertise and the industry best practices, for delivering an array of comprehensive PHP web and application solutions for a broad range of industry verticals.  Apart from PHP development services, we also offer our clients to hire PHP framework developers, who are highly proficient in developing tailored PHP solutions exhibiting scalability, improved collaboration and flexibility. We offer seamless communication through a plethora of channels to ensure that our clients stay connected with the developers. Our PHP solutions render higher content availability and advanced technology usage while catering to the diversified requisites of our clients. Our PHP based business solutions enable our clients to achieve their organizational objectives and operate in a resourceful manner."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#777bb4",
+      "title": {
+        "first": "Why Hire PHP Expert from ",
+        "second": "ViitorCloud"
+      },
+      "subTitle": "To get in progress on your technology project, hire expert PHP developers with exceptional skill sets and a result-driven approach.",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life"
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry"
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs"
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference"
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe"
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently"
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards "
+        },
+        {
+          "title": "End to End Support",
+          "content": "From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful journey for your project"
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire PHP Programmer ",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#777bb4" },
+      "content": "",
+
+      "expertiseList": [
+        {
+          "title": "PHP & Laravel Version",
+          "details": ["PHP 5.4", "PHP 5.5", "PHP 7", "PHP 7.2", "7.3", "7.4"],
+          "column": false
+        },
+        {
+          "title": "Packages",
+          "details": [
+            "psr/log",
+            "aws/aws-sdk-php",
+            "guzzlehttp/guzzle",
+            "guzzlehttp/psr7",
+            "phpunit/phpunit",
+            "intervention/image"
+          ],
+          "column": false
+        },
+        {
+          "title": "Database",
+          "details": ["MySQL", "MongoDB", "PostreSQL"],
+          "column": true
+        },
+        {
+          "title": "Application / Architecture Types",
+          "details": ["Monolith", "Microservice"],
+          "column": true
+        },
+        {
+          "title": "Third Party Services",
+          "details": [
+            "Stripe",
+            "Twilio",
+            "Applozic",
+            "Paypal",
+            "Google Map",
+            "Gupshup"
+          ],
+          "column": false
+        },
+        {
+          "title": "Version Control Systems",
+          "details": ["GitHub", "GitLab", "BitBucket"],
+          "column": false
+        },
+        {
+          "title": "Coding Standard Tool",
+          "details": [
+            "GrumPHP",
+            "StyleCI",
+            "Php Code Sniffer",
+            "PHP-CS-Fixes",
+            "PHP Mess Detactor"
+          ],
+          "column": false
+        },
+        {
+          "title": "Cloud Services",
+          "details": [
+            "AWS EC2",
+            "AWS ECS",
+            "AWS Code Pipeline",
+            "AWS CloudBigWatch",
+            "AWS RDS"
+          ],
+          "column": false
+        },
+        {
+          "title": "Cloud Hosting",
+          "details": ["AWS", "Digital Ocean"],
+          "column": false
+        },
+        {
+          "title": "IDE",
+          "details": ["PHP Storm", "Sublime Text", "Visual​ Studio Code"],
+          "column": false
+        },
+        {
+          "title": "Communication Tool",
+          "details": ["Slack", "Miscrosoft Team", "Skype"],
+          "column": true
+        },
+        {
+          "title": "Project Management Tool",
+          "details": ["JIRA", "TRELLO"],
+          "column": true
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs ",
+          "second": "Variety of  hiring Models"
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "In this model, you need to provide us with comprehensive details of your project, and our programmers work on the decided requirements with a fixed price. It is best for definite project demands and not ideal for large-sized project requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In this model, the cost gets fixed as per the working hours needed to complete your project. If your project strategy, scope, and technology requirements are not fixed, select an hourly pricing model which is the most fitting for such a development project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in  ",
+        "second": "PHP Technology"
+      },
+      "content": "",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Microservices architecture with lumen/laravel.",
+        "Integrate JTL and Sophify Connector with Laravel.",
+        "Developed extendable ACL (Access Control Layer)",
+        "Develop custom CMS application.",
+        "Moral Police Middleware (For obscene words).",
+        "Create dockerize laravel application.",
+        "SAP (SOAP) API Integration.",
+        "Exception handling and log management.",
+        "Developed custom architecture on top of laravel as a boilerplate.",
+        "Experience handling common third-party APIs.",
+        "Understanding of fundamental design principles behind a scalable application.",
+        "Time zone specific cronjob execution out of the box."
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": "  Can I participate in the screening process while hiring the developer for my project?  ",
+          "content": "Yes, why not. We always ask our clients if they want to be a part of the screening process.As you invest in our talent, you have the complete right to pick the developer for your project."
+        },
+        {
+          "title": "  How can I communicate with the developer whom I have hired?  ",
+          "content": "Email, Skype or a call, or whichever channel you feel comfortable with. "
+        },
+        {
+          "title": "  Do you offer detailed reports which explain that what I am paying for?  ",
+          "content": "Yes, we do. Typically, we follow agile methodologies & we always send weekly reports to our clients to update them about the progress made on the project. We provide detailed reports about parts of the project completed during the course of that week. "
+        },
+        {
+          "title": "  Do you ensure that my personal and professional data would be kept confidential?  ",
+          "content": "Yes, sure. We understand that confidentiality of a firm is quite significant, and that's why we always recommend signing NDAs upfront to ensure our clients that their personal and professional information is safe with us. We are an ISO certified company and we completely comprehend the significance of privacy of information. "
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-laravel-developer",
+          "path": "/images/hire-inner/related-services/laravel-hover.svg",
+          "alt": "Laravel Developer"
+        },
+        {
+          "url": "/hire-magento-developer",
+          "path": "/images/hire-inner/related-services/magento-hover.svg",
+          "alt": "Magento Developer"
+        },
+        {
+          "url": "/hire-wordpress-developer",
+          "path": "/images/hire-inner/related-services/wordpress-hover.svg",
+          "alt": "Wordpress Developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How to Find Your Right Software Development Partner?",
+          "subTitle": " August 4, 2023 | By Vishal Rajpurohit",
+          "content": "Follow these 6 steps to find the right software development partner who understands your target customers and industry-specific functioning.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/08/How-to-Find-Your-Right-Software-Development-Partner.png",
+          "path": "https://viitorcloud.com/blog/how-to-find-your-right-software-development-partner/"
+        },
+        {
+          "number": "02",
+          "title": "How to Patent an Idea for an App? Only Guide You Need to Refer",
+          "subTitle": "13th June, 2023 | By Vishal Rajpurohit",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage Blockchain technology to grow, develop and achieve new business avenues. The blockchain is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/How-to-Patent-an-Idea-for-an-App-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-patent-an-idea-for-an-app/"
+        },
+        {
+          "number": "03",
+          "title": "10 Intelligent Trends that are changing the future of Industry",
+          "subTitle": "October 16, 2023 | By Vishal Shukla",
+          "content": "It is crucial to select the ideal Metaverse Development Company for achieving success and to define the purpose to identify the best-suited company.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/16174907/How-Intelligent-Automation-Trends-are-Transforming-Businesses.png",
+          "path": "https://viitorcloud.com/blog/how-intelligent-automation-trends-are-transforming-businesses/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the PHP developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free! ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool. Interview the shortlisted candidates to assess their technical proficiency and suitability with your project needs."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We provide you with the agility to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

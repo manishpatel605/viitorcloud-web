@@ -1,0 +1,252 @@
+{
+  "head": {
+    "title": "Holographic Solution for Dholera Smart City | ViitorCloud ",
+    "content": "Explore Dholera's smart city vision with ViitorCloud's interactive holographic experience, showcasing infrastructure and KPIs for informed decision-making.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Holographic Solution for Dholera Smart City | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Explore Dholera's smart city vision with ViitorCloud's interactive holographic experience, showcasing infrastructure and KPIs for informed decision-making.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Holographic Solution for Dholera Smart City | ViitorCloud ",
+    "twitterDescription": "Explore Dholera's smart city vision with ViitorCloud's interactive holographic experience, showcasing infrastructure and KPIs for informed decision-making."
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Holographic Solution for Dholera Smart City Planning",
+      "bgImage": "/media/images/case-study/holographic-solution-for-smart-city.webp",
+      "bgImageMobile": "/media/images/case-study/holographic-solution-for-smart-city.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed an advanced holographic solution for Dholera Special Investment Region (DSIR) to showcase the smart city's master plan and development phases at the Vibrant Gujarat Summit 2022 and Defense Expo 2022. The immersive experience utilized a digital twin of the city, featuring lightweight 3D models representing infrastructure elements such as electricity, water, and disaster management networks.",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "This experience was overlaid on GIS maps and accompanied by audio, video, and intuitive voice-over to deliver a comprehensive view of the smart city's development. The custom interface allowed users to interact with the hologram effortlessly, enabling them to zoom, pan, and view various key performance indicators (KPIs) to gain insights into the city's infrastructure and development. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project's main objective was to create a virtual walkthrough of the smart city that would be:",
+              "points": [
+                {
+                  "title": "Informative: ",
+                  "description": "Showcase the city's master plan, development phases, and key metrics. "
+                },
+                {
+                  "title": "Engaging: ",
+                  "description": "Provide an interactive experience to keep users interested."
+                },
+                {
+                  "title": "Compatible: ",
+                  "description": " Designed specifically for seamless use on the Holo table, providing an immersive experience.  "
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary challenge involved creating an immersive holographic experience with:",
+              "points": [
+                {
+                  "title": "Lightweight 3D Models: ",
+                  "description": "Converting architectural files into 3D models suitable for holographic rendering while maintaining high visual quality."
+                },
+                {
+                  "title": "Compatibility: ",
+                  "description": " Ensuring the models and interface worked well with holographic devices.  "
+                },
+                {
+                  "title": "Technical Integrations: ",
+                  "description": " Overcoming complexities in rendering 3D models, integrating audio and voice-over, and developing an easy-to-use interface. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud provided a comprehensive holographic solution that met all of the client's requirements: ",
+              "points": [
+                {
+                  "title": "Immersive 3D Digital Twin: ",
+                  "description": "Created lightweight 3D models of the smart city, which were displayed holographically on GIS maps to give a realistic overview of the city's infrastructure. "
+                },
+                {
+                  "title": "Interactive User Interface: ",
+                  "description": " Developed a custom interface that allowed users to interact with the hologram, explore different KPIs, and navigate the city effortlessly.  "
+                },
+                {
+                  "title": "Seamless Integrations:  ",
+                  "description": " Integrated audio, video, and voice-over to provide a complete experience that was informative and easy to follow."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Dholera Special Investment Region Development Authority (DSIRDA) is responsible for the planning and development of DSIR. A Special Purpose Vehicle (SPV) named Dholera Industrial City Development Limited (DICDL) was formed between the Central Government and the State Government of Gujarat to implement the smart city project. The aim was to showcase the smart city's future infrastructure using innovative technology. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The holographic solution provided significant benefits to DICDL: ",
+              "points": [
+                {
+                  "title": "Enhanced Visualization: ",
+                  "description": "Offered a realistic and interactive view of the city's future development, allowing decision-makers to understand the scope and impact of the project. "
+                },
+                {
+                  "title": "Engagement and Interactivity: ",
+                  "description": "Created an engaging platform that enabled stakeholders to explore the master plan, view development phases, and assess KPIs. "
+                },
+                {
+                  "title": "Improved Decision-Making: ",
+                  "description": "Helped decision-makers visualize the city's future layout and infrastructure, facilitating better planning and investment strategies."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Design: ",
+                  "description": " 2D Design, 3D Design"
+                },
+                {
+                  "title": "Frontend: ",
+                  "description": "Axiom Holographic Technology"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s holographic solution successfully: ",
+              "points": [
+                {
+                  "title": "Transformed the Presentation:  ",
+                  "description": "Provided an engaging platform that showcased Dholera's smart city master plan at the Vibrant Gujarat Summit 2022 and Defense Expo 2022. "
+                },
+                {
+                  "title": "Facilitated Informed Decision-Making:  ",
+                  "description": "Enabled stakeholders to interact with the city's digital twin, leading to better understanding and planning."
+                },
+                {
+                  "title": "Showcased Innovation: ",
+                  "description": "Demonstrated DICDL's commitment to using cutting-edge technology for smart city development."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s immersive holographic solution brought Dholera's smart city vision to life, setting a new standard for showcasing urban development plans. The interactive and visually appealing platform helped decision-makers engage with the city’s master plan and make informed choices about its future. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " 2D Design " },
+            { "title": " 3D Design " },
+            { "title": " Axiom Holographic Technology " },
+            { "title": " Design and Development " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Public Sector, Real Estate "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "head": {
+    "title": "Terms of Use | ViitorCloud Technologies",
+    "content": "Our terms of use are given valuable information about this site. Your access to and use of this website is subject to the following our terms and conditions.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/terms-of-use",
+    "ogTitle": "Terms of Use | ViitorCloud Technologies ",
+    "ogUrl": "https://viitorcloud.com/terms-of-use",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Our terms of use are given valuable information about this site. Your access to and use of this website is subject to the following our terms and conditions.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Terms of Use | ViitorCloud Technologies",
+    "twitterDescription": "Our terms of use are given valuable information about this site. Your access to and use of this website is subject to the following our terms and conditions.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Terms of Use | ViitorCloud Technologies",
+      "ratingValue": "4.7",
+      "ratingCount": 1004
+    },
+    "hero": {
+      "title": "ViitorCloud - Terms of Use",
+      "description": "Last Updated: January 2024",
+      "bgImage": "/media/images/terms-of-use/banner.webp",
+      "bgImageMobile": "/media/images/terms-of-use/banner-m.webp"
+    },
+    "terms": {
+      "description": "Welcome to the ViitorCloud website (the \"Website\"). By Utilizing or accessing this Website, you are providing your consent to be bound by these Terms of Use (\"Terms\"). If you do not agree to these Terms, please do not access or use the Website. ",
+      "termsOfUse": [
+        {
+          "listTitle": "Grant of License",
+          "path": "#grant-of-license"
+        },
+        {
+          "listTitle": "Restrictions on Use",
+          "path": "#restrictions-on-use"
+        },
+        {
+          "listTitle": "Intellectual Property",
+          "path": "#intellectual-property"
+        },
+        {
+          "listTitle": "Disclaimer of Warranties",
+          "path": "#disclaimer-of-warranties"
+        },
+        {
+          "listTitle": "Limitation of Liability",
+          "path": "#limitation-of-liability"
+        },
+        {
+          "listTitle": "Termination",
+          "path": "#termination"
+        },
+        {
+          "listTitle": "Governing Law",
+          "path": "#governing-law"
+        },
+        {
+          "listTitle": "Entire Agreement",
+          "path": "#entire-agreement"
+        },
+        {
+          "listTitle": "Severability",
+          "path": "#severability"
+        },
+        {
+          "listTitle": "Waiver",
+          "path": "#waiver"
+        },
+        {
+          "listTitle": "Changes to Terms",
+          "path": "#changes-to-terms"
+        },
+        {
+          "listTitle": "Contact Us",
+          "path": "#contact-us"
+        }
+      ]
+    }
+  }
+}

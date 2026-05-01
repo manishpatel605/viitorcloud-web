@@ -1,0 +1,379 @@
+{
+  "head": {
+    "title": "3D Modelling and Rendering Services | ViitorCloud",
+    "content": "Need 3D modeling and rendering services for your project? At ViitorCloud We have a well-experienced team of experts for delivering the best services to our clients.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/3d-model",
+    "canonicalLink": "https://viitorcloud.com/3d-model",
+    "ogTitle": "3D Modelling and Rendering Services | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/3d-model",
+    "ogDescription": "Need 3D modeling and rendering services for your project? At ViitorCloud We have a well-experienced team of experts for delivering the best services to our clients.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "3D Modelling and Rendering Services | ViitorCloud",
+    "twitterDescription": "Need 3D modeling and rendering services for your project? At ViitorCloud We have a well-experienced team of experts for delivering the best services to our clients."
+  },
+  "body": {
+    "schema": {
+      "name": "3D Modelling and Rendering Services | ViitorCloud",
+      "ratingValue": "4.6",
+      "ratingCount": 988
+    },
+    "hero": {
+      "title": {
+        "first": "3D Model",
+        "second": "Service"
+      },
+      "headingTop": "COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Get the best 3D modelling services and unmatched prototype visualization services facilitating enriched designs surpassing the quality standards",
+      "description": "",
+      "iconList": [
+        {
+          "icon": "OpenSourceCustomization",
+          "label": "Open Source Customization",
+          "link": ""
+        },
+        {
+          "icon": "Windows",
+          "label": "Microsoft Development",
+          "link": ""
+        },
+        {
+          "icon": "AndroidIc",
+          "label": "Android App Development",
+          "link": ""
+        },
+        {
+          "icon": "IosIc",
+          "label": "Ios App Development ",
+          "link": ""
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "3D Model Development Service",
+        "second": ""
+      },
+      "content": [
+        "3D modelling has significantly changed the way we used to design. With the availability of advanced 3D rendering tools, we can now accurately create a prototype of the design to showcase how the final product would look. This greatly helps in refining the design in the early stages and improves the quality of the finished products whilst saving a considerable amount of time.",
+        "By bringing one's imagination significantly closer to reality, 3D modelling brings multi-dimensional images to life, thereby, helping the developers and project managers with enhanced productivity, less re-work and elimination of the change requests at the later stages of the project. At ViitorCloud, we have a creative and well-experienced team of experts who excel at delivering unsurpassed 3D modelling services to our clients.",
+        ""
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our 3D Model Service",
+        "second": ""
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/services-inner/open-source-customization/icon1.svg",
+          "title": "3D animated design creation"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon5.svg",
+          "title": "3D Mechanical Modelling"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon6.svg",
+          "title": "3D Sculpting Services "
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon7.svg",
+          "title": "3D CAD designs"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon8.svg",
+          "title": "Wireframe Creation Services"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon9.svg",
+          "title": "3D CAD Models and Sectional Views"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon10.svg",
+          "title": "Solid and Freedom Surface Modelling Services"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon11.svg",
+          "title": "3D Animated Character Creation"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon12.svg",
+          "title": "3d animated service"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon3.svg",
+          "title": "3D product modelling"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon1.svg",
+          "title": "3d modelling and rendering service"
+        },
+        {
+          "img": "/images/services-inner/3d-model/icon2.svg",
+          "title": "3D design model creation"
+        }
+      ]
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Portfolio Highlights",
+        "second": ""
+      },
+      "button": "ready to get started",
+      "content": "Explore our vast collection of successful projects, showcasing our expertise and innovation. Our technology services are designed to help your business succeed",
+      "sliderImages": [
+        {
+          "path": "/images/services-inner/3d-model/dragon-strike.jpg",
+          "name": "GSM Dashboard"
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "key Benefits of choosing us",
+        "second": ""
+      },
+      "content": "",
+      "benefits": [
+        {
+          "title": "Structure Project Execution",
+          "content": "We deploy the agile project management methodologies to efficiently manage the projects and ensure structured execution of the project with time-efficient project delivery."
+        },
+        {
+          "title": "Attention to Detail",
+          "content": "Being one of the best 3D animation company in India, we ensure that our engineers work on every 3D design and animation project with utmost attention to detail in order to ensure flawless design creation."
+        },
+        {
+          "title": "Creative Team of Designers",
+          "content": "At ViitorCloud, we have a creative team of designers who often involve in brainstorming sessions to come up with innovative, customer-focused and user-friendly designs."
+        },
+        {
+          "title": "Complete Transparency with Clients",
+          "content": "At ViitorCloud, we believe in maintaining complete transparency with our clients and thus, offer them regular updates on the project developments. This also helps in garnering the feedback in the early stages of the project to further enhance the deliverables."
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated Developers today. Lets' start your Development with us! Let's collaborate to build lasting, positive value together.",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "img": "/media/images/readytoget.webp"
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "How We Work As 3D Model Service Provider",
+        "second": ""
+      },
+      "content": "",
+      "contentList": [
+        "Being one of the leading 3D Modelling Company in India, we follow a streamlined design and development process to create the designs ideally matching the client's specific requirements.",
+        "Our engineers work on project planning and scope defining to create a clear structure for the project execution deliver the business solutions after thorough testing.",
+        "With a proven track record in delivering photorealistic 3D animations, modeling and 3D rendering designs, we have been delivering high-quality designs to our clients hailing from diverse business niches for years."
+      ]
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs",
+          "second": ""
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "When you choose this model, you need to provide us with comprehensive details of your project. Based on it, we will provide a detailed project plan with fixed costing and deadlines. Project-based payments ensure transparency throughout the project, but it isn’t ideal for large-scale projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "If your project strategy, scope, and technology requirements are not yet fixed, choose our hourly pricing model as it provides flexibility for such dynamic development projects. In this model, you need to pay based on the working hours required to complete your project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps. We have a dedicated team always ready to assist you in selecting the right experts for your project's success.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free!",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Select Developers",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Team integration",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Team scaling",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Our Related Services",
+      "slideImages": [
+        {
+          "url": "/character-design",
+          "path": "",
+          "alt": "Character Design"
+        },
+        {
+          "url": "/game-design",
+          "path": "",
+          "alt": "Game Design"
+        },
+        {
+          "url": "/3d-model",
+          "path": "",
+          "alt": "3D Model"
+        },
+        {
+          "url": "/3d-model#",
+          "path": "",
+          "alt": "Sketch Design"
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How AI and VR, The Next Frontiers of Technology, Are Changing the World",
+          "subTitle": "April 30, 2022| By Mit Shah",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage Blockchain technology to grow, develop and achieve new business avenues. The blockchain is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/04/Areas-AI-And-VR-Are-Set-To-Revolutionise-feature-image.png",
+          "path": "https://viitorcloud.com/blog/ai-vr-revolutionise/"
+        },
+        {
+          "number": "02",
+          "title": "AR & VR - Extending The Reality With Immersive Technologies",
+          "subTitle": " April 30, 2022 | By Mit Shah",
+          "content": "Virtual reality and Augmented reality are two emerging immersive technologies featuring potential of changing the perception of the scientific world.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2020/07/AR-VR_472x307.jpg",
+          "path": "https://viitorcloud.com/blog/extending-reality-levels-immersive-technologies/"
+        },
+        {
+          "number": "03",
+          "title": "Beyond Boundaries: How AI and VR Combines to Shape the Future",
+          "subTitle": " April 22, 2022 | By Vishal Rajpurohit",
+          "content": "Demand for AI and VR developers is increasing day by day. These technologies are helpful and deliver immense value.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/04/Why-Do-AI-and-VR-Go-Together-So-Well-feature-image.jpg",
+          "path": "https://viitorcloud.com/blog/ar-vr-together/"
+        }
+      ]
+    }
+  }
+}

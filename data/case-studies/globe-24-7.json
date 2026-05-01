@@ -1,0 +1,227 @@
+{
+  "head": {
+    "title": "Globe 24-7 Recruitment Platform & Job App Development",
+    "content": "Discover how Globe 24-7's web and mobile platforms streamline global recruitment with user-friendly job listings and efficient hiring processes.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/gc-home",
+    "ogTitle": "Globe 24-7 Recruitment Platform & Job App Development",
+    "ogUrl": "https://viitorcloud.com/case-studies/gc-home",
+    "ogDescription": "Discover how Globe 24-7's web and mobile platforms streamline global recruitment with user-friendly job listings and efficient hiring processes.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Globe 24-7 Recruitment Platform & Job App Development",
+    "twitterDescription": "Discover how Globe 24-7's web and mobile platforms streamline global recruitment with user-friendly job listings and efficient hiring processes."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Globe 24-7 - Streamlining Recruitment Processes with Digital Solutions",
+      "bgImage": "/media/images/case-study/globe-24-7.webp",
+      "bgImageMobile": "/media/images/case-study/globe-24-7.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Globe 24-7, a forward-thinking recruitment agency specializing in the mining industry, engaged ViitorCloud to transform their recruitment processes. Our work involved creating an engaging website, a comprehensive web platform to streamline recruitment management, and a mobile app to enhance the candidate experience. These solutions aimed to modernize operations, expand brand reach, and provide a seamless user experience for both corporate clients and job seekers.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project encompassed three main objectives:",
+              "points": [
+                {
+                  "title": "Website Design & Development: ",
+                  "description": "To create a visually engaging website that showcases Globe 24-7’s expertise, services, and job opportunities, providing an intuitive experience for their target audience."
+                },
+                {
+                  "title": "Web Platform for Recruitment Management: ",
+                  "description": "To develop a robust platform that facilitates the recruitment process, from requirement gathering to resume sharing, enhancing efficiency in hiring operations."
+                },
+                {
+                  "title": "Mobile Application for Job Candidates: ",
+                  "description": "To deliver a mobile app allowing job seekers to search and apply for job opportunities, providing convenience and accessibility."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several key challenges emerged during the project: ",
+              "points": [
+                {
+                  "title": "Brand Alignment: ",
+                  "description": "Ensuring the website effectively communicated Globe 24-7’s brand identity and services." 
+                },
+                {
+                  "title": "Complex Functionality: ",
+                  "description": "Integrating secure document sharing, resume management, and a streamlined recruitment process." 
+                },
+                {
+                  "title": "Data Security: ",
+                  "description": "Implementing rigorous data protection protocols to secure sensitive candidate and client information." 
+                },
+                {
+                  "title": "Technology Dependencies: ",
+                  "description": "Managing dependencies, such as third-party integrations, language, and currency support, for global functionality." 
+                },
+                {
+                  "title": "Adaptive Development: ",
+                  "description": "Incorporating ongoing feedback from stakeholders and adapting to evolving project requirements." 
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud designed a solution that addressed all project requirements:",
+              "points": [
+                {
+                  "title": "Website Design & Development: ",
+                  "description": "Created a responsive, visually captivating website that highlights Globe 24-7’s capabilities. Designed for intuitive navigation, it provides users a clear, structured view of job opportunities and company services across all devices."
+                },
+                {
+                  "title": "Recruitment Management Web Platform: ",
+                  "description": "Built on Laravel, the platform optimizes the recruitment process between Globe 24-7 and corporate clients. It supports requirement gathering, document processing, and seamless resume sharing, enhancing collaboration and speeding up candidate selection."
+                },
+                {
+                  "title": "Mobile Application for Job Seekers: ",
+                  "description": "Developed a user-friendly mobile application that enables candidates to search, explore, and apply for jobs efficiently. It offers a simplified interface, allowing job seekers to manage applications and receive notifications on new opportunities."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Globe 24-7 Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Globe 24-7 selected ViitorCloud for our expertise in creating customized digital solutions with a focus on user experience and functionality. Our ability to deliver an integrated recruitment solution within the required timeline was key to realizing Globe 24-7’s vision. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "HTML, CSS, JavaScript"
+                },
+                { "title": "Backend: ", "description": "Laravel" },
+                {
+                  "title": "Integrations: ",
+                  "description": "Job listing plugins, email notification systems, multi-language, and multi-currency support"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Globe 24-7 now operates with a comprehensive digital platform that has significantly optimized their recruitment processes:",
+              "points": [
+                {
+                  "title": "Enhanced Recruitment Efficiency: ",
+                  "description": "The web platform has streamlined workflows, improving the time-to-hire and facilitating effective collaboration between Globe 24-7 and clients. "
+                },
+                {
+                  "title": "Improved Candidate Experience: ",
+                  "description": "The mobile app provides a user-friendly platform for job seekers, making it easier to apply for jobs and manage their application journey."
+                },
+                {
+                  "title": "Global Reach: ",
+                  "description": "With multilingual and multi-currency support, Globe 24-7 is equipped to serve clients and candidates worldwide."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s tailored digital solutions have redefined Globe 24-7’s recruitment processes, establishing an intuitive website, a streamlined recruitment management platform, and a mobile app to connect talented individuals with global job opportunities effectively. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Web Development" },
+            { "title": "Mobile App Development" },
+            { "title": "DevOps Services" },
+            { "title": "Quality Assurance" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Professional Services/Human Capital" }]
+        }
+      ]
+    }
+  }
+}

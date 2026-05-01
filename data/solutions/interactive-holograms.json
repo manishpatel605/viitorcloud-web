@@ -1,0 +1,201 @@
+{
+  "head": {
+    "title": " Interactive Holograms solutions | ViitorCloud ",
+    "content": " Experience stunning interactive holograms and immersive 3D visuals. Transform presentations, events, and brand experiences with our next-gen holographic solutions. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/solutions/interactive-hologram",
+    "ogTitle": " Interactive Holograms solutions | ViitorCloud",
+    "ogUrl": " https://viitorcloud.com/solutions/interactive-hologram",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Experience stunning interactive holograms and immersive 3D visuals. Transform presentations, events, and brand experiences with our next-gen holographic solutions. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": " Interactive Holograms solutions | ViitorCloud ",
+    "twitterDescription": "Experience stunning interactive holograms and immersive 3D visuals. Transform presentations, events, and brand experiences with our next-gen holographic solutions.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Interactive Holograms | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1553
+    },
+    "hero": {
+      "title": "Interactive holograms",
+      "description": "Immerse yourself in holographic experiences ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/solutions/banner.webp",
+      "bgImageMobile": "/media/images/solutions/banner-m.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Solutions",
+      "subTitle": "Interactive holograms",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Introduction"
+        },
+        {
+          "path": "#features",
+          "label": "Features"
+        },
+        {
+          "path": "#products",
+          "label": "Products"
+        },
+        {
+          "path": "#innovation",
+          "label": "Innovation"
+        },
+        {
+          "path": "#solutions",
+          "label": "Solutions"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Transport into an entirely new dimension ",
+        "second": ""
+      },
+      "content": [
+        "Our holographic solutions leverage next-gen technologies to create stunning 3D visuals, animations, and simulations that engage and wow participants.  ",
+        "From product demos to immersive training simulations and everything in between, interactive holograms take presentations, events, and experiences to the next level. ",
+        "We work with you to understand your goals and requirements and design a solution that fits your needs. "
+      ]
+    },
+    "hiringProcess": {
+      "title": "Holographic display features",
+      "subTitle": "Our holographic displays boast a range of features designed to captivate and engage users ",
+      "steps": [
+        {
+          "icon": "InteractiveInterface",
+          "title": "Interactive interface",
+          "content": "Touch, swipe, and interact with 3D holographic projections for an immersive experience. "
+        },
+        {
+          "icon": "GestureControl",
+          "title": "Gesture Control",
+          "content": "Control holographic elements with natural gestures, adding a new dimension to user interaction. "
+        },
+        {
+          "icon": "MultipleUser",
+          "title": "Multi-User Support",
+          "content": "Collaborate with multiple users simultaneously, making presentations and gaming experiences more dynamic."
+        },
+        {
+          "icon": "Scalability",
+          "title": "Scalability",
+          "content": "From compact tabletop displays to large-scale installations, our holographic solutions can be tailored to fit any space."
+        }
+      ]
+    },
+    "hologramProducts": {
+      "title": "NextGen holographic products",
+      "description": "Have a specific vision in mind? Our team of experts can work with you to create interactive holographic solutions for your unique needs.   ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "productCard": [
+        {
+          "title": "3D hologram table",
+          "description": "3D Holographic Table can display digital models of cities and buildings as miniatures with the power to zoom-in down to every single blade of grass.​",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "3D hologram wall",
+          "description": "This technology uses lasers to project onto a wall just as a normal projector would.​",
+          "img": "/media/images/solutions/3d-hologram-wall.webp"
+        }
+      ]
+    },
+    "goals": {
+      "title": "Explore our diverse innovations ",
+      "description": "Our interactive holograms open up a new world of transformative visual experiences. We innovate across a wide range of applications, customizing interactive hologram experiences for your needs. Explore next-gen product demonstrations, digital signage, immersive VR/AR environments, 3D data visualizations, and more.   ",
+      "list": [
+        {
+          "listTitle": "Interactive futuristic holographic masterplan simulation",
+          "path": "#holographic"
+        },
+        {
+          "listTitle": "G20 Khajuraho holographic experience",
+          "path": "#streamlineOperations"
+        }
+      ],
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "listDetails": [
+        {
+          "id": "holographic",
+          "card": {
+            "listTitle": "Interactive futuristic holographic masterplan simulation",
+            "img": "/media/images/case-study/nia-holographic-experience.webp",
+            "alt": "card-1",
+            "title": "NIA holographic experience ",
+            "description": "An optimized and light weight 3D holographic model of the airport master plan surrounding the complete area of the Noida International airport. ",
+            "button": "Learn more",
+            "buttonPath": "/"
+          }
+        },
+        {
+          "id": "streamlineOperations",
+          "card": {
+            "listTitle": "To create a 3D display of historic monument",
+            "img": "/media/images/case-study/the-g20-khajuraho.webp",
+            "alt": "card-1",
+            "title": "G20 Khajuraho ",
+            "description": "Created Cutting-edge holographic technology to bring India's cultural heritage to life and repatriation through global cooperation. ",
+            "button": "Learn more",
+            "buttonPath": "/"
+          }
+        }
+      ]
+    },
+    "globalEnterprise": {
+      "title": "Trusted by global enterprises",
+      "description": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success.",
+      "logos": [
+        { "imgPath": "/media/images/brands/l-17.svg", "alt": "brand-17" },
+        { "imgPath": "/media/images/brands/l-30.svg", "alt": "brand-30" },
+        { "imgPath": "/media/images/brands/l-14.svg", "alt": "brand-14" },
+        { "imgPath": "/media/images/brands/l-22.svg", "alt": "brand-22" }
+      ]
+    },
+    "exploreSolutions": {
+      "title": "Innovative solutions to grow your business ",
+      "description": "Offering a range of solutions for diverse requirements. ",
+      "card": [
+        {
+          "title": "Verifiable credentials",
+          "description": "Streamline identity verification and protect sensitive data. ",
+          "img": "/media/images/solutions/verifiable-credentials.webp"
+        },
+        {
+          "title": "Content distribution",
+          "description": "Reach across multiple platforms through our expert content distribution strategies. ",
+          "img": "/media/images/solutions/content-distribution.webp"
+        },
+        {
+          "title": "Support and maintenance",
+          "description": "Reliable software support, updates, and bug fixes to ensure seamless operations",
+          "img": "/media/images/solutions/support-and-maintenance.webp"
+        },
+        {
+          "title": "Customer engagement",
+          "description": "Engage and captivate your audience with interactive content   ",
+          "img": "/media/images/solutions/customer-engagement.webp"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

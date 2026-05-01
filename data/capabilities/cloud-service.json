@@ -1,0 +1,1023 @@
+{
+  "head": {
+    "title": "Leading Cloud Consulting Services & Solutions | ViitorCloud",
+    "content": "ViitorCloud delivers expert cloud consulting services, cloud migration services, cloud computing services, and hybrid cloud solutions for secure scalable growth.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/cloud-service",
+    "ogTitle": "Leading Cloud Consulting Services & Solutions | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/capabilities/cloud-service",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud delivers expert cloud consulting services, cloud migration services, cloud computing services, and hybrid cloud solutions for secure scalable growth. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Leading Cloud Consulting Services & Solutions | ViitorCloud ",
+    "twitterDescription": "ViitorCloud delivers expert cloud consulting services, cloud migration services, cloud computing services, and hybrid cloud solutions for secure scalable growth. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Cloud Services and Solution | Cloud Migration Service",
+      "ratingValue": "4.8",
+      "ratingCount": 1146
+    },
+    "hero": {
+      "title": "Cloud Consulting Services and Solutions",
+      "description": "Our cloud consulting services help businesses adopt and optimize cloud technology with tailored strategies to enhance operations, reduce costs and improve performance. We leverage cloud enablement to ensure seamless integration, secure and scalable solution and efficient cloud migration for long-term value.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/cloud-service/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/cloud-service/new-banner-m.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Cloud",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our cloud expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Cloud Consulting Company That Empowers You for the Cloud Future",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud’s cloud consulting services help businesses assess their cloud readiness, develop a customized cloud enablement strategy, and discover the best cloud solutions. Our experts design cloud architectures suited to your business needs, utilizing the latest cloud enablement services to ensure success. With dedicated cloud computing services, we transform IT infrastructure and drive business growth.",
+        "We have extensive experience working with global businesses across industries, delivering end-to-end cloud enablement solutions. From cloud migration services and cloud-native application development to data management, cloud security, DevOps as a service, and cloud optimization, we empower organizations to become future-ready.",
+        "As a trusted cloud consulting company, we take a comprehensive approach to solving cloud challenges. With expertise in cloud infrastructure services and custom solutions, we help businesses achieve scalability, flexibility, and cost efficiency while preparing for the future."
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Transforming financial services with data and hybrid solutions",
+      "description": "Hybrid cloud technology is driving business transformation in the financial services industry. ",
+      "button": "Read the report",
+      "path": "/report/transforming-financial-services-with-data-and-hybrid-solutions",
+      "img": "/media/images/capabilities-detail/cloud-service/transforming-financial-services-with-data-and-hybrid-solutions-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/pritesh.webp",
+      "alt": "cto",
+      "description": "As a cloud expert, I am dedicated to helping businesses leverage the power of cloud computing. With enhanced scalability, agility, and cost-efficiency, we can keep you ahead in today's competitive landscape. Let's empower your organization with the cloud and unlock new levels of success.",
+      "leadersName": "- Pritesh Hathi"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Integration of advanced sensors, communication networks, and intelligent control systems.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "A mobile platform to streamline growth in trading volume or user engagement by bartering used items in exchange for other items.",
+          "subTitle": "A mobile application for trading, swapping & bartering.",
+          "img": "/media/images/case-study/alkmy.webp",
+          "path": "/case-studies/alkmy"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "Drive Hotel Booking Growth and optimize Business Performance.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Cloud Consulting Services Company",
+      "tabs": [
+        {
+          "tabTitle": "Cloud-Native Apps",
+          "title": "Cloud-Native Apps",
+          "details": {
+            "blockTitle": "Harness the power of cloud services with our customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Cloud-Native Apps",
+              "description": "Develop and scale cloud-native applications with our expert guidance. Our cloud computing services help you conceptualize, build, and deploy scalable apps designed for the cloud. We ensure that your applications are intuitive, adaptable, and ready to meet business demands in an ever-changing market.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our cloud expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Hybrid Cloud Solutions",
+          "title": "Hybrid Cloud Solutions",
+          "details": {
+            "blockTitle": "Harness the power of cloud services with our customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Hybrid Cloud Solutions",
+              "description": "For businesses that require a mix of private and public cloud, our hybrid cloud solutions offer the perfect balance. We help design and implement a cloud enablement strategy that allows you to leverage both environments for increased flexibility, security, and cost-efficiency.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our cloud expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Enterprise Cloud Services",
+          "title": "Enterprise Cloud Services",
+          "details": {
+            "blockTitle": "Harness the power of cloud services with our customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Enterprise Cloud Services",
+              "description": "We specialize in enterprise cloud services designed to support large-scale businesses. Our team helps you migrate, manage, and optimize your enterprise applications and IT infrastructure in the cloud, driving digital transformation and enhancing business agility.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our cloud expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Enablement for Small Businesses",
+          "title": "Cloud Enablement for Small Businesses",
+          "details": {
+            "blockTitle": "Harness the power of cloud services with our customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Cloud Enablement for Small Businesses",
+              "description": "We also offer cloud enablement for small businesses, providing cost-effective solutions that allow smaller organizations to scale and innovate. Our services ensure that even small enterprises can benefit from the flexibility and performance of the cloud while remaining secure and competitive in the market.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our cloud expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Azure Cloud Enablement",
+          "title": "Azure Cloud Enablement",
+          "details": {
+            "blockTitle": "Harness the power of cloud services with our customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Azure Cloud Enablement",
+              "description": "For businesses using Microsoft Azure, our Azure cloud enablement services provide tailored strategies for leveraging the full potential of the Azure platform. We help you optimize your infrastructure, migrate applications, and implement advanced cloud-native services on Azure, ensuring maximum efficiency and value.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our cloud expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "Customer-centric (CX) personalization can drive incremental revenue growth of 5-15% for retailers",
+            "percentage": "75",
+            "sign": "%",
+            "description": "of global business leaders prioritize personalized experiences through data analytics",
+            "button": "Learn More",
+            "link": "https://www.forbes.com/sites/forbestechcouncil/2023/08/24/15-ways-predictive-analytics-can-help-businesses-boost-their-cx/?sh=12c0a62f42d1",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Forbes"
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "details": {
+            "title": "Blockchain helps streamline content distribution and royalty payments, helping the global music industry save $1.2 billion annually by 2025.",
+            "percentage": "75",
+            "sign": "%",
+            "description": "of media executives believe that product engineering is critical for delivering innovative and engaging experiences to audiences",
+            "button": "Learn More",
+            "link": "https://consensys.io/blockchain-use-cases/media-and-entertainment",
+            "bottomTitle": "Source:",
+            "bottomDescription": "IBM and Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "details": {
+            "title": "With 25% existing market share, blockchain is increasingly used in this sector for its efficiency and cost-saving potential.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of biopharma executives agree that future digital platforms need to offer unified experiences across different platforms and spaces.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand View Research and Accenture"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "Manufacturers have increased their digital investment over the past few years",
+            "percentage": "83",
+            "sign": "%",
+            "description": "of manufacturers believe that smart factory solutions will transform the way products are made in five years",
+            "button": "Learn More",
+            "link": "https://www2.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Digitization is expected to drive greater administrative productivity and efficiencies in this sector.",
+            "percentage": "404",
+            "sign": "",
+            "signWord": "USD",
+            "description": "billion is the projected total global expenditure in the EdTech sector by the year 2025.",
+            "button": "Learn More",
+            "link": "https://www.holoniq.com/notes/global-education-technology-market-to-reach-404b-by-2025",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Holon IQ"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Digital government technologies and practices have a transformative impact on the delivery of services to citizens.",
+            "percentage": "50",
+            "sign": "%",
+            "description": "of government agencies are already using chatbots for citizen service.",
+            "button": "Learn More",
+            "link": "https://www.gartner.com/en/articles/what-s-new-in-digital-government-from-the-2022-gartner-hype-cycle",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Gartner"
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we build strong synergies by partnering with industry innovators. Our strategic alliances enhance your business with scalable cloud solutions and cloud enablement services, delivering fully integrated, future-ready solutions for lasting success.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven.",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "ViitorCloud's expertise in blockchain technology solutions",
+          "description": "Blockchain is a decentralized, distributed ledger that allows for secure, transparent, and tamper-proof record-keeping.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/09/28141822/BlockChain-Portfolio-Showcases-of-Expertise.webp",
+          "path": "https://viitorcloud.com/blog/blockchain-portfolio-showcases-of-expertise/",
+          "label": "Read more",
+          "imgAlt": "ViitorCloud's Expertise in Blockchain Technology Solutions"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Next-generation web development with nodejs and DevOps solutions ",
+          "description": "Node.js has become a go-to technology for building highly scalable and intelligent applications.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/08/25150137/Node.js-and-DevOps-Solution.webp",
+          "path": "https://viitorcloud.com/blog/expertise-in-nodejs-and-devops-technologies/",
+          "label": "Read more",
+          "imgAlt": "Next-Generation Web Development"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "ML and AI for the revolution of tech companies",
+          "description": "Immersive simulations to blockchain solutions and artificial intelligence to cloud and IoT solutions, learn about our holistic approach",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/09160855/How-Machine-Learning-and-Ai-for-Revolution.webp",
+          "path": "https://viitorcloud.com/blog/how-machine-learning-and-ai-for-revolution/",
+          "label": "Read more",
+          "imgAlt": "ML and AI for the Revolution of Tech Companies"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform Your Business with Our Expertise",
+          "link": {
+            "name": "Explore our solutions today.",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready for Change?",
+          "link": {
+            "name": "Contact us to start your journey",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our cloud expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Is your business ready for transformation?",
+      "popupTitle": "Talk to our cloud expert"
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for a Successful Cloud Consulting Services ",
+      "description": "As a leading cloud consulting company, ViitorCloud offers comprehensive cloud services and solutions. Our roadmap guarantees a smooth transition to the cloud and maximizes efficiency. ",
+      "storyCards": [
+        {
+          "subTitle": "Define Objectives",
+          "img": "/media/images/projects/define-objectives.webp",
+          "title": "We, as a cloud consulting company, identify your specific business goals and set achievable and measurable objectives to align cloud consulting services with your overall strategy for a successful and smooth cloud journey. ",
+          "points": [
+            "Business goals assessment",
+            "Cloud integration objectives definition",
+            "Success criteria establishment"
+          ]
+        },
+        {
+          "subTitle": "Tailored Solutions",
+          "img": "/media/images/projects/tailored-solutions.webp",
+          "title": "Our experts design customized cloud solutions by defining project scope, prioritizing functionalities, and choosing the right technologies to create an architecture that meets business goals and requirements.  ",
+          "points": [
+            "Personalized cloud strategy crafting",
+            "Solutions alignment with budget and goals  ",
+            "Scalable options selection: IaaS, PaaS, or SaaS "
+          ]
+        },
+        {
+          "subTitle": "Seamless Transition",
+          "img": "/media/images/projects/seamless-transition.webp",
+          "title": "Our experts in cloud computing services develop robust solutions that offer a smooth migration to the cloud and ensure zero to minimum disruption and optimal integration with your current systems. ",
+          "points": [
+            "Migration strategy planning and execution  ",
+            "Disruption minimization, data security assurance  ",
+            "Smooth transition to the cloud environment  "
+          ]
+        },
+        {
+          "subTitle": "Launch Your Cloud Journey",
+          "img": "/media/images/projects/launch-your-cloud-journey.webp",
+          "title": "Once everything is ready, we will make sure the successful deployment of your required cloud services in order to launch your cloud journey with precision and expertise.  ",
+          "points": [
+            "Precise solution implementation  ",
+            "Resources provisioning, applications configuration  ",
+            "Successful launch into the cloud era  "
+          ]
+        },
+        {
+          "subTitle": "Drive Performance",
+          "img": "/media/images/projects/drive-performance.webp",
+          "title": "Our team continuously monitors performance metrics to track user data, which allows us to optimize your cloud services and solutions for more efficiency.   ",
+          "points": [
+            "Continuous cloud performance monitoring  ",
+            "Cost-efficiency and scalability optimization",
+            "Proactive improvements implementation "
+          ]
+        },
+        {
+          "subTitle": "Team Knowledge Transfer",
+          "img": "/media/images/projects/team-knowledge-transfer.webp",
+          "title": "We provide knowledge transfer sessions to train your tech team with the skills needed to manage and use your new cloud solutions for prompt actions and long-term success. ",
+          "points": [
+            "Essential cloud training provision  ",
+            "Ongoing support and guidance  ",
+            "Innovation and adaptation culture fostering "
+          ]
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Containerization",
+          "logos": [
+            {
+              "altName": "t-docer",
+              "path": "/images/ai/t-docer.svg"
+            },
+            {
+              "altName": "t-buildah",
+              "path": "/images/ai/t-buildah.svg"
+            },
+            {
+              "altName": "t-podman",
+              "path": "/images/ai/t-podman.svg"
+            },
+            {
+              "altName": "t-kubernetes",
+              "path": "/images/ai/t-kubernetes.svg"
+            },
+            {
+              "altName": "t-amazoneks",
+              "path": "/images/ai/t-amazoneks.svg"
+            },
+            {
+              "altName": "t-amazon-kubernates-services",
+              "path": "/images/ai/t-amazon-kubernates-services.svg"
+            }
+          ]
+        },
+        {
+          "title": "Serverless Computing",
+          "logos": [
+            {
+              "altName": "f-google-xloud-functions",
+              "path": "/images/ai/f-google-xloud-functions.svg"
+            },
+            {
+              "altName": "t-aws-lambda",
+              "path": "/images/ai/t-aws-lambda.svg"
+            },
+            {
+              "altName": "t-azure-function",
+              "path": "/images/ai/t-azure-function.svg"
+            }
+          ]
+        },
+        {
+          "title": "CI/CD and DevOps",
+          "logos": [
+            {
+              "altName": "t-jenkins",
+              "path": "/images/ai/t-jenkins.svg"
+            },
+            {
+              "altName": "t-cicd",
+              "path": "/images/ai/t-cicd.svg"
+            },
+            {
+              "altName": "t-circlie-ci",
+              "path": "/images/ai/t-circlie-ci.svg"
+            },
+            {
+              "altName": "t-argo",
+              "path": "/images/ai/t-argo.svg"
+            },
+            {
+              "altName": "t-helm",
+              "path": "/images/ai/t-helm.svg"
+            },
+            {
+              "altName": "f-ansible",
+              "path": "/images/ai/f-ansible.svg"
+            },
+            {
+              "altName": "f-terraform",
+              "path": "/images/ai/f-terraform.svg"
+            },
+            {
+              "altName": "t-vault",
+              "path": "/images/ai/t-vault.svg"
+            }
+          ]
+        },
+        {
+          "title": "Monitoring, Observability and Integration",
+          "logos": [
+            {
+              "altName": "t-prometheus",
+              "path": "/images/ai/t-prometheus.svg"
+            },
+            {
+              "altName": "t-grafna",
+              "path": "/images/ai/t-grafna.svg"
+            },
+            {
+              "altName": "t-jaeger",
+              "path": "/images/ai/t-jaeger.svg"
+            },
+            {
+              "altName": "t-kong",
+              "path": "/images/ai/t-kong.svg"
+            },
+            {
+              "altName": "t-amazon-api-gateway",
+              "path": "/images/ai/t-amazon-api-gateway.svg"
+            },
+            {
+              "altName": "t-kafka",
+              "path": "/images/ai/t-kafka.svg"
+            },
+            {
+              "altName": "t-rabbit-mq",
+              "path": "/images/ai/t-rabbit-mq.svg"
+            },
+            {
+              "altName": "t-amazon-sqs",
+              "path": "/images/ai/t-amazon-sqs.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "Azure Data Fabric",
+          "title": "Unify data across your organization with a comprehensive analytics platform. ",
+          "img": "/media/images/projects/azure-data-fabric.webp"
+        },
+        {
+          "title": "Rapidly build scalable backend services using a low-code approach. ",
+          "subTitle": "Supabase - Low Code",
+          "img": "/media/images/projects/supabase-low-code.webp"
+        },
+        {
+          "title": "Create powerful applications without writing code using a flexible platform. ",
+          "subTitle": "Nocobase - No Code",
+          "img": "/media/images/projects/nocobase-no-code.webp"
+        },
+        {
+          "title": "Accelerate machine learning development with a unified platform. ",
+          "subTitle": "Google Vertext AI studio",
+          "img": "/media/images/projects/google-vertex-studio.webp"
+        },
+        {
+          "title": "Access and customize foundation models for AI-powered applications. ",
+          "subTitle": "AWS Bedrock",
+          "img": "/media/images/projects/aws-bedrock.webp"
+        },
+        {
+          "title": "Evaluate and optimize your cloud architecture based on best practices. ",
+          "subTitle": "AWS Well Architecture tool",
+          "img": "/media/images/projects/aws-well-architecture-tool.webp"
+        },
+        {
+          "title": "Automate infrastructure provisioning and management using declarative configuration files. ",
+          "subTitle": "Terraform",
+          "img": "/media/images/projects/terraform.webp"
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Cloud Consulting Services and Solutions ",
+      "tabs": [
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "description": [
+            {
+              "paragraph": "Cloud consulting companies help manufacturers to optimize their processes & operations, strive toward driving innovation, and better collaboration for improved efficiency and competitiveness "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "83% of manufacturers cloud-up for smart factories.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Scalable computing resources for variable workloads "
+              },
+              {
+                "title": "Real-time data collection and analysis"
+              },
+              {
+                "title": "Streamlined supply chain management and logistics "
+              },
+              {
+                "title": "Collaborative product design and development platforms "
+              },
+              {
+                "title": "Predictive maintenance to reduce equipment downtime"
+              },
+              {
+                "title": "Improved data security and disaster recovery "
+              },
+              {
+                "title": "Reduced IT infrastructure costs and complexity "
+              },
+              {
+                "title": "Faster time-to-market for new products & services "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "description": [
+            {
+              "paragraph": "Cloud computing companies allow governments to deliver their services efficiently, securely, and cost-effectively while improving the engagement and transparency of citizens. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "50% of government agencies are already using chatbots for citizen service.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Secure and scalable infrastructure "
+              },
+              {
+                "title": "Centralized data storage and management  "
+              },
+              {
+                "title": "Mobile and web-based citizen services and engagement "
+              },
+              {
+                "title": "Big data analytics for data-driven decision making "
+              },
+              {
+                "title": "Improved inter-agency collaboration and data sharing "
+              },
+              {
+                "title": "Faster deployment of new applications and services "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "Cloud migration services & solutions enable enhanced learning experiences, facilitate collaboration, and bring about improved operational efficiency in educational institutions. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "43% of universities and colleges have already adopted cloud computing",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Online learning platforms for remote and hybrid education "
+              },
+              {
+                "title": "Collaborative tools for group projects & discussions "
+              },
+              {
+                "title": "Scalable storage for educational content and resources "
+              },
+              {
+                "title": "Data analytics to personalize learning and track outcomes "
+              },
+              {
+                "title": "Improved data security and privacy  "
+              },
+              {
+                "title": "Accessibility of educational resources from any device "
+              },
+              {
+                "title": "Simplified IT management and faster service delivery "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "Retailers are turning to the cloud security service provider for personalization of customer experience, optimization of operations, and omnichannel growth. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Retail: 75% cloud-up for data-driven personalization.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Unified customer data platform for personalized marketing "
+              },
+              {
+                "title": "Scalable e-commerce sites  "
+              },
+              {
+                "title": "Real-time inventory management  "
+              },
+              {
+                "title": "Big data analytics for demand forecasting & pricing "
+              },
+              {
+                "title": "Mobile POS and clienteling apps for store associates "
+              },
+              {
+                "title": "Secure payment processing & fraud detection "
+              },
+              {
+                "title": "Integration of AI for product recommendations & services "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "description": [
+            {
+              "paragraph": "Entertainment media companies change content creation, distribution, and audience involvement with cloud migration services & strategy from cloud computing providers. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Over 80% of media & entertainment companies are leveraging cloud for content management",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Scalable storage for content libraries "
+              },
+              {
+                "title": "Collaborative platforms  "
+              },
+              {
+                "title": "Content delivery networks for high-quality streaming "
+              },
+              {
+                "title": "AI for content recommendations and audience insights "
+              },
+              {
+                "title": "Digital asset management for rights and royalties "
+              },
+              {
+                "title": "Faster time-to-market for new content  "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "description": [
+            {
+              "paragraph": "cloud computing providers' services are in allowing energy and utility companies to optimize their assets, enhance operational efficiency, and deliver new customer services. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "60%+ cloud-up for smarter grids & happier customers in energy & utilities",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/cloud-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Predictive maintenance for generation and grid assets "
+              },
+              {
+                "title": "Smart meter data management and analytics "
+              },
+              {
+                "title": "Demand response and distributed energy management "
+              },
+              {
+                "title": "Mobile workforce management and field service optimization "
+              },
+              {
+                "title": "Customer engagement portals and self-service tools"
+              },
+              {
+                "title": "Compliance and risk management solutions "
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What Are Cloud Services?",
+          "content": "Cloud services refer to the delivery of computing resources like storage, processing power, and applications over the internet. They allow businesses and individuals to access technology without the need for managing physical infrastructure on-site.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Are the Main 4 Cloud Services?",
+          "content": "The four main types of cloud services are Infrastructure as a Service (IaaS), which provides virtualized computing resources; Platform as a Service (PaaS), offering a platform for app development without managing infrastructure; Software as a Service (SaaS), delivering software applications over the internet; and Function as a Service (FaaS), which enables serverless computing by executing code without provisioning servers.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Are Examples of Cloud Services?",
+          "content": "Examples of cloud services include platforms like Amazon Web Services (AWS) for IaaS and PaaS, Google Cloud for computing and data storage, Microsoft Azure for a wide range of services, and Salesforce for SaaS-based customer relationship management.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How Do Cloud Services Work?",
+          "content": "Cloud services operate by hosting applications and data on remote servers, which are managed by cloud providers. Users access these services via the internet, allowing businesses to scale operations easily and reduce the need for local infrastructure management.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What is Cloud Enablement and Why Is It Important for Businesses?",
+          "content": "Cloud enablement integrates cloud solutions into a business’s infrastructure, improving scalability, efficiency, and digital transformation. It helps businesses optimize operations, reduce costs, and stay competitive in the digital age. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How Does Cloud Enablement Help Digital Transformation?",
+          "content": "Cloud enablement supports digital transformation by modernizing IT infrastructure and offering scalable, flexible solutions. It facilitates real-time data access, better decision-making, and improved collaboration, driving business growth.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Are Cloud Enablement Solutions and How Do They Benefit Enterprises?",
+          "content": "Cloud enablement solutions provide tools and strategies to help businesses transition to the cloud. These solutions improve resource management, enhance agility, and ensure security while reducing IT costs for enterprises.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why Choose ViitorCloud for Cloud Services?",
+          "content": "ViitorCloud provides tailored cloud solutions that meet the specific needs of your business. With expertise in creating scalable and secure cloud environments, we ensure your organization can optimize cloud technologies for greater efficiency and growth.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Cloud Agility, Unbound Potential: Scale your business with ViitorCloud's secure cloud solutions"
+  }
+}

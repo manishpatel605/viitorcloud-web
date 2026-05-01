@@ -1,0 +1,727 @@
+{
+  "head": {
+    "title": "Hire Blockchain Developer | Dedicated Blockchain Experts ",
+    "content": "Hire Blockchain Developer from a top-notch blockchain development service provider. Our Top Dedicated Blockchain Experts fulfill your business needs.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-blockchain-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-blockchain-developer",
+    "ogTitle": "Hire Blockchain Developer | Dedicated Blockchain Experts",
+    "ogUrl": "https://viitorcloud.com/hire-blockchain-developer",
+    "ogDescription": "Hire Blockchain Developer from a top-notch blockchain development service provider. Our Top Dedicated Blockchain Experts fulfill your business needs.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire Blockchain Developer | Dedicated Blockchain Experts ",
+    "twitterDescription": "Hire Blockchain Developer from a top-notch blockchain development service provider. Our Top Dedicated Blockchain Experts fulfill your business needs."
+  },
+  "body": {
+    "schema": {
+      "name": "Hire Blockchain Developer",
+      "ratingValue": "4.7",
+      "ratingCount": 962
+    },
+    "palette": {
+      "textPrimary": "text-primary",
+      "bgPrimary": "bg-primary",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-blueVeryLight",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-blue100"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-blue.svg",
+    "contentListLogoAlt": "Hiring Bullet Point blue Image ",
+    "hero": {
+      "title": {
+        "first": "Hire Blockchain Developer",
+        "second": ""
+      },
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Building Innovative and Secure Solutions for the Fast-Changing Digital Landscape",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "Hire blockchain developers to building decentralized apps. Our full-stack blockchain developers can work in your time zone and qualify for our Silicon Valley quality check process."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Hire Top ",
+        "second": "Blockchain Experts "
+      },
+      "content": [
+        "Blockchain is a method of recording information that makes it difficult for the system to be hacked, manipulated, or changed. Blockchain duplicates and distributes transactions across the networks of computers as a shared ledger.",
+        "In today's fast-paced digital world, blockchain technology has emerged as a game-changer across various industries. To harness the full potential of this revolutionary technology, businesses need to hire top-notch blockchain experts who possess deep technical knowledge and industry-specific expertise.",
+        "We, at ViitorCloud believe that every business should keep ahead of the technology curve while propelling to newer heights. Being one of the renowned and established leaders in value creation and technology innovation, you can hire blockchain developer at ViitorCloud in a few easy steps.",
+        "We are committed to delivering high-quality work and providing innovative solutions that meet your unique business needs. Let us help you take your business to the next level with our exceptional blockchain expertise. Contact us today to learn more."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our Blockchain Development ",
+        "second": "Services Include"
+      },
+      "content": "Become a pioneer in harnessing blockchain disruption with our world-class blockchain development services. Our Blockchain experts build solutions that bring transparency and security to your business operations. Our Blockchain solutions are both reliable and revolutionary!",
+
+      "serviceBlock": [
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon1.svg",
+          "title": "Custom Blockchain Solutions "
+        },
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon2.svg",
+          "title": "Secure Digital Wallet Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon3.svg",
+          "title": "Public Blockchain Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon4.svg",
+          "title": "Private Blockchain Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon5.svg",
+          "title": "Bespoke Ethereum Application Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-blockchain-developer/icon6.svg",
+          "title": "Hyperledger Development"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of ",
+        "second": "Our Blockchain Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Education",
+          "tabImg": "Education",
+          "logo": "/images/hire-inner/hire-python-developer/blocknet-logo.svg",
+          "logoAlt": "blocknet-logo",
+          "content": [
+            "Platform to issue and revoke verifiable/trackable credentials on public blockchain (Ethereum). Easy to create profile and bulk issue credentials, which can be verified easily anytime. Modular solution design to cater the wide variety of industries and domains. "
+          ],
+
+          "contentList1": [
+            "Business/individual issuer profiles linked with public key",
+            "Customised fields for credential design ",
+            "Standalone credential holder mobile app ",
+            "Verification of data on Public Blockchain ",
+            "Markel tree algorithm for bulk issuance of credentials",
+            "Easy to issue Blockchain based verifiable credentials"
+          ],
+          "contentList2": [],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#React" },
+            { "bgColor": "bg-lightBlueB", "name": "#MQTT" },
+            { "bgColor": "bg-pinkB", "name": "#Python" },
+            { "bgColor": "bg-blueB", "name": "#Ethereum" },
+            { "bgColor": "bg-orangeB", "name": "#CSS3" },
+            { "bgColor": "bg-skyB", "name": "#HTML5" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Digital Business Tool",
+          "tabImg": "DigitalBusiness",
+          "logo": "/images/hire-inner/hire-blockchain-developer/ciheam-bari.png",
+          "logoAlt": "ciheam bari",
+          "content": [
+            "Immutable certificate record issued on public blockchain, which is easy to verify. Automated process to issue certificate on blockchain and easy to verify and validate the record."
+          ],
+
+          "contentList1": [
+            "Verification on Public Blockchain ",
+            "Mobile first landing page ",
+            "Barcode link to each record ",
+            "Serverless architecture for the high scalability ",
+            "Markel tree algorithm to lower the cost ",
+            "Simple Json based architecture for the easy to scale and introduce new records",
+            "Certificate can be issued on Bitcoin and Ethereum Network"
+          ],
+          "contentList2": [],
+          "contentList3": [],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Angular" },
+            { "bgColor": "bg-lightBlueB", "name": "#Firebase" },
+            { "bgColor": "bg-pinkB", "name": "#Python" },
+            { "bgColor": "bg-blueB", "name": "#Bitcoin" },
+            { "bgColor": "bg-orangeB", "name": "#Ethereum" },
+            { "bgColor": "bg-skyB", "name": "#HTML5" },
+            { "bgColor": "bg-yellowB", "name": "#CSS3" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Health",
+          "tabImg": "Health",
+          "logo": "/images/hire-inner/hire-blockchain-developer/secure-health.png",
+          "logoAlt": "secure health",
+          "content": [
+            "Secure health is blockchain enabled multi party web platform to exchange (Sell) the medical record for the community medical study."
+          ],
+
+          "contentList1": [
+            "Mobile first landing page ",
+            "Barcode link to each record ",
+            "Patient first record ",
+            "QR code-based access control for time being ",
+            "Easy onboarding of businesses, Hospitals & patients ",
+            "Smart Contract to make the medical record selling process transparent for the community health study ",
+            "Digital token can be paid as fees and later stage can help buy things / exchange traded coin ",
+            "Patient controlled data and access traceability report onblockchain "
+          ],
+          "contentList2": [],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Angular" },
+            { "bgColor": "bg-lightBlueB", "name": "#Node" },
+            { "bgColor": "bg-pinkB", "name": "#Python" },
+            { "bgColor": "bg-blueB", "name": "#burstiq" },
+            { "bgColor": "bg-orangeB", "name": "#CSS3" },
+            { "bgColor": "bg-skyB", "name": "#HTML5" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Beverages",
+          "tabImg": "Beverages",
+          "logo": "/images/hire-inner/hire-html5-developer/birra-peroni-logo.svg",
+          "logoAlt": "birra peroni logo",
+          "logoText": "",
+          "content": [
+            "Blockchain based tracking of grains used in the beer batch. Interactive marketing camping with niche analytics to maximise the ROI. "
+          ],
+
+          "contentList1": [
+            "Mobile first designed ",
+            "Instagram like story line ",
+            "E&Y Opschain as blockchain backbone ",
+            "Innovative industry first design ideas ",
+            "Campaign designed with leading consulting firm of the world.",
+            "SPA designed like native mobile app experience and yet light weight. ",
+            "Serverless stack to scale this campaign and match the unexpected traffic demand. "
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Angular" },
+            { "bgColor": "bg-lightBlueB", "name": "#Firebase" },
+            { "bgColor": "bg-pinkB", "name": "#GoogleVision" },
+            { "bgColor": "bg-blueB", "name": "#PrivateBlockchainNetwork" },
+            { "bgColor": "bg-orangeB", "name": "#HTML5" },
+            { "bgColor": "bg-skyB", "name": "#CSS3" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated Blockchain developers today. Lets' start your Blockchain development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "With our team of skilled developers, we have successfully delivered innovative solutions across various industries. Our Portfolio showcases our expertise in developing secure and efficient technology solutions that drive business growth.",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-blockchain-developer/portfolio-banner.jpg",
+          "name": "Portfolio banner"
+        },
+        {
+          "path": "/images/hire-inner/hire-blockchain-developer/Birra-peroni.jpg",
+          "name": "CIHEAM BARI Portfolio Image "
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key benefits of Hiring our ",
+        "second": "Blockchain Developers"
+      },
+      "content": "Experience the future with our blockchain experts. Tap into the expertise of our blockchain developers to revolutionize your business operations with innovative solutions.",
+      "listIcon": "#00a6e0",
+      "benefits": [
+        {
+          "title": "Expertise in Emerging Technology",
+          "content": "Benefit from our blockchain developers' deep understanding of the latest trends, frameworks, and platforms, ensuring your projects are powered by cutting-edge technology. Unlock innovation and efficiency with our skilled blockchain developers who are well-versed in the latest blockchain frameworks and platforms, guaranteeing your projects are at the forefront of technological advancement."
+        },
+        {
+          "title": "Tailored Solutions for Unique Needs",
+          "content": "Our blockchain developers customize solutions that align with your specific business requirements, maximizing the potential of blockchain technology for your industry. Harness the power of blockchain technology tailored to your business needs. Our developers create solutions that are a perfect fit for your industry, optimizing the advantages of blockchain for your unique challenges."
+        },
+        {
+          "title": "Enhanced Data Security",
+          "content": "Blockchain developers strengthen your data security by implementing cryptographic techniques and creating tamper-proof ledgers, safeguarding your sensitive information from cyber threats. Ensure your data is impenetrable with our blockchain developers. By utilizing cryptography and tamper-proof ledgers, your sensitive information remains secure against potential cyber threats."
+        },
+        {
+          "title": " Streamlined Business Processes",
+          "content": "By automating complex tasks through smart contracts and decentralized apps, our blockchain developers streamline your operations, reducing manual intervention and increasing efficiency. Our blockchain developers automate intricate tasks with smart contracts and decentralized apps, optimizing your processes and minimizing manual intervention for heightened efficiency."
+        },
+        {
+          "title": "Innovation and Competitive Advantage",
+          "content": "Hiring blockchain developers empowers you to explore novel use cases, disrupting traditional business models and gaining a competitive edge by embracing the transformative potential of blockchain. Stay ahead of the curve with our blockchain developers who open doors to innovative possibilities. Embrace disruptive business models and gain a competitive edge by harnessing the transformational capabilities of blockchain technology."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#00a6e0",
+      "title": {
+        "first": "Why Hire Blockchain Expert from",
+        "second": "ViitorCloud"
+      },
+      "subTitle": "Hire our expert blockchain developers with exceptional skill sets and a result-driven approach. With our knowledge in blockchain advancements, we guarantee the seamless integration of this transformative technology into your business.",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life."
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry."
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs."
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference."
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe."
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently."
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards. "
+        },
+        {
+          "title": "End to End Support",
+          "content": " From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful project journey."
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire Blockchain Developer ",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#00a6e0" },
+      "content": "Hire offshore Blockchain developers who excel in working on latest Blockchain technologies for building tailor-made applications as per your business requirement:",
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["Gitlab", "GitHub", "Wazir", "Trello", "Jira"],
+          "column": false
+        },
+        {
+          "title": "Tools & Tech",
+          "details": [
+            "Hyperledger Fabric",
+            "Block Explorer",
+            "Solidity",
+            "Indy",
+            "Composer",
+            "Sawtooth",
+            "Ethereum",
+            "Parity",
+            "Hedera"
+          ],
+          "column": false
+        },
+        {
+          "title": "UI Library",
+          "details": [
+            "Material UI",
+            "Styled Component",
+            "Tailwind CSS",
+            "Bootstrap 4",
+            "Materialize"
+          ],
+          "column": false
+        },
+        {
+          "title": "Frontend Frameworks",
+          "details": [
+            "Angular",
+            "React",
+            "Vue",
+            "Ionic",
+            "Flutter",
+            "WordPress",
+            "Laravel"
+          ],
+          "column": false
+        },
+        {
+          "title": "Backend Frameworks",
+          "details": ["Node", "Java", "Laravel", "Go", "JavaScript", "Python"],
+          "column": false
+        },
+        {
+          "title": "Version Control Systems",
+          "details": ["GitHub", "Gitlab", "BitBucket"],
+          "column": false
+        },
+        {
+          "title": "Industry",
+          "details": [
+            "Education",
+            "FMCG",
+            "Healthcare",
+            "Legal",
+            "Real-estate"
+          ],
+          "column": false
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs",
+          "second": ""
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "When you choose this model, you need to provide us with comprehensive details of your project. Based on it, we will provide a detailed project plan with fixed costing and deadlines. Project-based payments ensure transparency throughout the project, but it isn’t ideal for large-scale projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "If your project strategy, scope, and technology requirements are not yet fixed, choose our hourly pricing model as it provides flexibility for such dynamic development projects. In this model, you need to pay based on the working hours required to complete your project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in",
+        "second": "Blockchain Technology"
+      },
+      "content": "Our developers are proficient in blockchain technology and can create innovative solutions for various domains.",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Scalable architecture",
+        "Blockchain consulting ",
+        "Diversified experienced team ",
+        "Quick Prototype to Production development ",
+        "Proven track record of successful project delivery ",
+        "Harvested knowledge of various industry use cases ",
+        "Private & Public Blockchain solution design as per requirement ",
+        "Smart contract audit to validate your business logic"
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked",
+        "second": "Questions",
+        "content": ""
+      },
+      "accordionContent": [
+        {
+          "title": "Which are the Best Blockchain Development Tools?",
+          "content": "Some of the best blockchain development tools include Ethereum, Hyperledger Fabric, Corda, Quorum, and EOSIO. Each of these tools has its advantages and disadvantages and depends on the specific requirements of the project."
+        },
+        {
+          "title": "Still Blockchain Developer in Demand?",
+          "content": "Yes, blockchain developers are still in demand. The blockchain technology is continuously evolving, and if you’re looking to hire Blockchain developers who can design and develop cutting-edge blockchain solutions, ViitorCloud can be the one-stop solution for you."
+        },
+        {
+          "title": "How To Hire a Blockchain Developer?",
+          "content": "You can hire a blockchain developer either through freelancing platforms, job portals, or through ViitorCloud, a dedicated blockchain development company that specializes in providing blockchain development services."
+        },
+        {
+          "title": "How Much Cost to Hire a Dedicated Blockchain Developer?  ",
+          "content": "The cost of hiring a dedicated blockchain developer ranges from $50 to $200 per hour."
+        },
+        {
+          "title": "Why Hire Blockchain Experts from Us?",
+          "content": "Hiring blockchain experts from ViitorCloud can provide you with a range of benefits such as access to a team of experienced developers, a proven development methodology, and the ability to scale your development team as your project grows."
+        },
+        {
+          "title": "Is Blockchain Good for App Development?",
+          "content": "Yes, blockchain technology is being widely used for app development as it provides various benefits such as enhanced security, transparency, and decentralization."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-ai-developer",
+          "path": "/images/hire-inner/related-services/laravel-hover.svg",
+          "alt": "AI Developer"
+        },
+
+        {
+          "url": "/hire-ml-developer",
+          "path": "/images/hire-inner/related-services/php-hover.svg",
+          "alt": "Machine Learning Expert"
+        },
+        {
+          "url": "/hire-ar-vr-developer",
+          "path": "/images/hire-inner/related-services/wordpress-hover.svg",
+          "alt": "AR VR Development"
+        },
+        {
+          "url": "/cloud-computing",
+          "path": "/images/hire-inner/related-services/wordpress-hover.svg",
+          "alt": "Cloud Computing"
+        },
+        {
+          "url": "/hire-devops-engineer",
+          "path": "/images/hire-inner/related-services/wordpress-hover.svg",
+          "alt": "DevOps Developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How Can Blockchain Enhance Your Business Performance?",
+          "subTitle": "July 15, 2021  | By Vishal Shukla",
+          "content": "Learn how blockchain consulting services can help your business improve performance, streamline operations, and enhance security.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/07/block-chain.jpg",
+          "path": "https://viitorcloud.com/blog/blockchain-consulting-for-business/"
+        },
+        {
+          "number": "02",
+          "title": "Fintech Blockchain Solutions: Finance's Next Revolution",
+          "subTitle": "November 03, 2023  | By Vishal Rajpurohit",
+          "content": "Fintech blockchain solutions are revolutionizing the fintech business by providing a decentralized, secure, and transparent ecosystem for financial transactions.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/Fintech-Blockchain-Solutions.jpg",
+          "path": "https://viitorcloud.com/blog/fintech-blockchain-solutions/"
+        },
+        {
+          "number": "03",
+          "title": "ViitoCloud's BlockChain Portfolio Showcases of Expertise",
+          "subTitle": "September 28, 2023  | By Vishal Shukla",
+          "content": "Explore ViitorCloud's Blockchain portfolio and discover our success stories and innovative projects in the World of Blockchain Technology.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/09/28141805/BlockChain-Portfolio-Showcases-of-Expertise.png",
+          "path": "https://viitorcloud.com/blog/blockchain-portfolio-showcases-of-expertise/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the blockchain developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps. We have a dedicated team always ready to assist you in selecting the right Blockchain experts for your project's success.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free!",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Select Developers",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Team integration",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Team scaling",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

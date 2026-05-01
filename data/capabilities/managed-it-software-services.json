@@ -1,0 +1,1076 @@
+{
+  "head": {
+    "title": "Managed IT Software Services and Solutions | ViitorCloud",
+    "content": "Optimize operations with ViitorCloud’s Managed IT Software Services. Expert IT support and managed IT services for secure, efficient business growth.  ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/managed-it-software-services",
+    "ogTitle": "Managed IT Software Services and Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/managed-it-software-services",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Optimize operations with ViitorCloud’s Managed IT Software Services. Expert IT support and managed IT services for secure, efficient business growth.  ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Managed IT Software Services and Solutions | ViitorCloud",
+    "twitterDescription": "Optimize operations with ViitorCloud’s Managed IT Software Services. Expert IT support and managed IT services for secure, efficient business growth.  ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Managed IT Software Services | AI Solutions",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "title": "Managed IT Software Services",
+      "description": "Managed IT Software Services simplify business operations with IT management solutions tailored to your needs. ViitorCloud optimizes infrastructure, enhances efficiency, and ensures seamless software performance through custom IT solutions.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/managed-it-software-services/banner.webp",
+      "imgM": "/media/images/capabilities-detail/managed-it-software-services/banner-m.webp",
+      "alt": "managed-it-software-services"
+    },
+    "pageHeader": {
+      "title": "Enterprise Practices",
+      "subTitle": "System Integration",
+      "button": {
+        "text": "Contact",
+        "link": "/contact-us"
+      },
+      "popupTitle": "Talk to our Managed IT Software expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Expert Managed IT Services Company That Powers Your Digital Future",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud's managed IT software solutions help businesses assess their technology needs, develop comprehensive IT strategies, and implement optimal software solutions. Our managed services software development experts design and maintain IT architectures that align perfectly with your business objectives, leveraging cutting-edge technologies for maximum efficiency.",
+        "As a leading IT managed services provider, we have extensive experience partnering with global enterprises across diverse industries to deliver end-to-end business IT services. Our comprehensive managed IT services portfolio includes infrastructure management, cybersecurity solutions, software development and maintenance, help desk support, disaster recovery, and continuous system optimization.",
+        "We stand out as a trusted managed service provider (MSP) by taking a holistic approach to address your current IT challenges while preparing your organization for future growth. Through our custom managed IT solutions and technical expertise, we help your business achieve enhanced operational efficiency, robust security, and cost-effective IT management. Our managed IT service provider team ensures your technology infrastructure meets today's demands and is ready for tomorrow's innovations."
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Transforming financial services with data and hybrid solutions",
+      "description": "Hybrid cloud technology is driving business transformation in the financial services industry. ",
+      "button": "Read the report",
+      "path": "/report/transforming-financial-services-with-data-and-hybrid-solutions",
+      "img": "/media/images/capabilities-detail/cloud-service/transforming-financial-services-with-data-and-hybrid-solutions-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Experience the future of digital innovation today.",
+      "link": "Partner with us"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/pritesh.webp",
+      "alt": "cto",
+      "description": "As a cloud expert, I am dedicated to helping businesses leverage the power of cloud computing. With enhanced scalability, agility, and cost-efficiency, we can keep you ahead in today's competitive landscape. Let's empower your organization with the cloud and unlock new levels of success.",
+      "leadersName": "- Pritesh Hathi"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Integration of advanced sensors, communication networks, and intelligent control systems.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "A mobile platform to streamline growth in trading volume or user engagement by bartering used items in exchange for other items.",
+          "subTitle": "A mobile application for trading, swapping & bartering.",
+          "img": "/media/images/case-study/alkmy.webp",
+          "path": "/case-studies/alkmy"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "Drive Hotel Booking Growth and optimize Business Performance.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Leading Managed IT Services Company",
+      "description": "",
+      "tabs": [
+        {
+          "tabTitle": "Infrastructure Management",
+          "title": "Infrastructure Management",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-strategy.webp",
+              "alt": "card-1",
+              "title": "Infrastructure Management",
+              "description": "As an experienced IT managed services provider, we deliver comprehensive infrastructure management that helps businesses navigate the complexities of modern IT environments. Our managed services experts assess your current infrastructure, identify optimization opportunities, and create strategic roadmaps for seamless technology implementation. We ensure your IT infrastructure aligns perfectly with your business objectives while maximizing operational efficiency.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Software Development & Maintenance",
+          "title": "Software Development & Maintenance",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/generative-ai.webp",
+              "alt": "card-1",
+              "title": "Software Development & Maintenance",
+              "description": "Our managed services software development team provides end-to-end solutions tailored to your specific business requirements. We guarantee smooth development cycles and minimal disruption to your operations. From initial planning and development to deployment and ongoing maintenance, our experts handle every aspect to ensure scalability and reliability of your software solutions.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Cybersecurity Services",
+          "title": "Cybersecurity Services",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/custom-ai-models.webp",
+              "alt": "card-1",
+              "title": "Cybersecurity Services",
+              "description": "Our managed IT software solutions include robust security measures to protect your business assets. We implement comprehensive security frameworks, conduct regular assessments, and maintain compliance with industry standards. Our security experts continuously monitor your systems, identify vulnerabilities, and implement proactive measures to prevent potential threats.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Help Desk Support",
+          "title": "Help Desk Support",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Help Desk Support",
+              "description": "We provide responsive technical support through our managed IT services, ensuring your team has access to expert assistance whenever needed. Our dedicated support team offers quick resolution to technical issues, user guidance, and system troubleshooting to maintain optimal business operations.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Services Management",
+          "title": "Cloud Services Management",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Cloud Services Management",
+              "description": "As a trusted managed service provider (MSP), we offer complete management of your cloud infrastructure and applications. Our team provides ongoing monitoring, maintenance, and optimization to ensure peak performance and reliability of your cloud-based systems.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "IT Strategy & Consulting",
+          "title": "IT Strategy & Consulting",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "IT Strategy & Consulting",
+              "description": "Develop effective technology strategies with our expert IT consulting services. We help you plan, implement, and manage technology solutions that drive business growth. Our approach ensures your IT infrastructure remains agile and adaptable to evolving business needs.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "System Integration & Automation",
+          "title": "System Integration & Automation",
+          "details": {
+            "blockTitle": "Harness the power of managed IT services with customized solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "System Integration & Automation",
+              "description": "Our business IT services include comprehensive system integration and automation solutions. We streamline your workflows by connecting disparate systems and implementing automation to improve efficiency. Our managed IT service provider team helps you build a modern, integrated technology environment that enhances productivity and reduces operational costs.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of managed IT services with customized solutions."
+            }
+          }
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "Azure Data Fabric",
+          "title": "Unify data across your organization with a comprehensive analytics platform. ",
+          "img": "/media/images/projects/azure-data-fabric.webp"
+        },
+        {
+          "title": "Rapidly build scalable backend services using a low-code approach. ",
+          "subTitle": "Supabase - Low Code",
+          "img": "/media/images/projects/supabase-low-code.webp"
+        },
+        {
+          "title": "Create powerful applications without writing code using a flexible platform. ",
+          "subTitle": "Nocobase - No Code",
+          "img": "/media/images/projects/nocobase-no-code.webp"
+        },
+        {
+          "title": "Accelerate machine learning development with a unified platform. ",
+          "subTitle": "Google Vertext AI studio",
+          "img": "/media/images/projects/google-vertex-studio.webp"
+        },
+        {
+          "title": "Access and customize foundation models for AI-powered applications. ",
+          "subTitle": "AWS Bedrock",
+          "img": "/media/images/projects/aws-bedrock.webp"
+        },
+        {
+          "title": "Evaluate and optimize your cloud architecture based on best practices. ",
+          "subTitle": "AWS Well Architecture tool",
+          "img": "/media/images/projects/aws-well-architecture-tool.webp"
+        },
+        {
+          "title": "Automate infrastructure provisioning and management using declarative configuration files. ",
+          "subTitle": "Terraform",
+          "img": "/media/images/projects/terraform.webp"
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "How custom AI solutions can turn out to be a game-changer",
+      "content": {
+        "first": "Elevate",
+        "second": "",
+        "third": "your industry's operations and customer engagement with our custom AI services "
+      },
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "AI-driven personalization and inventory management are reshaping the retail landscape.",
+            "percentage": "85",
+            "sign": "%",
+            "description": "of retailers report that implementing AI into their customer service has significantly enhanced the customer experience, signalling a move towards more personalized and efficient shopping journeys.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey & Company"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "AI-driven analytics and automation are redefining content delivery and audience engagement in the media sector.",
+            "percentage": "99.48",
+            "signWord": "USD",
+            "description": "Projected to reach USD 99.48 billion by 2030, the global market for AI in this sector underscores its role in transforming content creation, distribution, and audience engagement within the industry.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research - AI In Media & Entertainment Market Size Report, 2030"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Projected to generate up to $150 billion in annual savings for the US economy by enhancing care precision and streamlining processes.",
+            "percentage": "90",
+            "sign": "%",
+            "description": "of healthcare leaders believe AI initiatives are crucial for maintaining competitive market positions",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Accenture & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "AI integration has resulted in a 20% reduction in production costs while increasing productivity and equipment uptime.",
+            "percentage": "93",
+            "sign": "%",
+            "description": "of companies believe AI will be a pivotal technology to drive growth and innovation in the sector",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "e-learning market is expected to reach USD 32.27 billion by 2030, where AI is making learning more adaptive and accessible.",
+            "percentage": "30",
+            "sign": "%",
+            "description": "of institutions and EdTech companies in the sector are actively engaging with AI through implementation or pilot testing, demonstrating a growing interest in AI adoption.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research and HolonIQ"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful Managed IT Services Implementation",
+      "description": "As a trusted managed IT services company, ViitorCloud delivers comprehensive managed IT software solutions. Our roadmap ensures reliable technology management and operational excellence.",
+      "storyCards": [
+        {
+          "title": "Our managed IT service provider team thoroughly evaluates your current IT infrastructure, identifies gaps, and determines your specific business technology needs.",
+          "subTitle": "Infrastructure Assessment",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Complete IT infrastructure audit",
+            "Business requirements analysis",
+            "Technology gap identification"
+          ]
+        },
+        {
+          "title": "We develop detailed Service Level Agreements (SLAs) and define clear performance metrics to ensure transparent and accountable managed services delivery.",
+          "subTitle": "Service Level Planning",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "SLA development and documentation",
+            "Performance metrics definition",
+            "Service scope determination"
+          ]
+        },
+        {
+          "title": "As your IT managed services provider, we establish robust security measures and compliance protocols to protect your business assets.",
+          "subTitle": "Security Implementation",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Cybersecurity framework setup",
+            "Access control implementation",
+            "Security monitoring configuration"
+          ]
+        },
+        {
+          "title": "We implement comprehensive remote monitoring and management (RMM) systems to ensure proactive IT maintenance and support.",
+          "subTitle": "Remote Monitoring Setup",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Monitoring tools deployment",
+            "Alert system configuration",
+            "Automated maintenance setup"
+          ]
+        },
+        {
+          "title": "Our managed services team develops and implements disaster recovery and business continuity solutions to protect your operations.",
+          "subTitle": "Business Continuity Planning",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Backup systems implementation",
+            "Recovery procedure development",
+            "Continuity testing and validation"
+          ]
+        },
+        {
+          "title": "We provide continuous technical support, regular system updates, and proactive maintenance to ensure optimal performance.",
+          "subTitle": "Ongoing Support & Optimization",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "24/7 help desk support",
+            "Regular system updates",
+            "Performance optimization"
+          ]
+        }
+      ]
+    },
+    "clientReview": {
+      "clients": {
+        "logo": "/media/images/palladium.svg",
+        "logoAlt": "palladium",
+        "description": [
+          "“The platform (built by ViitorCloud)  gives control to decision makers by providing actionable insights of real estate contracts and to negotiate renewals or new contracts with higher revenue.​”"
+        ],
+        "position": "CEO",
+        "address": "The Palladium Group, India",
+        "imageSrc": "/media/images/voice-of-client.webp",
+        "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​"
+      }
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Managed IT Software Services and Solutions",
+      "tabs": [
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "icon": "img",
+          "description": [
+            {
+              "paragraph": "Our managed IT services company helps manufacturers streamline their technology infrastructure while ensuring seamless operations and enhanced productivity."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "78% of manufacturers partner with MSPs to optimize their IT operations.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "End-to-end IT infrastructure monitoring and maintenance"
+              },
+              {
+                "title": "Custom software solutions for production management"
+              },
+              {
+                "title": "Automated quality control systems integration"
+              },
+              {
+                "title": "Real-time equipment monitoring and alerts"
+              },
+              {
+                "title": "Cybersecurity for industrial control systems"
+              },
+              {
+                "title": "24/7 technical support and incident response"
+              },
+              {
+                "title": "Supply chain software integration and management"
+              },
+              {
+                "title": "IoT device management and security"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "As an IT managed services provider, we deliver HIPAA-compliant solutions that enhance patient care while maintaining strict security standards."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "65% of healthcare providers rely on managed IT solutions for compliance.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Electronic Health Records (EHR) system management"
+              },
+              {
+                "title": "Medical device integration and monitoring"
+              },
+              {
+                "title": "Telehealth platform support and maintenance"
+              },
+              {
+                "title": "Healthcare data backup and disaster recovery"
+              },
+              {
+                "title": "Compliance monitoring and reporting"
+              },
+              {
+                "title": "Mobile device management for medical staff"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Financial Services",
+          "title": "Financial Services",
+          "description": [
+            {
+              "paragraph": "Our managed service provider (MSP) business delivers secure, reliable IT infrastructure for financial institutions while ensuring regulatory compliance."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "72% of financial institutions trust MSPs for their IT infrastructure.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Banking software maintenance and updates"
+              },
+              {
+                "title": "Financial data security and encryption"
+              },
+              {
+                "title": "Payment processing system management"
+              },
+              {
+                "title": "Real-time monitoring for fraud detection"
+              },
+              {
+                "title": "Disaster recovery and business continuity"
+              },
+              {
+                "title": "Regulatory compliance management"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "Our managed IT software solutions empower educational institutions with reliable technology infrastructure and support."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "55% of educational institutions leverage managed IT services for better learning outcomes. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Learning Management System (LMS) administration"
+              },
+              {
+                "title": "Student information system maintenance"
+              },
+              {
+                "title": "Campus-wide network management"
+              },
+              {
+                "title": "Educational software deployment and updates"
+              },
+              {
+                "title": "IT help desk for faculty and students"
+              },
+              {
+                "title": "Data backup and recovery solutions"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "Our managed IT services streamline retail operations with comprehensive technology solutions and support."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "82% of retailers enhance operations with managed IT solutions.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "POS system management and maintenance"
+              },
+              {
+                "title": "E-commerce platform support"
+              },
+              {
+                "title": "Inventory management system integration"
+              },
+              {
+                "title": "Payment processing security"
+              },
+              {
+                "title": "Customer data protection"
+              },
+              {
+                "title": "Multi-location IT infrastructure management"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Professional Services",
+          "title": "Professional Services",
+          "description": [
+            {
+              "paragraph": "As a leading managed services software development partner, we help professional service firms optimize their IT infrastructure."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "70% of professional service firms rely on managed IT services for growth.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Business process automation tools"
+              },
+              {
+                "title": "Document management systems"
+              },
+              {
+                "title": "Client portal maintenance"
+              },
+              {
+                "title": "Collaboration tool integration"
+              },
+              {
+                "title": "Mobile workforce solutions"
+              },
+              {
+                "title": "Custom software maintenance and updates"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Strategic Technology Partners",
+      "content": "At ViitorCloud, we've built powerful partnerships with leading managed services providers and technology innovators. Our extensive partner network enables us to deliver comprehensive managed IT software solutions that drive business transformation and operational excellence.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Infrastructure Management",
+          "logos": [
+            {
+              "name": "COBOL"
+            },
+            {
+              "name": "Fortran"
+            },
+            {
+              "name": "Visual Basic"
+            },
+            {
+              "name": "Pascal"
+            },
+            {
+              "name": "RPG"
+            },
+            {
+              "name": "PL/I"
+            },
+            {
+              "name": "PowerBuilder"
+            },
+            {
+              "name": "Delphi"
+            }
+          ]
+        },
+        {
+          "title": "Legacy Platforms & Databases:",
+          "logos": [
+            {
+              "name": "Mainframe Systems"
+            },
+            {
+              "name": "AS/400"
+            },
+            {
+              "name": "Oracle Forms"
+            },
+            {
+              "name": "Informix"
+            },
+            {
+              "name": "DB2"
+            },
+            {
+              "name": "FoxPro"
+            },
+            {
+              "name": "Sybase"
+            },
+            {
+              "name": "Progress DB"
+            }
+          ]
+        },
+        {
+          "title": "Cloud Platforms:",
+          "logos": [
+            {
+              "name": "AWS"
+            },
+            {
+              "name": "Microsoft Azure"
+            },
+            {
+              "name": "Google Cloud"
+            },
+            {
+              "name": "IBM Cloud"
+            },
+            {
+              "name": "Oracle Cloud"
+            }
+          ]
+        },
+        {
+          "title": "Modern Languages & Frameworks:",
+          "logos": [
+            {
+              "name": "Java/Spring Boot"
+            },
+            {
+              "name": "Python/Django"
+            },
+            {
+              "name": "Node.js/Express"
+            },
+            {
+              "name": ".NET Core"
+            },
+            {
+              "name": "React"
+            },
+            {
+              "name": "Angular"
+            },
+            {
+              "name": "Vue.js"
+            },
+            {
+              "name": "Microservices Architecture"
+            }
+          ]
+        },
+        {
+          "title": "Modern Databases:",
+          "logos": [
+            {
+              "name": "PostgreSQL"
+            },
+            {
+              "name": "MongoDB"
+            },
+
+            {
+              "name": "MySQL"
+            },
+            {
+              "name": "Redis"
+            },
+            {
+              "name": "Cassandra"
+            },
+            {
+              "name": "Amazon DynamoDB"
+            },
+            {
+              "name": "Azure Cosmos DB"
+            }
+          ]
+        },
+        {
+          "title": "Modernization Tools & Technologies:",
+          "logos": [
+            {
+              "name": "Docker"
+            },
+            {
+              "name": "Kubernetes"
+            },
+
+            {
+              "name": "Jenkins"
+            },
+            {
+              "name": "Terraform"
+            },
+            {
+              "name": "Azure DevOps"
+            },
+            {
+              "name": "AWS Migration Tools"
+            },
+            {
+              "name": "Cloud Native Tools"
+            },
+            {
+              "name": "API Integration Tools"
+            }
+          ]
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing the user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven. ",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How augmented reality is reshaping our world",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/07/How-Augmented-Reality-is-Reshaping-Our-World.webp",
+          "path": "https://viitorcloud.com/blog/complete-guide-to-augmented-reality/",
+          "label": "Read more",
+          "imgAlt": "How Augmented Reality is Reshaping Our World"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Immersive technology solution: The future of business?",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/20123145/Immersive-Technology-Solution.webp",
+          "path": "https://viitorcloud.com/blog/3d-immersive-technology-solution/",
+          "label": "Read more",
+          "imgAlt": "Immersive Technology Solution: The Future of Business?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Role of AI in creating immersive and engaging video games.",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our managed IT capabilities",
+          "link": {
+            "name": "Get Started",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to optimize your IT infrastructure with a trusted managed services partner?",
+          "link": {
+            "name": "Schedule a Consultation",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our Managed IT Software expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Ready to Optimize Your IT Infrastructure?",
+      "popupTitle": "Talk to our Managed IT Software expert"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What are managed IT software services?",
+          "content": "Managed IT software services help you manage your entire IT infrastructure. We take care of maintaining, optimizing, and securing your systems. Our team also provides custom software development and technical support to help your business run smoothly and grow efficiently.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What services are included in managed IT solutions?",
+          "content": "We provide comprehensive IT services, including infrastructure monitoring, cybersecurity management, custom software development, cloud integration, technical support, and disaster recovery. Our team handles both daily maintenance and long-term technology planning to ensure your business operates efficiently.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do managed IT services benefit my business?",
+          "content": "With managed IT services, you save money and avoid the hassle of hiring an in-house team. Our experts improve your system’s security, reliability, and performance. We also provide scalable solutions that grow with your business and keep your operations running smoothly.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How does the managed services model work?",
+          "content": "We work on a subscription basis as your dedicated IT partner. We monitor your systems, manage security, and provide technical support proactively. Clear service agreements outline performance metrics and response times, so you know what to expect.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why choose us as your managed IT services company?",
+          "content": "We have over 13+ years of experience delivering customized IT solutions. Our certified experts provide 24/7 support, transparent pricing, and proven results. We focus on innovation and continuous improvement to meet your IT needs and help your business thrive.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform today, Lead tomorrow - Dive into the world of AI with ViitorCloud and unlock a future where your business sets the benchmarks."
+  }
+}

@@ -1,0 +1,1361 @@
+{
+  "head": {
+    "title": "Blockchain Development Services | Secure & Scalable Solutions",
+    "content": "Unlock growth with ViitorCloud’s blockchain development services—secure blockchain technology solutions & custom blockchain solutions that drive business success.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/blockchain-development",
+    "ogTitle": "Blockchain Development Services | Secure & Scalable Solutions",
+    "ogUrl": "https://viitorcloud.com/capabilities/blockchain-development",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Unlock growth with ViitorCloud’s blockchain development services—secure blockchain technology solutions & custom blockchain solutions that drive business success.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Blockchain Development Services | Secure & Scalable Solutions",
+    "twitterDescription": "Unlock growth with ViitorCloud’s blockchain development services—secure blockchain technology solutions & custom blockchain solutions that drive business success.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Blockchain development Services | AI Solutions",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "title": "Blockchain Development Services",
+      "description": "ViitorCloud delivers comprehensive blockchain development services and custom blockchain solutions to help enterprises navigate the decentralized future. Our expert blockchain app developers create secure, scalable applications across public and private networks.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/blockchain/banner.webp",
+      "imgM": "/media/images/capabilities-detail/blockchain/banner-m.webp",
+      "alt": "technology-consulting"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Blockchain development",
+      "button": {
+        "text": "Contact",
+        "link": "/contact-us"
+      },
+      "popupTitle": "Talk to our Blockchain development expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Partner with a Leading Blockchain Development Company",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud's enterprise blockchain development services empower businesses to harness the power of distributed ledger technology through custom blockchain solutions tailored to their unique needs. Our blockchain app developers provide comprehensive consulting and implementation services to help organizations build secure, scalable blockchain applications that drive real business value.",
+        "Our extensive experience in blockchain development services spans multiple industries, enabling digital transformation through decentralized apps (dApps), smart contract development, crypto wallet development services, and asset tokenization platform development. From private blockchain development to public networks, our expertise covers the complete spectrum of blockchain technology solutions, including Ethereum, Hyperledger, and Polygon development services.",
+        "Partner with our blockchain development firm for strategic guidance on implementing blockchain solutions that enhance security, transparency, and efficiency across your business operations. Our blockchain consulting services ensure your blockchain integration aligns with both immediate needs and long-term strategic goals, helping you stay ahead in the rapidly evolving digital landscape."
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Utilize creative AI to drive Innovation and Streamline workflow ",
+      "description": "Generative AI is a cutting-edge technology that utilizes deep learning algorithms to create original content such as text, images, audio, and code. ",
+      "button": "Read the report",
+      "path": "/report/utilize-creative-ai-to-drive-innovation-and-streamline-workflow",
+      "img": "/media/images/capabilities-detail/artificial-intelligence/utilize-creative-ai-to-drive-innovation-and-streamline-workflow.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Experience the future of digital innovation today.",
+      "link": "Partner with us"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/vishalr.webp",
+      "alt": "cto",
+      "description": "As an AI enthusiast, I spearhead our AI initiatives to automate processes, enhance productivity, and enable data-driven decisions in real time. With machine learning and artificial intelligence solutions, we can unlock new levels of efficiency and innovation for your business. Let's embark on an AI-powered transformation journey together with top artificial intelligence companies.",
+      "leadersName": "- Vishal Rajpurohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "title": "Stay Updated with all the latest current affairs in wide ranges of categories from currency to war or Fashion to Education.",
+          "subTitle": "A portal to keep you duly updated with all the current affairs",
+          "img": "/media/images/case-study/newspicking.webp",
+          "path": "/case-studies/news-picking"
+        },
+        {
+          "title": "Specialized device designed for low powered long distance Data transmission and support integration with existing solutions.",
+          "subTitle": "Streamlining B2B sales with a user-friendly portal",
+          "img": "/media/images/case-study/calopad-cards.webp",
+          "path": "/case-studies/calopad"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Blockchain Development Company",
+      "description": "",
+      "tabs": [
+        {
+          "tabTitle": "Digital Credential Solutions",
+          "title": "Digital Credential Solutions",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-strategy.webp",
+              "alt": "card-1",
+              "title": "Digital Credential Solutions",
+              "description": "We leverage verifiable credentials and decentralized identity technologies to deliver robust digital credential solutions. Our blockchain development services enable organizations to issue, verify, and manage tamper-proof digital credentials securely on the blockchain. Through advanced cryptographic protocols and distributed ledger technology, we create credential systems that ensure authenticity while giving users complete control over their digital identities. Our solutions streamline credential verification processes, reduce fraud, and enhance privacy across educational, professional, and institutional ecosystems.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Custom Blockchain Solutions",
+          "title": "Custom Blockchain Solutions",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/generative-ai.webp",
+              "alt": "card-1",
+              "title": "Custom Blockchain Solutions",
+              "description": "As a premier blockchain development company, we design and implement comprehensive blockchain solutions tailored to your enterprise needs. Our blockchain consulting and development team analyzes your business requirements to create a strategic roadmap for blockchain integration. We ensure your organization leverages the right blockchain technology solutions to enhance security, transparency, and efficiency.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Decentralized App (dApp) Development",
+          "title": "Decentralized App (dApp) Development",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/custom-ai-models.webp",
+              "alt": "card-1",
+              "title": "Decentralized App (dApp) Development",
+              "description": "Our expertise in dApp development services enables businesses to build powerful decentralized applications. We create custom dApps that operate on various blockchain networks, offering enhanced security and user autonomy. Our blockchain app development services ensure your applications meet the highest standards of decentralization while maintaining optimal performance and scalability.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Smart Contract Development",
+          "title": "Smart Contract Development",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Smart Contract Development",
+              "description": "We excel in smart contract development and auditing, providing secure and efficient automated solutions for your business processes. Our smart contract developers utilize industry-best practices to create self-executing contracts that streamline operations and reduce intermediary costs. Through comprehensive testing and auditing, we ensure your smart contracts are secure and reliable.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Crypto Wallet & Exchange Development",
+          "title": "Crypto Wallet & Exchange Development",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Crypto Wallet & Exchange Development",
+              "description": "Our team specializes in cryptocurrency wallet and exchange development services, creating secure platforms for digital asset management. As an experienced blockchain development firm, we focus on developing user-friendly, highly secure solutions that facilitate seamless cryptocurrency transactions and storage. Our crypto wallet development services include advanced security features and intuitive interfaces.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Asset Tokenization Solutions",
+          "title": "Asset Tokenization Solutions",
+          "details": {
+            "blockTitle": "Harness the power of blockchain with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Asset Tokenization Solutions",
+              "description": "We develop comprehensive asset tokenization platform development solutions that transform traditional assets into digital tokens. Our blockchain development services enable businesses to tokenize various assets, from real estate to financial instruments, creating new opportunities for investment and trading. These solutions ensure compliance while maximizing the benefits of blockchain technology.",
+              "buttonPath": "/",
+              "popupTitle": "Harness the power of blockchain with our tailored solutions."
+            }
+          }
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "Azure AI search service",
+          "title": "Enhance search experiences with intelligent capabilities.",
+          "img": "/media/images/projects/azure-ai-search-service.webp"
+        },
+        {
+          "title": "Scale machine learning for AI-driven insights. ",
+          "subTitle": "AWS Bedrock LLM service ",
+          "img": "/media/images/projects/aws-bedrock-llm-service.webp"
+        },
+        {
+          "title": "Access powerful language models for natural language understanding.",
+          "subTitle": "Azure OpenAI service",
+          "img": "/media/images/projects/azure-openai-service.webp"
+        },
+        {
+          "title": "Enable natural language communication with databases.",
+          "subTitle": "Talk with database",
+          "img": "/media/images/projects/talk-with-database.webp"
+        },
+        {
+          "title": "Automate interactions with intelligent chatbots.",
+          "subTitle": "Azure bot service ",
+          "img": "/media/images/projects/azure-bot-service.webp"
+        },
+        {
+          "title": "Deploy ML models for real-time predictions.",
+          "subTitle": "AWS Sagemaker inference endpoint service ",
+          "img": "/media/images/projects/aws-sagemaker-inference-endpoint-service.webp"
+        },
+        {
+          "title": "Leverage AI for insights, automation, and innovation. ",
+          "subTitle": "IBM Watson X",
+          "img": "/media/images/projects/ibm-watson-x.webp"
+        },
+        {
+          "title": "Accelerate AI development with a comprehensive platform.",
+          "subTitle": "Google Vertex Studio",
+          "img": "/media/images/projects/google-vertex-studio.webp"
+        },
+        {
+          "title": "Add advanced AI capabilities to your applications.",
+          "subTitle": "Azure Cognitive AI service",
+          "img": "/media/images/projects/azure-cognitive-ai-service.webp"
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "How custom AI solutions can turn out to be a game-changer",
+      "content": {
+        "first": "Elevate",
+        "second": "",
+        "third": "your industry's operations and customer engagement with our custom AI services "
+      },
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "AI-driven personalization and inventory management are reshaping the retail landscape.",
+            "percentage": "85",
+            "sign": "%",
+            "description": "of retailers report that implementing AI into their customer service has significantly enhanced the customer experience, signalling a move towards more personalized and efficient shopping journeys.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey & Company"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "AI-driven analytics and automation are redefining content delivery and audience engagement in the media sector.",
+            "percentage": "99.48",
+            "signWord": "USD",
+            "description": "Projected to reach USD 99.48 billion by 2030, the global market for AI in this sector underscores its role in transforming content creation, distribution, and audience engagement within the industry.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research - AI In Media & Entertainment Market Size Report, 2030"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Projected to generate up to $150 billion in annual savings for the US economy by enhancing care precision and streamlining processes.",
+            "percentage": "90",
+            "sign": "%",
+            "description": "of healthcare leaders believe AI initiatives are crucial for maintaining competitive market positions",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Accenture & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "AI integration has resulted in a 20% reduction in production costs while increasing productivity and equipment uptime.",
+            "percentage": "93",
+            "sign": "%",
+            "description": "of companies believe AI will be a pivotal technology to drive growth and innovation in the sector",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "e-learning market is expected to reach USD 32.27 billion by 2030, where AI is making learning more adaptive and accessible.",
+            "percentage": "30",
+            "sign": "%",
+            "description": "of institutions and EdTech companies in the sector are actively engaging with AI through implementation or pilot testing, demonstrating a growing interest in AI adoption.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research and HolonIQ"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful Blockchain Development",
+      "description": "As a trusted blockchain development company, ViitorCloud follows a comprehensive development process to create secure, scalable blockchain solutions that deliver lasting business value.",
+      "storyCards": [
+        {
+          "title": "Our blockchain development services begin with thorough requirement gathering and business analysis to determine the optimal blockchain solution.",
+          "subTitle": "Requirement Gathering & Analysis",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Analyze business processes and use cases",
+            "Determine public/private network requirements",
+            "Define consensus protocol and cryptocurrency needs",
+            "Evaluate scalability requirements"
+          ]
+        },
+        {
+          "title": "We create detailed technical documentation and system architecture for your blockchain application.",
+          "subTitle": "Solution Design & Architecture",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Smart contract architecture design",
+            "Middleware architecture planning",
+            "Component interaction design",
+            "UI/Admin interface blueprint",
+            "Selection of blockchain platforms (Ethereum, Hyperledger, etc.)"
+          ]
+        },
+        {
+          "title": "Our blockchain app developers create secure, efficient code and smart contracts following industry best practices.",
+          "subTitle": "Development & Smart Contracts",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Smart contract development and testing",
+            "Frontend and admin interface development",
+            "Component integration",
+            "Implementation of security protocols",
+            "Integration with existing systems"
+          ]
+        },
+        {
+          "title": "We conduct comprehensive testing before deployment to ensure your blockchain solution performs flawlessly.",
+          "subTitle": "Testing & Deployment",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "UAT and QA on testnets",
+            "Security audits and penetration testing",
+            "Production-level deployment",
+            "Performance optimization",
+            "Post-deployment support and maintenance"
+          ]
+        }
+      ]
+    },
+    "clientReview": {
+      "clients": {
+        "logo": "/media/images/palladium.svg",
+        "logoAlt": "palladium",
+        "description": [
+          "“The platform (built by ViitorCloud)  gives control to decision makers by providing actionable insights of real estate contracts and to negotiate renewals or new contracts with higher revenue.​”"
+        ],
+        "position": "CEO",
+        "address": "The Palladium Group, India",
+        "imageSrc": "/media/images/voice-of-client.webp",
+        "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​"
+      }
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Blockchain Solutions",
+      "tabs": [
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "icon": "img",
+          "description": [
+            {
+              "paragraph": "Revolutionize educational credentials and verification through blockchain technology, ensuring authenticity and easy verification of academic achievements."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in education can ensure credential authenticity and streamline verification processes.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Digital credential solutions"
+              },
+              {
+                "title": "Decentralized learning platforms"
+              },
+              {
+                "title": "Academic certificate verification"
+              },
+              {
+                "title": "Student record management"
+              },
+              {
+                "title": "Credential sharing platforms"
+              },
+              {
+                "title": "Smart contract-based certifications"
+              },
+              {
+                "title": "Cross-institution credit transfer"
+              },
+              {
+                "title": "Educational token systems"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Public Sector",
+          "title": "Public Sector",
+          "description": [
+            {
+              "paragraph": "Enhance government services with blockchain development solutions that improve transparency, reduce fraud, and streamline administrative processes."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in the public sector can enhance transparency and reduce administrative overhead.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Electronic DTR (Transferrable Development Rights)"
+              },
+              {
+                "title": "Digital identity management"
+              },
+              {
+                "title": "Land registry systems"
+              },
+              {
+                "title": "Voting platforms"
+              },
+              {
+                "title": "Government document verification"
+              },
+              {
+                "title": "Public procurement tracking"
+              },
+              {
+                "title": "Tax collection systems"
+              },
+              {
+                "title": "Citizen service platforms"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Transform healthcare operations with secure blockchain development services that ensure data integrity, streamline medical record management, and enhance patient privacy through decentralized solutions."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in healthcare can improve data security and interoperability while reducing administrative costs.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Electronic Health Record (EHR) management systems"
+              },
+              {
+                "title": "Medical supply chain tracking"
+              },
+              {
+                "title": "Clinical trial data management"
+              },
+              {
+                "title": "Patient data access control"
+              },
+              {
+                "title": "Healthcare payment solutions"
+              },
+              {
+                "title": "Drug traceability systems"
+              },
+              {
+                "title": "Smart contracts for insurance claims"
+              },
+              {
+                "title": "Remote patient data sharing"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Finance & Banking",
+          "title": "Finance & Banking",
+          "description": [
+            {
+              "paragraph": "Revolutionize financial services with custom blockchain solutions that enhance security, reduce transaction costs, and streamline operations through decentralized applications and smart contracts."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in finance can reduce transaction costs and processing time while enhancing security.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Digital asset management platforms"
+              },
+              {
+                "title": "Payment and settlement systems"
+              },
+              {
+                "title": "Smart contract-based lending "
+              },
+              {
+                "title": "Cross-border transaction solutions"
+              },
+              {
+                "title": "Cryptocurrency wallet development"
+              },
+              {
+                "title": "Asset tokenization platforms"
+              },
+              {
+                "title": "DeFi lending protocols"
+              },
+              {
+                "title": "Regulatory compliance systems"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Transform property transactions and management with blockchain development services that provide transparency, reduce fraud, and streamline property dealings through smart contracts."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in real estate can enhance transparency and reduce transaction complexity.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Property tokenization platforms"
+              },
+              {
+                "title": "Smart contract-based transactions"
+              },
+              {
+                "title": "Decentralized property registries"
+              },
+              {
+                "title": "Real estate token offerings"
+              },
+              {
+                "title": "Automated rental agreements"
+              },
+              {
+                "title": "Property verification systems"
+              },
+              {
+                "title": "Digital title management"
+              },
+              {
+                "title": "Real estate crowdfunding platforms"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Supply Chain",
+          "title": "Supply Chain",
+          "description": [
+            {
+              "paragraph": "Optimize supply chain operations with blockchain solutions that provide end-to-end visibility, traceability, and enhanced security across the entire supply network."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in supply chain can improve traceability and reduce counterfeit products.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Product tracking systems"
+              },
+              {
+                "title": "Supply chain verification"
+              },
+              {
+                "title": "Smart contract automation"
+              },
+              {
+                "title": "Inventory management"
+              },
+              {
+                "title": "Supplier verification platforms"
+              },
+              {
+                "title": "Quality assurance tracking"
+              },
+              {
+                "title": "Payment automation"
+              },
+              {
+                "title": "Documentation management"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Insurance",
+          "title": "Insurance",
+          "description": [
+            {
+              "paragraph": "Transform insurance operations with blockchain development services that automate claims processing, reduce fraud, and enhance customer experience through smart contracts."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in insurance can reduce operational costs and improve claim processing efficiency",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Automated claims processing"
+              },
+              {
+                "title": "Policy management systems"
+              },
+              {
+                "title": "Smart contract-based policies"
+              },
+              {
+                "title": "Fraud detection systems"
+              },
+              {
+                "title": "Risk assessment platforms"
+              },
+              {
+                "title": "Premium calculation automation"
+              },
+              {
+                "title": "Decentralized insurance platforms"
+              },
+              {
+                "title": "Customer identity verification"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "description": [
+            {
+              "paragraph": "Enhance manufacturing processes with blockchain solutions that ensure product authenticity, streamline operations, and improve supply chain visibility."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Blockchain in manufacturing can improve product authenticity and supply chain efficiency.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Production tracking systems"
+              },
+              {
+                "title": "Quality control management"
+              },
+              {
+                "title": "Smart contract automation"
+              },
+              {
+                "title": "Equipment maintenance logging"
+              },
+              {
+                "title": "Supplier management"
+              },
+              {
+                "title": "Inventory tracking"
+              },
+              {
+                "title": "Product authentication"
+              },
+              {
+                "title": "Warranty management"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "We partner with the best of industry leaders to bring you top-notch solutions every time.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Blockchain Networks",
+          "logos": [
+            {
+              "altName": "Ethereum",
+              "path": "/images/blockchain-development/ethereum.svg"
+            },
+            {
+              "altName": "Hyperledger Fabric",
+              "path": "/images/blockchain-development/hyperledger-fabric.svg"
+            },
+            {
+              "altName": "Solana",
+              "path": "/images/blockchain-development/solana.svg"
+            },
+            {
+              "altName": "Polygon",
+              "path": "/images/blockchain-development/polygon.svg"
+            },
+            {
+              "altName": "Binance Smart Chain",
+              "path": "/images/blockchain-development/binance-smart-chain.svg"
+            },
+            {
+              "altName": "Avalanche",
+              "path": "/images/blockchain-development/avalanche.svg"
+            },
+            {
+              "altName": "Corda",
+              "path": "/images/blockchain-development/corda.svg"
+            },
+            {
+              "altName": "Tezos",
+              "path": "/images/blockchain-development/tezos.svg"
+            },
+            {
+              "altName": "Cardano",
+              "path": "/images/blockchain-development/cardano.svg"
+            },
+            {
+              "altName": "Polkadot",
+              "path": "/images/blockchain-development/polkadot.svg"
+            },
+            {
+              "altName": "Stellar",
+              "path": "/images/blockchain-development/stellar.svg"
+            },
+            {
+              "altName": "TRON",
+              "path": "/images/blockchain-development/tron.svg"
+            },
+            {
+              "altName": "EOS",
+              "path": "/images/blockchain-development/eos.svg"
+            },
+            {
+              "altName": "Near Protocol",
+              "path": "/images/blockchain-development/near-protocol.svg"
+            },
+            {
+              "altName": "Fantom",
+              "path": "/images/blockchain-development/fantom.svg"
+            }
+          ]
+        },
+        {
+          "title": "Smart Contract Languages",
+          "logos": [
+            {
+              "altName": "Solidity",
+              "path": "/images/blockchain-development/solidity.svg"
+            },
+            {
+              "altName": "Rust",
+              "path": "/images/blockchain-development/rust.svg"
+            },
+            {
+              "altName": "Vyper",
+              "path": "/images/blockchain-development/vyper.svg"
+            },
+            {
+              "altName": "Go",
+              "path": "/images/blockchain-development/fotoware.svg"
+            },
+            {
+              "altName": "C++",
+              "path": "/images/blockchain-development/c++.svg"
+            },
+            {
+              "altName": "Move",
+              "path": "/images/blockchain-development/move.svg"
+            },
+            {
+              "altName": "WebAssembly (WASM)",
+              "path": "/images/blockchain-development/webassembly.svg"
+            },
+            {
+              "altName": "Python",
+              "path": "/images/blockchain-development/microsoft.svg"
+            },
+            {
+              "altName": "JavaScript",
+              "path": "/images/blockchain-development/javascript.svg"
+            }
+          ]
+        },
+        {
+          "title": "Development Frameworks & Tools",
+          "logos": [
+            {
+              "altName": "Truffle",
+              "path": "/images/blockchain-development/truffle.svg"
+            },
+            {
+              "altName": "Hardhat",
+              "path": "/images/blockchain-development/hardhat.svg"
+            },
+            {
+              "altName": "Web3.js",
+              "path": "/images/blockchain-development/web3.svg"
+            },
+            {
+              "altName": "Ethers.js",
+              "path": "/images/blockchain-development/ethers.svg"
+            },
+            {
+              "altName": "OpenZeppelin",
+              "path": "/images/blockchain-development/openzeppelin.svg"
+            },
+            {
+              "altName": "Remix IDE",
+              "path": "/images/blockchain-development/remix.svg"
+            },
+            {
+              "altName": "Foundry",
+              "path": "/images/blockchain-development/foundry.svg"
+            },
+            {
+              "altName": "Brownie",
+              "path": "/images/blockchain-development/brownie.svg"
+            },
+            {
+              "altName": "Embark",
+              "path": "/images/blockchain-development/embark.svg"
+            },
+            {
+              "altName": "Waffle",
+              "path": "/images/blockchain-development/waffle.svg"
+            },
+            {
+              "altName": "Ganache",
+              "path": "/images/blockchain-development/ganache.svg"
+            },
+            {
+              "altName": "Geth",
+              "path": "/images/blockchain-development/geth.svg"
+            },
+            {
+              "altName": "Anchor",
+              "path": "/images/blockchain-development/anchor.svg"
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure & Node Providers",
+          "logos": [
+            {
+              "altName": "IPFS",
+              "path": "/images/blockchain-development/ipfs.svg"
+            },
+            {
+              "altName": "Infura",
+              "path": "/images/blockchain-development/infura.svg"
+            },
+            {
+              "altName": "Alchemy",
+              "path": "/images/blockchain-development/alchemy.svg"
+            },
+            {
+              "altName": "MetaMask",
+              "path": "/images/blockchain-development/metamask.svg"
+            },
+            {
+              "altName": "AWS Managed Blockchain",
+              "path": "/images/blockchain-development/aws.svg"
+            },
+            {
+              "altName": "Microsoft Azure Blockchain",
+              "path": "/images/blockchain-development/azure-blockchain.svg"
+            },
+            {
+              "altName": "ChainStack",
+              "path": "/images/blockchain-development/chainstack.svg"
+            },
+            {
+              "altName": "QuickNode",
+              "path": "/images/blockchain-development/quicknode.svg"
+            },
+            {
+              "altName": "NodeReal",
+              "path": "/images/blockchain-development/nodereal.svg"
+            }
+          ]
+        },
+        {
+          "title": "Development Stack",
+          "logos": [
+            {
+              "altName": "React.js",
+              "path": "/images/blockchain-development/react-js.svg"
+            },
+            {
+              "altName": "Node.js",
+              "path": "/images/blockchain-development/node-js.svg"
+            },
+
+            {
+              "altName": "Angular",
+              "path": "/images/blockchain-development/angular.svg"
+            },
+            {
+              "altName": "Vue.js",
+              "path": "/images/blockchain-development/vue-js.svg"
+            },
+            {
+              "altName": "MongoDB",
+              "path": "/images/blockchain-development/mongodb.svg"
+            },
+            {
+              "altName": "PostgreSQL",
+              "path": "/images/blockchain-development/postgre.svg"
+            },
+            {
+              "altName": "Redis",
+              "path": "/images/blockchain-development/redis.svg"
+            },
+            {
+              "altName": "GraphQL",
+              "path": "/images/blockchain-development/graphql.svg"
+            }
+          ]
+        },
+        {
+          "title": "Testing & Security",
+          "logos": [
+            {
+              "altName": "Mythril",
+              "path": "/images/blockchain-development/mythril.svg"
+            },
+            {
+              "altName": "Slither",
+              "path": "/images/blockchain-development/slither.svg"
+            },
+            {
+              "altName": "Manticore",
+              "path": "/images/blockchain-development/manticore.svg"
+            },
+            {
+              "altName": "Securify",
+              "path": "/images/blockchain-development/securify.svg"
+            },
+            {
+              "altName": "MythX",
+              "path": "/images/blockchain-development/mythx.svg"
+            },
+            {
+              "altName": "Oyente",
+              "path": "/images/blockchain-development/oyente.svg"
+            },
+            {
+              "altName": "Solhint",
+              "path": "/images/blockchain-development/solhint.svg"
+            }
+          ]
+        },
+        {
+          "title": "Wallet Integration",
+          "logos": [
+            {
+              "altName": "MetaMask",
+              "path": "/images/blockchain-development/metamask.svg"
+            },
+            {
+              "altName": "WalletConnect",
+              "path": "/images/blockchain-development/wallet-connect.svg"
+            },
+            {
+              "altName": "Coinbase Wallet",
+              "path": "/images/blockchain-development/coinbase-wallet.svg"
+            },
+            {
+              "altName": "Trust Wallet",
+              "path": "/images/blockchain-development/trust-wallet.svg"
+            },
+            {
+              "altName": "Ledger",
+              "path": "/images/blockchain-development/ledger.svg"
+            },
+            {
+              "altName": "Trezor",
+              "path": "/images/blockchain-development/trezor.svg"
+            }
+          ]
+        },
+        {
+          "title": "DevOps & Monitoring",
+          "logos": [
+            {
+              "altName": "Docker",
+              "path": "/images/blockchain-development/docker.svg"
+            },
+            {
+              "altName": "Kubernetes",
+              "path": "/images/blockchain-development/kubernetes.svg"
+            },
+            {
+              "altName": "Jenkins",
+              "path": "/images/blockchain-development/jenkins.svg"
+            },
+            {
+              "altName": "Tenderly",
+              "path": "/images/blockchain-development/tenderly.svg"
+            },
+            {
+              "altName": "Dune Analytics",
+              "path": "/images/blockchain-development/dune-analytics.svg"
+            },
+            {
+              "altName": "EtherScan",
+              "path": "/images/blockchain-development/etherscan.svg"
+            },
+            {
+              "altName": "BlockScout",
+              "path": "/images/blockchain-development/blockscout.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing the user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven. ",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Collaboration between AI and human values goes a long way",
+          "description": "Artificial Intelligence (AI) has made remarkable strides in recent years, transforming various aspects of our lives.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/Collaboration-between-AI-and-Human-Values.webp",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/",
+          "label": "Read more",
+          "imgAlt": "Collaboration between AI and Human Values goes a long way"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "How machine learning and AI for revolution of tech companies?",
+          "description": "Understand how these technologies streamline business processes and revolutionize customer engagement.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/09160855/How-Machine-Learning-and-Ai-for-Revolution.webp",
+          "path": "https://viitorcloud.com/blog/how-machine-learning-and-ai-for-revolution/",
+          "label": "Read more",
+          "imgAlt": "How Machine Learning and AI for Revolution of Tech Companies?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "How Artificial Intelligence can support your mobile apps?",
+          "description": "There are technology experts working on AI to make it smarter and continuously outweigh itself in its capability of offering tangible benefits.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2020/10/Artificial%E2%80%AFIntelligence%E2%80%AFCan%E2%80%AFSupport-Your%E2%80%AFMobile%E2%80%AFApps.webp",
+          "path": "https://viitorcloud.com/blog/how-artificial-intelligence-can-support-your-mobile-apps/",
+          "label": "Read more",
+          "imgAlt": "How Artificial Intelligence Can Support Your Mobile Apps?"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform Your Business With Blockchain Innovation",
+          "link": {
+            "name": "Start Your Project ",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to leverage blockchain for your business?",
+          "link": {
+            "name": "Get Custom Blockchain Solutions",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our Blockchain development expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Contact us to start your blockchain transformation",
+      "popupTitle": "Talk to our Blockchain development expert"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is blockchain development and how can it benefit my business?",
+          "content": "Blockchain development involves creating decentralized applications and systems that provide transparency, security, and immutability. It can benefit your business through automated processes, reduced costs, enhanced security, and improved trust in transactions.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What blockchain platforms do you specialize in?",
+          "content": "We specialize in developing solutions on leading platforms including Ethereum, Hyperledger, Solana, Polygon, and other major blockchain networks. Our expertise spans public, private, and consortium blockchains to match your specific business needs.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How long does it take to develop a blockchain application?",
+          "content": "The development timeline varies based on project complexity, ranging from 3-6 months for basic applications to 6-12 months for complex enterprise solutions. We provide detailed timelines during initial consultation based on your specific requirements.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the costs involved in blockchain development?",
+          "content": "Blockchain development costs depend on factors like platform choice, features, complexity, and integration requirements. Our team provides transparent pricing after thoroughly understanding your project needs during consultation.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do you ensure the security of blockchain applications",
+          "content": "We implement multiple security measures including smart contract audits, penetration testing, secure coding practices, and multi-signature wallets. Our development process follows industry best practices and includes rigorous testing protocols.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What types of blockchain solutions can you develop?",
+          "content": "We develop a variety of blockchain solutions, including DApps, smart contracts, cryptocurrency wallets, NFT marketplaces, supply chain tracking systems, enterprise blockchain solutions, and token development with ICO launch services. Our solutions are secure, scalable, and tailored to your business needs.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Is blockchain integration possible with existing business systems?",
+          "content": "Yes, we can integrate blockchain technology with your existing business systems through APIs and custom middleware solutions. Our team ensures seamless integration while maintaining your current business processes.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do you handle blockchain project maintenance and updates?",
+          "content": "We provide ongoing maintenance, monitoring, and support services after deployment. This includes regular updates, security patches, performance optimization, and technical support to ensure your blockchain solution remains efficient and secure.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform today, Lead tomorrow - Dive into the world of AI with ViitorCloud and unlock a future where your business sets the benchmarks."
+  }
+}

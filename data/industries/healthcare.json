@@ -1,0 +1,350 @@
+{
+  "head": {
+    "title": "Healthcare Tech Consulting Services & Solutions | ViitorCloud",
+    "content": "Transform Healthcare with ViitorCloud's innovative Healthcare Tech Consulting Services & Solutions that optimize operations and improve patient care and outcomes.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries/healthcare",
+    "ogTitle": " Healthcare Tech Consulting Services & Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries/healthcare",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Transform Healthcare with ViitorCloud's innovative Healthcare Tech Consulting Services & Solutions that optimize operations and improve patient care and outcomes.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Healthcare Tech Consulting Services & Solutions | ViitorCloud",
+    "twitterDescription": "Transform Healthcare with ViitorCloud's innovative Healthcare Tech Consulting Services & Solutions that optimize operations and improve patient care and outcomes. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Healthcare Tech Consulting Services & Solutions | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1133
+    },
+    "hero": {
+      "title": "Healthcare",
+      "description": "Transformative healthcare solutions for superior patient care",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/industry-solution/detail-pages/healthcare/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/detail-pages/healthcare/new-banner-m.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Industries",
+      "subTitle": "Healthcare",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Set up your initial industry milestones - Healthcare",
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#challenges",
+          "label": "Challenges"
+        },
+        {
+          "path": "#oursolutions",
+          "label": "Our Solutions"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        }
+      ]
+    },
+    "requestQuote": {
+      "content": [
+        "Advanced AI healthcare technology is revolutionizing patient care and clinical outcomes. Intelligent diagnostic systems accelerate disease detection while predictive analytics improve treatment personalization and reduce hospital readmissions significantly. ",
+        "Our smart solutions integrate seamlessly with existing medical systems, enabling healthcare providers to leverage artificial intelligence for enhanced patient engagement, streamlined workflows, and evidence-based decision-making that transforms modern healthcare delivery."
+      ]
+    },
+    "benefit": {
+      "title": "CHALLENGES THE HEALTHCARE INDUSTRY FACES",
+      "description": [
+        "Healthcare providers face critical challenges in delivering connected, secure, and compliant care. From fragmented data systems to evolving regulations and outdated infrastructure, addressing these issues is essential to drive innovation, improve outcomes, and build a future-ready healthcare ecosystem."
+      ],
+      "steps": [
+        {
+          "title": "DATA INTEROPERABILITY",
+          "step": "1",
+          "content": "Fragmented systems like EHRs, lab software, and imaging tools operate in silos, preventing critical patient data flow between departments."
+        },
+        {
+          "title": "REGULATORY COMPLIANCE ",
+          "step": "2",
+          "content": "Healthcare organizations struggle with maintaining HIPAA compliance while implementing new technologies and managing sensitive patient data across multiple platforms."
+        },
+        {
+          "title": "CYBERSECURITY RISKS ",
+          "step": "3",
+          "content": "Healthcare institutions face increasing cyber threats and data breaches due to vulnerable systems and the growing adoption of mobile devices."
+        },
+        {
+          "title": "LEGACY MODERNIZATION",
+          "step": "4",
+          "content": "Outdated infrastructure limits innovation capabilities and cannot handle demands of modern clinical workflows or cloud-based applications effectively."
+        }
+      ],
+      "popup": {
+        "buttonLabel": "Click to Collaborate",
+        "popupTitle": "Start Your AI Journey"
+      }
+    },
+    "techConsulting": {
+      "title": "Our Solutions",
+      "description": "Revolutionize training & safety with digital customer experience like immersive VR simulations for your workforce. Optimize operations with digital twin solutions. ",
+      "tabs": [
+        {
+          "tabTitle": "Custom AI Solutions",
+          "title": "Custom AI Solutions",
+          "description": [
+            {
+              "paragraph": "AI transforms diagnostics with faster disease detection, personalized treatment plans, and drug discovery acceleration, improving patient outcomes and reducing hospital readmissions through predictive analytics."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Enhance patient outcomes with intelligent healthcare solutions.",
+              "buttonLabel": "Start Your AI Journey ",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Medical Imaging Analysis"
+              },
+
+              {
+                "title": "AI-Driven Drug Discovery"
+              },
+
+              {
+                "title": "Virtual Health Assistants"
+              },
+
+              {
+                "title": "Predictive Analytics"
+              },
+
+              {
+                "title": "Personalized Treatment Plans"
+              },
+
+              {
+                "title": "EHR Automation"
+              },
+              {
+                "title": "Mental Health Chatbots"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "SaaS Product Engineering  ",
+          "title": "SaaS Product Engineering  ",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering services transform healthcare delivery with secure end-to-end platforms, AI-powered diagnostic tools, and continuous optimization that streamlines care while maintaining strict regulatory compliance. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Reimagine care delivery with end-to-end SaaS product engineering. ",
+              "buttonLabel": "Talk to Our Expert",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Patient Management Systems"
+              },
+              {
+                "title": "Telemedicine Infrastructure"
+              },
+
+              {
+                "title": "AI Diagnostic Assistance"
+              },
+
+              {
+                "title": "Clinical Workflow Optimization"
+              },
+
+              {
+                "title": "Regulatory Compliance Automation"
+              },
+
+              {
+                "title": "Healthcare Data Exchange"
+              },
+
+              {
+                "title": "Remote Monitoring Platforms"
+              },
+
+              {
+                "title": "Predictive Care Analytics"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "AI-Driven Automation Solutions ",
+          "title": "AI-Driven Automation Solutions  ",
+          "description": [
+            {
+              "paragraph": "Modernize healthcare delivery with AI-powered automation that enhances diagnostics, patient engagement, and clinical decision-making while reducing manual workload and improving accuracy."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Automate clinical tasks with AI-powered precision tools.",
+              "buttonLabel": "Let’s Automate Now",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Medical Image Analysis with Computer Vision"
+              },
+
+              {
+                "title": "Patient Support Chatbots"
+              },
+
+              {
+                "title": "EHR Data Mining & Analytics"
+              },
+
+              {
+                "title": "Drug Discovery Acceleration"
+              },
+
+              {
+                "title": "Clinical Decision Support Systems"
+              },
+
+              {
+                "title": "AI for Chronic Disease Prediction"
+              },
+
+              {
+                "title": "Remote Monitoring with Smart Devices"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "System Integration & Modernization  ",
+          "title": "System Integration & Modernization  ",
+          "description": [
+            {
+              "paragraph": "Our healthcare system integration services enable secure and interoperable digital health systems that support better patient outcomes and compliance with industry standards. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Modernize and connect healthcare systems for smarter, faster decisions. ",
+              "buttonLabel": "Schedule a Call Now ",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "EMR/EHR Integration"
+              },
+
+              {
+                "title": "Medical Device and Lab System Connectivity"
+              },
+
+              {
+                "title": "Patient Portal and Insurance System Integration"
+              },
+
+              {
+                "title": "Regulatory and HL7/FHIR Compliance"
+              },
+
+              {
+                "title": "Data Interoperability Between Systems"
+              },
+
+              {
+                "title": "Secure Cloud Migration and AI Readiness"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Approach",
+      "subTitle": "Our patient-focused, consultative approach sets us apart in the healthcare industry. ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "Expert consultation",
+          "step": "1",
+          "content": "We offer expert guidance and recommendations to help our clients achieve their healthcare objectives. "
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Personalized solutions",
+          "step": "2",
+          "content": "We focus on understanding each client's unique needs and challenges to create solutions that address their specific requirements. "
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Proactive communication",
+          "step": "3",
+          "content": "We maintain open and transparent communication throughout the project, keeping our clients informed and engaged at every stage."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Continuous support",
+          "step": "4",
+          "content": "We offer ongoing support even after project completion, ensuring our clients have a dependable partner for any healthcare-related needs. "
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Blogs",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Transforming Patient Care: The Power of End-to-End SaaS Product Engineering for Healthcare",
+          "description": "Custom AI solutions revolutionizing logistics operations through enhanced efficiency and optimization.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/21172714/saas-product-engineering-for-healthcare.webp",
+          "path": "https://viitorcloud.com/blog/saas-product-engineering-for-healthcare/",
+          "label": "Read more",
+          "imgAlt": "Transforming Patient Care: The Power of End-to-End SaaS Product Engineering for Healthcare"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "AI-First Platforms for Healthcare: Healthcare Delivery and Patient Outcomes",
+          "description": "Read how our custom AI solutions empower SMEs with tailored technology for enhanced business growth.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/03/28161345/ai-first-platforms-for-healthcare-enhance-patient-outcomes.webp",
+          "path": "https://viitorcloud.com/blog/ai-first-platforms-for-healthcare-outcomes/ ",
+          "label": "Read more",
+          "imgAlt": "AI-First Platforms for Healthcare: Healthcare Delivery and Patient Outcomes"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Digital Transformation Roadmap for Healthcare: How to Start and Scale Successfully",
+          "description": "Read how our custom AI solutions empower SMEs with tailored technology for enhanced business growth.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/01/31175200/digital-transformation-roadmap-for-healthcare.webp",
+          "path": "https://viitorcloud.com/blog/digital-transformation-roadmap-for-healthcare/",
+          "label": "Read more",
+          "imgAlt": "Powerful AI use cases in logistics industries "
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Turn your toughest industry challenges into tangible results — speak with our expert.",
+      "button": "Schedule a Meeting Now",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

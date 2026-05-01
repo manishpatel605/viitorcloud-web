@@ -1,0 +1,192 @@
+{
+  "head": {
+    "title": "TeleMedicine EHR | ViitorCloud",
+    "content": "Learn how ViitorCloud’s web development and UI/UX design improved TeleMedicine EHR, connecting patients and healthcare experts through a secure, scalable platform.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/care-monitor",
+    "ogTitle": "TeleMedicine EHR | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/care-monitor",
+    "ogDescription": "Learn how ViitorCloud’s web development and UI/UX design improved TeleMedicine EHR, connecting patients and healthcare experts through a secure, scalable platform.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "TeleMedicine EHR | ViitorCloud",
+    "twitterDescription": "Learn how ViitorCloud’s web development and UI/UX design improved TeleMedicine EHR, connecting patients and healthcare experts through a secure, scalable platform."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Connecting People to Their Healthcare Experts",
+      "bgImage": "/media/images/case-study/care-monitor-app.webp",
+      "bgImageMobile": "/media/images/case-study/care-monitor-app.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "TeleMedicine EHR is a scalable, secure, cloud-based digital healthcare platform designed to connect healthcare providers with their patients. It supports integrated, virtual care coordination, collaboration, communication, monitoring, and management by multidisciplinary care teams. ViitorCloud provided skilled developers to help maintain and enhance this platform, delivering seamless healthcare connectivity for patients and professionals. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main objective was to develop and maintain the TeleMedicine EHR web portal, ensuring that patients could easily connect with healthcare experts. The platform needed to remain highly functional, secure, and adaptable to the evolving needs of healthcare providers and patients.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "One of the primary challenges was adapting to the complex architecture provided by the client’s core development team. ViitorCloud needed to quickly understand and integrate into this architecture while also fulfilling both UI design and development requirements. Ensuring a smooth collaboration with the existing team and meeting high code quality standards was also critical. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud provided expert frontend and NodeJS developers who worked closely with the client to: ",
+              "points": [
+                {
+                  "title": "Develop and Maintain the Web Portal: ",
+                  "description": " The team developed new features, fixed bugs, and ensured the portal met the client’s design and functionality requirements. "
+                },
+                {
+                  "title": "Adapt to Complex Architecture: ",
+                  "description": " Despite the complexities of the system, ViitorCloud’s developers quickly adapted and contributed to improving the platform."
+                },
+                {
+                  "title": "UI Design and Development: ",
+                  "description": " The frontend engineer successfully handled both design and development tasks, aligning with the client’s expectations. "
+                },
+                {
+                  "title": "PR Management Process: ",
+                  "description": " Implemented a process for pull requests to ensure proper code management and quality assurance. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why TeleMedicine EHR Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "TeleMedicine EHR selected ViitorCloud for their ability to provide skilled developers capable of adapting to complex environments. ViitorCloud’s approach to problem-solving, collaboration, and delivering quality results helped streamline development and ensure the platform remained functional and user-friendly. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Angular, HTML, CSS"
+                },
+                { "title": "Backend: ", "description": "  Node.js " }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Though the project is still ongoing, the TeleMedicine EHR platform has benefited from: ",
+              "points": [
+                {
+                  "title": "Improved Code Quality: ",
+                  "description": " ViitorCloud’s developers helped streamline the code, ensuring high-quality development and adherence to best practices. "
+                },
+                {
+                  "title": "Seamless UI/UX: ",
+                  "description": " The user interface and user experience have been improved, making it easier for patients to connect with their healthcare providers."
+                },
+                {
+                  "title": "Complex Architecture Adaptation: ",
+                  "description": " Despite initial challenges, the team successfully adapted to the complex architecture, contributing to the platform’s continued success. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s developers played a key role in maintaining and enhancing the TeleMedicine EHR platform, ensuring it remained secure, scalable, and user-friendly. By providing high-quality development services and adapting to a complex architecture, ViitorCloud helped the client achieve their goals of delivering a seamless digital healthcare experience. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " UI/UX Design" },
+            { "title": " Technology Consulting" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Healthcare, Fitness & Sports" }]
+        }
+      ]
+    }
+  }
+}

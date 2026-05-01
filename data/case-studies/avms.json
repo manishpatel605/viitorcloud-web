@@ -1,0 +1,247 @@
+{
+  "head": {
+    "title": "Explore India's Heritage with AVMS Online Platform",
+    "content": "Discover India's rich cultural legacy with AVMS's engaging heritage listing website, showcasing ancient temples, landmarks, and art with interactive features.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/avms",
+    "ogTitle": "Explore India's Heritage with AVMS Online Platform",
+    "ogUrl": "https://viitorcloud.com/case-studies/avms",
+    "ogDescription": "Discover India's rich cultural legacy with AVMS's engaging heritage listing website, showcasing ancient temples, landmarks, and art with interactive features.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Explore India's Heritage with AVMS Online Platform",
+    "twitterDescription": "Discover India's rich cultural legacy with AVMS's engaging heritage listing website, showcasing ancient temples, landmarks, and art with interactive features."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Atulniya Virasat Manyata Sansthan (AVMS) - Preserving India's Cultural Legacy Online",
+      "bgImage": "/media/images/case-study/avms.webp",
+      "bgImageMobile": "/media/images/case-study/avms.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Atulniya Virasat Manyata Sansthan (AVMS) partnered with ViitorCloud to design and develop a comprehensive website dedicated to listing and promoting India's cultural heritage. The platform showcases historical landmarks, ancient temples, traditional art forms, and more, aiming to educate visitors about India's rich cultural history. By providing high-quality visuals, detailed descriptions, and interactive features, the website encourages global appreciation of India's heritage sites.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main objectives of the project were: ",
+              "points": [
+                {
+                  "title": "Create a Heritage Listing Platform: ",
+                  "description": "Design a visually captivating website to serve as a comprehensive resource for India's cultural heritage."
+                },
+                {
+                  "title": "Promote Awareness and Appreciation: ",
+                  "description": "Provide engaging content to educate both local and international visitors about the significance of heritage sites."
+                },
+                {
+                  "title": "User-Friendly Navigation: ",
+                  "description": "Develop an intuitive interface to allow users to easily explore heritage sites by region, category, or specific criteria."
+                },
+                {
+                  "title": "Scalable CMS Integration: ",
+                  "description": "Ensure easy management of the website's extensive database to accommodate regular updates."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges were encountered during the project: ",
+              "points": [
+                {
+                  "title": "Information Aggregation: ",  
+                  "description": "Gathering accurate information about India's diverse heritage from multiple sources proved complex due to the vast scope of cultural assets. "
+                },
+                {
+                  "title": "Visual Presentation: ",  
+                  "description": "Crafting a visually captivating design that highlighted each heritage site's uniqueness required detailed planning and aesthetic considerations."
+                },
+                {
+                  "title": "User Experience Optimization: ",  
+                  "description": "Ensuring a seamless and engaging experience across devices while integrating interactive features and search functionalities."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a website that captured the essence of India's cultural heritage:",
+              "points": [
+                {
+                  "title": "Visually Captivating Design: ",
+                  "description": "Custom graphics, high-quality images, and appealing aesthetics were used to represent each heritage site vividly."
+                },
+                {
+                  "title": "Interactive Features: ",
+                  "description": "Implemented image galleries, videos, and location information to provide a rich user experience."
+                },
+                {
+                  "title": "Intuitive Navigation & Search: ",
+                  "description": "Created filters for users to search heritage sites by region, category, or interests, making exploration easy and enjoyable."
+                },
+                {
+                  "title": "Scalable Content Management System (CMS): ",
+                  "description": "Integrated a WordPress-based CMS to allow administrators to update and manage the extensive content effortlessly."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description":"The client sought to develop a dedicated online platform for heritage listing to celebrate and preserve India's cultural treasures. They envisioned a visually appealing and user-friendly website that would educate visitors while serving as a comprehensive resource for India's heritage sites, accessible to a global audience."
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The website offered several key benefits: ",
+              "points": [
+                {
+                  "title": "Comprehensive Exploration: ",
+                  "description": "Provided a centralized platform for discovering India's heritage, increasing awareness and appreciation."
+                },
+                {
+                  "title": "Captivating Visuals & Interactive Content: ",
+                  "description": "Delivered an engaging experience that encouraged users to delve deeper into India's cultural history."
+                },
+                {
+                  "title": "User-Centric Navigation: ",
+                  "description": "Simplified the discovery process with filters and search features for easy exploration based on user preferences."
+                },
+                {
+                  "title": "Scalability & Flexibility: ",
+                  "description": "The integrated CMS enabled efficient content updates, allowing AVMS to expand the database as needed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "HTML, CSS"
+                },
+                { "title": "Backend: ", "description": "WordPress" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The heritage listing website for AVMS achieved its goals: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement: ",
+                  "description": "The visually appealing design and interactive content attracted both local and international visitors."
+                },
+                {
+                  "title": "Efficient Content Management: ",
+                  "description": "The scalable CMS allowed for easy updates, ensuring the platform stayed relevant."
+                },
+                {
+                  "title": "Celebrated India's Cultural Legacy: ",
+                  "description": "The website provided a unique online space to promote the nation's rich history and cultural heritage. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud collaborates with AVMS to create a captivating online platform that celebrates India's diverse cultural legacy. The website educates visitors and provides an engaging space to explore the country's heritage."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Web Development" },
+            { "title": "CMS Integration" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Public Sector, Non-Profit/Philanthropy/CSR" }]
+        }
+      ]
+    }
+  }
+}

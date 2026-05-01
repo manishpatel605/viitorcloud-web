@@ -1,0 +1,219 @@
+{
+  "head": {
+    "title": "Technology Services | Full-Stack, Microsoft, AI integration",
+    "content": "We make business performance more efficient with our technology services including Full-stack, Microsoft, AI integration and Product engineering service.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/technologies",
+    "ogTitle": "Technology Services | Full-Stack, Microsoft, AI integration",
+    "ogUrl": "https://viitorcloud.com/technologies",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "We make business performance more efficient with our technology services including Full-stack, Microsoft, AI integration and Product engineering service.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Technology Services | Full-Stack, Microsoft, AI integration",
+    "twitterDescription": "We make business performance more efficient with our technology services including Full-stack, Microsoft, AI integration and Product engineering service.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Technology Services | Full-Stack, Microsoft, AI integration",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "bgImage": "/media/images/technologies/banner.webp",
+      "bgImageMobile": "/media/images/technologies/banner-m.webp",
+      "title": "Making the Future with Technology Stacks",
+      "description": "Your trusted technology partner in this digital world is here to lead the way in web, mobile, and software development. We empower startups, modernize applications, and improve your business growth. "
+    },
+    "helping": {
+      "title": "Inspiring the Future with the Power of Technology",
+      "description": [
+        "Our tech talents with expertise in a wide range of technologies, allow us to build custom solutions that fulfill your visionary needs. We ensure that your mobile or web applications are built and deployed using the most efficient and relevant technology infrastructure.",
+        "Using our experience and ability to pick the best tech stack for your solution, you will be able to steam ahead of your competitors. It also helps businesses to enhance their performance of custom software and websites with emerging technologies."
+      ],
+      "button": "Talk to Expert",
+      "hrefLink": "#",
+      "popupTitle": "Connect with Technology Expert"
+    },
+    "technologyDevelopment": {
+      "title": "Technology Services We Offer",
+      "description": [
+        "As an innovative technology expert, we create stunning software solutions that create networks, possibilities, and better experiences for our customers. As part of our commitment to excellence, we are dedicated to delivering the best products and services powered by passion and driven by an innovative approach."
+      ],
+      "technology": [
+        {
+          "img": "/media/images/technologies/development/project-engineer.webp",
+          "alt": "Product Engineering & Delivery",
+          "button": "Product Engineering & Delivery",
+          "path": "/technologies/product-engineering"
+        },
+        {
+          "img": "/media/images/technologies/development/ai-integration.webp",
+          "alt": "AI integration",
+          "button": "AI Integration",
+          "path": "/technologies/ai-integration"
+        },
+        {
+          "img": "/media/images/technologies/development/fullstack.webp",
+          "alt": "Full stack development",
+          "button": "Full Stack Development",
+          "path": "/technologies/full-stack-development"
+        },
+        {
+          "img": "/media/images/technologies/development/deveops.webp",
+          "alt": "DevOps & Cloud Automation",
+          "button": "DevOps & Cloud Automation",
+          "path": "/technologies/devops-cloud-automation"
+        },
+        {
+          "img": "/media/images/technologies/development/mvp.webp",
+          "alt": "MVP Development",
+          "button": "MVP Development",
+          "path": "/technologies/mvp-development"
+        },
+        {
+          "img": "/media/images/technologies/development/microsoft.webp",
+          "alt": "Microsoft development",
+          "button": "Microsoft Development",
+          "path": "/technologies/microsoft-development"
+        }
+      ]
+    },
+    "insightsDetails": {
+      "title": "Deep Expertise in High-Tech",
+      "largeCard": {
+        "subTitle": "Blog",
+        "title": "Innovative AI Use Cases in Finance Industries ",
+        "description": "AI technologies have transformed the BFSI sector, impacting millions of lives globally by providing 24/7 access to accounts, seamless customer support, and smoother operations.  ",
+        "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/10/innovative-ai-use-cases-in-finance-industries.webp",
+        "path": "https://viitorcloud.com/blog/innovative-ai-use-cases-in-finance-industry/",
+        "label": "Read More",
+        "imgAlt": "How AI is Helping Finance to Reduce Costs and Improve Efficiency"
+      },
+      "storyCards": [
+        {
+          "title": "Building Secure Web Apps with React JS Best Practices and Strategies for Protecting Your Data",
+          "subTitle": "Blog",
+          "description": "React JS is among the most used frameworks as nearly 40% of developers prefer it worldwide in 2024. Even top tech giants like Facebook and Netflix rely on React JS when building high-performance web apps.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/10/building-secure-react-js-web-apps-best-practices-and-strategies.webp",
+          "path": "https://viitorcloud.com/blog/building-secure-react-js-web-app/"
+        },
+        {
+          "title": "Maintainability & Long-Term Support for Enterprise Solutions",
+          "subTitle": "Blog",
+          "description": "Nowadays most businesses depend on enterprise solutions to streamline operations, drive innovation, and scale effectively. According to a study by Gartner, the global enterprise software market is projected to reach $386 billion by 2024, emphasizing the growing reliance on these systems for business success.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/10/maintainability-and-long-term-support-for-enterprise-solutions.webp",
+          "path": "https://viitorcloud.com/blog/enterprise-solutions-maintainability-support/"
+        },
+        {
+          "title": "Advantages of Using Microsoft Power Platform for Your Business",
+          "subTitle": "Blog",
+          "description": "Microsoft Power Platform is a suite of low-code tools designed to help users build custom business applications, automate workflows, and analyze data with minimal coding.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/09/advantages-of-using-microsoft-power-platform-for-your-business.webp",
+          "path": "https://viitorcloud.com/blog/advantages-of-microsoft-power-platform/"
+        },
+        {
+          "title": "How a Metaverse Consulting Company Can Transform Your Business",
+          "subTitle": "Blog",
+          "description": "The word ‘Metaverse’ was coined by Neal Stephenson in his sci-fi novel Snow Crash. FYI, it refers to a virtual shared space where the physical and digital worlds come together. ",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/09/how-a-metaverse-consulting-company-can-transform-your-business.webp",
+          "path": "https://viitorcloud.com/blog/metaverse-consulting-company-transforming-businesses/"
+        }
+      ]
+    },
+    "resultsOrientedInnovation": {
+      "title": "Beyond Development, We Drive Impactful Innovation",
+      "description": [
+        "Our passionate team of software developers is dedicated to helping businesses to achieve their technology goals. We believe in a collaborative approach, working closely with you to understand your unique requirements and challenges. Our expertise in technology services delivers exceptional results and benefits."
+      ],
+      "popupTitle": "Connect with Technology Expert",
+      "buttonText": "Get in Touch",
+      "points": [
+        "Innovation that we deliver, don't just code",
+        "Data Insights and Detailed Analysis",
+        "Future-proofed Technology Solutions",
+        "Agile Development Process",
+        "Performance Optimization and Support"
+      ],
+      "multipleFactors": [
+        {
+          "counter": 95,
+          "sign": "%",
+          "text": "",
+          "iconPosition": "end",
+          "description": "of our clients recommend our services"
+        },
+        {
+          "counter": 5,
+          "sign": "+",
+          "description": "Average 5+ years of experience",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 500,
+          "description": "Successful Projects",
+          "sign": "+",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 10,
+          "sign": "+",
+          "description": "Innovative Solutions",
+          "iconPosition": "end"
+        }
+      ],
+      "button": "Talk to expert",
+      "hrefLink": "#"
+    },
+
+    "clientReview": {
+      "title": "Client Testimonials",
+      "description": [
+        "We prioritize your project's success, delivering exceptional results and exceeding your expectations. That's what keeps our clients happy."
+      ],
+      "reviews": [
+        {
+          "logo": "/media/images/palladium.svg",
+          "logoAlt": "palladium",
+          "description": [
+            "“The platform (built by ViitorCloud)  gives control to decision makers by providing actionable insights of real estate contracts and to negotiate renewals or new contracts with higher revenue.​”"
+          ],
+          "position": "CEO",
+          "address": "The Palladium Group, India",
+          "imageSrc": "/media/images/voice-of-client.webp",
+          "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​",
+          "path": "/case-studies/the-palladium-group",
+          "button": "Read case study"
+        },
+        {
+          "description": "“So far, ViitorCloud Technologies Pvt. Ltd. has been delivering results and meeting project roadmaps. They communicate and document everything well via Git, and their overall work ethos impresses me.​”",
+          "logo": "/media/images/client-testimonial.svg",
+          "logoAlt": "client testimonial",
+          "position": "Tech & Product Lead, Wellness Platform",
+          "address": "- Miguel Blanca",
+          "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​",
+          "path": "/case-studies/the-palladium-group",
+          "button": "Read case study"
+        },
+        {
+          "logo": "/media/images/client-testimonial.svg",
+          "logoAlt": "client testimonial",
+          "description": "“My site and branding have received positive feedback. ViitorCloud establishes a steady workflow through consistent communication and timely delivery of results to me.”",
+          "address": "- Javier Macineiras",
+          "position": "Chief Digital Officer, Digital Impact Evolution",
+          "imageSrc": "/media/images/voice-of-client.webp",
+          "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​",
+          "path": "/case-studies/the-palladium-group",
+          "button": "Read case study"
+        }
+      ]
+    },
+
+    "connectWithViitorcloud": {
+      "title": "Trust Our Expertise to Boost Your Digital Presence ",
+      "button": "Start Now",
+      "path": "/contact-us"
+    },
+    "footerText": "We're a forward-thinking technology service company, driven by a vision for the future."
+  }
+}

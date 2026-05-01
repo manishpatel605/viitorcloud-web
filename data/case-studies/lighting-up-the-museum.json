@@ -1,0 +1,309 @@
+{
+  "head": {
+    "title": "Lighting of a Lamp | ViitorCloud ",
+    "content": "Learn how the Lighting of a Lamp project enhances museum experiences with interactive technology, real-time visitor data, and engaging virtual participation. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/lighting-up-the-museum",
+    "ogTitle": "Lighting of a Lamp | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/lighting-up-the-museum",
+    "ogDescription": "Learn how the Lighting of a Lamp project enhances museum experiences with interactive technology, real-time visitor data, and engaging virtual participation. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Lighting of a Lamp | ViitorCloud ",
+    "twitterDescription": "Learn how the Lighting of a Lamp project enhances museum experiences with interactive technology, real-time visitor data, and engaging virtual participation. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Lighting of a Lamp – Creating Immersive Museum Experiences",
+      "bgImage": "/media/images/case-study/lighting-of-a-lamp.webp",
+      "bgImageMobile": "/media/images/case-study/lighting-of-a-lamp.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "ABC Talkies is India's pioneering film tech company aiming to revolutionize the film industry by providing a free trade market for independent, amateur, and new filmmakers to showcase their work and monetize their creations.  ",
+        "The company was founded by a team of professionals with extensive experience in the film industry, business, technology, and finance, with the vision of empowering filmmakers and providing equal opportunities in the industry. ",
+        "Our client is an experienced professional with a remarkable 22-year career in creative communication and design. They've worked with various industries and even collaborated with government bodies, including the Prime Minister's Office.   "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The team at ABC Talkies set out with a simple yet ambitious goal – to create a platform that would enable independent filmmakers to showcase their work to a global audience and earn from their art.  ",
+        "They aimed to bring about a revolution in the film industry, where all filmmakers would have an equal chance to showcase their work and thrive.  ",
+        "They were in search of a company that could help turn their vision into reality, a partner capable of developing a cutting-edge OTT platform that could cater to various web and mobile devices, support multiple user roles, provide usage analytics and insights, and ensure scalability and security. "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "The web OTT platform was developed to enable filmmakers to upload and showcase their work globally. The platform was built from scratch using modern technological frameworks and architecture. ",
+        "The ABC Talkies platform has been a resounding success. Since its launch, the platform has attracted over 100,000 filmmakers and has generated over $1 million in revenue. The platform has also been featured in publications such as The Hindu, The Indian Express, and Variety. "
+      ],
+      "details": [
+        {
+          "title": "Content Upload and Management ",
+          "description": "The platform allows filmmakers to upload their content, manage metadata, and organize their portfolios effectively by providing a user-friendly interface. "
+        },
+        {
+          "title": "Monetization Channels ",
+          "description": "The platform supports various monetization channels such as subscription-based models, pay-per-view, and ad-based revenue streams. It facilitates the seamless integration of payment gateways and advertising networks to enable filmmakers to monetize their creations. "
+        },
+        {
+          "title": "Security Features ",
+          "description": "Implementing DRM (Digital Rights Management) and content protection technologies to safeguard films from piracy and unauthorized distribution. It ensures that filmmakers' intellectual property rights are protected, and their content is securely distributed.  "
+        },
+        {
+          "title": "User Analytics and Insights  ",
+          "description": "The platform offers comprehensive analytics and insights into user behavior, viewership patterns, and engagement metrics. This data empowers filmmakers to make informed decisions about content distribution, audience targeting, and monetization strategies. "
+        },
+        {
+          "title": "Personalized User Experience ",
+          "description": "Providing personalized recommendations, content curation, and user guidance based on viewers' preferences and viewing history. This enhances user engagement and satisfaction, leading to increased content consumption and revenue generation.  "
+        },
+        {
+          "title": "Multi-Device Compatibility  ",
+          "description": "Ensuring that the platform is accessible across a wide range of devices, including web browsers, smartphones, tablets, smart TVs, and other connected devices. This maximizes the reach and accessibility of filmmakers' content to a global audience.  "
+        },
+        {
+          "title": "Unbiased Reviews  ",
+          "description": "The ratings for the films are done by curators who are not from the film industry. ABC Talkies has carefully chosen curators from all walks of life to review films that are uploaded on the platform. Once a film is uploaded on the platform, these curators review the film within the next 24-72 hours. "
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "The team at Viitorcloud has shown dedication, professionalism, and a deep understanding of our industry, which has resulted in a platform that is empowering independent filmmakers like never before. ",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Empowering independent filmmakers to showcase their work and monetize their creations ",
+        "Providing a free trade market for independent, amateur, and new filmmakers ",
+        "Revolutionizing the film industry by offering equal opportunities to filmmakers ",
+        "Enabling filmmakers to succeed in the industry through a next-generation OTT platform ",
+        "Facilitating a seamless user experience across different web and mobile browsers ",
+        "Offering personalized guidance and support to enhance the user experience ",
+        "Providing insightful analytics and usage data for successful monetization of creative work  "
+      ],
+      "description": [
+        "The platform has been revolutionizing the film industry and offering multiple benefits: "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "ABC Talkies successfully achieved its goal of revolutionizing independent film distribution by providing a robust OTT platform that has empowered filmmakers, transformed the industry, and facilitated the transition into the digital era. ",
+        "The platform's cutting-edge features and user-friendly interface facilitated a seamless experience for both filmmakers and viewers, leading to a significant increase in the visibility and success of independent films.  ",
+        "The platform's success has led to increased opportunities for independent, amateur, and new filmmakers, marking a significant transition into the digital world and setting a new standard for film distribution. "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The \"Lighting of a Lamp\" project was developed for the Museum of Art and Photography (MAP) in Bangalore, India, as part of their inauguration ceremony. This project aimed to create an immersive and interactive experience for attendees by allowing them to light a Diya lamp virtually using their mobile phones. The experience was displayed on six 86\" LED screens, with each screen replicating a large ancient wooden rack of Diya lamps, making the virtual experience feel authentic and connected to India’s cultural heritage. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "Attendees could experience the lighting of a Diya in real-time, featuring realistic Diya flame VFX. Participants had the option to subscribe to newsletters or purchase museum memberships. The platform also captured real-time visitor data, allowing the museum to generate valuable insights about attendee engagement. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "Initially intended for the inauguration, the project has since become a permanent exhibit at the museum, continuing to provide an immersive experience for visitors. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client aimed to create an exciting virtual experience for the inauguration event. Attendees could easily engage using their mobile phones. Plus, the project would capture real-time visitor data, helping the museum build a valuable visitor database for future marketing and engagement. By embracing the \"BYOD\" (Bring Your Own Device) approach, everyone could participate fully with their personal devices, making the event even more interactive and enjoyable. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The museum faced the challenge of creating an immersive and interactive experience during its inauguration ceremony, where attendees could feel a part of the event by lighting a virtual Diya lamp. Additionally, gathering and managing the data of all attendees was a key requirement to help the museum with future visitor engagement.",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a comprehensive solution by developing both a lightweight mobile application and a Windows app to showcase a Diya rack on a large 92\" LED screen. Key elements of the solution included:  ",
+              "points": [
+                {
+                  "title": "Virtual Diya Replica:",
+                  "description": " We created virtual representations of ancient wooden Diya racks to maintain the cultural authenticity of the museum’s theme."
+                },
+                {
+                  "title": "Real-time Diya Lighting:",
+                  "description": " Our unique flame animations added a stunning wow factor to the experience, immersing attendees in the ceremony and enhancing their connection to the event."
+                },
+                {
+                  "title": "Data Capture:",
+                  "description": " We integrated a dashboard to generate reports on visitor engagement and attendance, capturing real-time data on those who participated in lighting the lamps."
+                },
+                {
+                  "title": "Interactive Features:",
+                  "description": " Visitors could easily subscribe to newsletters or purchase memberships through the application, boosting engagement and expanding the museum's outreach."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why MAP Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Museum of Art and Photography chose ViitorCloud due to our ability to blend creativity with technology, offering an interactive and culturally sensitive solution. ViitorCloud’s expertise in developing real-time, interactive experiences and managing data effectively ensured the project’s success and long-term value for the museum. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, Unity"
+                },
+                { "title": "Backend: ", "description": " Laravel" },
+                {
+                  "title": "Integrations: ",
+                  "description": " Socket.io"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Lighting of a Lamp project was highly successful, with 15000+ Diyas lit by attendees as of today. Key results include: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement:",
+                  "description": " Attendees were fully immersed in the ceremony, interacting with the museum’s exhibits in a unique way."
+                },
+                {
+                  "title": "Comprehensive Visitor Data:",
+                  "description": " The museum collected valuable data on visitor engagement, helping them plan future events and outreach strategies."
+                },
+                {
+                  "title": "Increased Memberships:",
+                  "description": " The project’s interactive features allowed visitors to subscribe to newsletters or purchase memberships, driving engagement with the museum’s offerings."
+                },
+                {
+                  "title": "Cultural Authenticity:",
+                  "description": " The integration of traditional Diya elements into a digital format preserved the cultural significance of the event while adding a modern twist."
+                }
+              ]
+            },
+            {
+              "title": "",
+              "description": "With an average of 40 users engaging daily, the project continues to create meaningful connections between the museum and its visitors.  "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Lighting of a Lamp project successfully blended technology with cultural heritage, providing a unique, interactive experience for attendees of MAP’s inauguration. ViitorCloud’s creative solution allowed the museum to engage visitors meaningfully while collecting valuable data to inform future events."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Customer User Experience Design " },
+            { "title": " DevOps Services " },
+            { "title": " Quality Assurance " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Entertainment " }]
+        }
+      ]
+    }
+  }
+}

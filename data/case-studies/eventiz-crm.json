@@ -1,0 +1,292 @@
+{
+  "head": {
+    "title": "Eventiz CRM | ViitorCloud ",
+    "content": "Discover how Eventiz CRM integrates ecommerce and CRM functions for seamless data sharing, income tracking, tax reporting, and efficient event management. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/calenso",
+    "ogTitle": "Eventiz CRM | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/calenso",
+    "ogDescription": "Discover how Eventiz CRM integrates ecommerce and CRM functions for seamless data sharing, income tracking, tax reporting, and efficient event management. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Eventiz CRM | ViitorCloud ",
+    "twitterDescription": "Discover how Eventiz CRM integrates ecommerce and CRM functions for seamless data sharing, income tracking, tax reporting, and efficient event management. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Eventiz CRM - Streamlined Data Sharing for Ecommerce & CRM  ",
+      "bgImage": "/media/images/case-study/eventiz-crm.webp",
+      "bgImageMobile": "/media/images/case-study/eventiz-crm.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "ABC Talkies is India's pioneering film tech company aiming to revolutionize the film industry by providing a free trade market for independent, amateur, and new filmmakers to showcase their work and monetize their creations.  ",
+        "The company was founded by a team of professionals with extensive experience in the film industry, business, technology, and finance, with the vision of empowering filmmakers and providing equal opportunities in the industry. ",
+        "Our client is an experienced professional with a remarkable 22-year career in creative communication and design. They've worked with various industries and even collaborated with government bodies, including the Prime Minister's Office.   "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The team at ABC Talkies set out with a simple yet ambitious goal – to create a platform that would enable independent filmmakers to showcase their work to a global audience and earn from their art.  ",
+        "They aimed to bring about a revolution in the film industry, where all filmmakers would have an equal chance to showcase their work and thrive.  ",
+        "They were in search of a company that could help turn their vision into reality, a partner capable of developing a cutting-edge OTT platform that could cater to various web and mobile devices, support multiple user roles, provide usage analytics and insights, and ensure scalability and security. "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "The web OTT platform was developed to enable filmmakers to upload and showcase their work globally. The platform was built from scratch using modern technological frameworks and architecture. ",
+        "The ABC Talkies platform has been a resounding success. Since its launch, the platform has attracted over 100,000 filmmakers and has generated over $1 million in revenue. The platform has also been featured in publications such as The Hindu, The Indian Express, and Variety. "
+      ],
+      "details": [
+        {
+          "title": "Content Upload and Management ",
+          "description": "The platform allows filmmakers to upload their content, manage metadata, and organize their portfolios effectively by providing a user-friendly interface. "
+        },
+        {
+          "title": "Monetization Channels ",
+          "description": "The platform supports various monetization channels such as subscription-based models, pay-per-view, and ad-based revenue streams. It facilitates the seamless integration of payment gateways and advertising networks to enable filmmakers to monetize their creations. "
+        },
+        {
+          "title": "Security Features ",
+          "description": "Implementing DRM (Digital Rights Management) and content protection technologies to safeguard films from piracy and unauthorized distribution. It ensures that filmmakers' intellectual property rights are protected, and their content is securely distributed.  "
+        },
+        {
+          "title": "User Analytics and Insights  ",
+          "description": "The platform offers comprehensive analytics and insights into user behavior, viewership patterns, and engagement metrics. This data empowers filmmakers to make informed decisions about content distribution, audience targeting, and monetization strategies. "
+        },
+        {
+          "title": "Personalized User Experience ",
+          "description": "Providing personalized recommendations, content curation, and user guidance based on viewers' preferences and viewing history. This enhances user engagement and satisfaction, leading to increased content consumption and revenue generation.  "
+        },
+        {
+          "title": "Multi-Device Compatibility  ",
+          "description": "Ensuring that the platform is accessible across a wide range of devices, including web browsers, smartphones, tablets, smart TVs, and other connected devices. This maximizes the reach and accessibility of filmmakers' content to a global audience.  "
+        },
+        {
+          "title": "Unbiased Reviews  ",
+          "description": "The ratings for the films are done by curators who are not from the film industry. ABC Talkies has carefully chosen curators from all walks of life to review films that are uploaded on the platform. Once a film is uploaded on the platform, these curators review the film within the next 24-72 hours. "
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "The team at Viitorcloud has shown dedication, professionalism, and a deep understanding of our industry, which has resulted in a platform that is empowering independent filmmakers like never before. ",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Empowering independent filmmakers to showcase their work and monetize their creations ",
+        "Providing a free trade market for independent, amateur, and new filmmakers ",
+        "Revolutionizing the film industry by offering equal opportunities to filmmakers ",
+        "Enabling filmmakers to succeed in the industry through a next-generation OTT platform ",
+        "Facilitating a seamless user experience across different web and mobile browsers ",
+        "Offering personalized guidance and support to enhance the user experience ",
+        "Providing insightful analytics and usage data for successful monetization of creative work  "
+      ],
+      "description": [
+        "The platform has been revolutionizing the film industry and offering multiple benefits: "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "ABC Talkies successfully achieved its goal of revolutionizing independent film distribution by providing a robust OTT platform that has empowered filmmakers, transformed the industry, and facilitated the transition into the digital era. ",
+        "The platform's cutting-edge features and user-friendly interface facilitated a seamless experience for both filmmakers and viewers, leading to a significant increase in the visibility and success of independent films.  ",
+        "The platform's success has led to increased opportunities for independent, amateur, and new filmmakers, marking a significant transition into the digital world and setting a new standard for film distribution. "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Eventiz CRM is a comprehensive portal integrated with an eCommerce platform, providing seamless data sharing between both systems. This CRM solution was developed to support Eventiz, a media group specializing in communication, marketing, and events in the digital tourism industry. The CRM allows the client to manage their income reports, taxes, events, and eCommerce functionalities, ensuring streamlined business operations. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client required the development of a backend CRM portal integrated with their eCommerce platform. The CRM portal was designed to handle various administrative and operational tasks, including income reporting, tax calculations, event management, and eCommerce functionalities like order management, GST calculation, and invoicing. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud approached the project by delivering a robust backend solution that included:",
+              "points": [
+                {
+                  "title": "Income and Tax Reporting: ",
+                  "description": " Developed comprehensive reports for income and taxes, helping the client keep track of their financial operations."
+                },
+                {
+                  "title": "Event Management: ",
+                  "description": "  Enabled the creation and modification of events, providing the client with a simple and efficient way to manage their event-related activities."
+                },
+                {
+                  "title": "eCommerce Functionalities:  ",
+                  "description": " Integrated eCommerce features such as order management, PDF downloads, GST calculations, and invoice generation, ensuring smooth transactional operations between the eCommerce platform and the CRM."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "While the project had no major technical challenges, integrating a comprehensive CRM with eCommerce functionalities while ensuring seamless data sharing required careful planning and implementation. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client is a tech entrepreneur and consultant with expertise in enterprise solutions architecture. They support companies in various sectors such as media, retail, FMCG, travel, hospitality, and property management by developing enterprise architecture and digital transformation strategies. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Eventiz  Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client selected ViitorCloud due to its proven expertise in backend development and the ability to deliver seamless integration between eCommerce platforms and CRM systems. ViitorCloud’s approach to delivering a tailored solution for income, tax, and event management, along with eCommerce functionalities, ensured that all client requirements were met efficiently.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, JavaScript"
+                },
+                { "title": "Backend: ", "description": " Laravel" },
+                {
+                  "title": "Integrations: ",
+                  "description": " Web CRM, eCommerce platform"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": " The Eventiz CRM platform successfully integrated eCommerce functionalities with a robust backend system, providing seamless operations for the client. Key outcomes included:",
+              "points": [
+                {
+                  "title": "Efficient Financial Tracking: ",
+                  "description": " The CRM provided accurate income and tax reports, helping the client manage their finances effectively."
+                },
+                {
+                  "title": "Streamlined Event Management: ",
+                  "description": "  The event creation and modification features made it easier for the client to manage and organize events."
+                },
+                {
+                  "title": "eCommerce Functionality: ",
+                  "description": " With integrated order management, GST calculation, and invoicing, the platform delivered a seamless transactional experience for the client and their customers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Eventiz CRM project delivered a powerful backend solution that integrated seamlessly with the client’s eCommerce platform. ViitorCloud’s ability to manage both eCommerce and CRM functionalities ensured the client could streamline their operations and enhance their overall business performance. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " UI/UX Design" },
+            { "title": " DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Ecommerce, FMCG & Retail " }]
+        }
+      ]
+    }
+  }
+}

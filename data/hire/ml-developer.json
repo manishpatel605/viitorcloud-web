@@ -1,0 +1,890 @@
+{
+  "head": {
+    "title": "Hire ML Developer | Top Machine Learning Engineers",
+    "content": "Hire ML Developer for pattern & image recognition, Chatboat, fintech App Development etc. We have skilled & proficient Top Machine Learning Engineers for hire. ",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-ml-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-ml-developer",
+    "ogTitle": "Hire ML Developer | Top Machine Learning Engineers",
+    "ogUrl": "https://viitorcloud.com/hire-ml-developer",
+    "ogDescription": "Hire ML Developer for pattern & image recognition, Chatboat, fintech App Development etc. We have skilled & proficient Top Machine Learning Engineers for hire.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire ML Developer | Top Machine Learning Engineers",
+    "twitterDescription": "Hire ML Developer for pattern & image recognition, Chatboat, fintech App Development etc. We have skilled & proficient Top Machine Learning Engineers for hire."
+  },
+  "body": {
+    "schema": {
+      "name": "Hire Machine Learning Developer",
+      "ratingValue": "4.8",
+      "ratingCount": 957
+    },
+    "palette": {
+      "textPrimary": "text-primary",
+      "bgPrimary": "bg-primary",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-blueVeryLight",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-blue100"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-blue.svg",
+    "contentListLogoAlt": "Hiring Bullet Point blue Image ",
+    "hero": {
+      "title": {
+        "first": "Hire ",
+        "second": "ML Developer"
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Experience the Power of Data-driven Insights with our expert ML developers",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "Our ML Developers are well proficient with the needed frameworks, tools, algorithms, and up-to-date programming languages to develop industry-specific Machine Learning solutions. Hire our Machine Learning Engineers and data scientists to build the top models."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Why Hire ",
+        "second": "Machine Learning Developer"
+      },
+      "content": [
+        "ViitorCloud is amongst the forerunners in the field of advanced development and technology-oriented solutions. We house the most skilled and experienced Machine Learning Experts’ team to help you seamlessly enter the world of Machine Learning and Artificial Intelligence.",
+        " We let you hire a Machine Learning developer with some simple steps, and we assure you that our team will cater you with outstanding solutions facilitating user-based and situation-based analysis. Our dedicated Machine Learning Programmers offer bespoke solutions tailored to your business needs.",
+        "ViitorCloud provides infrastructure-focused or modeling-focused Machine Learning Programmers based on your requirements. With our dependable Machine Learning services, you can take advantage of data-driven goods and next-generation technology and accelerate your digital transformation plan.",
+        " Our flexible and cost-effective pricing models for hiring Machine Learning Developers facilitate the process even more. You can choose hourly or yearly engagement models to Hire ML Developer as per your requirements.",
+        "If you are looking to Hire ML Developer, ViitorCloud is the perfect choice for you. With a proactive approach, we help our clients stay ahead of their competition and closer to their customers."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our Machine Learning ",
+        "second": "Development Service"
+      },
+      "content": "With a focus on cutting-edge technologies and industry best practices, experience the transformative potential of our machine learning development service.",
+
+      "serviceBlock": [
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon4.svg",
+          "title": "Interactive ChatBot Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon5.svg",
+          "title": "FinTech App Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon6.svg",
+          "title": "Artificial Intelligence App Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon1.svg",
+          "title": "Pattern and Image Recognition"
+        },
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon2.svg",
+          "title": "Business Intelligence ML Solutions"
+        },
+        {
+          "img": "/images/hire-inner/hire-ml-developer/icon3.svg",
+          "title": "Neural Networks Development"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of ",
+        "second": "Our ML Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Video Analytics",
+          "tabImg": "VideoAnal",
+          "logo": "/images/hire-inner/hire-ml-developer/revelio-logo.svg",
+          "logoAlt": "Revelio logo",
+          "content": [
+            "Revelio is an object detection service to help businesses to automate their object detection processes by providing them web services and API services which can be custom trained according to their requirements. This project aims to provide a general object detection solution that enables businesses to carry out any object detection tasks whether it being for video analytics or agriculture analytics. "
+          ],
+          "contentList1": [
+            "Automated image tagging",
+            "Platform for object detection",
+            "Custom training support",
+            "Easy to integrate APIs for model training and inference",
+            "User friendly web services and API which can be easily monitored",
+            "Efficiently designed to handle high loads and to achieve high output speed"
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#PyTorch"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#ObjectDetection"
+            },
+            {
+              "bgColor": "bg-yellowB",
+              "name": "#Detectron2"
+            },
+            {
+              "bgColor": "bg-skyB",
+              "name": "#COCODataset"
+            },
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#AzureAPIGateway"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#LabelMeTool"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Info Technology",
+          "tabImg": "IT",
+          "logo": "/images/hire-inner/hire-ml-developer/mr-blue-logo.png",
+          "logoAlt": "Mr blue logo",
+          "content": [
+            "Mr. Blue is an online CRM through which multiple dealers can register themselves and manage their staff members, customers, files and custom messages. With the automation for dealerships, the platform also has inbuilt conversational panel and chatbot trained for its users. This project aims to provide third-party CRM integration with its existing features to enable dealers to interact with its customers efficiently."
+          ],
+          "contentList1": [
+            "Custom trained chatbot",
+            "Easy to use web interface ",
+            "Latest technological stack ",
+            "Third-party CRM integration",
+            "Conversational AI with SMS chat system ",
+            "One stop shop for automating dealer operations"
+          ],
+          "contentList2": [
+            "Operational efficiency ",
+            "Twilio SMS service integration",
+            "Automating dealership activities using bot ",
+            "Efficient ways to interact on customer needs ",
+            "An Artificially intelligent digital platform ",
+            "Digitally intelligent platform to increase customer engagement "
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-blueB",
+              "name": "#RASA"
+            },
+            {
+              "bgColor": "bg-pinkB",
+              "name": "#Twilio"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#NLPConversationalAI"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#MongoDB"
+            },
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#OptinTextSMS"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#vCardTextMessage"
+            },
+            {
+              "bgColor": "bg-blueB",
+              "name": "#RedisIntegration"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Security",
+          "tabImg": "SecurityIcon",
+          "logo": "/images/hire-inner/hire-ml-developer/face-recognition-logo.png",
+          "logoAlt": "Face recognition logo",
+          "content": [
+            "This face recognition system intends to detect the liveness of a person. Most facial recognition algorithms detect a person's face from video feeds as well as a photo. However, that system fails in the case of facial recognition security system to distinguish between a real person and its photo. This inability to recognize faces is because these algorithms work on 2D frames. Liveness detection is a must when you implement a face recognition system for attendance entry or a face recognition-based security door opener. With this intention, I have implemented a face recognition system that recognizes a real person instead of a photo. For detection and recognition of faces, a face recognition library is used which provides very useful deep learning methods to find and identify faces in an image."
+          ],
+          "contentList1": [
+            "For each detected face, detect eyes. ",
+            "Detect faces in each frame from the webcam.",
+            "Classify faces according to the labels",
+            "Face will be recognized only if it was detected that the eyes were open then closed then open (ie. person has blinked)."
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#Python"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#OpenCV"
+            },
+            {
+              "bgColor": "bg-pinkB",
+              "name": "#faceDatection"
+            },
+            {
+              "bgColor": "bg-blueB",
+              "name": "#RealtimeExpressionRecognition"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#ExpressionRecognition"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Info Technology",
+          "tabImg": "ITIcon",
+          "logoText": "Hand Gesture Recognition",
+          "content": [
+            "The vision-based innovation of hand gesture recognition is an essential piece of human-PC communication (HCI). Specifically, advances, for example, discourse recognition and gesture recognition get extraordinary consideration in the field of HCI. Hand gestures are one of the most intuitive and common forms of communication and can communicate a wide range of meanings.",
+            " Vision-based hand gesture recognition has received a significant amount of research attention in recent years.In the vision-based hand gesture interaction process between humans and computers, gesture interpretation must be performed quickly and with high accuracy. "
+          ],
+          "contentList1": [
+            "Recognize the hand gesture ",
+            "Recognize the fingers from segmentation",
+            "Segments the Fingers and palm from the hand",
+            "Detects the hand from the Image /Real time webcam"
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#python"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#OpenCV "
+            },
+            {
+              "bgColor": "bg-pinkB",
+              "name": "#HandMovement"
+            },
+            {
+              "bgColor": "bg-blueB",
+              "name": "#HandGesturabetaction"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#ObjectDstection"
+            },
+            {
+              "bgColor": "bg-skyB",
+              "name": "#Realtimesync"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Education",
+          "tabImg": "Education",
+          "logoText": "Emotion Recognition using Facial Expression",
+          "content": [
+            "The main aim of the project is to develop a robust system that can detect as well as recognize human emotion from a live feed. There are some emotions that universal to all human beings like anger, sadness, happiness, surprise, fear, disgust, and neutrality. ",
+            "This has applications in fields of security, surveillance, robotics, etc. The objective of this system is to implement facial Emotion Recognition to identify a person's emotions from a live video feed. The algorithm in this system works in the real-time feed from webcam and displays the person's emotions based on their probabilities of emotions. "
+          ],
+          "contentList1": [
+            "Real time facial expression detection",
+            "dentifying Emotions based on the probabilities of them behavior.",
+            "Recognize the emotions of @ person with great accuracy.",
+            "Detect the personis personal behavior with Image /Real-time."
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#Python"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#OpenCV"
+            },
+            {
+              "bgColor": "bg-pinkB",
+              "name": "#fFaceDatection"
+            },
+            {
+              "bgColor": "bg-blueB",
+              "name": "#RealtimeExpressionRecognition"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "#ExpressionRecognition"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Health Care",
+          "tabImg": "Health",
+          "logoText": "Covid19 Chatbot",
+          "content": [
+            "This COVID19 chatbot created using RASA framework have been a great help especially healthcare in this critical time to help spread information about the CORONA virus. This chatbot offers a range of information about the pandemic in a conversational and easy to understand manner. The information includes symptoms, corona cases across India etc. "
+          ],
+          "contentList1": [
+            "Custom trained chatbot",
+            "Easy to use web interface.",
+            "Latest technological stack",
+            "Automated reply for custom/specific messages.",
+            "Gives basic Corona related information in question answer manner.",
+            "Help identify coronavirus symptoms and provide information on whether and where people should seek medical assistance."
+          ],
+          "technology": [
+            {
+              "bgColor": "bg-purpleB",
+              "name": "#Python"
+            },
+            {
+              "bgColor": "bg-lightBlueB",
+              "name": "#AutomotedResponse"
+            },
+            {
+              "bgColor": "bg-orangeB",
+              "name": "RASA-X"
+            },
+            {
+              "bgColor": "bg-skyB",
+              "name": "#css"
+            },
+            {
+              "bgColor": "bg-pinkB",
+              "name": "#CustomModelTraining "
+            },
+            {
+              "bgColor": "bg-yellowB",
+              "name": "#Chatot"
+            }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated ML developers today. Lets' start your ML development with us!'",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "When you hire ML developers from our team, you gain access to our impressive portfolio and extensive expertise. With our proven track record and deep expertise, we are your trusted partner in harnessing the full potential of machine learning.",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-ml-developer/portfolio-banner.jpg",
+          "name": "Facial Recognition ML Portfolio Banner "
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key benefits of Choosing our ",
+        "second": "Machine Learning Services"
+      },
+      "content": "With our machine learning services, you gain access to experienced professionals, tailored solutions, scalability, data-driven decision-making capabilities, and seamless integration. Let’s partner and experience the transformative potential of machine learning to unlock new opportunities for your business.",
+      "listIcon": "#00a6e0",
+      "benefits": [
+        {
+          "title": "Expert Team of Technology Specialists",
+          "content": "We have a team of the best machine learning engineers in the world who can help you integrate artificial intelligence and machine learning into your current technology stack."
+        },
+        {
+          "title": "Unparalleled Proficiency",
+          "content": "Our team of machine learning experts has unparalleled proficiency in ML, which helps us develop bespoke solutions that achieve your business goals with greater efficiency."
+        },
+        {
+          "title": "Professionalism",
+          "content": "Strict adherence to professional practices with superior work ethics is one of the top-most priorities at Viitorcloud that enables our ML experts to deliver timely solutions to our clients."
+        },
+        {
+          "title": "Ease of Hiring",
+          "content": "If you are looking to hire Machine Learning developer India, then ViitorCloud can support you with easier & flexible models for hiring experienced engineers."
+        },
+        {
+          "title": "ViitorCloud Machine Learning Development Company",
+          "content": "At ViitorCloud, with our ardent knowledge and in-depth understanding of Machine Learning and Artificial Intelligence, we help you drive your business forward in this era of automation and intuitive web solutions. We bring together exhaustive knowledge and superior expertise in the various key computational areas for optimizing the implementation of user-friendly and information-oriented business solutions for our clients. You can hire ML developer at ViitorCloud, who follow data driven techniques and robust development frameworks to develop feature-rich ML solutions for strengthening & automating decision- making processes, customer data analysis, predictive analytics and much more. Whether you are looking for interactive Chatbots, highly secure FinTech solutions, business intelligence-oriented apps or machine learning based web solutions, our machine learning developer will provide you with best-in-class deliverables."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#00a6e0",
+      "title": {
+        "first": "Why hire ML Developer from",
+        "second": "ViitorCloud"
+      },
+      "subTitle": "From advanced algorithms for tailored models, our ML experts at ViitorCloud are dedicated to delivering innovation, and data-driven business decisions. Our ML developers empower you to harness cutting-edge technologies, and achieve predictive insights and automation!",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life."
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry."
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs."
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference."
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe."
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently."
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards. "
+        },
+        {
+          "title": "End to End Support",
+          "content": " From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful project journey."
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire ML Programmer ",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": {
+        "primary": "#1a1f32",
+        "secondary": "#00a6e0"
+      },
+      "content": "Hire offshore ML developers who excel in working on latest ML technologies for building tailor-made applications as per your business requirement:",
+
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["Jira", "Trello", "GITLAB", "Microsoft Planner"],
+          "column": false
+        },
+        {
+          "title": "Algorithm",
+          "details": [
+            "Fast R-CNN",
+            "Region-based Convolutional Neural Networks (R-CNN)",
+            "Single Shot Detector (SSD)",
+            "YOLO (You Only Look Once)",
+            "Detectron2",
+            "NLTK"
+          ],
+          "column": false
+        },
+        {
+          "title": "Version",
+          "details": ["Python 3.6", "Python 3.8", "Python 3.9"],
+          "column": true
+        },
+        {
+          "title": "Framework",
+          "details": ["Flask", "Django", "RASA"],
+          "column": true
+        },
+        {
+          "title": "Dataset",
+          "details": ["ImageNet", "MS COCO", "MNIST", "CIFAR-10", "Pascal VOC"],
+          "column": false
+        },
+        {
+          "title": "Third-Party Service",
+          "details": ["Twilio", "Mailchimp"],
+          "column": true
+        },
+        {
+          "title": "Cloud Hosting",
+          "details": ["AWS", "Azure", "Digital Ocean"],
+          "column": true
+        },
+        {
+          "title": "Cloud Services",
+          "details": ["AWS", "EC2", "AWS ECS", "RDS", "Amazon s3"],
+          "column": false
+        },
+        {
+          "title": "Version Control Systems",
+          "details": ["Git", "Github", "Bitbucket"],
+          "column": true
+        },
+        {
+          "title": "Communication Tool",
+          "details": ["Skype", "Slack", "Microsoft Teams"],
+          "column": true
+        },
+        {
+          "title": "Packages",
+          "details": [
+            "NLTK",
+            "Gensim",
+            "TextBlob",
+            "Spacy",
+            "Imutils",
+            "Pytessarct",
+            "Matplotib",
+            "OpenCV",
+            "Pytorch",
+            "PytorchCV",
+            "Scikit-imag",
+            "Tensorflow",
+            "Keras "
+          ],
+          "column": false
+        },
+        {
+          "title": "Testing",
+          "details": ["Pytest", "Postman", "Swagger"],
+          "column": true
+        },
+        {
+          "title": "Coding Standard Tool",
+          "details": ["autoPEP8​", "pylint", "black", "Flake8"],
+          "column": true
+        },
+        {
+          "title": "IDE",
+          "details": [
+            "Google Colab",
+            "VS code",
+            "Spyder",
+            "PyCharm",
+            "jupyter notebook",
+            "Sublime Text"
+          ],
+          "column": false
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs ",
+          "second": "Variety of  hiring Models"
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "In this model, you need to provide us with comprehensive details of your project, and our programmers work on the decided requirements with a fixed price. It is best for definite project demands and not ideal for large-sized project requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In this model, the cost gets fixed as per the working hours needed to complete your project. If your project strategy, scope, and technology requirements are not fixed, select an hourly pricing model which is the most fitting for such a development project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in ",
+        "second": "AI & ML Technology"
+      },
+      "content": "Our developers are proficient in ML technology and can create innovative solutions for various domains.",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Strong background for Python programing language ",
+        "Well-Versed With Probability and Statistics ",
+        "Extensive experience with Machine Learning algorithms ",
+        "Graphical experience with MATPLOT, Seaborn, ggplot, pyplot etc... ",
+        "Solid Mathematical and Algorithms Knowle",
+        "Worked with Keras Tunner for model tuning ",
+        "Extensive use of a recommendation system ",
+        "Hands-on experience with OpenCV, TensorFlow, CUDA, keras, Detectron2,YOLO "
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": "  Can I participate in the screening process while hiring the developer for my project?  ",
+          "content": "Yes, why not. We always ask our clients if they want to be a part of the screening process.As you invest in our talent, you have the complete right to pick the developer for your project."
+        },
+        {
+          "title": " How can I communicate with the developer whom I have hired?  ",
+          "content": "Email, Skype or a call, or whichever channel you feel comfortable with. "
+        },
+        {
+          "title": " Do you offer detailed reports which explain that what I am paying for? ",
+          "content": " Yes, we do. Typically, we follow agile methodologies & we always send weekly reports to our clients to update them about the progress made on the project. We provide detailed reports about parts of the project completed during the course of that week. "
+        },
+        {
+          "title": "  Do you ensure that my personal and professional data would be kept confidential?  ",
+          "content": " Yes, sure. We understand that confidentiality of a firm is quite significant, and that's why we always recommend signing NDAs upfront to ensure our clients that their personal and professional information is safe with us. We are an ISO certified company and we completely comprehend the significance of privacy of information. "
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-devops-engineer",
+          "path": "/images/hire-inner/related-services/magento-hover.svg",
+          "alt": "DevOps Developer"
+        },
+        {
+          "url": "/hire-blockchain-developer",
+          "path": "/images/hire-inner/related-services/laravel-hover.svg",
+          "alt": "Blockchain developer"
+        },
+        {
+          "url": "/hire-ai-developer",
+          "path": "/images/hire-inner/related-services/angularjs-hover.svg",
+          "alt": "AI Developer"
+        },
+        {
+          "url": "/hire-ar-vr-developer",
+          "path": "/images/hire-inner/related-services/angularjs-hover.svg",
+          "alt": "AR VR developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How Machine Learning and AI for Revolution of Tech Companies?",
+          "subTitle": "October 9, 2023 | By Vishal Shukla",
+          "content": "Machine Learning and AI for revolution of Tech Companies are changing and streamlining businesses in this technological evolution. Understand below.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/09160924/How-Machine-Learning-and-Ai-for-Revolution.png",
+          "path": "https://viitorcloud.com/blog/how-machine-learning-and-ai-for-revolution/"
+        },
+        {
+          "number": "02",
+          "title": "8 Real-Life Examples of Machine Learning",
+          "subTitle": " 25th March, 2022 | By Vishal Shukla",
+          "content": "Machine Learning is used in voice recognition, face recognition, prediction, and analyzing data. ML is very helpful in real life.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/03/Real-Life-Examples-of-Machine-Learning-feature-img.jpg",
+          "path": "https://viitorcloud.com/blog/real-life-example-of-machine-learning/"
+        },
+        {
+          "number": "03",
+          "title": "Is Machine Learning Right for Your Business?",
+          "subTitle": " 2nd July, 2021 | By Vishal Shukla",
+          "content": "Machine learning is quite different and modern technology assists businesses in different manners. Most businesses have identified that machine learning can",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/07/machine-learning-right-for-your-business-Thumbnil.jpg",
+          "path": "https://viitorcloud.com/blog/machine-learning-for-business/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the ML developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free! ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take The First Step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

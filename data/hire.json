@@ -1,0 +1,222 @@
+{
+  "head": {
+    "title": "Hire Developer | ViitorCloud Technologies",
+    "content": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/contact-us",
+    "ogTitle": " Hire Developer | ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/contact-us",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire Developer | ViitorCloud Technologies",
+    "twitterDescription": "Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Hire Developer | ViitorCloud Technologies ",
+      "ratingValue": "4.8",
+      "ratingCount": 678
+    },
+    "hero": {
+      "bgImage": "/media/images/hire/banner.webp",
+      "bgImageMobile": "/media/images/hire/banner-m.webp",
+      "title": "Hire Experienced Developers",
+      "description": "We would love to hear from you."
+    },
+    "footerText": "We are here to turn your visions into reality—get in touch and let's create the future together! ",
+    "technologiesWrapper": {
+      "details": [
+        {
+          "title": "Emerging Technology",
+          "technology": [
+            {
+              "title": "AI Developer",
+              "img": "/media/images/hire/ai-hover.svg",
+              "alt": "AI Developer",
+              "link": "/hire/ai-developer"
+            },
+            {
+              "title": "AR/VR Developer",
+              "img": "/media/images/hire/ar-vr.svg",
+              "alt": "AR/VR Developer",
+              "link": "/hire/ar-vr-developer"
+            },
+            {
+              "title": "RPA Developer",
+              "img": "/media/images/hire/rpa.svg",
+              "alt": "AR/VR Developer",
+              "link": "/hire/rpa-developer"
+            },
+            {
+              "title": "Blockchain Developer",
+              "img": "/media/images/hire/block-chain.svg",
+              "alt": "Blockchain Developer",
+              "link": "/hire/blockchain-developer"
+            },
+            {
+              "title": "IoT Developer",
+              "img": "/media/images/hire/iot.svg",
+              "alt": "IoT Developer",
+              "link": "/hire/iot-developer"
+            },
+            {
+              "title": "Unreal Engine Developer",
+              "img": "/media/images/hire/unreal.svg",
+              "alt": "IoT Developer",
+              "link": "/hire/unreal-engine-developer"
+            },
+            {
+              "title": "Unity3D Developer",
+              "img": "/media/images/hire/unity-3d.svg",
+              "alt": "IoT Developer",
+              "link": "/hire/unity-3d-developer"
+            }
+          ]
+        },
+        {
+          "title": "Language Frameworks",
+          "technology": [
+            {
+              "title": "Python Developer",
+              "img": "/media/images/hire/python.svg",
+              "alt": "Python Developer",
+              "link": "/hire/python-developer"
+            },
+            {
+              "title": "Laravel Developer",
+              "img": "/media/images/hire/laravel.svg",
+              "alt": "Laravel Developer",
+              "link": "/hire/laravel-developer"
+            },
+            {
+              "title": "PHP Developer",
+              "img": "/media/images/hire/php.svg",
+              "alt": "PHP Developer",
+              "link": "/hire/php-developer"
+            },
+            {
+              "title": "Java Developer",
+              "img": "/media/images/hire/java.svg",
+              "alt": "Java Developer",
+              "link": "/hire/java-developer"
+            },
+            {
+              "title": ".NET Developer",
+              "img": "/media/images/hire/dotnet.svg",
+              "alt": ".NET Developer",
+              "link": "/hire/dot-net-developer"
+            },
+            {
+              "title": "CodeIgniter Developer",
+              "img": "/media/images/hire/code-ignitor.svg",
+              "alt": "CodeIgniter Developer",
+              "link": "/hire/codeigniter-developer"
+            },
+            {
+              "title": "Yii Developer",
+              "img": "/media/images/hire/yii.svg",
+              "alt": "Yii Developer",
+              "link": "/hire/yii-developer"
+            },
+            {
+              "title": "WordPress Developer",
+              "img": "/media/images/hire/wordpress.svg",
+              "alt": "WordPress Developer",
+              "link": "/hire/wordpress-developer"
+            },
+            {
+              "title": "Symphony Developer",
+              "img": "/media/images/hire/symphony.svg",
+              "alt": "Symphony Developer",
+              "link": "/hire/symphony-developer"
+            },
+            {
+              "title": "WooCommerce Developer",
+              "img": "/media/images/hire/woo.svg",
+              "alt": "Symphony Developer",
+              "link": "/hire/woocommerce-developer"
+            }
+          ]
+        },
+        {
+          "title": "Frontend Frameworks",
+          "technology": [
+            {
+              "title": "Angular JS Developer",
+              "img": "/media/images/hire/angular.svg",
+              "alt": "Angular JS Developer",
+              "link": "/hire/angularjs-developer"
+            },
+            {
+              "title": "React JS Developers",
+              "img": "/media/images/hire/react.svg",
+              "alt": "React JS Developers",
+              "link": "/hire/reactjs-developer"
+            },
+            {
+              "title": "Vue.js Developer",
+              "img": "/media/images/hire/vue.svg",
+              "alt": "Vue.js Developer",
+              "link": "/hire/vuejs-developer"
+            },
+            {
+              "title": "jQuery Developer",
+              "img": "/media/images/hire/jQuery.svg",
+              "alt": "jQuery Developer",
+              "link": "/hire/jquery-developer"
+            },
+            {
+              "title": "HTML5 Developer",
+              "img": "/media/images/hire/html.svg",
+              "alt": "HTML5 Developer",
+              "link": "/hire/html5-developer"
+            },
+            {
+              "title": "CSS Developer",
+              "img": "/media/images/hire/css.svg",
+              "alt": "CSS Developer",
+              "link": "/hire/css-developer"
+            }
+          ]
+        },
+        {
+          "title": "Mobile Development",
+          "technology": [
+            {
+              "title": "Android Developer",
+              "img": "/media/images/hire/android.svg",
+              "alt": "Android Developer",
+              "link": "/hire/android-developer"
+            },
+            {
+              "title": "iOS Developers",
+              "img": "/media/images/hire/ios.svg",
+              "alt": "iOS Developers",
+              "link": "/hire/ios-developers"
+            },
+            {
+              "title": "Ionic Developers",
+              "img": "/media/images/hire/ionic.svg",
+              "alt": "Ionic Developers",
+              "link": "/hire/ionic-developers"
+            },
+            {
+              "title": "React Native Developer",
+              "img": "/media/images/hire/react.svg",
+              "alt": "React Native Developer",
+              "link": "/hire/react-native-developer"
+            },
+            {
+              "title": "Xamarin Developer",
+              "img": "/media/images/hire/xamarin.svg",
+              "alt": "Xamarin Developer",
+              "link": "/hire/xamarin-developer"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

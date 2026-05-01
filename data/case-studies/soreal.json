@@ -1,0 +1,262 @@
+{
+  "head": {
+    "title": "SoReal | ViitorCloud ",
+    "content": "Experience real estate like never before with SoReal's 3D view app. Customize interiors, explore day/night modes, and make informed buying decisions.  ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "SoReal | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Experience real estate like never before with SoReal's 3D view app. Customize interiors, explore day/night modes, and make informed buying decisions.  ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "SoReal | ViitorCloud ",
+    "twitterDescription": "Experience real estate like never before with SoReal's 3D view app. Customize interiors, explore day/night modes, and make informed buying decisions.  "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "SoReal - Enhancing Real Estate Buying Experience with 3D Views ",
+      "bgImage": "/media/images/case-study/soreal.webp",
+      "bgImageMobile": "/media/images/case-study/soreal.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud collaborated with SoReal to revolutionize the real estate buying experience by providing potential buyers with a realistic Archviz 3D view. The solution encompassed a comprehensive system with various modules to create an immersive, interactive experience for users. The project included a tablet application, TV application, and a CRM system for managing APIs and databases.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main goal of the project was to create a realistic 3D view of property interiors, offering functionalities such as:",
+              "points": [
+                {
+                  "title": "Interior Customization: ",
+                  "description": "Options to change interior colors, change furniture 3D model, Change interior theme" 
+                },
+                {
+                  "title": "Multiple View Modes: ",
+                  "description": "CAD view, gallery, day/night mode, and theme options. " 
+                },
+                {
+                  "title": "Interactive Features: ",
+                  "description": " Light on/off, door open/close, and furniture interactions like sitting on chairs. " 
+                },
+                {
+                  "title": "Multi-Platform Experience: ",
+                  "description": " Developing a tablet application, TV application, and backend system for a seamless experience. "
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project faced a few notable challenges: ",
+              "points": [
+                {
+                  "title": "Day/Night Functionality: ",
+                  "description": "Implementing realistic lighting effects for different times of the day. "
+                },
+                {
+                  "title": "Technical Plan Views: ",
+                  "description": " Integrating detailed views for electrical, plumbing, and cooling systems. "
+                },
+                {
+                  "title": "Multi-Platform Development: ",
+                  "description": " Ensuring consistency and functionality across tablet and TV applications. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a user-friendly and feature-rich platform for SoReal, offering:",
+              "points": [
+                {
+                  "title": "Tablet Application: ",
+                  "description": "Created with a focus on interactive functionalities, allowing users to navigate properties via a 2D map and 3D interior view. It included modules for login, QR code scanning, property listings, and plan visualization."
+                },
+                {
+                  "title": "TV Application: ",
+                  "description": " Designed to provide a large-screen 3D viewing experience, with modules for splash screens, QR code functionality, and 3D model loading."
+                },
+                {
+                  "title": "Backend and CRM Integration:  ",
+                  "description": " Built a backend system using Node.js and Unity for managing data and enabling API connectivity. The CRM allowed for managing customer and property details efficiently."
+                },
+                {
+                  "title": "Interactive 3D Features: ",
+                  "description": " Enabled customization of interiors, interactive light controls, and day/night mode to simulate various scenarios."
+                },
+                {
+                  "title": "Real-Time Updates: ",
+                  "description": "Offered a smooth and responsive experience by implementing real-time updates for property changes and user interactions."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client, an Indian real estate Developer, wanted to use technology to improve property presentations. The goal was to give buyers a more engaging, interactive way to explore properties virtually.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "SoReal's 3D visualization platform provides a unique real estate experience by",
+              "points": [
+                {
+                  "title": "",  
+                  "description": "Allowing potential buyers to visualize properties in a lifelike 3D environment. "
+                },
+                {
+                  "title": "",  
+                  "description": "Offering customizable features for a more personalized view of interiors."
+                },
+                {
+                  "title": "",  
+                  "description": "Facilitating a seamless and interactive buying journey through multi-platform support. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Design: ",
+                  "description": " 2D and 3D Design, UI/UX"
+                },
+                {
+                  "title": "Frontend: ",
+                  "description": "Unity"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": " Node.js, Unity"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "SoReal's platform has successfully enhanced the real estate buying experience, offering: ",
+              "points": [
+                {
+                  "title": "Immersive Property Exploration:  ",
+                  "description": " Users can experience properties realistically before making a purchase decision."
+                },
+                {
+                  "title": "Increased Engagement:  ",
+                  "description": " Interactive features and multi-device support have led to higher user engagement. "
+                },
+                {
+                  "title": "Efficient Real Estate Presentations: ",
+                  "description": "The platform has become a valuable tool for real estate builders to present properties in an innovative way."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The SoReal 3D visualization platform has set a new standard for real estate buying by offering an interactive and immersive experience. ViitorCloud's customized approach and cutting-edge technology have enabled SoReal to provide buyers with a unique and engaging way to explore properties, driving better customer satisfaction and sales."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " 3D Design " },
+            { "title": " Immersive experience development  " },
+            { "title": " Web app Development " },
+            { "title": " Technology Consulting " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Real Estate  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "head": {
+    "title": "Hire CSS developer | Hire CSS 3 Developers Remotely",
+    "content": "Hire CSS developers remotely at affordable cost from ViitorCloud. Our Dedicated CSS developers are completely skilled in CSS 3.0, html & html5.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-css-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-css-developer",
+    "ogTitle": "Hire CSS developer | Hire CSS 3 Developers Remotely",
+    "ogUrl": "https://viitorcloud.com/hire-css-developer",
+    "ogDescription": "Hire CSS developers remotely at affordable cost from ViitorCloud. Our Dedicated CSS developers are completely skilled in CSS 3.0, html & html5.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire CSS developer | Hire CSS 3 Developers Remotely",
+    "twitterDescription": "Hire CSS developers remotely at affordable cost from ViitorCloud. Our Dedicated CSS developers are completely skilled in CSS 3.0, html & html5."
+  },
+  "body": {
+    "schema": {
+      "name": "Hire CSS Developer",
+      "ratingValue": "4.5",
+      "ratingCount": 957
+    },
+    "palette": {
+      "textPrimary": "text-primary",
+      "bgPrimary": "bg-primary",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-blueVeryLight",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-blue100"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-blue.svg",
+    "contentListLogoAlt": "Hiring Bullet Point blue Image ",
+    "hero": {
+      "title": {
+        "first": "Hire CSS Developer",
+        "second": ""
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Hire Experienced Developers for Your Project",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "ViitorCloud is the leading AI Technology based team to match you with skilled CSS developer remotely. Scale your business with the latest CSS 3.0 for building creative webpages."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Hire ",
+        "second": "CSS Developer"
+      },
+      "content": [
+        "The capability to design the responsive websites that can fit into any device or screen dimensions makes CSS 3.0 a highly feature-rich framework that helps you captivate your website users with an engaging experience. ",
+        "CSS 3.0 is truly one of the futuristic languages, offering a comprehensive spectrum of features that can be utilized to make the websites more appealing, useful, accessible and highly user friendly.",
+        "At ViitorCloud, you can easily hire CSS developer to get a visually appealing and progressive website to engross your targeted audience.",
+        " Our web designers and developers' prowess lie in creating innovation led web solutions with intriguing animations, clear & concise web content and smooth navigations within the website to strengthen your web presence."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our CSS Development ",
+        "second": "Service Includes"
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon1.svg",
+          "title": "Responsive Website Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon2.svg",
+          "title": "CSS 3.0 Animated Designs Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon3.svg",
+          "title": "CSS 3 Development Services"
+        },
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon4.svg",
+          "title": "HTML5 Development Services"
+        },
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon5.svg",
+          "title": "Mobile Websites Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-css-developer/icon3.svg",
+          "title": "UI/UX Designing"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of ",
+        "second": "Our CSS Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Info Technology",
+          "tabImg": "ITIcon",
+          "logo": "/images/hire-inner/hire-css-developer/digital-impact-logo.svg",
+          "logoAlt": "Digital Impact Logo",
+          "content": [
+            "Digital Impact is a global technology service provider. We help corporations to automatize their business processes and gain market share using technologies such as Robotics Process Automation, Enterprise Resource Planning, Data Analytics, and eCommerce Solutions.",
+            "The company with its multicultural sensitivity and global experience of its seasoned management team is the leader in IT services across the globe."
+          ],
+
+          "contentList1": [
+            "Exceptional and transcendent animations",
+            "Decent and efficient implementation of designs",
+            "Automated platform for your business requirements",
+            "Myriad visual stimuli through JavaScript animations across all webpages and banners. ",
+            "Implementation of easy styling and formatting across multiple pages of a single website."
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#HTML5" },
+            { "bgColor": "bg-pinkB", "name": "#CSS3" },
+            { "bgColor": "bg-blueB", "name": "#CSS3Animations" },
+            { "bgColor": "bg-orangeB", "name": "#SASS" },
+            { "bgColor": "bg-skyB", "name": "#Bootstrap4" },
+            { "bgColor": "bg-yellowB", "name": "#VisualStimuli " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Entertaiment",
+          "tabImg": "EntertainmentIcon",
+          "logo": "/images/hire-inner/hire-css-developer/abc-talkies-logo.svg",
+          "logoAlt": "abc talkies logo",
+          "content": [
+            "ABC Talkies is a platform with a vision of creating a universe of talented independent filmmakers, bringing them together on one platform, promoting them, and making them meet their consumers.",
+            "Today, there is a pool of directors who aim at carving the niche in cinema through their creativity and passion but are restricted to present or even curate their invention, courtesies to the lack of funds and platforms. In a scenario like this, ABC Talkies strives ahead to be the key author of their book of revival, creating a new era that builds new opportunities for cinema makers and lovers."
+          ],
+
+          "contentList1": [
+            "A myriad of movie option for its users",
+            "Latest tech-stack, intuitive user interfaces",
+            "Movies in multiple languages for all types of users"
+          ],
+          "contentList2": [
+            "One stop shop for all the independent filmmakers",
+            "Admin Panel to track the activities of the users",
+            "Movies in various genres to leverage viewer's entertainment"
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Angular11" },
+            { "bgColor": "bg-lightBlueB", "name": "#SCSS" },
+            { "bgColor": "bg-pinkB", "name": "#NodeJS" },
+            { "bgColor": "bg-blueB", "name": "#MongoDB" },
+            { "bgColor": "bg-orangeB", "name": "#VideoJS" },
+            { "bgColor": "bg-skyB", "name": "#Twilio" },
+            { "bgColor": "bg-yellowB", "name": "#BootStrap " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Beverages",
+          "tabImg": "Beverages",
+          "logo": "/images/hire-inner/hire-css-developer/birra-peroni-logo.svg",
+          "logoAlt": "birra peroni logo",
+          "content": [
+            "The project involved creating a landing page where the user would be shown information specific to their item's lot no. This lot no. could either be inputted manually or the user could simply scan the QR code at the back of their bottle and we would capture the lot no. based on the scanned QR code.",
+            "User can get idea about product menufacture proscess and also get information about delevery status."
+          ],
+
+          "contentList1": [
+            "Interactive user interfaces ",
+            "Design implemented with PWA",
+            "Story base product information",
+            "Mutli-language implementation for users ",
+            "Create animation with css3 and javascript",
+            "One stop shop to get all your product's information "
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Blockchain" },
+            { "bgColor": "bg-lightBlueB", "name": "#mobileFirst" },
+            { "bgColor": "bg-pinkB", "name": "#machinLerning" },
+            { "bgColor": "bg-blueB", "name": "#cloudNative" },
+            { "bgColor": "bg-orangeB", "name": "#singlePageApplication" },
+            { "bgColor": "bg-skyB", "name": "#PWA" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Service",
+          "tabImg": "PublicSector",
+          "logo": "/images/hire-inner/hire-css-developer/pulse-agency-logo.png",
+          "logoAlt": "pulse agency logo",
+          "content": [
+            "Pulse Agency specializes in Digital Marketing Strategy. SEO and PPC. The website's goal is to help businesses increase their leads &amp; grow their business. It offers professional customized service focused on getting the results the Client needs.",
+            " Pulse agency website built with collection of powerful features and unique design with WordPress CMS. Pulse agency offers professional, customized services focused on growing your business. It helps with a website, social media, SEO, pay-per-click, content marketing, video ad creative for Facebook and Instagram."
+          ],
+
+          "contentList1": [
+            "Elegant Web Design",
+            "Responsive Layout",
+            "Impeccable content management system",
+            "Excellent platform to expand business"
+          ],
+          "contentList2": [
+            "Powerful UI and UX Unique Design",
+            "Custom CSS animation and carousel sliders",
+            "Improved Performance and SEO friendly",
+            "Cross Browser Optimization"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#contentmarketing" },
+            { "bgColor": "bg-lightBlueB", "name": "#ppcadvertising " },
+            { "bgColor": "bg-pinkB", "name": "#fbmarketing " },
+            { "bgColor": "bg-blueB", "name": "#instamarketing" },
+            { "bgColor": "bg-orangeB", "name": "#seoservices" },
+            { "bgColor": "bg-skyB", "name": "#googlepartner " },
+            { "bgColor": "bg-yellowB", "name": "#socialadds " }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Marketing",
+          "tabImg": "Marketing",
+          "logo": "/images/hire-inner/hire-css-developer/varemar-logo.svg",
+          "logoAlt": "varemar logo",
+          "content": [
+            "A Digital Marketing Consulting Firm's digital platform backed by WP! Varemar is a New Jersey Website company in NJ that provides web development and online marketing services focused on generating revenue for your business.",
+            "Varemar is a digital marketing agency and website is built with custom WordPress theme integration and AMP support.SEO friendly most creative animated website shares information of agency, blog and career opportunity to apply directly through the website."
+          ],
+
+          "contentList1": [
+            "Lifelike animations ",
+            "Powered by dynamic blocks",
+            "Custom creative theme",
+            "AMP with custom AMP contact form"
+          ],
+          "contentList2": [
+            "Platform to maximize online marketing of your business ",
+            "Featured by high quality smooth vector animations using jQuery",
+            "Attractive and vivid colors of UI elements ",
+            "End-to-end design and development of the platform"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#marketing" },
+            { "bgColor": "bg-lightBlueB", "name": "#agency" },
+            { "bgColor": "bg-pinkB", "name": "#marketingconsultant" },
+            { "bgColor": "bg-blueB", "name": "#appdesign" },
+            { "bgColor": "bg-orangeB", "name": "#seofriendly" },
+            { "bgColor": "bg-skyB", "name": "#emailcompaign" },
+            { "bgColor": "bg-yellowB", "name": "#digitalmarketing" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Product",
+          "tabImg": "Product",
+          "logo": "/images/hire-inner/hire-css-developer/dine-up-logo.svg",
+          "logoAlt": "dine up logo",
+          "content": [
+            "The website provides detail about the applications available in APP store and Play store. Such as App's dashboard, Features and links to download.",
+            "DineUP is a mobile application that offers services for faster food delivery. To design the website and company branding we chose to contrast bright colors that grab attention with dark and light plain backgrounds. The website and its branding utilize eclectic images of food to tingle the taste buds of viewers further garnering attention to the products and offerings of the application."
+          ],
+
+          "contentList1": [
+            "All in one food guide ",
+            "Interactive web animations and web designs ",
+            "Create animation with css3 and javascript",
+            "Implement responsive design for all resolution"
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#FoodDelivery" },
+            { "bgColor": "bg-pinkB", "name": "#CSS3" },
+            { "bgColor": "bg-blueB", "name": "#Bootstrap4" },
+            { "bgColor": "bg-orangeB", "name": "#jQuery" },
+            { "bgColor": "bg-skyB", "name": "#WebAnimation" },
+            { "bgColor": "bg-yellowB", "name": "#StandardDrawing" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated CSS developers today. Lets' start your CSS development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-css-developer/Shitcoin_graveyard.jpg",
+          "name": "Shitcoin graveyard"
+        },
+        {
+          "path": "/images/hire-inner/hire-css-developer/Digital_impact.jpg",
+          "name": "Digital impact"
+        },
+        {
+          "path": "/images/hire-inner/hire-css-developer/Birra-peroni.jpg",
+          "name": "Birra peroni"
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key benefits of Hiring our ",
+        "second": "CSS Development Experts"
+      },
+      "content": "",
+      "listIcon": "#00a6e0",
+      "benefits": [
+        {
+          "title": "Speed Optimised Web Development ",
+          "content": "At ViitorCloud, we offer modernistic web solutions that have been equipped with speed optimization and cross-browser compatibilities, to deliver optimum user experience."
+        },
+        {
+          "title": "Vast Industry Experience",
+          "content": "With years of experience in designing and developing appealing web solutions, you can be rest assured that your web projects will be handled with exceptional expertise and dexterity."
+        },
+        {
+          "title": "SEO Friendly Web Solutions",
+          "content": "At ViitorCloud, we understand that the websites need to be equipped with SEO capabilities and should be SEO friendly to secure higher spots in search engine rankings, and thus, we ensure that web solutions designed by us are search engine friendly."
+        },
+        {
+          "title": "Ease of Hiring",
+          "content": "If you are looking to hire CSS Designer, it can easily be done with our simple and smooth hiring process that offers an array of flexible solutions to match your specific business requirement and preferred hiring model."
+        },
+        {
+          "title": "ViitorCloud CSS Development Company",
+          "content": "At ViitorCloud, we believe in working strategically with our clients to deliver comprehensive web solutions that not only redefine their brand's presence but also perfectly align with their business objectives. We have a team of expertise-oriented web designers and developers who have worked on an array of website development projects ranging in size, domain, niche and design requirements. This makes us one of the best web development companies in India with colossal industry experience, which we utilize to enhance our solutions and to better cater our global clientele. We always spend a fair amount of time understanding how your customers and target audience will interact with the website to ensure that the website's design ideally matches these requisites."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#00a6e0",
+      "title": {
+        "first": "Why Hire Dedicated CSS Developers from ",
+        "second": "ViitorCloud"
+      },
+      "subTitle": "To get in progress on your technology project, hire expert css developers with exceptional skill sets and a result-driven approach.",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life."
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry."
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs."
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference."
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe."
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently."
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards. "
+        },
+        {
+          "title": "End to End Support",
+          "content": " From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful project journey."
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire css Programmer ",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#00a6e0" },
+      "content": "",
+
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["GitLab", "GitHub Project", "Trello", "Wazir", "JIRA"],
+          "column": false
+        },
+        {
+          "title": "Testing",
+          "details": [
+            "Cross browser",
+            "Chrome",
+            "Safari",
+            "Firefox",
+            "Internet Explorer",
+            "Microsoft Edge",
+            "Desktop",
+            "Laptop",
+            "MacBook",
+            "iPad",
+            "Mobile"
+          ],
+          "column": false
+        },
+        {
+          "title": "UI Library",
+          "details": ["Material UI", "Styled Component", "Materialize"],
+          "column": false
+        },
+        {
+          "title": "UI Framework",
+          "details": [
+            "Bootstrap 3,4,5",
+            "Tailwind CSS",
+            "UIkit",
+            "Semantic UI"
+          ],
+          "column": false
+        },
+        {
+          "title": "Third-Party Integration",
+          "details": [
+            "Owl carousel",
+            "Bootstrap",
+            "Lightbox",
+            "Animated CSS",
+            "Wow js"
+          ],
+          "column": false
+        },
+        {
+          "title": "Coding Standard Tool",
+          "details": ["W3C Validato"],
+          "column": true
+        },
+        {
+          "title": "Version Control Systems",
+          "details": ["GitHub", "GitLab", "BitBucket"],
+          "column": true
+        },
+        {
+          "title": "CSS Preprocessor",
+          "details": ["Sass", "Less"],
+          "column": true
+        },
+        {
+          "title": "OS",
+          "details": ["Windows", "Android", "IOS", "Mac"],
+          "column": true
+        },
+        {
+          "title": "CSS Animations",
+          "details": [
+            "CSS3 Animations",
+            "SVG Animations",
+            "Keyframes Animations"
+          ],
+          "column": false
+        },
+        {
+          "title": "Developer Tools",
+          "details": [
+            "Chrome DevTools",
+            "Photoshop",
+            "Illustrator",
+            "Adobe Xd",
+            "Invision"
+          ],
+          "column": false
+        },
+        {
+          "title": "IDE",
+          "details": ["Visual Studio Code", "Sublime Text", "Notepad ++"],
+          "column": false
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs ",
+          "second": "Variety of  hiring Models"
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "In this model, you need to provide us with comprehensive details of your project, and our programmers work on the decided requirements with a fixed price. It is best for definite project demands and not ideal for large-sized project requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In this model, the cost gets fixed as per the working hours needed to complete your project. If your project strategy, scope, and technology requirements are not fixed, select an hourly pricing model which is the most fitting for such a development project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in ",
+        "second": "CSS Technology"
+      },
+      "content": "",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Ad (advertisements) animations using CSS",
+        "Custom slider and timeline slider design ",
+        "Text, image and object animations on mouse scroll along with jQuery",
+        "Create animations on cursor, on slide for SVG and background images",
+        "Design custom CMS based website",
+        "Easy and reusable code with CSS pre-processor like SCSS ",
+        "Create declarative styles with authoring tool of CSS known as JSS",
+        "CSS code structure according to lighthouse accessibility and best practice standards "
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": " Can I participate in the screening process while hiring the developer for my project? ",
+          "content": "Yes, why not. We always ask our clients if they want to be a part of the screening process.As you invest in our talent, you have the complete right to pick the developer for your project."
+        },
+        {
+          "title": " How can I communicate with the developer whom I have hired? ",
+          "content": "Email, Skype or a call, or whichever channel you feel comfortable with."
+        },
+        {
+          "title": " Do you offer detailed reports which explain that what I am paying for? ",
+          "content": "Yes, we do. Typically, we follow agile methodologies &amp; we always send weekly reports to our clients to update them about the progress made on the project. We provide detailed reports about parts of the project completed during the course of that week."
+        },
+        {
+          "title": " Do you ensure that my personal and professional data would be kept confidential? ",
+          "content": "Yes, sure. We understand that confidentiality of a firm is quite significant, and that's why we always recommend signing NDAs upfront to ensure our clients that their personal and professional information is safe with us. We are an ISO certified company and we completely comprehend the significance of privacy of information."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-html5-developer",
+          "path": "/images/hire-inner/related-services/html5-hover.svg",
+          "alt": "html5 developer"
+        },
+        {
+          "url": "/hire-javascript-developer",
+          "path": "/images/hire-inner/related-services/javascript-hover.svg",
+          "alt": "javaScript Developer"
+        },
+        {
+          "url": "/hire-angularjs-developer",
+          "path": "/images/hire-inner/related-services/angularjs-hover.svg",
+          "alt": "angularJS Developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "Why Big Brands Need 3D eCommerce Development?",
+          "subTitle": "October 23, 2023 | By Vishal Rajpurohit",
+          "content": "3D eCommerce development allows big brands to create immersive and interactive shopping experiences that boost sales and stay ahead of the competition.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/23172758/Why-Big-Brands-Need-3D-eCommerce-Development.png",
+          "path": "https://viitorcloud.com/blog/why-big-brands-need-3d-ecommerce-development/"
+        },
+        {
+          "number": "02",
+          "title": "10 Intelligent Trends that are changing the future of Industry",
+          "subTitle": "October 16, 2023 | By Vishal Shukla",
+          "content": "Intelligent automation is transforming businesses by automating tasks and improving efficiency but how intelligent automation trends can help your business to grow?",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/16174907/How-Intelligent-Automation-Trends-are-Transforming-Businesses.png",
+          "path": "https://viitorcloud.com/blog/how-intelligent-automation-trends-are-transforming-businesses/"
+        },
+        {
+          "number": "03",
+          "title": "How to Choose the Best Metaverse Development Company?",
+          "subTitle": " May 4, 2023 | By Vishal Rajpurohit",
+          "content": "It is crucial to select the ideal Metaverse Development Company for achieving success and to define the purpose to identify the best-suited company.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/05/Best-Metaverse-Development-Company-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-choose-the-best-metaverse-development-company/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the Css developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free! ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool. Interview the shortlisted candidates to assess their technical proficiency and suitability with your project needs."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We provide you with the agility to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

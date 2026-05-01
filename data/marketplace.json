@@ -1,0 +1,428 @@
+{
+  "head": {
+    "title": "Discover Digital Assets, products & plugins | ViitorCloud",
+    "content": "Stay ahead with new tech and innovations. Explore our marketplace for digital assets, products and plugins. Visit ViitorCloud today",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/marketplace",
+    "ogTitle": "Discover digital Assets, products & Plugins | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/marketplace",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico",
+    "ogDescription": "Stay ahead with new tech and innovations. Explore our marketplace for digital assets, products and plugins. Visit ViitorCloud today",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Discover Digital Assets, Products & Plugins | ViitorCloud ",
+    "twitterDescription": "Stay ahead with new tech and innovations. Explore our marketplace for digital assets, products and plugins. Visit ViitorCloud today",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Marketplace ViitorCloud Technologies",
+      "ratingValue": "4.4",
+      "ratingCount": 1111
+    },
+    "hero": {
+      "title": "Your marketplace for Digital assets, products and plugins",
+      "bgImage": "/media/images/marketplace/banner.webp",
+      "bgImageMobile": "/media/images/marketplace/banner-m.webp",
+      "alt": "banner",
+      "description": "Stay ahead with innovative products and plugins"
+    },
+    "pageHeader": {
+      "title": "Storefront",
+      "subTitle": "",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#all",
+          "label": "All"
+        },
+        {
+          "path": "#products",
+          "label": "Products"
+        },
+        {
+          "path": "#wordpress-plugin",
+          "label": "Wordpress Plugins"
+        },
+        {
+          "path": "#assets",
+          "label": "assets"
+        },
+        {
+          "path": "#filters",
+          "label": "Filters"
+        },
+        {
+          "path": "#unity-assets",
+          "label": "Unity assets"
+        },
+        {
+          "path": "#open-source",
+          "label": "Open source contributor"
+        },
+        {
+          "path": "#games",
+          "label": "Games"
+        }
+      ]
+    },
+    "pluginSlider": {
+      "pluginCard": [
+        {
+          "title": "Top Games",
+          "img": "/images/marketplace/game.webp",
+          "downloadCount": "26",
+          "description": "Experience thrilling gameplay with our top Android games.",
+          "button": "Download",
+          "path": "https://play.google.com/store/apps/developer?id=VIITORCLOUD+TECHNOLOGIES+PVT.+LTD&hl=en_IN&gl=US",
+          "rating": "3.5"
+        },
+        {
+          "title": "Top Unity Assets",
+          "img": "/images/marketplace/unity.webp",
+          "downloadCount": "26",
+          "description": "Enhance your Unity projects with high-quality assets.",
+          "button": "Download",
+          "path": "https://assetstore.unity.com/publishers/45541",
+          "rating": "3"
+        },
+        {
+          "title": "Top Laravel Snippets",
+          "img": "/images/marketplace/code.webp",
+          "downloadCount": "26",
+          "description": "Simplify Laravel development with useful snippets by VCian on Packagist.",
+          "button": "Download",
+          "path": "https://packagist.org/packages/vcian/",
+          "rating": "3.5"
+        }
+      ]
+    },
+    "plugins": {
+      "title": "Try Premium and freemium WordPress plugins",
+      "button": "View more",
+      "pluginList": [
+        {
+          "logo": "/media/images/marketplace/plugin-1.svg",
+          "title": "Featured Image Custom Link ",
+          "path": "https://wordpress.org/plugins/custom-url-to-featured-image/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-2.svg",
+          "title": "Auto Post Expiration",
+          "path": "https://wordpress.org/plugins/auto-post-expiration/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-3.svg",
+          "title": "Custom Post Layout ",
+          "path": "https://wordpress.org/plugins/auto-post-expiration/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-4.svg",
+          "title": "FotoWare WordPress Lite ",
+          "path": "https://wordpress.org/plugins/access-fotoweb-media/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-5.svg",
+          "title": "Custom Product List Table",
+          "path": "https://wordpress.org/plugins/custom-product-list-table/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-6.svg",
+          "title": "Duplicate Me ",
+          "path": "https://wordpress.org/plugins/duplicate-me/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-7.svg",
+          "title": "Easy Gallery Management ",
+          "path": "https://wordpress.org/plugins/vc-gallery/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-8.svg",
+          "title": "Google Analytics Code Management ",
+          "path": "https://wordpress.org/plugins/ga-code-management/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "Increase Maximum Upload File Size ",
+          "path": "https://wordpress.org/plugins/increase-maximum-upload-file-size/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "Nofollow External Links (SEO)",
+          "path": "https://wordpress.org/plugins/nofollow-external-links-seo/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "PDF secure ",
+          "path": "https://wordpress.org/plugins/pdf-secure/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "Protect Admin Login ",
+          "path": "https://wordpress.org/plugins/protect-admin-login/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "Source Code Protection ",
+          "path": "https://wordpress.org/plugins/wp-code-protection/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "Viitor Button Shortcodes ",
+          "path": "https://wordpress.org/plugins/viitor-shortcodes/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "WordPress 3d Model Viewer",
+          "path": "https://wordpress.org/plugins/3d-xr-library/"
+        },
+        {
+          "logo": "/media/images/marketplace/plugin-9.svg",
+          "title": "World Covid 19 stats ",
+          "path": "https://wordpress.org/plugins/world-covid-19-stats/"
+        }
+      ]
+    },
+    "star": {
+      "fillStart": "/media/images/marketplace/fill-star.svg",
+      "blankStar": "/media/images/marketplace/blank-star.svg",
+      "halfStar": "/media/images/marketplace/half-star.svg"
+    },
+    "assets": {
+      "title": "Discover Unity and 3D assets",
+      "button": "View more",
+
+      "assetList": [
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Santa Beard",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/309597684425282/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-2.mp4",
+          "title": "Tiranga",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/1731055257253175/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-3.webp",
+          "title": "Lord Shiva",
+          "rating": "3",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/301531562167904/",
+          "price": "free",
+          "discount": "$50",
+          "type": "image"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Krishna Shringar",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/206416131539018/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Soaring Kites​",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/1342006612823082/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Prosperous Diwali",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/733888684001303/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Mighty Thor",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/3138146003115428/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Indian Armed Force",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/747910666424097/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Rakhi Tilak",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/901378350454243/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        }
+      ]
+    },
+    "filters": {
+      "title": "Top Lenses and Filters on Instagram",
+      "button": "View more",
+      "filterData": [
+        {
+          "img": "/media/images/marketplace/filter-1.webp",
+          "smallImage": "/media/images/marketplace/filter-small-1.webp",
+          "title": "Thor Helmet",
+          "subTitle": "snapchat",
+          "path": "#"
+        },
+        {
+          "img": "/media/images/marketplace/filter-2.webp",
+          "smallImage": "/media/images/marketplace/filter-small-2.webp",
+          "title": "Mighty Thor Helmet",
+          "subTitle": "snapchat",
+          "path": "#"
+        },
+        {
+          "img": "/media/images/marketplace/filter-3.webp",
+          "smallImage": "/media/images/marketplace/filter-small-3.webp",
+          "title": "Indian Armed Force",
+          "subTitle": "snapchat",
+          "path": "#"
+        },
+        {
+          "img": "/media/images/marketplace/filter-4.webp",
+          "smallImage": "/media/images/marketplace/filter-small-4.webp",
+          "title": "Tiranga Lens",
+          "subTitle": "snapchat",
+          "path": "#"
+        },
+        {
+          "img": "/media/images/marketplace/filter-5.webp",
+          "smallImage": "/media/images/marketplace/filter-small-5.webp",
+          "title": "Gorr The GodButcher",
+          "subTitle": "snapchat",
+          "path": "#"
+        },
+        {
+          "img": "/media/images/marketplace/filter-5.webp",
+          "smallImage": "/media/images/marketplace/filter-small-5.webp",
+          "title": "Gorr The GodButcher",
+          "subTitle": "snapchat",
+          "path": "#"
+        }
+      ]
+    },
+    "unityAssets": {
+      "title": "Our Products",
+      "button": "View more",
+      "assetList": [
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Wazir",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.wazirapp.com/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-2.mp4",
+          "title": "So real ",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/816072525717117/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "EveryTicket ",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "http://everyticket.in/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "EveryCred",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://everycred.com/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        },
+        {
+          "img": "/media/images/marketplace/assets-1.mp4",
+          "title": "Cuenect",
+          "rating": "3.5",
+          "downloadCount": "46",
+          "path": "https://www.instagram.com/ar/638303660198520/",
+          "price": "$25",
+          "discount": "$50",
+          "type": "video"
+        }
+      ]
+    },
+    "openSource": {
+      "title": "Explore our open-source contributions on GitHub for global impact",
+      "button": "Collaborate in our snippets",
+      "bgImage": "/media/images/marketplace/open-source-bg.webp",
+      "path": "https://packagist.org/packages/vcian/"
+    },
+    "games": {
+      "title": "Games",
+      "button": "View more",
+      "gamesData": [
+        {
+          "img": "/images/marketplace/hawkeye.webp",
+          "path": "https://play.google.com/store/apps/details?id=com.vc.hawkeyearcher.dive"
+        },
+        {
+          "img": "/images/marketplace/kick.webp",
+          "path": "https://play.google.com/store/apps/details?id=com.vc.kickscore"
+        },
+        {
+          "img": "/images/marketplace/crystal.webp",
+          "path": "https://play.google.com/store/apps/details?id=com.VC.CrystalKeeperPlay"
+        },
+        {
+          "img": "/images/marketplace/archey.webp",
+          "path": "https://play.google.com/store/apps/details?id=com.VC.ARchery"
+        },
+        {
+          "img": "/images/marketplace/creackers.webp",
+          "path": "https://play.google.com/store/apps/details?id=com.vc.crazycrackers"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1039 @@
+{
+  "head": {
+    "title": "Digital Experience Consulting & Services | ViitorCloud",
+    "content": "ViitorCloud is a top Digital Experience consulting company offering digital experience solutions, services and optimization to fuel growth in business.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/digital-experiences",
+    "ogTitle": "Digital Experience Consulting & Services | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/capabilities/digital-experiences",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud is a top Digital Experience consulting company offering digital experience solutions, services and optimization to fuel growth in business.   ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Digital Experience Consulting & Services | ViitorCloud  ",
+    "twitterDescription": "ViitorCloud is a top Digital Experience consulting company offering digital experience solutions, services and optimization to fuel growth in business.  ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Digital Experience Consulting & Services | ViitorCloud",
+      "ratingValue": "4.5",
+      "ratingCount": 1443
+    },
+    "hero": {
+      "title": "Digital Experience Consulting and Services ",
+      "description": "With our digital experience consulting & services, we help businesses create meaningful and engaging digital experiences for customers and employees. As an experienced digital experience consulting company, we provide end-to-end digital experience services and solutions with the right strategy formation for seamless implementation. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/digital-exp/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/digital-exp/new-banner-m.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Digital experiences",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our digital experience expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Digital Experience Consulting Company That Transforms Your Customer Journey ",
+        "second": ""
+      },
+      "content": [
+        "We design innovative user experiences with our digital experience consulting and services that help businesses establish their solid digital presence on all touchpoints. ViitorCloud’s engineers collect data on user profiles, design user types, and align them with new content and digital experience strategies and project requirements. ",
+        "Our digital experience services include everything from UX design, prototyping, and development to make sure your digital platform delivers smooth experiences. We provide customer experience design, immersive experiences, interactive games & simulations, digital product design, and customer journey design. We are a digital experience consulting company that ensures you deliver personalized, interactive, and innovative digital experiences to your users. ",
+        "Partner with ViitorCloud to get comprehensive digital experience consulting and services, as our experiences of working with various businesses give us capabilities to understand what enhances customer experiences and develop customized digital experience solutions that resonate with the business as well as end-users. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/vishals.webp",
+      "alt": "cto",
+      "description": "As the leader in digital experiences, I am committed to creating captivating user experiences that engage and delight your audience. By leveraging cutting-edge technologies and design principles, we can deliver memorable digital journeys. Let's create experiences that leave a lasting impression.",
+      "leadersName": "- Vishal Shukla"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Delivered Interactive holographic experience for Noida International Airport, revolutionizing architectural presentations.  ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "Reviving the past: using holographic technology to showcase india's cultural heritage and the importance of repatriation",
+          "subTitle": "G20 Khajuraho holographic experience",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho"
+        },
+
+        {
+          "subTitle": "Virtual Diya Lighting Experience at MAP Bangalore",
+          "title": "Interactive Diya lighting at MAP Bangalore with real-time VFX, cultural authenticity, and visitor data insights for enhanced engagement.",
+          "img": "/media/images/case-study/lighting-of-a-lamp.webp",
+          "path": "/case-studies/lighting-up-the-museum"
+        },
+        {
+          "subTitle": "Klaviss: Automating Real Estate Transactions with AI",
+          "title": "Simplify real estate deals with AI-powered automation, paperless processes, and complete transparency for faster, more efficient transactions.",
+          "img": "/media/images/case-study/klaviss.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "subTitle": "An Interactive screen experiences",
+          "title": "The interactive experience has achieved the overall objective of educating visitors about the importance of water management and the different ways to contribute to the sustainable use of water. ",
+          "img": "/media/images/case-study/cscl.webp",
+          "path": "/case-studies/cscl"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Digital Experience Consulting and Services Company ",
+      "tabs": [
+        {
+          "tabTitle": "Customer Experience Design",
+          "title": "Customer Experience Design",
+          "details": {
+            "blockTitle": "Harness the power of Digital Experience with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/ui-ux-development.webp",
+              "alt": "card-1",
+              "title": "Customer Experience Design",
+              "description": "Our digital experience services focus on creating customer experiences that connect with your audience. We take advantage of available data and user-centric methodologies to design intuitive interfaces and create personalized touchpoints. With optimization of every interaction, our digital experience consulting helps you build lasting relationships with your customers. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital experience expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Immersive Experiences",
+          "title": "Immersive Experiences",
+          "details": {
+            "blockTitle": "Harness the power of Digital Experience with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/immersive-experiences.webp",
+              "alt": "card-1",
+              "title": "Immersive Experiences",
+              "description": "We strengthen our client's digital presence with immersive digital experience solutions. As part of our digital experience services and solutions, we use AR, VR, and mixed reality to create an engaging environment. Our digital experience consulting engineers design and develop immersive experiences that transport users and give a lasting impression on them. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital experience expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Interactive Games & Simulations",
+          "title": "Interactive Games & Simulations",
+          "details": {
+            "blockTitle": "Harness the power of Digital Experience with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Interactive Games & Simulations",
+              "description": "Our Digital Experience Services team develops gamified experiences and realistic simulations for education, entertainment, or user engagement purposes. Created with gamification principles, our interactive solutions increase brand awareness, learning/teaching functionalities, and enhance customer loyalty as part of our digital experience consulting and services.  ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital experience expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Digital Product Design",
+          "title": "Digital Product Design",
+          "details": {
+            "blockTitle": "Harness the power of Digital Experience with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/digital-product.webp",
+              "alt": "card-1",
+              "title": "Digital Product Design",
+              "description": "With our expert digital experience consulting services, we transform ideas into successful digital products. ViitorCloud’s team of skilled designers and developers create intuitive, scalable, and user-centered digital products considering long-term and short-term goals. Our digital experience services and solutions make sure that created digital products exceed industry standards. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital experience expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "E-commerce sales grew 16.2% globally in 2022, reaching $5.7 trillion. ",
+            "percentage": "64",
+            "sign": "%",
+            "description": "of retailers are investing in artificial intelligence (AI) to personalize the shopping experience.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/markets/413/e-commerce/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Telehealth appointments increased by 3,242% during the COVID-19 pandemic.",
+            "percentage": "3,242",
+            "sign": "%",
+            "description": "is being used to diagnose diseases, develop new drugs, and personalize patient care.",
+            "button": "Learn More",
+            "link": "https://www.mckinsey.com/industries/healthcare/our-insights/telehealth-a-quarter-trillion-dollar-post-covid-19-reality",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Adaptive learning platforms are creating educational content to individual student needs. ",
+            "percentage": "337.0",
+            "sign": "$",
+            "description": "The online education market is expected to reach $337.0 billion by 2025.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": " Business Wire"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "Virtual reality (VR) and augmented reality (AR) are expected to generate $209.2 billion in revenue by 2025.",
+            "percentage": "70",
+            "sign": "%",
+            "description": "of Gen Z consumers use social media platforms to discover new music and TV shows.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/outlook/amo/ar-vr/worldwide",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "The Industrial Internet of Things (IIoT) market is expected to reach $1.1 trillion by 2028.  ",
+            "percentage": "",
+            "sign": "",
+            "signWord": "",
+            "description": "Robots are taking over repetitive tasks on factory floors, leading to increased productivity and efficiency.",
+            "button": "Learn More",
+            "link": "https://www.marketsandmarkets.com/Market-Reports/industrial-internet-of-things-market-129733727.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "MarketsandMarkets"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Chatbots are being used to answer citizen questions and provide government services. Blockchain technology is being explored for secure data storage and sharing.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of population worry about the potential theft or online leaks of their sensitive health data.",
+            "button": "Learn More",
+            "link": "https://www.weforum.org/agenda/2023/12/healthcare-data-breaches-blockchain-cybersecurity/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "World Economic Forum"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for a Successful Digital Experience Consulting and Services ",
+      "description": "We offer comprehensive digital experience services and solutions to businesses. Our roadmap for successful digital experience consulting and services guarantees a strategic approach for better user interactions. ",
+      "storyCards": [
+        {
+          "title": "Digital experience consulting experts brainstorm innovative ideas considering your brand vision and user expectations. We employ creative techniques to find unique opportunities for enhancing your digital presence. ",
+          "subTitle": "Ideation",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Conduct brainstorming sessions ",
+            "Analyze market trends and user behavior ",
+            "Develop concept sketches and wireframes "
+          ]
+        },
+        {
+          "title": "We create visual narratives that show the user journey, and help businesses understand the proposed digital experience services and solutions. Storyboarding allows us to refine ideas and recognize challenges beforehand. ",
+          "subTitle": "Storyboarding",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Craft scenarios ",
+            "Map out key touchpoints  ",
+            "Visualize the end-to-end UX "
+          ]
+        },
+        {
+          "title": "Our digital experience consulting company evaluates your current available digital assets for needful improvement and optimization. We analyze your digital ecosystem to make sure the integration of new solutions. ",
+          "subTitle": "Asset assessment",
+          "img": "/media/images/projects/asset-assessment.webp",
+          "points": [
+            "Audit existing digital platforms ",
+            "Assess technology infrastructure ",
+            "Identify gaps and opportunities "
+          ]
+        },
+        {
+          "title": "Using our expertise in digital experience services, we create visually appealing and user-friendly designs that bring your digital vision to life. Our team develops and implements solutions that meet both user needs and business objectives.  ",
+          "subTitle": "Design & deliver",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Create responsive designs ",
+            "Develop custom digital solutions  ",
+            "Implement & integrate new techs "
+          ]
+        },
+        {
+          "title": "We establish clear metrics to measure the success of our digital experience consulting and services. By setting expectations and tracking KPIs, we ensure high ROI for your digital initiatives. ",
+          "subTitle": "Expectation & measurement matrix",
+          "img": "/media/images/projects/expectation-measurement-matrix.webp",
+          "points": [
+            "Define success criteria and KPIs ",
+            "Analytics and tracking tools ",
+            "Conduct monitoring "
+          ]
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Digital Experience Services and Solutions  ",
+      "description": "Revolutionize training & safety with digital customer experience like immersive VR simulations for your workforce. Optimize operations with digital twin solutions. ",
+      "tabs": [
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "description": [
+            {
+              "paragraph": "Revolutionize training & safety with digital customer experience like immersive VR simulations for your workforce. Optimize operations with digital twin solutions. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Digital experiences have increased CX by 25% and reduced churn by 20% in the energy sector. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual 360 tour for prospect"
+              },
+              {
+                "title": "Risk-free workforce training solutions"
+              },
+              {
+                "title": "Optimized operations with digital twin"
+              },
+              {
+                "title": "Remote Assistance for accelerated asset maintenance"
+              },
+              {
+                "title": "Interactive equipment demonstration solutions"
+              },
+              {
+                "title": "Mixed reality solutions for enhancing worker safety"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "description": [
+            {
+              "paragraph": "Craft unforgettable virtual experiences for concerts, theme parks, and museums, which enhance the digital customer experience. Bring your brand to life with interactive AR advertising.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "70% of Gen Z consumers use social media platforms to discover new music and TV shows.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual concerts"
+              },
+              {
+                "title": "Next-gen gaming experiences"
+              },
+              {
+                "title": "Virtual socialization platforms"
+              },
+              {
+                "title": "XR streaming platforms"
+              },
+              {
+                "title": "AR filters"
+              },
+              {
+                "title": "Interactive advertising solutions"
+              },
+              {
+                "title": "Immersive storytelling solutions"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "A digital experience agency helps you boost student engagement with interactive VR/AR learning experiences. Make complex concepts come alive with gamified simulations.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "The online education market is expected to reach $337.0 billion by 2025.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual learning platforms"
+              },
+              {
+                "title": "Simulation-based learning platforms"
+              },
+              {
+                "title": "Personalized & interactive learning solutions"
+              },
+              {
+                "title": "AR platforms for interactive lesson learning"
+              },
+              {
+                "title": "VR solutions for real-world simulation-based learning"
+              },
+              {
+                "title": "Conferences & event platforms"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Art & Culture",
+          "title": "Art & Culture",
+          "description": [
+            {
+              "paragraph": "Digital experience services & solutions help Art and Culture firms to use immersive VR experiences. Explore iconic locations and interact with the past in a whole new way.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "DX has increased audience engagement by 40% with arts and cultural organizations.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual museums"
+              },
+              {
+                "title": "Immersive theaters"
+              },
+              {
+                "title": "AR-based storytelling of cultural art & heritage"
+              },
+              {
+                "title": "Interaction with a digital persona of famous personalities"
+              },
+              {
+                "title": "An AR-based solution to explore details of history & artifacts"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Transform property marketing! Showcase virtual tours & customized spaces with AR markers. Let buyers experience their dream home before they buy.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Digital property tours have been proven to increase conversions by 35% and shorten the sales cycle by 20%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual property tours & customization"
+              },
+              {
+                "title": "Visualization & staging platforms"
+              },
+              {
+                "title": "Property analysis solutions"
+              },
+              {
+                "title": "Platforms for marketing and advertising campaigns"
+              },
+              {
+                "title": "Mixed reality solutions for construction and maintenance"
+              },
+              {
+                "title": "Optimized development planning with digital twin"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Empower healthcare professionals with digital experiences solutions like VR training for safer & more effective procedures. Enhance patient well-being with pain management and rehabilitation solutions."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Telehealth appointments increased by 3,242% during the COVID-19 pandemic. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "VR solutions for pain relief & mental well-being"
+              },
+              {
+                "title": "MR solutions for rehabilitation"
+              },
+              {
+                "title": "VR solutions for education & training"
+              },
+              {
+                "title": "VR solutions for surgery simulation & training"
+              },
+              {
+                "title": "Mixed reality platform for surgical planning and collaboration "
+              },
+              {
+                "title": "AI-enabled solutions to diagnosing health conditions"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "Revolutionize the shopping experience with digital customer services. Offer virtual product customization & personalized shopping journeys with AR technology.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Digital experiences has improved customer retention by 25% in the retail sector. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AR-based interactive try-on"
+              },
+              {
+                "title": "Mixed reality product customization solutions"
+              },
+              {
+                "title": "Personalized shopping experience platforms"
+              },
+              {
+                "title": "Virtual showrooms"
+              },
+              {
+                "title": "AR product configurators"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistics",
+          "title": "Logistics",
+          "description": [
+            {
+              "paragraph": "Optimize operations & boost efficiency with immersive training for your workforce. Track assets & manage inventory with cutting-edge VR/AR solutions.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "AI-driven route optimization can reduce transportation costs by up to 20%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Inventory management solutions"
+              },
+              {
+                "title": "Asset tracking and fleet management solutions"
+              },
+              {
+                "title": "Training & remote assistance platforms"
+              },
+              {
+                "title": "Digital twins for simulating and optimizing operations"
+              },
+              {
+                "title": "Immersive product visualization solutions"
+              },
+              {
+                "title": "Virtual 360 tour for prospect"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How augmented reality is reshaping our world",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/07/How-Augmented-Reality-is-Reshaping-Our-World.webp",
+          "path": "https://viitorcloud.com/blog/complete-guide-to-augmented-reality/",
+          "label": "Read more",
+          "imgAlt": "How Augmented Reality is Reshaping Our World"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Immersive technology solution: The future of business?",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/20123145/Immersive-Technology-Solution.webp",
+          "path": "https://viitorcloud.com/blog/3d-immersive-technology-solution/",
+          "label": "Read more",
+          "imgAlt": "Immersive Technology Solution: The Future of Business?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Role of AI in creating immersive and engaging video games.",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our digital experience expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our digital experience expert"
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Platforms",
+          "logos": [
+            {
+              "altName": "metaquest",
+              "path": "/images/ai/p-metaquest.svg"
+            },
+            {
+              "altName": "p-vision-pro",
+              "path": "/images/ai/p-vision-pro.svg"
+            },
+            {
+              "altName": "p-microsoft-hololens",
+              "path": "/images/ai/p-microsoft-hololens.svg"
+            },
+            {
+              "altName": "p-steam",
+              "path": "/images/ai/p-steam.svg"
+            },
+            {
+              "altName": "p-windows",
+              "path": "/images/ai/p-windows.svg"
+            },
+            {
+              "altName": "p-metaspark",
+              "path": "/images/ai/p-metaspark.svg"
+            },
+            {
+              "altName": "p-jio",
+              "path": "/images/ai/p-jio.svg"
+            },
+            {
+              "altName": "p-lense-studio",
+              "path": "/images/ai/p-lense-studio.svg"
+            },
+            {
+              "altName": "p-android",
+              "path": "/images/ai/p-android.svg"
+            },
+            {
+              "altName": "p-ios",
+              "path": "/images/ai/p-ios.svg"
+            }
+          ]
+        },
+        {
+          "title": "Programming Languages & Libraries",
+          "logos": [
+            {
+              "altName": "l-c-sharp",
+              "path": "/images/ai/l-c-sharp.svg"
+            },
+            {
+              "altName": "l-c++",
+              "path": "/images/ai/l-c++.svg"
+            },
+            {
+              "altName": "l-lua",
+              "path": "/images/ai/l-lua.svg"
+            },
+            {
+              "altName": "l-opengl",
+              "path": "/images/ai/l-opengl.svg"
+            },
+            {
+              "altName": "l-webgl",
+              "path": "/images/ai/l-webgl.svg"
+            }
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "logos": [
+            {
+              "altName": "f-openxr",
+              "path": "/images/ai/f-openxr.svg"
+            },
+            {
+              "altName": "f-steamvr",
+              "path": "/images/ai/f-steamvr.svg"
+            },
+            {
+              "altName": "f-oculus",
+              "path": "/images/ai/f-oculus.svg"
+            },
+            {
+              "altName": "f-arkit",
+              "path": "/images/ai/f-arkit.svg"
+            },
+            {
+              "altName": "f-arcore",
+              "path": "/images/ai/f-arcore.svg"
+            },
+            {
+              "altName": "f-vuforia",
+              "path": "/images/ai/f-vuforia.svg"
+            },
+            {
+              "altName": "f-aframe",
+              "path": "/images/ai/f-aframe.svg"
+            },
+            {
+              "altName": "f-threejs",
+              "path": "/images/ai/f-threejs.svg"
+            },
+            {
+              "altName": "f-sesium",
+              "path": "/images/ai/f-sesium.svg"
+            },
+            {
+              "altName": "f-google-creator",
+              "path": "/images/ai/f-google-creator.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "managementSliderSection": {
+      "details": [
+        {
+          "videoPath": "/video/flood-mapping.mp4",
+          "videoAutoPlay": false,
+          "alt": "",
+          "subtitle": "From center of excellence",
+          "title": "The future of risk management is immersive",
+          "description": "Imagine experiencing a potential flood in a major city firsthand -- not through grainy ",
+          "buttonLabel": "Know more",
+          "buttonPath": "/contact-us"
+        }
+      ]
+    },
+    "footerText": "Design Immersive Digital Experiences that Engage: Transform your business with our cutting-edge digital solutions.",
+    "clientReview": {
+      "clients": {
+        "logo": "/media/images/nia-logo.svg",
+        "logoAlt": "palladium",
+        "description": [
+          "ViitorCloud's solution will enable decision-makers to see exactly how the Airport would look during various phases of construction and on completion, Using 3D glasses on the surface of the holographic table. "
+        ],
+        "position": "Nicholas Schenk,",
+        "address": "Chief Development Officer, NIA",
+        "imageSrc": "/media/images/voice-of-client.webp",
+        "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​"
+      }
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is digital experience? ",
+          "content": "Digital experience refers to how users interact with and perceive a brand through digital channels, such as websites, apps, and social media. Effective digital experience services enhance these interactions to improve user satisfaction. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What is digital user experience?",
+          "content": "Digital user experience focuses on how users interact with and navigate digital interfaces, including websites and applications. Ensuring a positive digital user experience is key to making these interfaces intuitive and enjoyable. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why is digital experience important? ",
+          "content": "Digital experience is crucial because it directly affects user satisfaction, engagement, and retention. A strong digital customer experience impacts overall business success and customer loyalty, making it essential for competitive advantage. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are digital experience platforms?",
+          "content": "Digital experience platforms are integrated systems that manage and optimize digital interactions across multiple channels. These platforms provide tools for content management, personalization, and analytics to enhance digital experiences. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why choose ViitorCloud for digital experience solutions?",
+          "content": "ViitorCloud specializes in crafting transformative digital experiences with innovative design and seamless integration. Our digital experience services are designed to elevate every interaction, driving your business toward meaningful growth and genuine connection. ",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

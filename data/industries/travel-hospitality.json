@@ -1,0 +1,226 @@
+{
+  "head": {
+    "title": "Travel & Hospitality Tech Solutions | ViitorCloud",
+    "content": "Collaborate with ViitorCloud for advanced tech solutions for travel and hospitality. Improve scalability, streamline processes, and resolve issues with our innovative technology.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries/travel-hospitality",
+    "ogTitle": "Travel & Hospitality Tech Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries/travel-hospitality",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Collaborate with ViitorCloud for advanced tech solutions for travel and hospitality. Improve scalability, streamline processes, and resolve issues with our innovative technology.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Travel & Hospitality Tech Solutions | ViitorCloud ",
+    "twitterDescription": "Collaborate with ViitorCloud for advanced tech solutions for travel and hospitality. Improve scalability, streamline processes, and resolve issues with our innovative technology.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Travel and Hospitality ViitorCloud Technologies",
+      "ratingValue": "4.3",
+      "ratingCount": 1455
+    },
+    "hero": {
+      "title": "Travel and Hospitality Technological Solutions",
+      "description": "Elevate travel and hospitality experiences with the power of our solutions",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/industry-solution/detail-pages/travel-and-hospitality/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/detail-pages/travel-and-hospitality/new-banner-m.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Industries",
+      "subTitle": "Travel and hospitality",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Set up your initial industry milestones - Travel and hospitality",
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#challenges",
+          "label": "Challenges"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        },
+        {
+          "path": "#technology",
+          "label": "Technology"
+        },
+        {
+          "path": "#testimonial",
+          "label": "Testimonial"
+        }
+      ]
+    },
+    "requestQuote": {
+      "content": [
+        "Dedicated to revolutionizing the travel and hospitality industry by innovation, technology, and creativity into every aspect of the guest experience.  ",
+        "We collaborate with travel companies, hotels, resorts, and hospitality establishments to create immersive and personalized journeys that leave a lasting impression on travelers. ",
+        "Delivering exceptional guest experiences, embracing digital advancements, and fostering sustainability. With our expertise, we aim to provide memorable moments in the industry and exceed the expectations of modern-day travelers. "
+      ]
+    },
+    "goals": {
+      "title": "Accelerate Your Business With our Innovative Solutions",
+      "description": "Overcome your unique challenges with our custom consultative approach",
+      "list": [
+        {
+          "listTitle": "Hotel insights for partners to strategize for growth months and years down the road. ",
+          "path": "#logistics"
+        },
+        {
+          "listTitle": "Retrieve, process, and display real-time data from multiple sources, ensuring accurate information for users. ",
+          "path": "#streamlineOperations"
+        },
+        {
+          "listTitle": "Solutions to analyze user behavior and provide personalized recommendations to enhance the overall travel experience.",
+          "path": "#bridgeSkillsGap"
+        }
+      ],
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "popupTitle": "Set up your initial industry milestones - Travel and hospitality",
+      "listDetails": [
+        {
+          "id": "logistics",
+          "card": {
+            "listTitle": "Hotel insights for partners to strategize for growth months and years down the road. ",
+            "img": "/media/images/case-study/marideal.webp",
+            "alt": "card-1",
+            "title": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+            "description": "Developed the MariDeal Partners Portal that provides critical insights to MariDeal's hotel partners, enabling them to make informed decisions for sustainable growth. ",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Travel and hospitality"
+          }
+        },
+        {
+          "id": "streamlineOperations",
+          "card": {
+            "listTitle": "Retrieve, process, and display real-time data from multiple sources, ensuring accurate information for users. ",
+            "img": "/media/images/case-study/wellbase-app.webp",
+            "alt": "card-1",
+            "title": "Australia’s first holistic wellbeing platform to improves employees’ wellbeing needs. ",
+            "description": "Wellbase improves employees’ health, well-being needs, and effectiveness in both human and business performance at work.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Travel and hospitality"
+          }
+        },
+        {
+          "id": "bridgeSkillsGap",
+          "card": {
+            "listTitle": "Solutions to analyze user behavior and provide personalized recommendations to enhance the overall travel experience.",
+            "img": "/media/images/case-study/sports-tour-app-tavelio.webp",
+            "alt": "card-1",
+            "title": "Travel experience sharing platform ",
+            "description": "Design and develop a user-friendly mobile application that allows a group of friends to share their travel experiences, provide recommendations, and rate places visited. ",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Travel and hospitality"
+          }
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Approach",
+      "subTitle": "Our client-centric, consultative approach sets us apart in the industry",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "Expert consultation",
+          "step": "1",
+          "content": "We offer expert guidance and recommendations to ensure that our clients make well-informed decisions that align with their goals."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Personalized solutions",
+          "step": "2",
+          "content": "We prioritize understanding our clients' unique needs and challenges to tailor solutions that perfectly fit their requirements."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Proactive communication",
+          "step": "3",
+          "content": "We believe in open and transparent communication throughout the project lifecycle, keeping our clients informed and involved every step of the way."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Continuous support",
+          "step": "4",
+          "content": "Our continuous support and assistance even after project completion ensures that our clients always have a reliable partner to turn to for any IT-related needs."
+        }
+      ]
+    },
+    "technologies": {
+      "title": "Technology We Use",
+      "card": [
+        {
+          "title": "Enterprise solutions",
+          "description": "Implementing CRM, PMS, and RMS systems to manage reservations, automate processes, and optimize revenue in hospitality and travel. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-1.svg",
+          "linkPath": "/capabilities/digital-transformation"
+        },
+        {
+          "title": "Next-Gen applications",
+          "description": "Utilizing mobile apps, web portals, and self-service kiosks for convenient booking, real-time updates, and personalized experiences. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-2.svg",
+          "linkPath": "/capabilities/digital-transformation"
+        },
+        {
+          "title": "Data management and integration ",
+          "description": "Leveraging data analytics and business intelligence tools to gain insights and integrate systems for seamless data flow in the industry. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-3.svg",
+          "linkPath": "/capabilities/data-analytics"
+        },
+        {
+          "title": "AI native applications",
+          "description": "Deploying AI-powered chatbots, virtual assistants, and machine learning algorithms for customer support, personalization, and predictive analytics in hospitality and travel. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-4.svg",
+          "linkPath": "/capabilities/artificial-intelligence"
+        },
+        {
+          "title": "Blockchain",
+          "description": "Utilized for secure transactions, digital rights management, and authenticity verification of digital assets. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-5.svg",
+          "linkPath": "/capabilities/digital-transformation"
+        }
+      ]
+    },
+    "employeeSpeaks": {
+      "title": "Client Testimonials ",
+      "employeeInfo": [
+        {
+          "name": "MariDeal partners portal",
+          "role": "",
+          "content": "We are so happy with the solution ViitorCloud has provided as a portal for our hotel management system. With the success of the MariDeal Partners Portal in Mauritius, we are planning to expand their operation globally through the MariDeal Global platform with ViitorCloud.",
+          "img": "/media/images/industry-solution/detail-pages/logos/marideal.svg"
+        },
+        {
+          "name": "Tavelio",
+          "role": "",
+          "content": "The PWA WebApp created for athletes is an amazing online tour guide. It helps us discover nearby activities, participate through email, and facilitates group bookings, making our journey more enjoyable and connected. ",
+          "img": "/media/images/industry-solution/detail-pages/logos/tavelio.svg"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Speak directly with our industry expert and give your challenges a destination to find advice and solutions",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

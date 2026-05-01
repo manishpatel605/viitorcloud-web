@@ -1,0 +1,238 @@
+{
+  "head": {
+    "title": "Interactive Art Pattern Search at MAP Museum ",
+    "content": "Discover MAP Museum's immersive art search by drawing shapes. Our AI-powered tool helps visitors explore the vast collection with precision and interactive ease. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Interactive Art Pattern Search at MAP Museum ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Discover MAP Museum's immersive art search by drawing shapes. Our AI-powered tool helps visitors explore the vast collection with precision and interactive ease. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Interactive Art Pattern Search at MAP Museum ",
+    "twitterDescription": "Discover MAP Museum's immersive art search by drawing shapes. Our AI-powered tool helps visitors explore the vast collection with precision and interactive ease. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "The Museum of Art and Photography (MAP) - Revolutionizing Art Discovery with Interactive Pattern Search ",
+      "bgImage": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+      "bgImageMobile": "/media/images/case-study/the-museum-of-art-and-photography.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Museum of Art and Photography (MAP), a leading art institution in Bangalore, India, envisioned an innovative way to enhance visitor engagement by allowing them to search for paintings through hand-drawn shapes. ViitorCloud was entrusted with designing and developing an interactive solution that integrated artificial intelligence and immersive technologies, enabling visitors to explore MAP’s vast collection of over 20,000 artworks in a new and engaging way.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary goal of the project was to create a seamless and engaging experience that allowed museum visitors to search for paintings by drawing shapes. The system aimed to deliver highly accurate results based on the hand-drawn shapes, providing a unique and interactive way for visitors to discover art. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Data Training: ",
+                  "description": "Training the AI model with an extensive dataset to accurately recognize a wide variety of shapes was a key challenge. Given the lack of sufficient pre-existing data, our team generated datasets internally to train the AI model effectively."
+                },
+                {
+                  "title": "Accuracy Improvement: ",
+                  "description": " Initial attempts faced accuracy issues due to limited data. However, we implemented continuous learning mechanisms, enabling the AI model to improve its precision and adapt to user inputs over time. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a robust interactive pattern search tool, featuring: ",
+              "points": [
+                {
+                  "title": "Interactive Search App: ",
+                  "description": "Enabled visitors to draw shapes on the screen to search for artworks, integrating with MAP’s UI and design."
+                },
+                {
+                  "title": "AI-Driven Search Engine: ",
+                  "description": "The AI model was trained to interpret hand-drawn shapes and match them with paintings from MAP’s collection, continuously learning and adapting to improve accuracy. "
+                },
+                {
+                  "title": "User-Friendly Experience: ",
+                  "description": "Created an intuitive and engaging interface for visitors to interact with the artworks seamlessly."
+                },
+                {
+                  "title": "Artwork Authoring Tool: ",
+                  "description": "Integrated with Cumulus to manage artworks and annotations, including metadata management. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Museum of Art and Photography (MAP) holds a diverse collection of Indian art, textiles, photography, and design objects. With over 20,000 artworks spanning multiple centuries, MAP wanted to introduce an interactive solution that would allow visitors to engage with their collection in a more dynamic way. The goal was to enable visitors to search for artwork by drawing shapes, bringing a new level of interactivity to the museum experience. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s Interactive Pattern Search provided several benefits for MAP: ",
+              "points": [
+                {
+                  "title": "Engaging Visitor Experience: ",
+                  "description": "The hand-drawn shape search feature created an immersive and interactive experience, encouraging visitors to actively participate in art discovery. "
+                },
+                {
+                  "title": "Precision and Efficiency: ",
+                  "description": "Our AI-powered search system offered accurate and efficient results, allowing visitors to find the exact artwork they were looking for with ease. "
+                },
+                {
+                  "title": "Innovative Technology: ",
+                  "description": "By integrating AI, interactive visuals, and metadata management, MAP set itself apart as a forward-thinking institution embracing digital innovation in the art world."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Unity"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Python, Node.js"
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": "Cumulus"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MAP’s visitors now enjoy a highly engaging and immersive art discovery experience: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement:  ",
+                  "description": "The interactive pattern search has attracted significant attention, transforming how visitors interact with the art collection."
+                },
+                {
+                  "title": "Improved Accuracy:  ",
+                  "description": " The AI system’s continuous learning model has resulted in increasingly accurate search results, enhancing the overall experience."
+                },
+                {
+                  "title": "Successful Implementation: ",
+                  "description": "MAP’s integration of advanced AI technology with its collection has set a new benchmark for art museums globally."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s Interactive Pattern Search app has revolutionized the way visitors explore art at MAP. By combining AI, interactive visuals, and seamless integration with existing systems, we created a solution that not only enhances engagement but also provides precise results, making art discovery easier and more enjoyable. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Customer Experience Design " },
+            { "title": " AI Custom Model " },
+            { "title": " Technology Consulting " },
+            { "title": " Quality Assurance " },
+            { "title": " DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Arts & Culture "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

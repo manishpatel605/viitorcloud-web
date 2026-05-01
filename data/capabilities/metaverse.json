@@ -1,0 +1,1029 @@
+{
+  "head": {
+    "title": "Metaverse Services & Solutions | Metaverse Consulting Services",
+    "content": "Drive success with ViitorCloud’s metaverse services and solutions. Our expert metaverse consulting services make us a top metaverse development company.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/metaverse",
+    "ogTitle": "Metaverse Services & Solutions | Metaverse Consulting Services ",
+    "ogUrl": "https://viitorcloud.com/capabilities/metaverse",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Drive success with ViitorCloud’s metaverse services and solutions. Our expert metaverse consulting services make us a top metaverse development company. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Metaverse Services & Solutions | Metaverse Consulting Services ",
+    "twitterDescription": "Drive success with ViitorCloud’s metaverse services and solutions. Our expert metaverse consulting services make us a top metaverse development company. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Metaverse Services & Solutions | Metaverse Consulting Services ",
+      "ratingValue": "4.7",
+      "ratingCount": 1087
+    },
+    "hero": {
+      "title": "Metaverse Services & Solutions",
+      "description": "ViitorCloud’s Metaverse Services & Solutions allow businesses to create immersive virtual experiences through strategic consulting, custom development, and innovative platform integration. Our Metaverse Solutions help organizations enter the virtual world and become future-ready.  ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/metaverse/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/metaverse/new-banner-m.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Metaverse",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our metaverse expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Top Metaverse Consulting Company for Virtual Future",
+        "second": ""
+      },
+      "content": [
+        "As a metaverse consulting company, ViitorCloud's metaverse services can completely transform your business vision into virtual reality. Our experienced Metaverse Consulting experts develop strategies to achieve your goals using the best technologies available. With our Metaverse solutions, we increase user engagement and offer virtual experiences. ",
+        "We have worked for many leading global businesses, and our extensive experience in providing metaverse consulting services to various industries allows us to develop impactful results in virtual environment creation, 3D asset development, metaverse consulting and strategy, metaverse content creation, metaverse application engineering, platform integrations, and immersive platform development. Our metaverse solutions increase business value through virtual training, digital twin technology, and interactive customer experiences.  ",
+        "By choosing ViitorCloud as your metaverse consulting company partner, you get our comprehensive approach that addresses both current virtual transformation needs as well as future requirements. Our metaverse services & solutions make sure your business stays future-ready in this dynamic digital world and you get high ROI. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Researching in the metaverse: opportunities and risks of virtual realms ",
+      "description": "This immersive digital realm offers both exciting opportunities and daunting challenges for research.",
+      "button": "Read the report",
+      "path": "/report/researching-in-the-metaverse",
+      "img": "/media/images/capabilities-detail/metaverse/researching-in-the-metaverse-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/suketu.webp",
+      "alt": "cto",
+      "description": "As metaverse solution providers and pioneers, I lead initiatives to bridge the gap between the physical and digital worlds, creating immersive experiences that drive innovation and collaboration. Through the metaverse, we can redefine the way we connect, work, and live. Let's journey together into this transformative digital realm. ",
+      "leadersName": "- Suketu Modi"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Innovative holographic technology to bring India's cultural heritage to life and underscore the significance of repatriation through global cooperation. ",
+          "subTitle": "G20 Khajuraho holographic experience",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho"
+        },
+        {
+          "title": "Interactive futuristic holographic masterplan simulation for india's newest noida international airport ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "Holographic Solution for Dholera Smart City Planning",
+          "subTitle": "ViitorCloud created an immersive holographic experience for Dholera's smart city master plan, offering interactive 3D views for better decision-making.",
+          "img": "/media/images/case-study/holographic-solution-for-smart-city.webp",
+          "path": "/case-studies/holographic-solution-for-smart-city"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Metaverse Services & Solutions Company ",
+      "tabs": [
+        {
+          "tabTitle": "Metaverse Consulting and Strategy",
+          "title": "Metaverse Consulting and Strategy",
+          "details": {
+            "blockTitle": "Harness the power of metaverse with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/metaverse-offering/metaverse-strategy.webp",
+              "alt": "card-1",
+              "title": "Metaverse Consulting and Strategy",
+              "description": "We have expert consultants at our metaverse consulting company who have experience in developing comprehensive metaverse strategies according to your business goals. Our metaverse consulting and strategy services include the identification of opportunities and assessment of risks to create implementation roadmaps. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our metaverse expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Metaverse Content Creation",
+          "title": "Metaverse Content Creation",
+          "details": {
+            "blockTitle": "Harness the power of metaverse with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/metaverse-offering/platform-and-infrastructure.webp",
+              "alt": "card-1",
+              "title": "Metaverse Content Creation",
+              "description": "Our metaverse services & solutions include advanced content creation to bring your virtual presence to life. Our designers and developers create immersive 3D environments, avatars, and interactive experiences that engage users. We use the latest technologies to make your Metaverse content stand out and deliver meaningful engagement for your audience. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our metaverse expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Metaverse Application Engineering",
+          "title": "Metaverse Application Engineering",
+          "details": {
+            "blockTitle": "Harness the power of metaverse with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/metaverse-offering/content-and-experience-creation.webp",
+              "alt": "card-1",
+              "title": "Metaverse Application Engineering",
+              "description": "As part of our metaverse Solutions, we also provide metaverse application engineering services. We build powerful, scalable, and secure Metaverse applications that easily integrate with current systems. From virtual stores to workspaces, we develop custom solutions with innovative approaches that enrich user experiences. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our metaverse expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Platform Integrations",
+          "title": "Platform Integrations",
+          "details": {
+            "blockTitle": "Harness the power of metaverse with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/metaverse-offering/integration-and-monetization.webp",
+              "alt": "card-1",
+              "title": "Platform Integrations",
+              "description": "Our metaverse consulting services also include platform integrations to make sure your virtual presence works seamlessly with the digital ecosystem. We connect Metaverse platforms with enterprise systems, e-commerce solutions, social media channels, etc. Our services and solutions guarantee smooth data flow and consistent UX across all touchpoints. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our metaverse expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "How metaverse services can transform your industry",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "The Metaverse will allow online users to shop and engage with products in the virtual world using a digital avatar",
+            "percentage": "80",
+            "sign": "%",
+            "description": "of retailers leveraging Metaverse technologies report enhanced customer interaction and sales.",
+            "button": "Learn More",
+            "link": "https://www.simplilearn.com/retail-in-metaverse-article",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Simplilearn"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "The rise in immersive media is indicative of the sector's rapid digital evolution.",
+            "percentage": "50",
+            "sign": "%",
+            "description": "increase in viewer retention has been observed with the introduction of Metaverse-driven events and experiences, particularly in virtual events and gaming.",
+            "button": "Learn More",
+            "link": "https://www.dentsu.com/uk/en/reports/dentsu_media_trends_2024",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Dentsu"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "the Metaverse is improving educational models through virtual training, reducing costs, and offering innovative ways to conduct medical procedures ",
+            "percentage": "30",
+            "sign": "%",
+            "description": "increase in training efficiency and patient engagement using metaverse applications",
+            "button": "Learn More",
+            "link": "https://www.marketreportsworld.com/enquiry/request-sample/25349439",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Marketreportsworld"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "Adopting Metaverse in industries is expected to boost worker productivity by 12%, offering a solution to the existing labor shortfall.",
+            "percentage": "25",
+            "sign": "%",
+            "description": "increase in operational efficiency reported by manufacturers after adopting Metaverse technologies.",
+            "button": "Learn More",
+            "link": "https://www2.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "The Metaverse is transforming the educational landscape by offering immersive classrooms and interactive learning platforms.",
+            "percentage": "40",
+            "sign": "%",
+            "signWord": "",
+            "description": "uplift in student participation and learning outcomes reported by educational platforms leveraging Metaverse.",
+            "button": "Learn More",
+            "link": "https://www.thebusinessresearchcompany.com/report/metaverse-in-education-global-market-report ",
+            "bottomTitle": "Source:",
+            "bottomDescription": "The Business Research Company"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": " increase in citizen participation and feedback reported by Govt. Agencies",
+            "percentage": "35",
+            "sign": "%",
+            "description": " their decision-making capabilities.",
+            "button": "Learn More",
+            "link": "https://zinnov.com/digital-technologies/metaverse-in-the-public-sector-a-focused-analysis-report/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Zinnov"
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven.",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How to choose the best metaverse development company?",
+          "description": "The choice of a metaverse development company is a critical decision that can significantly impact your venture's success.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/05/Best-Metaverse-Development-Company-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-choose-the-best-metaverse-development-company/",
+          "label": "Read more",
+          "imgAlt": "How to Choose the Best Metaverse Development Company?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Understanding the metaverse through real world example",
+          "description": "The term Metaverse refers to a virtual shared space that merges physical and virtual reality, offering users an immersive experience.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/03/Understanding-The-Metaverse-Through-Real-World-Example.webp",
+          "path": "https://viitorcloud.com/blog/understanding-metaverse/",
+          "label": "Read more",
+          "imgAlt": "Understanding The Metaverse Through Real World Example"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Oil and Gas Metaverse Solutions are bringing changes",
+          "description": "Oil and gas metaverse solutions display an intriguing chance for innovation and transformation.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/12/How-Oil-and-Gas-Metaverse-Solution-Bring-Change-to-the-Industry.webp",
+          "path": "https://viitorcloud.com/blog/oil-and-gas-metaverse-solution/",
+          "label": "Read more",
+          "imgAlt": "How Oil and Gas Metaverse Solution Bring Change to the Industry?"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our metaverse expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our metaverse expert"
+    },
+    "footerText": "Unleash the Power of Tomorrow, Today - Beyond the horizon shape your future with ViitorCloud in the immersive metaverse.",
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "Decentraland",
+          "title": "Create, explore, and trade in a user-owned virtual world. ",
+          "img": "/media/images/projects/azure-ai-search-service.webp"
+        },
+        {
+          "title": "Build, own, and monetize gaming experiences on the blockchain. ",
+          "subTitle": "The Sandbox",
+          "img": "/media/images/projects/aws-bedrock-llm-service.webp"
+        },
+        {
+          "title": "Develop and play millions of user-generated 3D games. ",
+          "subTitle": "Roblox",
+          "img": "/media/images/projects/azure-openai-service.webp"
+        },
+        {
+          "title": "Collaborate in real-time on 3D projects across multiple platforms. ",
+          "subTitle": "Nvidia Omniverse",
+          "img": "/media/images/projects/talk-with-database.webp"
+        },
+        {
+          "title": "Experience shared virtual spaces with mixed reality applications. ",
+          "subTitle": "Microsoft Mesh",
+          "img": "/media/images/projects/azure-bot-service.webp"
+        },
+        {
+          "title": "Host and attend virtual events in immersive 3D environments. ",
+          "subTitle": "Spatial",
+          "img": "/media/images/projects/aws-sagemaker-inference-endpoint-service.webp"
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for a Successful Metaverse Services & Solutions ",
+      "description": "With our metaverse services & solutions, we provide a strategic roadmap designed to transform businesses into immersive digital experiences. Here's our approach as a metaverse consulting company to successful metaverse implementation:  ",
+      "storyCards": [
+        {
+          "title": "We begin our metaverse consulting services by analyzing your business objectives, market opportunities, and use cases to develop innovative metaverse concepts considering your goals. ",
+          "subTitle": "Ideation",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Strategic assessment ",
+            "Competitive analysis & research ",
+            "Value propositions and use cases"
+          ]
+        },
+        {
+          "title": "Our metaverse solutions team at our company creates visual narratives and user journey maps to outline the immersive experiences, interactions, and functionalities of your metaverse platform. ",
+          "subTitle": "Storyboarding",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "User personas and journey mapping ",
+            "Interactive scenarios and experiences ",
+            "Key features and functionality needs "
+          ]
+        },
+        {
+          "title": "Through our Metaverse consulting expertise, we check tech requirements, infrastructure needs, and resource allocation for the successful implementation of your Metaverse goals. ",
+          "subTitle": "Asset Assessment",
+          "img": "/media/images/projects/asset-assessment.webp",
+          "points": [
+            "Technology stack and selection ",
+            "Infrastructure requirement analysis ",
+            "Planning and allocation strategy "
+          ]
+        },
+        {
+          "title": "Our Metaverse Services covers development, from creating immersive UI/UX designs to implementing advanced features using cutting-edge technologies like AR, VR, and blockchain. ",
+          "subTitle": "Design & Deliver",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Immersive user interfaces ",
+            "Integration of advanced techs  ",
+            "Security protocols and testing  "
+          ]
+        },
+        {
+          "title": "We establish clear metrics and KPIs to measure the success of your Metaverse solutions for continuous improvement and optimization of the platform's performance. ",
+          "subTitle": "Expectation & Measurement Matrix",
+          "img": "/media/images/projects/expectation-measurement-matrix.webp",
+          "points": [
+            "Success metrics and KPIs ",
+            "Analytics and tracking systems ",
+            "Regular performance assessment "
+          ]
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Metaverse Services and Solutions ",
+      "tabs": [
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "description": [
+            {
+              "paragraph": "Metaverse service provider revolutionizes operations of energy and utility businesses with digital twins, AI-powered maintenance, and immersive training for a safer, more efficient future.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Metaverse training in energy & utilities boosts learning by 75% vs. classrooms.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Digital twin plants and real-time monitoring"
+              },
+              {
+                "title": "Ai-powered predictive maintenance "
+              },
+              {
+                "title": "VR training simulations for up-skilling  "
+              },
+              {
+                "title": "Metaverse-based control rooms and remote operation "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "description": [
+            {
+              "paragraph": "Build interactive theme parks, host immersive concerts, and power the next generation of cloud-based gaming with metaverse solution providers by your side to craft unforgettable experiences. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Viewers stick around 50% longer in Metaverse events.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Metaverse-based theme parks and virtual travel"
+              },
+              {
+                "title": "Live immersive concerts and events"
+              },
+              {
+                "title": "Interactive storytelling and participatory experiences"
+              },
+              {
+                "title": "Cloud-based gaming platform"
+              },
+              {
+                "title": "Mobile-friendly metaverse games"
+              },
+              {
+                "title": "User-generated content campaign platform"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "With Metaverse solutions, supercharge learning with immersive virtual labs, gamified experiences, and interactive collaboration platforms for a truly engaging experience. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Education sees 40% jump with Metaverse tools.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Immersive virtual labs"
+              },
+              {
+                "title": "Interactive simulations "
+              },
+              {
+                "title": "Virtual collaboration platforms"
+              },
+              {
+                "title": "Adaptive learning environments "
+              },
+              {
+                "title": "Gamified learning solutions "
+              },
+              {
+                "title": "Interactive learning with historical figures "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Art & Culture",
+          "title": "Art & Culture",
+          "description": [
+            {
+              "paragraph": "Democratize access and ignite engagement with curated exhibitions, interactive art installations, and VR historical reenactments in the metaverse. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "70% of museum visitors want more interaction (perfect fit for Metaverse).",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Curated exhibitions and themed art galleries in the metaverse "
+              },
+              {
+                "title": "Interactive art installations and educational experiences"
+              },
+              {
+                "title": "Virtual reality art restoration and historical reenactments "
+              },
+              {
+                "title": "Metaverse artist communities and social interactions "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Metaverse development company helps you transform the property journey with interactive 3D tours, foster vibrant communities, and optimize design with sustainable digital twins. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Metaverse tours boost leads 40%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Interactive 3D property tours  "
+              },
+              {
+                "title": "360° virtual reality tours "
+              },
+              {
+                "title": "Interactive community features and social metaverse spaces "
+              },
+              {
+                "title": "Simulations and environmental impact assessment solutions "
+              },
+              {
+                "title": "Sustainable building design using digital twins "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Deliver world-class training with VR simulation libraries, create interactive therapy environments, and empower remote collaboration with hyper-realistic virtual operating rooms. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Patients 30% more engaged with Metaverse in healthcare.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Interactive examination rooms "
+              },
+              {
+                "title": "Hyper-realistic virtual operating rooms"
+              },
+              {
+                "title": "VR simulation libraries and performance tracking"
+              },
+              {
+                "title": "Multi-sensory feedback and procedural training"
+              },
+              {
+                "title": "Interactive therapy environments in VR"
+              },
+              {
+                "title": "Virtual reality exercise programs"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "A Metaverse software development company helps you drive sales with interactive product showrooms, hosts exclusive Metaverse events, and offers personalized virtual shopping experiences. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Retailers win with Metaverse: 80% report better engagement & sales.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Interactive product showrooms"
+              },
+              {
+                "title": "Gamified product launches & loyalty programs"
+              },
+              {
+                "title": "Virtual product try-on experiences"
+              },
+              {
+                "title": "Metaverse shopping events and exclusive access"
+              },
+              {
+                "title": "Virtual shopping assistance with interactive product recommendations"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistics",
+          "title": "Logistics",
+          "description": [
+            {
+              "paragraph": "Optimize your supply chain with 3D warehouse simulations, real-time inventory tracking, and gamified training programs for a future-proofed logistics network. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Logistics unlocks efficiency with Metaverse ($8.4B potential)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/metaverse-industry.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "3D warehouse simulation and optimization"
+              },
+              {
+                "title": "Real-time inventory tracking and visualization"
+              },
+              {
+                "title": "Ai-powered picking and replenishment systems"
+              },
+              {
+                "title": "Gamified training experiences and performance tracking"
+              },
+              {
+                "title": "Virtual collaboration and peer-to-peer learning"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Platforms",
+          "logos": [
+            {
+              "altName": "decentraland",
+              "path": "/images/ai/decentraland.svg"
+            },
+            {
+              "altName": "somnium-space",
+              "path": "/images/ai/somnium-space.svg"
+            },
+            {
+              "altName": "fortnight",
+              "path": "/images/ai/fortnight.svg"
+            },
+            {
+              "altName": "roblox",
+              "path": "/images/ai/roblox.svg"
+            },
+            {
+              "altName": "horizon-worlds",
+              "path": "/images/ai/horizon-worlds.svg"
+            },
+            {
+              "altName": "p-metaquest",
+              "path": "/images/ai/p-metaquest.svg"
+            },
+            {
+              "altName": "vision-pro",
+              "path": "/images/ai/vision-pro.svg"
+            },
+            {
+              "altName": "p-microsoft-hololens",
+              "path": "/images/ai/p-microsoft-hololens.svg"
+            },
+            {
+              "altName": "p-steam",
+              "path": "/images/ai/p-steam.svg"
+            },
+            {
+              "altName": "p-windows",
+              "path": "/images/ai/p-windows.svg"
+            },
+            {
+              "altName": "p-metaspark",
+              "path": "/images/ai/p-metaspark.svg"
+            },
+            {
+              "altName": "p-jio",
+              "path": "/images/ai/p-jio.svg"
+            },
+            {
+              "altName": "p-lense-studio",
+              "path": "/images/ai/p-lense-studio.svg"
+            },
+            {
+              "altName": "p-android",
+              "path": "/images/ai/p-android.svg"
+            },
+            {
+              "altName": "p-ios",
+              "path": "/images/ai/p-ios.svg"
+            }
+          ]
+        },
+        {
+          "title": "Programming Languages & Libraries",
+          "logos": [
+            {
+              "altName": "l-c-sharp",
+              "path": "/images/ai/l-c-sharp.svg"
+            },
+            {
+              "altName": "l-c++",
+              "path": "/images/ai/l-c++.svg"
+            },
+            {
+              "altName": "lua",
+              "path": "/images/ai/lua.svg"
+            },
+            {
+              "altName": "opengl",
+              "path": "/images/ai/opengl.svg"
+            },
+            {
+              "altName": "webgl",
+              "path": "/images/ai/webgl.svg"
+            }
+          ]
+        },
+        {
+          "title": "Frameworks",
+          "logos": [
+            {
+              "altName": "f-openxr",
+              "path": "/images/ai/f-openxr.svg"
+            },
+            {
+              "altName": "f-steamvr",
+              "path": "/images/ai/f-steamvr.svg"
+            },
+            {
+              "altName": "f-oculus",
+              "path": "/images/ai/f-oculus.svg"
+            },
+            {
+              "altName": "f-arkit",
+              "path": "/images/ai/f-arkit.svg"
+            },
+            {
+              "altName": "f-arcore",
+              "path": "/images/ai/f-arcore.svg"
+            },
+            {
+              "altName": "f-vuforia",
+              "path": "/images/ai/f-vuforia.svg"
+            },
+            {
+              "altName": "f-aframe",
+              "path": "/images/ai/f-aframe.svg"
+            },
+            {
+              "altName": "f-threejs",
+              "path": "/images/ai/f-threejs.svg"
+            },
+            {
+              "altName": "cesium",
+              "path": "/images/ai/cesium.svg"
+            },
+            {
+              "altName": "geospatial-creator",
+              "path": "/images/ai/geospatial-creator.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is a metaverse? ",
+          "content": "The metaverse is a virtual, interconnected digital space where users interact with each other and digital environments through immersive technologies like VR and AR. Our metaverse solutions enable these experiences, transforming how people engage with digital content. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do you access the metaverse? ",
+          "content": "Access the metaverse through VR headsets, AR devices, or computers using platforms and applications designed for immersive experiences. Our metaverse technology offers various entry points to explore these digital worlds. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Who is the metaverse for? ",
+          "content": "The metaverse is for everyone, including gamers, businesses, educators, and social communities. It provides immersive digital experiences customized to diverse needs, making it a versatile platform for various applications. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How is metaverse used in real life?",
+          "content": "In real life, the metaverse is used for virtual events, remote work, social interaction, education, and digital commerce. Our metaverse solutions facilitate these applications by creating engaging and interactive environments. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can ViitorCloud help build metaverse solutions? ",
+          "content": "ViitorCloud offers expertise in developing custom metaverse solutions, integrating VR/AR technologies, and creating immersive digital experiences tailored to your business requirements. Our metaverse services ensure your digital interactions are innovative and impactful.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

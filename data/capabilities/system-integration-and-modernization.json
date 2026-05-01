@@ -1,0 +1,1026 @@
+{
+  "head": {
+    "title": "System Integration and Modernization Services | ViitorCloud",
+    "content": "Achieve growth with ViitorCloud’s System Integration and Modernization services. Modernize systems, streamline workflows & empower your business.",
+    "keywords": "System Integration and Modernization Services, System Integration Services, System Modernization Services, System Integration and Modernization Company, System Integration and Modernization Solutions, System Integration and Modernization Tools, System Integration and Modernization Platforms, System Integration and Modernization Software, System Integration and Modernization Development, System Integration and Modernization Consulting, System Integration and Modernization Implementation, System Integration and Modernization Integration, System Integration and Modernization Development Company, System Integration and Modernization Development Services, System Integration and Modernization Development Solutions, System Integration and Modernization Development Tools, System Integration and Modernization Development Platforms, System Integration and Modernization Development Software, System Integration and Modernization Development Consulting, System Integration and Modernization Development Implementation, System Integration and Modernization Development Integration",
+    "canonicalLink": "https://viitorcloud.com/capabilities/system-integration-and-modernization",
+    "ogTitle": "System Integration and Modernization Services | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/system-integration-and-modernization",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Accelerate growth with ViitorCloud’s System Integration and Modernization Services. Modernize legacy systems, boost efficiency & achieve digital transformation.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "System Integration and Modernization Services | ViitorCloud",
+    "twitterDescription": "Accelerate growth with ViitorCloud’s System Integration and Modernization Services. Modernize legacy systems, boost efficiency & achieve digital transformation.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "System Integration and Modernization Services",
+      "ratingValue": "4.5",
+      "ratingCount": 1443
+    },
+    "hero": {
+      "title": "System Integration Services that Accelerate Modernization ",
+      "description": "Our premier system integration services help cornerstone of your business's evolution. We engineer a unified digital ecosystem from your existing IT infrastructure, applications, and processes, paving the way for a seamless digital transformation integration. From cloud to core, we align digital transformation services with legacy app modernization and legacy modernization services to streamline operations and speed innovation without disruption. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/system-integration/system-integration-v2.webp",
+      "imgM": "/media/images/capabilities-detail/system-integration/system-integration-v2-mobile.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Digital experiences",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our Expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Partner with the Best System Integration Company",
+        "second": ""
+      },
+      "content": [
+        "Our architects pair system integration services with digital transformation services to design scalable patterns for APIs, messaging, security, and telemetry across hybrid estates. Through discovery and roadmapping, we align integration consulting services to KPIs and controls, sequencing business process integration with legacy app modernization and legacy modernization services for rapid, low-risk impact. ",
+        "Our teams operationalize digital transformation integration using cloud-native principles, enabling cloud migration and modernization and resilient data flows that support real-time decisions and compliance. As a proven system integration company, we bring cloud migration consulting and cloud migration consulting services to reduce complexity, cost, and time-to-value with measurable milestones. ",
+        "This is enterprise-grade legacy system modernization powered by system integration services and digital transformation services, turning platforms into adaptive, auditable, and future-ready ecosystems. With deep domain experience, we extend legacy modernization strategies beyond lift-and-shift, pairing legacy modernization services with modernization patterns that unlock new capabilities while preserving stability. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/rohit.webp",
+      "alt": "cto",
+      "description": "System integration transforms fragmented technology landscapes into unified digital ecosystems. When legacy systems connect with modern platforms, data flows seamlessly, processes automate intelligently, and businesses unlock new capabilities. True integration doesn't just connect systems—it orchestrates digital transformation and growth",
+      "leadersName": "- Rohit Purohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Portal unifies energy, resources; monitors real-time, tracks emissions, enhances sustainability and efficiency.  ",
+          "subTitle": "Integrated Cloud Portal: Modernizing Energy Management",
+          "img": "/media/images/case-study/co4-cloud.webp",
+          "path": "/case-studies/co4-cloud"
+        },
+        {
+          "title": "Platform centralizes assets, offers advanced search, sharing, improved UI/UX, streamlining public access",
+          "subTitle": "Royal Navy with Fotoware DAM Integration and New UI Experience",
+          "img": "/media/images/case-study/royal-navy.webp",
+          "path": "/case-studies/royal-navy"
+        },
+
+        {
+          "title": "AI-driven IoT monitors cow health, temperature, birth, revolutionizing farm management",
+          "subTitle": "Proactive Cattle Health Management With Integration of AI and IoT",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "https://viitorcloud.com/case-studies/cow-monitor"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a System Integration Company",
+      "tabs": [
+        {
+          "tabTitle": "Cloud-Native App Modernization",
+          "title": "Cloud-Native App Modernization",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/ui-ux-development.webp",
+              "alt": "card-1",
+              "title": "Cloud-Native App Modernization",
+              "description": "Modernize monoliths with microservices, containers, and serverless to accelerate legacy app modernization as part of end-to-end digital transformation services. Our legacy modernization services orchestrate refactor, replatform, and re-architect paths, aligning cloud migration and modernization with security, observability, and cost governance for durable scale and speed. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "Monolith-to-microservices transformation"
+                },
+                {
+                  "title": "Containerization using Docker & Kubernetes"
+                },
+                {
+                  "title": "Serverless architecture deployment"
+                },
+                {
+                  "title": "Cloud-native CI/CD pipeline implementation"
+                },
+                {
+                  "title": "Infrastructure as Code (IaC) with Terraform or Pulumi"
+                },
+                {
+                  "title": "Scalability, resilience, and cost optimization"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "DevOps & GitOps Services",
+          "title": "DevOps & GitOps Services",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/immersive-experiences.webp",
+              "alt": "card-1",
+              "title": "DevOps & GitOps Services",
+              "description": "Codify delivery with Git-based workflows, automated CI/CD, and policy as code to amplify system integration services and speed legacy modernization safely. We embed platform engineering into digital transformation services, enabling consistent environments, release automation, and traceability across legacy system modernization programs. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "CI/CD automation and toolchain setup"
+                },
+                {
+                  "title": "GitOps workflows for declarative infrastructure"
+                },
+                {
+                  "title": "Infrastructure automation using Ansible and Terraform"
+                },
+                {
+                  "title": "Container orchestration with Kubernetes"
+                },
+                {
+                  "title": "Continuous monitoring and incident response"
+                },
+                {
+                  "title": "Security and compliance automation (DevSecOps)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Microservices Architecture",
+          "title": "Microservices Architecture",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Microservices Architecture",
+              "description": "Design decoupled domains, event-driven communication, and API contracts that accelerate legacy app modernization while strengthening service reliability and fault isolation. Our legacy modernization services align domain modeling with business process integration, making digital transformation services measurable across release trains and operations. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "Domain-driven design and service decomposition"
+                },
+                {
+                  "title": "Microservices orchestration and service mesh"
+                },
+                {
+                  "title": "Lightweight communication using REST or gRPC"
+                },
+                {
+                  "title": "API gateway configuration"
+                },
+                {
+                  "title": "Event-driven architecture and message brokers"
+                },
+                {
+                  "title": "Independent scaling and deployment of services"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Integration & Migration",
+          "title": "Cloud Integration & Migration",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Cloud Integration & Migration",
+              "description": "Enable hybrid and multi-cloud patterns that unify data and apps with secure connectivity and landing zones under expert cloud migration consulting services. We combine system integration services with cloud migration and modernization to optimize cost, performance, and resilience while advancing legacy system modernization goals. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "Cloud-to-cloud and cloud-to-on-premises integration"
+                },
+                {
+                  "title": "Multi-cloud and hybrid cloud strategy implementation"
+                },
+                {
+                  "title": "Application re-hosting, re-platforming, and refactoring"
+                },
+
+                {
+                  "title": "Data migration and synchronization workflows"
+                },
+                {
+                  "title": "Cloud security and governance setup"
+                },
+
+                {
+                  "title": "SaaS platform integration"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "API Development & Integration",
+          "title": "API Development & Integration",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "API Development & Integration",
+              "description": "Engineer robust, versioned APIs to power reuse, extensibility, and real-time interoperability as a core pillar of digital transformation services. Our system integration services formalize contracts and governance, enabling digital transformation integration at scale while accelerating legacy modernization outcomes. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "RESTful and GraphQL API design and development"
+                },
+                {
+                  "title": "Secure API authentication and authorization"
+                },
+                {
+                  "title": "API lifecycle management and versioning"
+                },
+                {
+                  "title": "Third-party API integration and orchestration"
+                },
+                {
+                  "title": "API testing, monitoring, and analytics"
+                },
+                {
+                  "title": "Developer portal and documentation setup"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Legacy System Modernization",
+          "title": "Legacy System Modernization",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Legacy System Modernization",
+              "description": "Transform critical platforms with targeted legacy app modernization—refactor where value compounds, replace where constraints persist, and replatform for cloud elasticity. We deliver comprehensive legacy modernization services and legacy system modernization that de-risk change, protect continuity, and advance digital transformation services objectives. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "Legacy app assessment and reengineering"
+                },
+                {
+                  "title": "Middleware and API-layer implementation"
+                },
+                {
+                  "title": "Cloud enablement of legacy systems"
+                },
+                {
+                  "title": "Data migration and transformation tools"
+                },
+                {
+                  "title": "Integration with AI/ML and automation platforms"
+                },
+                {
+                  "title": "Compliance and security enhancements"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Tech Team Augmentation",
+          "title": "Tech Team Augmentation",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Tech Team Augmentation",
+              "description": "Scale with integration specialists, DevOps, and cloud consultants who extend teams to execute system integration services and legacy modernization roadmaps faster. Our flexible model supports IT system modernization, cloud migration consulting, and sustained digital transformation services delivery without overhead or delays. ",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our Expert",
+              "keyPoints": [
+                {
+                  "title": "Flexible engagement models"
+                },
+                {
+                  "title": "Certified experts in DevOps, Cloud, and Security"
+                },
+                {
+                  "title": "Seamless collaboration with internal teams"
+                },
+                {
+                  "title": "Fast ramp-up and onboarding support"
+                },
+                {
+                  "title": "Offshore, nearshore, and hybrid team setup"
+                },
+                {
+                  "title": "Cost-effective resourcing with high scalability"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "E-commerce sales grew 16.2% globally in 2022, reaching $5.7 trillion. ",
+            "percentage": "64",
+            "sign": "%",
+            "description": "of retailers are investing in artificial intelligence (AI) to personalize the shopping experience.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/markets/413/e-commerce/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Telehealth appointments increased by 3,242% during the COVID-19 pandemic.",
+            "percentage": "3,242",
+            "sign": "%",
+            "description": "is being used to diagnose diseases, develop new drugs, and personalize patient care.",
+            "button": "Learn More",
+            "link": "https://www.mckinsey.com/industries/healthcare/our-insights/telehealth-a-quarter-trillion-dollar-post-covid-19-reality",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Adaptive learning platforms are creating educational content to individual student needs. ",
+            "percentage": "337.0",
+            "sign": "$",
+            "description": "The online education market is expected to reach $337.0 billion by 2025.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": " Business Wire"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "Virtual reality (VR) and augmented reality (AR) are expected to generate $209.2 billion in revenue by 2025.",
+            "percentage": "70",
+            "sign": "%",
+            "description": "of Gen Z consumers use social media platforms to discover new music and TV shows.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/outlook/amo/ar-vr/worldwide",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "The Industrial Internet of Things (IIoT) market is expected to reach $1.1 trillion by 2028.  ",
+            "percentage": "",
+            "sign": "",
+            "signWord": "",
+            "description": "Robots are taking over repetitive tasks on factory floors, leading to increased productivity and efficiency.",
+            "button": "Learn More",
+            "link": "https://www.marketsandmarkets.com/Market-Reports/industrial-internet-of-things-market-129733727.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "MarketsandMarkets"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Chatbots are being used to answer citizen questions and provide government services. Blockchain technology is being explored for secure data storage and sharing.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of population worry about the potential theft or online leaks of their sensitive health data.",
+            "button": "Learn More",
+            "link": "https://www.weforum.org/agenda/2023/12/healthcare-data-breaches-blockchain-cybersecurity/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "World Economic Forum"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful System Integration",
+      "description": "As a trusted system integration company, we follow a structured, future-ready approach to seamlessly connect your business systems, applications, and digital assets. Our process ensures optimized workflows, efficient data exchange, and scalability across your IT ecosystem. We also incorporate modernization elements such as AI-driven automation, cloud-native practices, and microservices architecture to make your integrations resilient and intelligent.",
+      "storyCards": [
+        {
+          "title": "We start by analyzing your current infrastructure and understanding your business and technical integration needs to create a strategy that aligns with your digital transformation goals.",
+          "subTitle": "System Analysis and Requirements",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Audit existing systems, legacy platforms, and interfaces",
+            "Identify integration gaps, redundancies, and pain points",
+            "Map data flows and key interdependencies"
+          ]
+        },
+        {
+          "title": "We define a robust integration blueprint tailored to your business objectives, incorporating the latest tools and best practices for scalable and secure system integration.",
+          "subTitle": "Integration Strategy Development",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Choose suitable methods (Point-to-Point, API Gateway, ESB, etc.)",
+            "Define integration architecture, data synchronization, and governance policies ",
+            "Align protocols, standards, and security layers"
+          ]
+        },
+        {
+          "title": "Our integration experts implement, configure, and connect systems with precision—whether it's cloud apps, on-premise systems, or legacy modernization.",
+          "subTitle": "Connection Setup and Configuration",
+          "img": "/media/images/projects/asset-assessment.webp",
+          "points": [
+            "Set up secure APIs, endpoints, and microservices",
+            "Configure data transformation and mapping logic",
+            "Deploy middleware, containers, or iPaaS tools where needed"
+          ]
+        },
+        {
+          "title": "Post-deployment, we validate all integrations, monitor system performance, and provide ongoing support to ensure optimal functionality and agility.",
+          "subTitle": "Integration Validation and Support",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Run integration and performance testing",
+            "Enable continuous monitoring and reporting",
+            "Provide SLA-driven support and future-proof upgrades"
+          ]
+        }
+      ]
+    },
+
+    "techConsulting": {
+      "title": "Industries We Serve with Our System Integration Services",
+      "description": "At ViitorCloud, we deliver future-ready system integration and modernization services across industries that demand agility, compliance, and digital transformation. Our customized integration solutions streamline operations, enable real-time decision-making, and support next-gen business growth.",
+      "tabs": [
+        {
+          "tabTitle": "Information Technology (IT)",
+          "title": "Information Technology (IT)",
+          "description": [
+            {
+              "paragraph": "We empower IT companies with enterprise system integration that aligns with agile development, cloud transformation, and AI-driven modernization."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "By 2025, 95% of digital workloads will be on cloud-native platforms. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Enterprise application integration (EAI)"
+              },
+              {
+                "title": "Cloud-native platform integration"
+              },
+              {
+                "title": "API management and microservices"
+              },
+              {
+                "title": "DevOps & GitOps toolchain integration"
+              },
+              {
+                "title": "Legacy system modernization"
+              },
+              {
+                "title": "Middleware implementation"
+              },
+              {
+                "title": "Database integration and unification"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Finance",
+          "title": "Finance",
+          "description": [
+            {
+              "paragraph": "We modernize financial institutions through core system integration, digital banking transformation, and secure, real-time transaction systems."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated financial systems can cut transaction processing time by up to 50%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Core banking integration"
+              },
+              {
+                "title": "Payment and fintech platform integration"
+              },
+              {
+                "title": "CRM and KYC system integration"
+              },
+              {
+                "title": "Risk management and compliance systems"
+              },
+              {
+                "title": "Mobile banking & API integrations"
+              },
+              {
+                "title": "Regulatory reporting automation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Our healthcare system integration services enable secure and interoperable digital health systems that support better patient outcomes and compliance."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated health IT systems can reduce operational costs by up to 30%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "EMR/EHR integration"
+              },
+              {
+                "title": "Medical device and lab system connectivity"
+              },
+              {
+                "title": "Patient portal and insurance system integration"
+              },
+              {
+                "title": "Regulatory and HL7/FHIR compliance"
+              },
+              {
+                "title": "Data interoperability between systems"
+              },
+              {
+                "title": "Secure cloud migration and AI readiness"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "We connect retail and e-commerce ecosystems to improve customer experience, inventory accuracy, and real-time data visibility across channels."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated retail systems can improve stock accuracy by up to 25%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "POS and e-commerce platform integration"
+              },
+              {
+                "title": "Inventory and warehouse system integration"
+              },
+              {
+                "title": "CRM and loyalty platform integration"
+              },
+              {
+                "title": "Omnichannel payment gateway integration"
+              },
+              {
+                "title": "Analytics and recommendation engine integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistics",
+          "title": "Logistics",
+          "description": [
+            {
+              "paragraph": "We support logistics companies with digital supply chain integration, enabling real-time tracking, automation, and seamless data exchange."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated logistics systems can reduce costs by up to 15%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "TMS, WMS, and fleet system integration"
+              },
+              {
+                "title": "Route planning and optimization integration"
+              },
+              {
+                "title": "Customer portal and real-time tracking systems"
+              },
+              {
+                "title": "EDI and customs system integration"
+              },
+              {
+                "title": "IoT and GPS device connectivity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "System Integration for Tech SMBs: Unify Disparate Platforms (Integration Planning Checklist)",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/23181154/system-integration-for-tech-smbs.webp",
+          "path": "https://viitorcloud.com/blog/system-integration-for-tech-smbs/",
+          "label": "Read more",
+          "imgAlt": "System Integration for Tech SMBs"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Importance of Enterprise System Integration for Business Transformation",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2024/12/24152313/importance-of-enterprise-system-integration-for-business-transformation.webp",
+          "path": "https://viitorcloud.com/blog/enterprise-system-integration-for-business/",
+          "label": "Read more",
+          "imgAlt": "Importance of Enterprise System Integration for Business Transformation"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "From Legacy to Cloud-Native: How Mid-Size Businesses Are Transforming with Microservices Architecture",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/21133545/legacy-modernization-to-cloud-native-microservices-architecture.webp",
+          "path": "https://viitorcloud.com/blog/legacy-modernization-cloudnative-architecture/",
+          "label": "Read more",
+          "imgAlt": "From Legacy to Cloud-Native"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our Expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Streamline legacy systems with modern, integrated solutions built for scale.",
+      "popupTitle": "Schedule a Call with Our Expert"
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators.",
+      "platforms": [
+        {
+          "title": "Infra modernization",
+          "logos": [
+            {
+              "altName": "metaquest",
+              "path": "/images/ai/aws-logo.svg"
+            },
+            {
+              "altName": "p-vision-pro",
+              "path": "/images/ai/emarchantpay-logo.svg"
+            },
+            {
+              "altName": "p-microsoft-hololens",
+              "path": "/images/ai/sap-logo.svg"
+            },
+            {
+              "altName": "p-steam",
+              "path": "/images/ai/docker-logo.svg"
+            },
+            {
+              "altName": "p-windows",
+              "path": "/images/ai/git-logo.svg"
+            },
+            {
+              "altName": "p-metaspark",
+              "path": "/images/ai/git-lab-logo.svg"
+            },
+            {
+              "altName": "p-jio",
+              "path": "/images/ai/jenkins-logo.svg"
+            },
+            {
+              "altName": "p-lense-studio",
+              "path": "/images/ai/kubernetes-logo.svg"
+            },
+            {
+              "altName": "p-android",
+              "path": "/images/ai/terraform-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Integration and Interoperability",
+          "logos": [
+            {
+              "altName": "camel",
+              "path": "/images/ai/camel-logo.svg"
+            },
+            {
+              "altName": "apigee",
+              "path": "/images/ai/apigee-logo.svg"
+            },
+            {
+              "altName": "mule-soft",
+              "path": "/images/ai/mule-soft-logo.svg"
+            },
+            {
+              "altName": "firebase",
+              "path": "/images/ai/firebase-logo.svg"
+            },
+            {
+              "altName": "postman",
+              "path": "/images/ai/postman-logo.svg"
+            },
+            {
+              "altName": "socket-io",
+              "path": "/images/ai/socket-io-logo.svg"
+            },
+            {
+              "altName": "swagger",
+              "path": "/images/ai/swagger-logo.svg"
+            },
+            {
+              "altName": "workato",
+              "path": "/images/ai/workato-logo.svg"
+            },
+            {
+              "altName": "zapier",
+              "path": "/images/ai/zapier-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Legacy to Modernization",
+          "logos": [
+            {
+              "altName": "graph-ql",
+              "path": "/images/ai/graph-ql-logo.svg"
+            },
+            {
+              "altName": "laravel",
+              "path": "/images/ai/laravel-logo.svg"
+            },
+            {
+              "altName": "nest",
+              "path": "/images/ai/nest-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Monitoring ",
+          "logos": [
+            {
+              "altName": "data-dog",
+              "path": "/images/ai/data-dog-logo.svg"
+            },
+            {
+              "altName": "grafana",
+              "path": "/images/ai/grafana-logo.svg"
+            },
+            {
+              "altName": "vault",
+              "path": "/images/ai/vault-logo.svg"
+            },
+            {
+              "altName": "prometheus",
+              "path": "/images/ai/prometheus-logo.svg"
+            },
+            {
+              "altName": "aws-secrets-manager",
+              "path": "/images/ai/aws-secrets-manager-logo.svg"
+            },
+            {
+              "altName": "sentry",
+              "path": "/images/ai/sentry-logo.svg"
+            },
+            {
+              "altName": "snyk",
+              "path": "/images/ai/snyk-logo.svg"
+            },
+            {
+              "altName": "sonar-qube",
+              "path": "/images/ai/sonar-qube.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "footerText": "We modernize legacy systems and integrate intelligent technologies to create agile, connected, and future-ready digital ecosystems.",
+
+    "faqData": {
+      "title": "Frequently Asked Questions (FAQ)",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is system integration?",
+          "content": "System integration is the process of connecting different IT systems, software applications, and data sources into one unified, interoperable environment. It enables seamless communication between these systems, allowing data to flow automatically and efficiently across your organization.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the benefits of system integration?  ",
+          "content": "System integration offers several key advantages:",
+          "points": [
+            "Eliminates data silos",
+            "Automates data transfer and processes",
+            "Reduces manual errors and duplication",
+            "Improves operational efficiency",
+            "Enhances decision-making with real-time data",
+            "Provides a 360-degree view of business operations"
+          ],
+
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why is system integration important for modern businesses?",
+          "content": "Today’s businesses rely on a wide array of tools—CRMs, ERPs, cloud platforms, APIs, and more. Without integration, these systems work in isolation, leading to inefficiencies. System integration connects all these tools, creating a streamlined digital ecosystem that supports:",
+          "points": [
+            "Unified data management",
+            "Better customer experiences",
+            "Faster response times",
+            "Compliance and reporting accuracy"
+          ],
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the different types of system integration?",
+          "content": "The main types of system integration include:",
+          "points": [
+            "Point-to-Point Integration – Direct connection between two systems",
+            "Enterprise Application Integration (EAI) – Middleware that links multiple enterprise apps",
+            "Data Integration – Combining data from different sources into one unified view",
+            "API Integration – Connecting systems using APIs for real-time communication",
+            "Cloud Integration – Synchronizing data and applications between on-prem and cloud platforms"
+          ],
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why choose ViitorCloud for system integration solutions?",
+          "content": "ViitorCloud is a trusted system integration partner with deep expertise across industries. Here's why organizations choose us:",
+          "points": [
+            "Tailored integration strategies",
+            "Experience with complex legacy modernization",
+            "Cloud-native and API-first approach",
+            "DevOps-aligned integration workflows",
+            "Continuous support and performance monitoring"
+          ],
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

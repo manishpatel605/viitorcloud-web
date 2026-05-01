@@ -1,0 +1,246 @@
+{
+  "head": {
+    "title": "Revamping INTAS Pharma Website for Enhanced User Experience ",
+    "content": "Discover the revamped INTAS Pharma website, showcasing a user-friendly, compliant, and SEO-optimized platform highlighting pharmaceutical products and services. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/intas-pharmaceuticals",
+    "ogTitle": "Revamping INTAS Pharma Website for Enhanced User Experience ",
+    "ogUrl": "https://viitorcloud.com/case-studies/intas-pharmaceuticals",
+    "ogDescription": "Discover the revamped INTAS Pharma website, showcasing a user-friendly, compliant, and SEO-optimized platform highlighting pharmaceutical products and services.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Revamping INTAS Pharma Website for Enhanced User Experience ",
+    "twitterDescription": "Discover the revamped INTAS Pharma website, showcasing a user-friendly, compliant, and SEO-optimized platform highlighting pharmaceutical products and services."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Website Revamp for INTAS Pharmaceuticals",
+      "bgImage": "/media/images/case-study/intas-pharmaceuticals.webp",
+      "bgImageMobile": "/media/images/case-study/intas-pharmaceuticals.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project involved the redesign and development of a WordPress-based website for INTAS Pharmaceuticals, an Indian multinational pharmaceutical company. The primary goal was to create a user-friendly platform that effectively showcases the company's products, services, and research achievements while complying with industry regulations. A content strategy was developed to deliver valuable information to the target audience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main objectives for the website revamp project included: ",
+              "points": [
+                {
+                  "title": "Product and Service Showcase: ",
+                  "description": " Highlight INTAS's extensive portfolio of pharmaceutical products and services."
+                },
+                {
+                  "title": "Regulatory Compliance: ",
+                  "description": "Ensure the website adheres to pharmaceutical industry guidelines."
+                },
+                {
+                  "title": "SEO Optimization: ",
+                  "description": "Improve search engine visibility for enhanced online reach."
+                },
+                {
+                  "title": "Contact Form Integration: ",
+                  "description": "Facilitate inquiries through integrated contact forms."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project encountered several challenges: ",
+              "points": [
+                {
+                  "title": "Stringent Compliance: ",  
+                  "description": "Ensuring content accuracy and compliance with industry regulations without compromising the user experience."
+                },
+                {
+                  "title": "Navigation and Content Management: ",  
+                  "description": "Organizing vast medical content in a way that is easily accessible and informative for visitors."
+                },
+                {
+                  "title": "Responsiveness: ",  
+                  "description": "Maintaining the detailed content's integrity across various devices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud approached the project with a comprehensive plan to address all challenges and requirements:",
+              "points": [
+                {
+                  "title": "Website Design and Development: ",
+                  "description": "Designed a modern, responsive website with a clean and intuitive layout to enhance user experience. Developed user-friendly navigation features for efficient content discovery. Ensured the website was fully optimized for mobile devices, providing a seamless experience across desktops, tablets, and smartphones. "
+                },
+                {
+                  "title": "Compliance and Content Accuracy: ",
+                  "description": "Adhered to pharmaceutical industry regulations throughout the development process. Implemented a thorough review and testing phase to ensure content accuracy and compliance with regulatory guidelines.  "
+                },
+                {
+                  "title": "SEO Optimization: ",
+                  "description": "Followed SEO best practices to improve the website's search engine ranking, including meta tags, alt texts, and content structuring. Developed a content strategy to target relevant keywords in the pharmaceutical industry. "
+                },
+                {
+                  "title": "Interactive Features: ",
+                  "description": "Integrated user-friendly contact forms to enable inquiries and connect users with relevant departments. Implemented Google Analytics to track user behavior and optimize content. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description":"INTAS Pharmaceuticals Limited, headquartered in Ahmedabad, is a major player in the global pharmaceutical industry, specializing in generic therapeutic drugs. The company also offers contract clinical research and manufacturing services. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The revamped website for INTAS Pharmaceuticals provides the following key benefits: ",
+              "points": [
+                {
+                  "title": "Authoritative Online Presence: ",
+                  "description": "Positions INTAS as a credible source of medical information and enhances its digital footprint."
+                },
+                {
+                  "title": "Improved User Experience: ",
+                  "description": "An engaging layout and streamlined content navigation foster trust and increased engagement among healthcare professionals and site visitors."
+                },
+                {
+                  "title": "Optimized for Visibility: ",
+                  "description": "The SEO-focused design improves search engine ranking and boosts online visibility."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "HTML, CSS"
+                },
+                { "title": "Backend: ", "description": "WordPress" },
+                {
+                  "title": "Integrations: ",
+                  "description": "Google Analytics, Contact Forms "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The newly revamped website has transformed INTAS Pharmaceuticals' online presence: ",
+              "points": [
+                {
+                  "title": "Enhanced User Experience: ",
+                  "description": "Improved engagement through a responsive and intuitive design. "
+                },
+                {
+                  "title": "Regulatory Compliance: ",
+                  "description": "The website meets industry standards while providing valuable information to the audience."
+                },
+                {
+                  "title": "Increased Visibility: ",
+                  "description": "SEO efforts have led to better search engine rankings. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud's revamp of the INTAS Pharmaceuticals website has resulted in a user-friendly and compliant platform that showcases the company's achievements and services. The project highlights our ability to design and develop healthcare-focused digital solutions that meet regulatory requirements while engaging the target audience."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Web Development" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Healthcare, Fitness & Sports" }]
+        }
+      ]
+    }
+  }
+}

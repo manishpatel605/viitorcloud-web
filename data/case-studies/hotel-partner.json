@@ -1,0 +1,440 @@
+{
+  "head": {
+    "title": "A hotel partner - online booking platform | Case Study | ViitorCloud",
+    "content": "An online booking platform based in Mauritius, partnered with ViitorCloud Technologies to develop the hotel Partners Portal that provides critical insights to hotel partners, enabling them to make informed decisions for sustainable growth.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/marideal",
+    "ogTitle": "A hotel partner - online booking platform | Case Study | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/marideal",
+    "ogDescription": "An online booking platform based in Mauritius, partnered with ViitorCloud Technologies to develop the hotel Partners Portal that provides critical insights to hotel partners, enabling them to make informed decisions for sustainable growth.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "A hotel partner - online booking platform | Case Study | ViitorCloud",
+    "twitterDescription": "A hotel partner  is an online booking platform based in Mauritius, partnered with ViitorCloud Technologies to develop the hotel Partners Portal that provides critical insights to hotel partners, enabling them to make informed decisions for sustainable growth."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Drive Hotel Booking Growth and Optimize Business Performance",
+      "bgImage": "/media/images/case-study/marideal.webp",
+      "bgImageMobile": "/media/images/case-study/marideal.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "This hotel partners portal is a comprehensive platform designed to offer hotel partners insights into their business activities.",
+        "The portal aggregates data from various sources, including bookings, revenue, customer feedback, and other relevant metrics. By presenting this information in user-friendly dashboards, partners can gain a clear understanding of their business performance daily."
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "Empower hotel partners to analyze their online presence, optimize business operations, and drive profitable decisions through a centralized platform.",
+        "Develop an intuitive interface for easy navigation and interpretation of insights. And ensure real-time updates. Incorporate features for efficient communication between partners and hotel partner admins."
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "ViitorCloud developed the hotel Partners Portal, addressing the objectives and requirements with robust features."
+      ],
+      "details": [
+        {
+          "title": "Multiple Dashboards",
+          "description": "Interactive charts providing insights into revenue, forecasts, benchmarks, coupons, and bookings."
+        },
+        {
+          "title": "Efficient Data Handling",
+          "description": "A quality platform that handles substantial data, allowing quick decision-making."
+        },
+        {
+          "title": "Conversation Panel",
+          "description": "Facilitating communication between partners and our portal admins."
+        },
+        {
+          "title": "Stop Sales Request Features",
+          "description": "Enabling partners to quickly halt sales of deals or room bookings when services are occupied."
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "We are so happy with the solution ViitorCloud has provided as a portal for our hotel management system. With the success of the hotel Partners Portal in Mauritius, we are planning to expand their operation globally through this Global platform with ViitorCloud.",
+      "clientName": "Sanjivee Muthoora - Hotel partner",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Gain insights of different aspects of Business which helps customers to have the overview of different outlets.",
+        "Can easily communicate with the admins with the help of conversation panel.",
+        "Check whether the room is already occupied with the stop sales request features."
+      ],
+      "description": [
+        "Hotel Partners Portal provides partners with an easy-to-use platform to analyze their business and make profitable decisions.",
+        "The platform allows partners to monitor the performance of their outlets and make quick decisions to improve their services.",
+        "With the hotel Partners Portal, partners can:"
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "In today's fast-paced and hyper-competitive business landscape, organizations are constantly striving to stay ahead of the curve, adapt to evolving market dynamics, and harness the full potential of digital technologies. Amid this transformative journey, ViitorCloud has emerged as a trusted partner, providing cutting-edge IT solutions and consulting services that empower businesses to thrive in the digital age.",
+        "ViitorCloud is a forward-thinking IT solution and consulting service provider with a mission to enable organizations to address the ever-evolving challenges and opportunities in their industries. Our commitment to innovation, excellence, and customer-centricity has established us as a leader in the realm of digital transformation."
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "clientTestimonial": {
+      "description": "We are excited to partner with ViitorCloud to deliver our hotel management solution through the MariDeal Partners Portal. Their expertise in the IT industry and commitment to delivering high-quality solutions made them the ideal partner for this project. We look forward to continuing our partnership to provide our customers with a seamless and efficient experience that meets their needs and exceeds expectations.",
+      "clientName": "MariDeal Team,"
+    },
+
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MariDeal, a leading travel and hospitality platform in Mauritius, offers last-minute deals on hotels, villas, spas, and more, exclusively to Mauritian Citizens and Residents. To enhance collaboration with its hotel partners, MariDeal sought a solution that would allow its partners to manage and optimize their properties more efficiently. The MariDeal Partners Portal was developed to give hotel partners detailed insights into their business performance, enabling them to analyze data, manage day-to-day operations, and make profitable decisions. The Partners Portal serves as an extension of the main MariDeal platform, allowing partners to monitor their online presence, manage properties, update deals, review revenue, and more, from a single dashboard. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The key objective of the Partners Portal was to provide MariDeal's partners with an easy-to-use platform that could give them full visibility into their property performance. The platform was designed to streamline operations, provide valuable insights through data analytics, and support decision-making processes that could drive long-term growth. Partners needed a portal that would not only help them manage their business but also allow them to plan for future expansions based on real-time insights.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Before the development of the MariDeal Partners Portal, hotel partners faced difficulties managing their properties across multiple tools. They lacked a consolidated view of their revenue streams, reservations, and ongoing deals, which made decision-making more complicated. The absence of a centralized communication system between partners and MariDeal further slowed down the business processes.The main challenges were: ",
+              "video": "/video/hire-banner.mp4",
+              "image": ""
+            },
+            {
+              "title": "Centralized Data Access:",
+              "description": "Partners needed a dashboard that would consolidate key metrics like revenue, bookings, and customer ratings across all their properties.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Communication Ease:",
+              "description": "A seamless communication channel between MariDeal and its partners was required for handling day-to-day inquiries and resolving issues quickly.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Efficient Deal Management:",
+              "description": "The platform needed to offer partners a way to easily update deals, manage coupons, stop sales, and make other time-sensitive adjustments based on current occupancy or booking status.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why MariDeal Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MariDeal chose ViitorCloud for the development of their Partners Portal due to their experience in building scalable web platforms tailored for the travel and hospitality industry. ViitorCloud's expertise in Laravel development and third-party API integration, such as the Sabre Sync API, ensured that the portal would be capable of handling large datasets and real-time updates. Additionally, the team’s ability to deliver customized solutions that could evolve with the business made ViitorCloud the ideal partner for this project.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "The Solution",
+          "innerDetail": [
+            {
+              "title": "Comprehensive Dashboard:",
+              "description": "ViitorCloud designed multiple dashboards that provide detailed insights into various aspects of the business, such as revenue, bookings, and customer ratings. This allows partners to track their property’s performance with ease and plan for future growth.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Performance Metrics & Forecasting",
+              "description": "The portal includes features for reviewing revenue, forecasting growth, and benchmarking performance against industry standards. This helps partners make informed decisions based on data-driven insights.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Deal and Coupon Management",
+              "description": "Partners can now update deals, manage coupons, and review current bookings with just a few clicks. The Stop Sales feature enables partners to quickly halt the sales of rooms or services during peak occupancy periods.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Robust Data Handling:",
+              "description": "The platform was built to handle large datasets and real-time updates, ensuring smooth performance even with high traffic volumes and large amounts of transactional data.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Third-Party API Integration:",
+              "description": "The platform integrated with multiple APIs, including Magento for eCommerce, Calendar Integration, and Sabre Sync API for synchronized bookings and availability updates.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Operational Migration",
+              "description": "ViitorCloud successfully migrated all operational components from Magento to Laravel, ensuring better scalability, performance, and flexibility for the platform.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "Technology Stack": [
+                {
+                  "subTitle": "Frontend:",
+                  "logos": [
+                    {
+                      "altName": "CSS",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "Java Script",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "HTML",
+                      "path": "/images/ai/keras.svg"
+                    }
+                  ]
+                },
+
+                {
+                  "subTitle": "Backend:",
+                  "logos": [
+                    {
+                      "altName": "Laravel",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "Livewire",
+                      "path": "/images/ai/keras.svg"
+                    }
+                  ]
+                },
+                {
+                  "subTitle": "Database:",
+                  "logos": [
+                    {
+                      "altName": "MYSQL",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "AWS",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "RDS",
+                      "path": "/images/ai/keras.svg"
+                    }
+                  ]
+                },
+                {
+                  "subTitle": "Cloud Architecture:",
+                  "logos": [
+                    {
+                      "altName": "Micro level service with ECS Farget",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "SNS",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "RDS",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "Lambda",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "SES",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "ECR",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "ESC",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "Amplify",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "S3",
+                      "path": "/images/ai/keras.svg"
+                    }
+                  ]
+                },
+                {
+                  "subTitle": "APIs:",
+                  "logos": [
+                    {
+                      "altName": "Scala JVM Integration",
+                      "path": "/images/ai/keras.svg"
+                    },
+                    {
+                      "altName": "Python Lambda Function",
+                      "path": "/images/ai/keras.svg"
+                    }
+                  ]
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "The Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MariDeal Partners Portal successfully transformed how hotel partners manage their properties. With the platform now fully operational across the Mauritian region, partners have seen significant improvements in operational efficiency and business insights.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "The Solution",
+          "innerDetail": [
+            {
+              "title": "Improved Decision-Making",
+              "description": "The dashboard’s detailed insights into revenue, bookings, and customer ratings enabled partners to make better, data-driven decisions, resulting in improved deal management efficiency.",
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "Enhanced Communication",
+              "description": "The Conversation Panel feature reduced the average response time to partner inquiries, leading to smoother day-to-day operations.",
+              "video": "",
+              "image": ""
+            },
+
+            {
+              "title": "Streamlined Operations",
+              "description": "By consolidating multiple management tools into one platform, partners saved valuable time on administrative tasks, significantly boosting productivity.",
+              "video": "",
+              "image": ""
+            },
+
+            {
+              "title": "Partner Growth",
+              "description": "MariDeal onboarded over 1,000+ partners, further enhancing its network and offerings.",
+              "video": "",
+              "image": ""
+            },
+
+            {
+              "title": "Global Expansion",
+              "description": "Following the success of the Partners Portal, MariDeal is now planning to launch its MariDeal Global platform, expanding beyond Mauritius to offer services worldwide.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Next Steps",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "With the Partners Portal fully operational in Mauritius, MariDeal is now preparing to expand its services globally with the launch of MariDeal Global. ViitorCloud will continue to support the development of new features and functionalities as MariDeal grows into international markets.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MariDeal Partners Portal exemplifies how digital transformation can simplify operations and provide actionable insights in the travel and hospitality industry. With comprehensive dashboards, real-time updates, and a streamlined communication system, the platform is now an integral tool for MariDeal’s hotel partners. Looking to build a similar solution for your business? Contact ViitorCloud today to learn how we can help you create a data-driven platform that delivers results.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "Technical Consulting" },
+            { "title": "Dedicated Hire Team" },
+            { "title": "UI/UX Design" },
+            { "title": "DevOps Solutions" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Information Technology" }]
+        }
+      ],
+      "clientTestimonial": {
+        "description": "We are excited to partner with ViitorCloud to deliver our hotel management solution through the MariDeal Partners Portal. Their expertise in the IT industry and commitment to delivering high-quality solutions made them the ideal partner for this project. We look forward to continuing our partnership to provide our customers with a seamless and efficient experience that meets their needs and exceeds expectations.",
+        "clientName": "MariDeal Team,"
+      }
+    }
+  }
+}

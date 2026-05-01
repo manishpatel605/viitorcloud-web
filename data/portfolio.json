@@ -1,0 +1,691 @@
+{
+  "head": {
+    "title": "Portfolio | Web and App development Portfolios | ViitorCloud",
+    "content": "Our Portfolio shows some of our top class web, mobile and software solution work for you. Portfolios will help you with your technology project decision.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/portfolio/",
+    "ogTitle": "Portfolio | Web and App development Portfolios | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/portfolio/",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Our Portfolio shows some of our top class web, mobile and software solution work for you. Portfolios will help you with your technology project decision.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Portfolio | Web and App development Portfolios | ViitorCloud",
+    "twitterDescription": "Our Portfolio shows some of our top class web, mobile and software solution work for you. Portfolios will help you with your technology project decision.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Portfolio | Web and App development Portfolios | ViitorCloud",
+      "ratingValue": "4.9",
+      "ratingCount": 1219
+    },
+    "hero": {
+      "bgImage": "/media/images/portfolio/banner.webp",
+      "bgImageMobile": "/media/images/portfolio/banner-m.webp",
+      "title": "Portfolio",
+      "description": "Creative work focused to deliver results, digital experience that achieve results"
+    },
+
+    "winningDigital": {
+      "filterTab": {
+        "offeringsList": [
+          {
+            "value": "Artificial Intelligence",
+            "label": "Artificial Intelligence"
+          },
+          {
+            "value": "Cloud",
+            "label": "Cloud"
+          },
+          {
+            "value": "Cutting-edge Games",
+            "label": "Cutting-edge Games"
+          },
+          {
+            "value": "Data and Analytics",
+            "label": "Data and Analytics"
+          },
+          {
+            "value": "Digital Experiences",
+            "label": "Digital Experiences"
+          },
+          {
+            "value": "Digital Transformation",
+            "label": "Digital Transformation"
+          },
+          {
+            "value": "Immersive Experiences",
+            "label": "Immersive Experiences"
+          },
+          {
+            "value": "Metaverse",
+            "label": "Metaverse"
+          },
+          {
+            "value": "Product",
+            "label": "Product"
+          },
+          {
+            "value": "Technology Consulting",
+            "label": "Technology Consulting"
+          }
+        ],
+        "industryList": [
+          {
+            "value": "Art & Culture",
+            "label": "Art & Culture"
+          },
+          {
+            "value": "Aviation",
+            "label": "Aviation"
+          },
+          {
+            "value": "Ecommerce, FMCG & Retail",
+            "label": "Ecommerce, FMCG & Retail"
+          },
+          {
+            "value": "Education",
+            "label": "Education"
+          },
+          {
+            "value": "Energy Sector",
+            "label": "Energy Sector"
+          },
+          {
+            "value": "Entertainment",
+            "label": "Entertainment"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Gaming",
+            "label": "Gaming"
+          },
+          {
+            "value": "Healthcare, Fitness & Sports",
+            "label": "Healthcare, Fitness & Sports"
+          },
+          {
+            "value": "Information Technology",
+            "label": "Information Technology"
+          },
+          {
+            "value": "Logistics",
+            "label": "Logistics"
+          },
+          {
+            "value": "Manufacturing",
+            "label": "Manufacturing"
+          },
+          {
+            "value": "Mining",
+            "label": "Mining"
+          },
+          {
+            "value": "News & Media",
+            "label": "News & Media"
+          },
+
+          {
+            "value": "Non-Profit/Philanthropy/CSR",
+            "label": "Non-Profit/Philanthropy/CSR"
+          },
+          {
+            "value": "Professional Services/Human Capital",
+            "label": "Professional Services/Human Capital"
+          },
+          {
+            "value": "Public Sector",
+            "label": "Public Sector"
+          },
+          {
+            "value": "Real Estate",
+            "label": "Real Estate"
+          },
+          {
+            "value": "Social Media",
+            "label": "Social Media"
+          },
+          {
+            "value": "Travel and Hospitality",
+            "label": "Travel and Hospitality"
+          }
+        ]
+      },
+      "title": "Crafting winning digital experiences",
+      "storyCards": [
+        {
+          "title": "Versatile appointment booking software for seamless scheduling",
+          "imgPath": "/images/portfolio/calenso-platform.webp",
+          "path": "/report/the-impact-of-ai-on-different-industries",
+          "category": ["Information Technology", "Digital Transformation"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Your personalized pain relief guide",
+          "imgPath": "/images/portfolio/calopad-app.webp",
+          "category": [
+            "Healthcare, Fitness & Sports",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Automate your real estate transaction with AI",
+          "imgPath": "/images/portfolio/klaviss.webp",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/",
+          "category": ["Real Estate", "Digital Transformation"],
+          "displayCategory": "Real Estate"
+        },
+        {
+          "title": "The platform putting people & their skills first",
+          "imgPath": "/images/portfolio/globe-24-7.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Professional Services/Human Capital",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Professional Services/Human Capital"
+        },
+        {
+          "title": "A digital musuem regarding sikh community for educating the youngsters about the culture and the history.",
+          "imgPath": "/images/portfolio/digital-sikh-history-museum.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Platform that will encorage the visitiors for enviroment conservation",
+          "imgPath": "/images/portfolio/saseane-connect.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Education", "Digital Experiences"],
+          "displayCategory": "Education"
+        },
+        {
+          "title": "A Platform which contribute for the charity.",
+          "imgPath": "/images/portfolio/five-to-life.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Non-Profit/Philanthropy/CSR", "Digital Transformation"],
+          "displayCategory": "Non-Profit/Philanthropy/CSR"
+        },
+        {
+          "title": "Data-driven personalization: tailoring the e-commerce experience",
+          "imgPath": "/images/portfolio/dune-d.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Data and Analytics"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "Beyond keywords: Image & text search for eCommerce",
+          "imgPath": "/images/portfolio/gallery-ai-search-3d-model-constructions.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Artificial Intelligence"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "Streamlining healthcare operations: a custom-built platform for efficiency",
+          "imgPath": "/images/portfolio/logix-health.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Healthcare, Fitness & Sports",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Drive hotel booking growth & optimize performance",
+          "imgPath": "/images/portfolio/mari-deal-mu-partners-portal.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Digital Transformation"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "Location-based e-commerce marketing platform for driving sales",
+          "imgPath": "/images/portfolio/shelly-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Professional Services/Human Capital",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Professional Services/Human Capital"
+        },
+        {
+          "title": "Empowering employee wellbeing: the all-in-one corporate wellness platform",
+          "imgPath": "/images/portfolio/wellbase-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Healthcare, Fitness & Sports",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "See your sales clearly: the eCommerce dashboard built for growth",
+          "imgPath": "/images/portfolio/business-dashboard.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Digital Transformation"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "Streamline user consent for SMS marketing: Your compliant chatbot partner",
+          "imgPath": "/images/portfolio/mr-blue.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Information Technology", "Artificial Intelligence"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Digital asset management portal with better UI",
+          "imgPath": "/images/portfolio/flash-90.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Digital Transformation"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "Portal for indian famouse sari, handloom and handicraft treasures, state by state!",
+          "imgPath": "/images/portfolio/my-sari-my-pride-nhdc.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Digital Experiences"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "Explore India's art and photography museum online.",
+          "imgPath": "/images/portfolio/map-india-official-portal.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Endless shooting adventure with mixed reality FPS RPG game.",
+          "imgPath": "/images/portfolio/hawk-eye-archer-jio-glass.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Gaming", "Cutting-edge Games"],
+          "displayCategory": "Gaming"
+        },
+
+        {
+          "title": "Experience real estate properties through captivating holographic digital twins",
+          "imgPath": "/images/portfolio/sg-imperial-88a-holoexp.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Real Estate", "Immersive Experiences"],
+          "displayCategory": "Real Estate"
+        },
+        {
+          "title": "Empower employee engagement with AI-driven holographic selfies in events.",
+          "imgPath": "/images/portfolio/pwc-holo-selfiee-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment", "Immersive Experiences"],
+          "displayCategory": "Entertainment"
+        },
+        {
+          "title": "Engage with vast digital museum collections on large LED screens.",
+          "imgPath": "/images/portfolio/map-cumulus-collection-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Revolutionize insurance adjuster training with MR-Hololens technology.",
+          "imgPath": "/images/portfolio/plrb-hololens-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Real Estate", "Immersive Experiences"],
+          "displayCategory": "Real Estate"
+        },
+        {
+          "title": "VR game lobby: streamline player management for game centers",
+          "imgPath": "/images/portfolio/veelix-vr-lobby.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Gaming", "Immersive Experiences"],
+          "displayCategory": "Gaming"
+        },
+        {
+          "title": "Virtual reality hair cutting simulation",
+          "imgPath": "/images/portfolio/vr-haircut-training.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Education", "Immersive Experiences"],
+          "displayCategory": "Education"
+        },
+        {
+          "title": "Holographic digital twin: Visualize smart city KPIs and planning seamlessly.",
+          "imgPath": "/images/portfolio/holographic-for-dholera-sir-at.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment", "Immersive Experiences"],
+          "displayCategory": "Entertainment"
+        },
+        {
+          "title": "A virtual lighting a lamp on a large LED screen during the museum inauguration ceremony",
+          "imgPath": "/images/portfolio/map-diya-wall.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Interactive futuristic holographic masterplan simulation for NIA",
+          "imgPath": "/images/portfolio/nia-holographic-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Aviation", "Immersive Experiences"],
+          "displayCategory": "Aviation"
+        },
+        {
+          "title": "Mixed reality experience for sanitation awareness",
+          "imgPath": "/images/portfolio/swachh-bharat-mission.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Immersive Experiences"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "Bringing history to life: The G20 khajuraho holographic experience",
+          "imgPath": "/images/portfolio/g20-khajuraho-holographic-av-experiences.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Immersive Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Holographic digital twin for visualizing airport master plans",
+          "imgPath": "/images/portfolio/gwalior-airport-holographic-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Aviation", "Immersive Experiences"],
+          "displayCategory": "Aviation"
+        },
+        {
+          "title": "Experience real estate properties through captivating holographic digital twins",
+          "imgPath": "/images/portfolio/signature-global-holographic-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Real Estate", "Immersive Experiences"],
+          "displayCategory": "Real Estate"
+        },
+        {
+          "title": "An application with Real-time image processing for online teaching with Osmo projectors.",
+          "imgPath": "/images/portfolio/projector-20.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Education", "Digital Experiences"],
+          "displayCategory": "Education"
+        },
+        {
+          "title": "An digital experience for easy and fast sale  in real estate",
+          "imgPath": "/images/portfolio/so-real.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Real Estate", "Product"],
+          "displayCategory": "Real Estate"
+        },
+        {
+          "title": "UI/UX design for online gaming platforms: Elevate your new season sales",
+          "imgPath": "/images/portfolio/items4-money-gameforge-ux.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Gaming", "Digital Experiences"],
+          "displayCategory": "Gaming"
+        },
+        {
+          "title": "A virtual lighting a lamp on a large LED screen.",
+          "imgPath": "/images/portfolio/adwaith-lakshmi-light-a-lamp.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Holographic experience highlighting women's contributions in society",
+          "imgPath": "/images/portfolio/g20-goa.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Immersive Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Immersive holographic experience showcasing the importance of gut health and detoxification.",
+          "imgPath": "/images/portfolio/jni-led-screen-experience.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Healthcare, Fitness & Sports", "Digital Experiences"],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Digital experience showcasing museum's collection of digital greetings to visitors",
+          "imgPath": "/images/portfolio/map-digital-greetings-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Application for seamless transition between digital exhibitions in museum",
+          "imgPath": "/images/portfolio/map-led-screen-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "Content generation interface for museum's digital gallery",
+          "imgPath": "/images/portfolio/map-sasken-gallery-configurator.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Digital Experiences"],
+          "displayCategory": "Art & Culture"
+        },
+        {
+          "title": "AI-powered search application: Explore museum collections by drawing shapes",
+          "imgPath": "/images/portfolio/map-shape-pattern-serach-app.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture", "Artificial Intelligence"],
+          "displayCategory": "Art & Culture"
+        },
+
+        {
+          "title": "Statistics-driven VR simulations for teacher training",
+          "imgPath": "/images/portfolio/teacher-training.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Education", "Immersive Experiences"],
+          "displayCategory": "Education"
+        },
+        {
+          "title": "Crafting a mascot for the mining industry embodying the company's vision and mission",
+          "imgPath": "/images/portfolio/texmin-mascot-design.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Mining", "Digital Experiences"],
+          "displayCategory": "Mining"
+        },
+        {
+          "title": "AI-powered video chat bot for interactive training via question and answer sessions",
+          "imgPath": "/images/portfolio/texmin-mine-gpt.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Mining", "Artificial Intelligence"],
+          "displayCategory": "Mining"
+        },
+        {
+          "title": "Web base interactive trivia :  promoting India's favorite brand's instant soft drink mix.",
+          "imgPath": "/images/portfolio/rasna-chhota-bheem.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Gaming", "Cutting-edge Games"],
+          "displayCategory": "Gaming"
+        },
+
+        {
+          "title": "Exclusive digital tree plantation experience for VIP guests.",
+          "imgPath": "/images/portfolio/biocon-virtual-tree-plantation.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Healthcare, Fitness & Sports", "Digital Experiences"],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Platform for seamless distribution of experiential content.",
+          "imgPath": "/images/portfolio/cuenect.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment", "Product"],
+          "displayCategory": "Entertainment"
+        },
+        {
+          "title": "Never miss game day again: Find & book your perfect sports venue in seconds",
+          "imgPath": "/images/portfolio/amplify.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Healthcare, Fitness & Sports",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Travel tips that matter. Share the best with your besties",
+          "imgPath": "/images/portfolio/tavelio.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Travel and Hospitality"],
+          "displayCategory": "Travel and Hospitality"
+        },
+        {
+          "title": "Digital asset management portal with better UI",
+          "imgPath": "/images/portfolio/royal-navy.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["News & Media", "Digital Transformation"],
+          "displayCategory": "News & Media"
+        },
+        {
+          "title": "Bridging global tech gaps in agriculture. Monitor your pets through digitalization",
+          "imgPath": "/images/portfolio/cow-monitor.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Healthcare, Fitness & Sports", "Cloud"],
+          "displayCategory": "Healthcare, Fitness & Sports"
+        },
+        {
+          "title": "Revolutionize the way the film industry works and transitions into the digital world",
+          "imgPath": "/images/portfolio/abc-talkies.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment", "Digital Transformation"],
+          "displayCategory": "Entertainment"
+        },
+        {
+          "title": "A platform to verify the users cruicial documents.",
+          "imgPath": "/images/portfolio/verify-chain.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Information Technology", "Digital Transformation"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Exclusive CRM tailored for the civil industry, designed to generate automated reports",
+          "imgPath": "/images/portfolio/milestone.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Manufacturing", "Digital Transformation"],
+          "displayCategory": "Manufacturing"
+        },
+        {
+          "title": "WordPress site featuring detailed multi-page microsites for each property.",
+          "imgPath": "/images/portfolio/avms.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Digital Experiences"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "One-Stop gift shop - Website and admin for effortless business management",
+          "imgPath": "/images/portfolio/gift-a-bliss.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Digital Transformation"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "A social media platform for Jain Community",
+          "imgPath": "/images/portfolio/global-jain.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Social Media", "Digital Transformation"],
+          "displayCategory": "Social Media"
+        },
+        {
+          "title": "A platform that connects users with skilled service providers for all their needs.",
+          "imgPath": "/images/portfolio/home-finch.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": [
+            "Professional Services/Human Capital",
+            "Digital Transformation"
+          ],
+          "displayCategory": "Professional Services/Human Capital"
+        },
+        {
+          "title": "A web and mobile platform that offers dynamic market place for trading and shopping.",
+          "imgPath": "/images/portfolio/alkmy.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Ecommerce, FMCG & Retail", "Digital Experiences"],
+          "displayCategory": "Ecommerce, FMCG & Retail"
+        },
+        {
+          "title": "Smart Home control: Mobile and TV apps manage physical devices for a connected home.",
+          "imgPath": "/images/portfolio/greencloud.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Energy Sector", "Digital Experiences"],
+          "displayCategory": "Energy Sector"
+        },
+        {
+          "title": "A platform built for NGO for managing activities, users and decision makings. ",
+          "imgPath": "/images/portfolio/kipaki.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Non-Profit/Philanthropy/CSR", "Digital Transformation"],
+          "displayCategory": "Non-Profit/Philanthropy/CSR"
+        },
+        {
+          "title": "A platform for dead crypto currencies, designed to add a dash of humor and spookiness to the digital graveyard.",
+          "imgPath": "/images/portfolio/shitcoin-graveyard.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Information Technology", "Digital Experiences"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "One centralized platform through which users get engagded with various integractive news from various countries.",
+          "imgPath": "/images/portfolio/newspicking.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["News & Media", "Digital Transformation"],
+          "displayCategory": "News & Media"
+        },
+        {
+          "title": "Technical consultancy provide for government data structure to manage duplicate datas.",
+          "imgPath": "/images/portfolio/wcd.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Technology Consulting"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "Match Me - Platform which connects people around the world",
+          "imgPath": "/images/portfolio/gopib.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Travel and Hospitality", "Digital Transformation"],
+          "displayCategory": "Travel and Hospitality"
+        },
+        {
+          "title": "Holographic cockpit walkthrough experience",
+          "imgPath": "/images/portfolio/cockpit.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Aviation", "Digital Experiences"],
+          "displayCategory": "Aviation"
+        },
+        {
+          "title": "Captivate visitors at experience center with immersive gaming experiences.",
+          "imgPath": "/images/portfolio/cscl-experiences.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Public Sector", "Digital Experiences"],
+          "displayCategory": "Public Sector"
+        },
+        {
+          "title": "A Unity asset designed to generate dynamic pie charts tailored for enterprise use",
+          "imgPath": "/images/portfolio/interactive-bar-chart.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment", "Product"],
+          "displayCategory": "Entertainment"
+        },
+        {
+          "title": "A Unity asset designed to generate dynamic bar charts tailored for enterprise use",
+          "imgPath": "/images/portfolio/interactive-pie-chart.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Entertainment ", "Product"],
+          "displayCategory": "Entertainment "
+        },
+        {
+          "title": "An online platform for hosting virtual meetups, conference calls, seminars, and exhibitions",
+          "imgPath": "/images/portfolio/real-immerse.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Education ", "Product"],
+          "displayCategory": "Education "
+        },
+        {
+          "title": "Immersive digital experience featuring art, music, and holograms.",
+          "imgPath": "/images/portfolio/stanford.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho",
+          "category": ["Art & Culture ", "Immersive Experiences"],
+          "displayCategory": "Art & Culture "
+        }
+      ]
+    },
+
+    "footerText": "Transforming challenges into opportunities with boldness and creativity. Join us if you're ready to turn your passion into impact."
+  }
+}

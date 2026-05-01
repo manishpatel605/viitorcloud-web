@@ -1,0 +1,380 @@
+{
+  "head": {
+    "title": "Microsoft App Development Service - ViitorCloud",
+    "content": "Viitorcloud offers Microsoft Web App DevelopmentServices to provide unparalleled business value to theorganizations. Get Free Quote Today!",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/microsoft-development",
+    "canonicalLink": "https://viitorcloud.com/microsoft-development",
+    "ogTitle": "Microsoft App Development Service India - ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/microsoft-development",
+    "ogDescription": "Viitorcloud offers Microsoft Web & App DevelopmentServices to provide unparalleled business value to theorganizations. Get Free Quote Today!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Microsoft App Development Service - ViitorCloud",
+    "twitterDescription": "Viitorcloud offers Microsoft Web &amp; App DevelopmentServices to provide unparalleled business value to theorganizations. Get Free Quote Today!"
+  },
+  "body": {
+    "schema": {
+      "name": "Microsoft App Development Service India - ViitorCloud",
+      "ratingValue": "4.5",
+      "ratingCount": 955
+    },
+    "hero": {
+      "title": {
+        "first": "Microsoft",
+        "second": "Development Service"
+      },
+      "headingTop": "COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Hire Microsoft Application Development Services in India",
+      "description": "",
+      "iconList": [
+        {
+          "icon": "OpenSourceCustomization",
+          "label": "Open Source Customization",
+          "link": "/services/open-source-customization"
+        },
+        {
+          "icon": "Windows",
+          "label": "Microsoft Development",
+          "link": "/services/microsoft-development"
+        },
+        {
+          "icon": "AndroidIc",
+          "label": "Android App Development",
+          "link": "/services/android-app-development"
+        },
+        {
+          "icon": "IosIc",
+          "label": "Ios App Development ",
+          "link": "/services/ios-app-development"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Our Microsoft",
+        "second": "Development Service"
+      },
+      "content": [
+        "",
+        "Enhancing Convergence with the New Age Data Ecosystems. Microsoft Development services comprising of Microsoft based website and application development, are known to offer unparalleled business value to the organizations looking forward to survive viably in the global market. With advances and innovations in the enabling technologies like cloud and mobility, Microsoft holds a great potential for delivering the value to the customers.",
+        "Microsoft web development has already taken the world by storm and the additional services introduced by Microsoft under its cloud & mobility offerings can help businesses transform their entire portfolio and individual applications for taking the optimum business advantage. Today, organizations require differentiating, fit for purpose and meaningful apps which can support their key business processes efficiently."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our Microsoft Development Services",
+        "second": "Include"
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/services-inner/microsoft-development/icon1.svg",
+          "title": "Microsoft Website Development"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon2.svg",
+          "title": "Microsoft Web Application Development"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon3.svg",
+          "title": "Microsoft Web API Development"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon4.svg",
+          "title": "Enterprise Application Integration "
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon5.svg",
+          "title": "Business Activity Monitoring"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon6.svg",
+          "title": "Microsoft Customised Solutions Development"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon7.svg",
+          "title": "Hire Dedicated Microsoft Developers"
+        },
+
+        {
+          "img": "/images/services-inner/microsoft-development/icon8.svg",
+          "title": "Microsoft Software Integration Services"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon9.svg",
+          "title": "UI/UX Development Services"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon10.svg",
+          "title": "SharePoint Development Services"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon11.svg",
+          "title": "End-to-End Application Development Services"
+        },
+        {
+          "img": "/images/services-inner/microsoft-development/icon12.svg",
+          "title": "Application Lifecycle Management Services"
+        }
+      ]
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Portfolio Highlights",
+        "second": ""
+      },
+      "button": "ready to get started",
+      "content": "Explore our vast collection of successful projects, showcasing our expertise and innovation. Our technology services are designed to help your business succeed.",
+      "sliderImages": [
+        {
+          "path": "/images/services-inner/microsoft-development/Gopib-Css3.jpg",
+          "name": "gopib"
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "key Benefits of choosing us",
+        "second": ""
+      },
+      "content": "",
+      "benefits": [
+        {
+          "title": "Unmatched Industry Expertise",
+          "content": "Drawing from our industry aligned processes and wealth of industry expertise; we develop the finest web and app solutions."
+        },
+        {
+          "title": "Vast Experience in Microsoft Development",
+          "content": "Our experience across a wide array of Microsoft technologies and platforms ensures that we deliver innovative and customized Microsoft app development and website design services."
+        },
+        {
+          "title": "Unparalleled Web and Application Upgradation",
+          "content": "We are experts in revising the current Microsoft web & app solutions for accommodating changes as per the dynamically changing business trends."
+        },
+        {
+          "title": "Industrialized delivery model",
+          "content": "We adopt an exhaustive industrialized delivery model approach for developing end-to-end web solutions capable of bringing the desired results."
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated developers today. Lets' start your development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "img": "/media/images/readytoget.webp"
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "How We Work As A Microsoft Development Service Provider",
+        "second": ""
+      },
+      "content": "",
+      "contentList": [
+        "Our Microsoft developers possess an exhaustive knowledge of the proven development methodologies and industry best practices, which they leverage for developing websites and applications. ",
+        "We, then start working on tailored software solutions which ideally fit your exact business needs.",
+        "The developed software solutions are checked for quality and flawlessness, and are optimised for performance and ease of use."
+      ]
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs",
+          "second": ""
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "When you choose this model, you need to provide us with comprehensive details of your project. Based on it, we will provide a detailed project plan with fixed costing and deadlines. Project-based payments ensure transparency throughout the project, but it isn’t ideal for large-scale projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "If your project strategy, scope, and technology requirements are not yet fixed, choose our hourly pricing model as it provides flexibility for such dynamic development projects. In this model, you need to pay based on the working hours required to complete your project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps. We have a dedicated team always ready to assist you in selecting the right experts for your project's success.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free!",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Select Developers",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Team integration",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Team scaling",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Our Related Services",
+      "slideImages": [
+        {
+          "url": "/open-source-customization",
+          "path": "",
+          "alt": "Open Source Customization Service"
+        },
+        {
+          "url": "/microsoft-development",
+          "path": "",
+          "alt": "Microsoft Development"
+        },
+        {
+          "url": "/android-app-development",
+          "path": "",
+          "alt": "Android App Development"
+        },
+        {
+          "url": "/ios-app-development",
+          "path": "",
+          "alt": "iOS App Development"
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How to Patent an Idea for an App? Only Guide You Need to Refer",
+          "subTitle": "13th June, 2023 | By Vishal Rajpurohit",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage Blockchain technology to grow, develop and achieve new business avenues. The blockchain is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/How-to-Patent-an-Idea-for-an-App-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-patent-an-idea-for-an-app/"
+        },
+        {
+          "number": "02",
+          "title": "The Changing Face of Mobile App Development",
+          "subTitle": "13th November, 2021 | By Vishal Shukla",
+          "content": "Modern technologies like AI, virtual reality, and IoT have faced many developments and this all results in the changing face of Mobile App Development",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/11/The-Changing-Face-of-Mobile-App-Development-Thumbnil.jpg",
+          "path": "https://viitorcloud.com/blog/changing-the-face-of-mobile-app-development/"
+        },
+        {
+          "number": "03",
+          "title": "Microsoft Proposes Blockchain Tech for Decentralizing Digital Identities",
+          "subTitle": "June 28, 2018   | By Vishal Shukla",
+          "content": "Find out the benefits and risks of nearshore mobile app development in Mexico, and how to choose the right software development outsourcing partner.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2018/06/Microsoft-ProposesThumbnail.jpg",
+          "path": "https://viitorcloud.com/blog/microsoft-proposes-blockchain-technology/"
+        }
+      ]
+    }
+  }
+}

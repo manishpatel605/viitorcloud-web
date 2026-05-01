@@ -1,0 +1,337 @@
+{
+  "head": {
+    "title": "Digital Sikh History Museum | ViitorCloud  ",
+    "content": "Explore Sikh heritage digitally with the Digital Sikh History Museum. Access artifacts, stories, and traditions through a fully responsive, secure platform. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/dshm",
+    "ogTitle": "Digital Sikh History Museum | ViitorCloud  ",
+    "ogUrl": "https://viitorcloud.com/case-studies/dshm",
+    "ogDescription": "Explore Sikh heritage digitally with the Digital Sikh History Museum. Access artifacts, stories, and traditions through a fully responsive, secure platform. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Digital Sikh History Museum | ViitorCloud  ",
+    "twitterDescription": "Explore Sikh heritage digitally with the Digital Sikh History Museum. Access artifacts, stories, and traditions through a fully responsive, secure platform. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": " Digital Sikh History Museum (DSHM): Immersive Sikh Heritage ",
+      "bgImage": "/media/images/case-study/dshm.webp",
+      "bgImageMobile": "/media/images/case-study/dshm.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "Physiotherapy App is a health-care mobile application that helps users get rid of body pain by suggesting exercises based on their pain areas. ",
+        "Users can register and input information about the specific areas of their body experiencing pain and receive personalized exercise therapy recommendations. ",
+        "Users can also access healthcare blogs or newsletters, community groups, and products through the app. ",
+        "The app aims to enhance the physiotherapy experience for end-users by offering superior exercise recommendations, raising awareness about healthcare, selling products, and fostering engagement. "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The primary objective of the client was to create a user-friendly and effective mobile application that provides remote physiotherapy services and products to users suffering from various body pain issues.   "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "We provided with the two plans for the users: the standard plan and the service plan ",
+        "The standard plan works well for people who feel confident managing their pain and fitness on their own. With this plan, you can create your own pain diary, get exercises in the app based on the provided pain details, and access blog posts, community groups, and products. It's more affordable and flexible because you don't have to pay for a therapist or schedule appointments. ",
+        "The service-based plan is better for those who need more help managing their pain and fitness. You can consult with a therapist, chat with them anytime, and receive personalized therapy plans tailored to your specific needs and goals. This plan offers more guidance and support to help you succeed."
+      ],
+      "details": [
+        {
+          "title": "Personalized Exercise Recommendations ",
+          "description": "Providing personalized exercise therapy suggestions based on the user’s profile, specific areas of body pain, using digital technology to customize the user experience and improve health outcomes "
+        },
+        {
+          "title": "Remote Physiotherapy Services ",
+          "description": "The webapp allows users to access different therapy and exercise plans, advice from therapists by engaging in chat-based support by offering remote physiotherapy services "
+        },
+        {
+          "title": "Community Engagement ",
+          "description": "Facilitating community interaction through group forums, enabling users to share experiences, interact with health experts, and receive healthcare advice, to foster engagement and knowledge sharing. "
+        },
+        {
+          "title": "eCommerce Integration  ",
+          "description": "To provide easy access and convenient purchase options to products; the webapp portal integrates with Shopify and enhances the user experience  "
+        },
+        {
+          "title": "Chatbot Integration ",
+          "description": "The integration of ChatGPT will demonstrate the use of artificial intelligence and natural language processing to enhance the user support and interactions within the portal. "
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "Physiotherapy App has been a game-changer for our business and our customers. We have seen a significant change in our sales, as well as a positive impact on our brand reputation and awareness. Our customers appreciate the personalized and convenient service, the quality, and the supportive and engaging community. It has truly revolutionized the way people access and experience physiotherapy.",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image",
+      "clientName": "- Michael Breiter, CEO of Physiotherapy App"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Specifically designed registration setup questionnaire to get final pain relief exercise suggestions.   ",
+        "User-friendly design to easy understanding of exercise sessions and track their progress of it. ",
+        "Easy access to Physiotherapy Shopify products to create a better purchase experience.   ",
+        "Blog section to make users aware of some health and pain-related information.   ",
+        "Community groups connect with Health experts and people with the same pain area where users can share their experience, interact by posting/commenting their thoughts and get health care advice. "
+      ],
+      "description": [
+        "We provided good logic building through backend development solutions with NodeJS technology. Along with it our frontend solution is enhancing the app view and making the application user-friendly with React & ionic technology.   "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "The app successfully delivered its objective of enhancing the physiotherapy experience for end-users by offering superior exercise recommendations, raising awareness about healthcare, selling products, and fostering engagement.  ",
+        "The app also generated significant revenue and growth for the client, as well as positive feedback and loyalty from the customers.",
+        "The app demonstrated the potential of remote physical therapy as a viable and beneficial alternative to traditional physiotherapy methods.   "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Digital Sikh History Museum (DSHM) serves as an immersive digital repository, providing a unique experience for global visitors to explore Sikh artifacts, stories, and traditions. ViitorCloud was tasked with developing and deploying a comprehensive platform, including a website, mobile app, content management system (CMS), backend system, and cloud infrastructure to create a seamless and interactive digital experience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary objectives for the Digital Sikh History Museum project included:  ",
+              "points": [
+                {
+                  "title": "Website Development: ",
+                  "description": "Create a fully responsive website that works across all devices."
+                },
+                {
+                  "title": "Mobile App Development: ",
+                  "description": "Develop an interactive mobile app for iOS and Android."
+                },
+                {
+                  "title": "CMS and Backend Development: ",
+                  "description": "Implement a secure CMS for efficient management of artifacts, exhibitions, and user-contributed content."
+                },
+                {
+                  "title": "Cloud Infrastructure Setup: ",
+                  "description": "Provide cloud support, optimization, and ensure information security."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges arose during the project:  ",
+              "points": [
+                {
+                  "title": "Understanding the Museum Industry: ",
+                  "description": "Gaining insights into the unique needs and practices within the museum sector."
+                },
+                {
+                  "title": "Pain Points of Museums: ",
+                  "description": "Identifying and addressing the common challenges faced by museums, such as artifact management and digital engagement."
+                },
+                {
+                  "title": "Aligning Design Ideas: ",
+                  "description": "Ensuring that the design concept resonates with the client’s vision while maintaining an educational and immersive experience."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "description": "ViitorCloud approached the Digital Sikh History Museum project with a multi-faceted solution:  ",
+              "points": [
+                {
+                  "title": "Website Development: ",
+                  "description": " Designed a fully responsive website that functions seamlessly across desktops, tablets, and mobile devices. Focused on an intuitive user interface with engaging visuals to present Sikh history and cultural artifacts. "
+                },
+                {
+                  "title": "Mobile App Development: ",
+                  "description": " Developed an Ionic-based mobile application for iOS and Android, offering users on-the-go access to museum content. Implemented features like interactive exhibits, educational modules, and artifact exploration for an engaging user experience. "
+                },
+                {
+                  "title": "CMS and Backend Development: ",
+                  "description": " Built a robust and secure CMS to enable the management of artifacts, exhibitions, and user-generated content.Enabled administrators to update content in real-time and maintain an extensive digital archive.  "
+                },
+                {
+                  "title": "Cloud Infrastructure and Security: ",
+                  "description": " Optimized the cloud infrastructure by setting up rules, policies, and custom functions. Conducted a comprehensive security audit to ensure compliance with best practices for data protection and information security. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client, distinguished gastroenterologist and leader in healthcare, envisioned a digital platform to preserve and celebrate Sikh heritage. As the first Sikh president-elect of the California Medical Association, he sought to create an accessible, engaging, and educational experience for global audiences to learn about Sikh history and culture.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition   ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Digital Sikh History Museum provides several benefits, including: ",
+              "video": "",
+              "points": [
+                {
+                  "title": "Seamless Multi-Platform Access: ",
+                  "description": "Visitors can explore Sikh history on desktops, tablets, and mobile devices."
+                },
+                {
+                  "title": "Engaging Content Management: ",
+                  "description": "The CMS allows for efficient artifact management, ensuring up-to-date and accurate presentations."
+                },
+                {
+                  "title": "Enhanced User Interaction: ",
+                  "description": "Interactive exhibits and educational modules provide an immersive learning experience."
+                },
+                {
+                  "title": "Scalable Infrastructure: ",
+                  "description": "The cloud setup supports future growth, allowing the museum to expand its digital archive and functionalities."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack ",
+          "innerDetail": [
+            {
+              "points": [
+                { "title": "Frontend:", "description": " Angular" },
+                { "title": "Backend:", "description": " Node.js " },
+                {
+                  "title": "Cloud Infrastructure: ",
+                  "description": "AWS "
+                },
+                {
+                  "title": "Platform: ",
+                  "description": "Web and Mobile (iOS and Android)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "description": " The Digital Sikh History Museum is set to become a central hub for exploring Sikh heritage. The platform provides:  ",
+              "points": [
+                {
+                  "title": "An Immersive Visitor Experience: ",
+                  "description": "Engaging content and interactive features attract visitors from around the world."
+                },
+                {
+                  "title": "Efficient Artifact Management: ",
+                  "description": "The CMS enables administrators to manage content effectively, ensuring accurate and timely updates."
+                },
+                {
+                  "title": "Scalable and Secure Infrastructure: ",
+                  "description": "The cloud setup supports future growth while maintaining robust security standards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion",
+          "innerDetail": [
+            {
+              "description": "The Digital Sikh History Museum project by ViitorCloud has transformed how Sikh community is experienced, offering a digital platform that is both educational and engaging. By leveraging cutting-edge technology, the museum is positioned to preserve and celebrate Sikh heritage for generations to come. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " Mobile App Development" },
+            { "title": " Content Management System (CMS) Development " },
+            { "title": " Cloud Infrastructure Setup" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [
+            { "title": " Education" },
+            { "title": " Non-Profit/Philanthropy/CSR" }
+          ]
+        }
+      ]
+    }
+  }
+}

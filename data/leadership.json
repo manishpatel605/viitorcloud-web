@@ -1,0 +1,245 @@
+{
+  "head": {
+    "title": "ViitorCloud | Our Leadership Team",
+    "content": "ViitorCloud executive team leads with integrity and has broad experience in multiple industries. It ensures we offer innovative, tailored client solutions.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/leadership",
+    "ogTitle": "ViitorCloud | Our Leadership Team",
+    "ogUrl": "https://viitorcloud.com/leadership",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " ViitorCloud executive team leads with integrity and has broad experience in multiple industries. It ensures we offer innovative, tailored client solutions.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "ViitorCloud | Our Leadership Team",
+    "twitterDescription": "ViitorCloud executive team leads with integrity and has broad experience in multiple industries. It ensures we offer innovative, tailored client solutions.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Leadership ViitorCloud",
+      "ratingValue": "4.1",
+      "ratingCount": 1255
+    },
+    "hero": {
+      "bgImage": "/media/images/leadership/new-banner.webp",
+      "bgImageMobile": "/media/images/leadership/new-banner-m.webp",
+      "title": "Leadership Team | Bold. Confident. Innovative.",
+      "description": "Meet our leadership team that drives ViitorCloud's strategic and operational success. "
+    },
+    "innovators": {
+      "title": "Our Executive Team",
+      "description": "ViitorCloud's leadership team is responsible for our strategic vision. Under its leadership, we deliver effective solutions for clients’ present business challenges and help them prepare for the future with confidence. "
+    },
+    "leaders": {
+      "leaderCard": [
+        {
+          "img": "/media/images/leadership/rohit.webp",
+
+          "title": "Rohit Purohit",
+          "subTitle": "CEO",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/purohitrohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorohit",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/purohitrohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "description": [
+            "Rohit brings over 20 years of experience in IT strategy, management consulting, leading cross-functional teams to deliver comprehensive IT solutions across various sectors and continents. ",
+            "Rohit fosters a culture of continuous learning and encourages his team to experiment with new technologies to solve complex client challenges in ever changing world. "
+          ],
+          "quotes": "Our success lies in our ability to translate technology advancements into tangible business value for our clients."
+        },
+        {
+          "img": "/media/images/leadership/vishalr.webp",
+          "title": "Vishal Rajpurohit",
+          "subTitle": "CTO",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/vishalrajpurohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/vishalrajpurohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "description": [
+            "Rohit brings over 20 years of experience in IT strategy, management consulting, leading cross-functional teams to deliver comprehensive IT solutions across various sectors and continents.",
+            "Rohit fosters a culture of continuous learning and encourages his team to experiment with new technologies to solve complex client challenges in ever changing world."
+          ],
+          "quotes": "Our success lies in our ability to translate technology advancements into tangible business value for our clients."
+        },
+        {
+          "img": "/media/images/leadership/rajnish.webp",
+          "title": "Rajneesh Modi",
+          "subTitle": "Director",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/rajneesh-modi-48366a15/",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/rajneesh-modi-48366a15/"
+            }
+          ],
+          "description": [
+            "Rajneesh has around 15 Years of experience in leading & delivering multiple strategy consulting and large digital transformation projects in multiple geographies. He has expertise in defining enterprise standards and aligning industry best practices to deliver next generation digital solutions to business. He comes with a strong understanding in aligning business needs with IT together to improve operations, optimize resources, reduce cost and increase revenue. ",
+            "Rajneesh inspires and motivates his team to work and focus towards a planned objective and continuous learning. He also encourages them to take up responsibilities and grow personally and professionally. "
+          ],
+          "quotes": "We view Digital transformation as a journey, not as a destination and therefore we are always open to embrace change, endure chaos, and emerge transformed. "
+        },
+        {
+          "img": "/media/images/leadership/pritesh.webp",
+          "title": "Pritesh Hathi",
+          "subTitle": "Director of Cloud Services",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/priteshhathi/",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/priteshhathi/"
+            }
+          ],
+          "description": [
+            "Pritesh is a seasoned technology leader with over 20 years of experience in driving technology and innovation across diverse industries globally. ",
+            "Pritesh embodies a hands-on leadership style, integrating himself within his engineering team rather than just managing from above. Through his mentorship and inspirational leadership, Pritesh empowers his engineers to excel and innovate. "
+          ],
+          "quotes": "Delivering technology solutions is part of my DNA, transforming client vision into reality. Leading from the front with humility, clarity and courage."
+        },
+        {
+          "img": "/media/images/leadership/suketu.webp",
+          "title": "Suketu Modi",
+          "subTitle": "Director of Consulting",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/suketu-modi-26a98ba/",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/suketu-modi-26a98ba/"
+            }
+          ],
+          "description": [
+            "Rohit brings over 20 years of experience in IT strategy, management consulting, leading cross-functional teams to deliver comprehensive IT solutions across various sectors and continents.",
+            "Rohit fosters a culture of continuous learning and encourages his team to experiment with new technologies to solve complex client challenges in ever changing world."
+          ],
+          "quotes": "Our success lies in our ability to translate technology advancements into tangible business value for our clients."
+        },
+        {
+          "img": "/media/images/leadership/marvin-felder.webp",
+          "title": "Marvin Felder",
+          "subTitle": "Director of Consulting",
+          "icon": "Linkedin",
+          "link": "https://ch.linkedin.com/in/feldmarv",
+          "socialLink": [
+            {
+              "icon": "Linkedin",
+              "link": "https://ch.linkedin.com/in/feldmarv"
+            }
+          ],
+          "description": [
+            "Rohit brings over 20 years of experience in IT strategy, management consulting, leading cross-functional teams to deliver comprehensive IT solutions across various sectors and continents.",
+            "Rohit fosters a culture of continuous learning and encourages his team to experiment with new technologies to solve complex client challenges in ever changing world."
+          ],
+          "quotes": "Our success lies in our ability to translate technology advancements into tangible business value for our clients."
+        },
+        {
+          "img": "/media/images/leadership/neil.webp",
+          "title": "Neil Patel",
+          "subTitle": "Vice President",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/neilrp82/",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/neilrp82/"
+            }
+          ],
+          "description": [
+            "Bio: With 17 years of experience, Neil guides companies across industries through digital transformations, leveraging technology to unlock potential and achieve operational excellence. ",
+            "Leadership style: Neil is a collaborative visionary who leverages strong communication and teamwork to drive results and achieve strategic goals "
+          ],
+          "quotes": "Digital transformation isn't just about technology, it's about unlocking potential."
+        },
+        {
+          "img": "/media/images/leadership/vishals.webp",
+          "title": "Vishal Shukla",
+          "subTitle": "VP Technology",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/vishal-shukla-73b4bb56?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/vishal-shukla-73b4bb56?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "description": [
+            "Vishal Shukla is a highly accomplished VP of Technology renowned for his unwavering commitment to customer success, product development, and innovation. With a reputation for being soft-spoken yet influential, Vishal embodies a unique blend of technical expertise and customer-centric leadership. His strategic vision and hands-on approach have been instrumental in driving teams to deliver groundbreaking solutions that exceed customer expectations. ",
+            "With a track record of spearheading transformative projects, Vishal is dedicated to fostering a culture of creativity and excellence within his team. His ability to inspire innovation and drive results has positioned him as a respected figure in the technology industry. Vishal's relentless pursuit of excellence and his focus on leveraging technology for customer success make him a driving force in the ever-evolving landscape of technology solutions. "
+          ],
+          "quotes": "Experience shapes innovation, technology drives business growth. Together, they pave the path for success in the ever-evolving digital landscape."
+        },
+        {
+          "img": "/media/images/leadership/sanjiveeM.webp",
+          "title": "Sanjivee Muthoora",
+          "subTitle": "Director of Consulting",
+          "icon": "Linkedin",
+          "link": "https://www.linkedin.com/in/smuthoora/",
+          "socialLink": [
+            {
+              "icon": "Twitter",
+              "link": "https://twitter.com/viitorcloud",
+              "label": "Twitter"
+            },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/smuthoora/"
+            }
+          ],
+          "description": [
+            "Vishal Shukla is a highly accomplished VP of Technology renowned for his unwavering commitment to customer success, product development, and innovation. With a reputation for being soft-spoken yet influential, Vishal embodies a unique blend of technical expertise and customer-centric leadership. His strategic vision and hands-on approach have been instrumental in driving teams to deliver groundbreaking solutions that exceed customer expectations. ",
+            "With a track record of spearheading transformative projects, Vishal is dedicated to fostering a culture of creativity and excellence within his team. His ability to inspire innovation and drive results has positioned him as a respected figure in the technology industry. Vishal's relentless pursuit of excellence and his focus on leveraging technology for customer success make him a driving force in the ever-evolving landscape of technology solutions. "
+          ],
+          "quotes": "Experience shapes innovation, technology drives business growth. Together, they pave the path for success in the ever-evolving digital landscape."
+        }
+      ]
+    },
+    "help": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Talk to our experts",
+      "path": "/contact-us"
+    }
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "head": {
+    "title": "AI-Driven Automation | Boost Efficiency with ViitorCloud",
+    "content": "Transform workflows with ViitorCloud’s AI-Driven Automation. Streamline operations, cut costs, and scale smarter with customized automation solutions.",
+    "keywords": "AI-Driven Automation, AI Automation Services, AI Automation Company, AI Automation Solutions, AI Automation Tools, AI Automation Platforms, AI Automation Software, AI Automation Development, AI Automation Consulting, AI Automation Implementation, AI Automation Integration, AI Automation Development Company, AI Automation Development Services, AI Automation Development Solutions, AI Automation Development Tools, AI Automation Development Platforms, AI Automation Development Software, AI Automation Development Consulting, AI Automation Development Implementation, AI Automation Development Integration",
+    "canonicalLink": "https://viitorcloud.com/capabilities/ai-driven-automation",
+    "ogTitle": "AI-Driven Automation | Boost Efficiency with ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/ai-driven-automation",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Boost efficiency with ViitorCloud’s AI-driven automation Services. Automate workflows, reduce costs, and scale smarter—get a free consultation today.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "AI-Driven Automation | Boost Efficiency with ViitorCloud",
+    "twitterDescription": "Boost efficiency with ViitorCloud’s AI-driven automation Services. Automate workflows, reduce costs, and scale smarter—get a free consultation today.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "AI Driven Automation Services",
+      "ratingValue": "4.5",
+      "ratingCount": 1443
+    },
+    "hero": {
+      "title": "Unlock Your Business Potential with AI-Driven Automation ",
+      "description": "As a top-tier AI automation agency, we specialize in artificial intelligence automation to streamline your operations and boost productivity. Our AI-driven automation solutions are designed to reduce manual effort and align with your core business goals that drive significant growth and efficiency. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/ai-driven-automation/new-banner-2.webp",
+      "imgM": "/media/images/capabilities-detail/ai-driven-automation/new-banner-2-m.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Digital experiences",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our AI Automation Expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "AI Automation Agency for Scalable Impact ",
+        "second": ""
+      },
+      "content": [
+        "Choosing the right partner determines outcomes. An experienced AI automation agency transforms fragmented work into unified, measurable flows with artificial intelligence automation that learns, adapts, and scales across functions. As an advisory and delivery team, we design AI workflow automation, AI process automation, and AI business automation that align to KPIs, controls, and change windows.  ",
+        "Our architects blend governance, data, and security with AI automation tools and intelligent automation patterns to reduce manual effort and accelerate cycle times. This pragmatic approach to modern enterprise automation prioritizes integration, observability, and resilience so AI-driven automation compounds value release after release.  ",
+        "As a trusted AI automation agency, we implement guardrails for privacy, compliance, and model drift while enabling faster experimentation. The result is durable artificial intelligence automation that increases throughput, improves quality, and lowers total cost of ownership. Move from pilots to scaled AI-driven development with confidence at enterprise speed today. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/vishalr.webp",
+      "alt": "cto",
+      "description": "AI-driven automation isn't just about replacing manual tasks—it's about reimagining how businesses operate. When intelligent workflows meet human creativity, organizations unlock unprecedented efficiency, accuracy, and innovation that drives sustainable competitive advantage",
+      "leadersName": "- Vishal Rajpurohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "title": "AI-powered platform revolutionizes US real estate transaction automation and transparency.",
+          "subTitle": "Automation in Transaction Management Using AI.",
+          "img": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/home-page/aI-innovation-stories-3.png",
+          "path": "https://viitorcloud.com/case-studies/klaviss"
+        },
+        {
+          "title": "AI-driven IoT monitors cow health, temperature, birth, revolutionizing farm management",
+          "subTitle": "Proactive Cattle Health Management Using AI and IoT",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "https://viitorcloud.com/case-studies/cow-monitor"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "AI-Driven Automation Services We Offer",
+      "tabs": [
+        {
+          "tabTitle": "GenAI Workflow Automation",
+          "title": "GenAI Workflow Automation",
+          "details": {
+            "blockTitle": "Let’s Discuss Your AI Automation Project!",
+            "blockLinkText": "Take Action Now",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/ui-ux-development.webp",
+              "alt": "card-1",
+              "title": "GenAI Workflow Automation",
+              "description": "We design enterprise-grade AI workflow automation with GenAI orchestration that routes, summarizes, and validates across systems, connecting teams and data through AI automation tools governed for accuracy and security. Our AI automation agency hardens artificial intelligence automation with testing, observability, and rollback. These AI automation services turn AI-driven automation into outcomes, accelerating handoffs through automation with AI everywhere safely. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Automation Expert",
+              "keyPoints": [
+                {
+                  "title": "Natural language-powered task orchestration"
+                },
+                {
+                  "title": "Workflow generation using text-based prompts"
+                },
+                {
+                  "title": "Cross-tool automation with intelligent triggers"
+                },
+                {
+                  "title": "Dynamic decision-making using contextual data"
+                },
+                {
+                  "title": "Auto-documentation and reporting"
+                },
+                {
+                  "title": "Scalable process automation across departments"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "RPA + AI Hybrid Automation",
+          "title": "RPA + AI Hybrid Automation",
+          "details": {
+            "blockTitle": "Let’s Discuss Your AI Automation Project!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/immersive-experiences.webp",
+              "alt": "card-1",
+              "title": "RPA + AI Hybrid Automation",
+              "description": "By fusing RPA with artificial intelligence automation, we expand beyond rules into perception, judgment, and learning—delivering adaptable intelligent automation that handles exceptions at scale. Our AI automation agency implements AI process automation patterns, human-in-the-loop controls, and policy enforcement. These AI automation services elevate quality and throughput while linking AI workflow automation to SLAs, compliance, and business continuity at global scale. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Automation Expert",
+              "keyPoints": [
+                {
+                  "title": "Intelligent bots for cognitive task automation"
+                },
+                {
+                  "title": "AI-enhanced data extraction and classification"
+                },
+                {
+                  "title": "Real-time decision-making and exception handling"
+                },
+                {
+                  "title": "Continuous learning through ML models"
+                },
+                {
+                  "title": "Integration with ERP, CRM, and legacy systems"
+                },
+                {
+                  "title": "Automation pipelines for end-to-end workflows"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Low-Code Business Apps",
+          "title": "Low-Code Business Apps",
+          "details": {
+            "blockTitle": "Let’s Discuss Your AI Automation Project!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Low-Code Business Apps",
+              "description": "Build rapid, scalable apps with low-code platforms infused with artificial intelligence automation and composable APIs. Our AI automation agency assembles reusable accelerators and AI automation tools to deliver secure workflows, chat interfaces, and decisioning components. This approach enables AI driven development, faster releases, and measurable ROI, turning AI driven automation into productized capability with governance, audit trails, and continuous improvement. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Automation Expert",
+              "keyPoints": [
+                {
+                  "title": "Drag-and-drop UI for fast prototyping and deployment"
+                },
+                {
+                  "title": "AI model integration into low-code environments"
+                },
+                {
+                  "title": "Customizable workflows for different business units"
+                },
+                {
+                  "title": "Scalable architecture for enterprise growth"
+                },
+                {
+                  "title": "Integration with third-party APIs and services"
+                },
+                {
+                  "title": "Minimal coding with maximum business impact"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Intelligent Document Processing (IDP)",
+          "title": "Intelligent Document Processing (IDP)",
+          "details": {
+            "blockTitle": "Let’s Discuss Your AI Automation Project!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Intelligent Document Processing (IDP)",
+              "description": "Use IDP to extract, classify, and validate unstructured data with NLP and vision inside AI workflow automation. Our AI automation agency operationalizes AI business automation with templates, feedback loops, and guardrails. By uniting AI automation tools and artificial intelligence automation, these AI automation services reduce errors, accelerate throughput, and cut costs—delivering compliant pipelines and automation with AI that scales globally. ",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Automation Expert",
+              "keyPoints": [
+                {
+                  "title": "OCR and NLP for structured data extraction"
+                },
+                {
+                  "title": "Classification of forms, invoices, and contracts"
+                },
+                {
+                  "title": "Entity recognition and context-aware parsing"
+                },
+                {
+                  "title": "Automated validation and routing of documents"
+                },
+                {
+                  "title": "Existing document management systems integration"
+                },
+                {
+                  "title": "Scalable processing for high document volumes"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "E-commerce sales grew 16.2% globally in 2022, reaching $5.7 trillion. ",
+            "percentage": "64",
+            "sign": "%",
+            "description": "of retailers are investing in artificial intelligence (AI) to personalize the shopping experience.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/markets/413/e-commerce/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Telehealth appointments increased by 3,242% during the COVID-19 pandemic.",
+            "percentage": "3,242",
+            "sign": "%",
+            "description": "is being used to diagnose diseases, develop new drugs, and personalize patient care.",
+            "button": "Learn More",
+            "link": "https://www.mckinsey.com/industries/healthcare/our-insights/telehealth-a-quarter-trillion-dollar-post-covid-19-reality",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Adaptive learning platforms are creating educational content to individual student needs. ",
+            "percentage": "337.0",
+            "sign": "$",
+            "description": "The online education market is expected to reach $337.0 billion by 2025.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": " Business Wire"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "Virtual reality (VR) and augmented reality (AR) are expected to generate $209.2 billion in revenue by 2025.",
+            "percentage": "70",
+            "sign": "%",
+            "description": "of Gen Z consumers use social media platforms to discover new music and TV shows.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/outlook/amo/ar-vr/worldwide",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "The Industrial Internet of Things (IIoT) market is expected to reach $1.1 trillion by 2028.  ",
+            "percentage": "",
+            "sign": "",
+            "signWord": "",
+            "description": "Robots are taking over repetitive tasks on factory floors, leading to increased productivity and efficiency.",
+            "button": "Learn More",
+            "link": "https://www.marketsandmarkets.com/Market-Reports/industrial-internet-of-things-market-129733727.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "MarketsandMarkets"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Chatbots are being used to answer citizen questions and provide government services. Blockchain technology is being explored for secure data storage and sharing.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of population worry about the potential theft or online leaks of their sensitive health data.",
+            "button": "Learn More",
+            "link": "https://www.weforum.org/agenda/2023/12/healthcare-data-breaches-blockchain-cybersecurity/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "World Economic Forum"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Our Proven AI Driven Automation Approach",
+      "description": "As a specialized AI automation company, ViitorCloud follows a structured, scalable approach to help organizations adopt AI-driven automation successfully. Our end-to-end process ensures smooth implementation, operational alignment, and long-term business impact. Our methodology enables sustainable AI process automation that evolves with your business needs:",
+      "storyCards": [
+        {
+          "title": "We begin with a deep dive into your current operations to identify the right automation opportunities:",
+          "subTitle": "Process Discovery & Data Analysis",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Workflow mapping and task prioritization",
+            "Data audit and integration readiness",
+            "Process inefficiencies and automation potential",
+            "Business case development for automation ROI"
+          ]
+        },
+        {
+          "title": "We customize a unified framework that merges RPA, AI, and GenAI for smart workflow execution:",
+          "subTitle": "AI & Automation Architecture Design",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Strategy and platform selection (RPA, IDP, LLMs)",
+            "Custom AI workflow automation design",
+            "Model selection for cognitive tasks (e.g. classification, summarization)",
+            "Scalability and performance planning"
+          ]
+        },
+        {
+          "title": "Our engineers build custom, intelligent automation solutions to replace or augment manual efforts:",
+          "subTitle": "Model Development & Automation Build",
+          "img": "/media/images/projects/asset-assessment.webp",
+          "points": [
+            "Generative AI integration with structured workflows",
+            "Low-code app creation for business users",
+            "IDP for document parsing and real-time decision-making",
+            "Workflow testing and accuracy tuning"
+          ]
+        },
+        {
+          "title": "We ensure seamless deployment and agile iteration for long-term efficiency:",
+          "subTitle": "Deployment & Continuous Optimization",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Pilot execution and feedback loops",
+            "Performance monitoring dashboards",
+            "Maintenance, updates, and scalability enhancements",
+            "Ongoing AI model tuning and support"
+          ]
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "AI-Driven Automation Solutions Customize to Your Industry",
+      "description": "At ViitorCloud, we deliver future-ready system integration and modernization services across industries that demand agility, compliance, and digital transformation. Our customized integration solutions streamline operations, enable real-time decision-making, and support next-gen business growth.",
+      "tabs": [
+        {
+          "tabTitle": "Information Technology (IT)",
+          "title": "Information Technology (IT)",
+          "description": [
+            {
+              "paragraph": "Supercharge IT operations with AI-driven automation and smart tools that minimize repetitive tasks and accelerate delivery cycles."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Simplify your IT workflows with intelligent automation.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Powered Code Generation & Review"
+              },
+              {
+                "title": "Intelligent Chatbots for IT Support"
+              },
+              {
+                "title": "Automated Data Classification & Processing"
+              },
+              {
+                "title": "Generative Insights from IT Logs"
+              },
+              {
+                "title": "Smart Testing & QA Automation"
+              },
+              {
+                "title": "Predictive Help Desk Solutions"
+              },
+              {
+                "title": "Intelligent Ticket Routing"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Finance",
+          "title": "Finance",
+          "description": [
+            {
+              "paragraph": "Optimize financial services with AI-driven automation that improves compliance, speeds transactions, and enhances customer experience."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Drive smarter operations with AI in finance.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Fraud Detection with Predictive AI"
+              },
+              {
+                "title": "Smart Document Processing for Loans"
+              },
+              {
+                "title": "Customer Support & KYC Chatbots"
+              },
+              {
+                "title": "Regulatory Compliance Automation"
+              },
+              {
+                "title": "AI for Risk Scoring & Credit Analysis"
+              },
+              {
+                "title": "Expense & Invoice Management"
+              },
+              {
+                "title": "AI-Powered Financial Forecasting"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Modernize healthcare delivery with AI-powered automation that enhances diagnostics, patient engagement, and clinical decision-making."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Streamline care delivery with AI in healthcare.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Medical Image Analysis with Computer Vision"
+              },
+              {
+                "title": "Patient Support Chatbots"
+              },
+              {
+                "title": "EHR Data Mining & Analytics"
+              },
+              {
+                "title": "Drug Discovery Acceleration"
+              },
+              {
+                "title": "Clinical Decision Support Systems"
+              },
+              {
+                "title": "AI for Chronic Disease Prediction"
+              },
+              {
+                "title": "Remote Monitoring with Smart Devices"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "Reimagine retail operations with AI-powered automation that boosts personalization, inventory accuracy, and customer service."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Elevate retail performance with intelligent automation.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Driven Demand Forecasting"
+              },
+              {
+                "title": "Automated Inventory Management"
+              },
+              {
+                "title": "Personalized Product Recommendations"
+              },
+              {
+                "title": "Computer Vision for Shelf Monitoring"
+              },
+              {
+                "title": "Customer Service Chatbots"
+              },
+              {
+                "title": "AI-Powered Pricing Optimization"
+              },
+              {
+                "title": "Smart Order Processing Workflows"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistics & Supply Chain",
+          "title": "Logistics & Supply Chain",
+          "description": [
+            {
+              "paragraph": "Reimagine logistics with intelligent automation and tailored GenAI solutions that streamline supply chain operations, enhance visibility, and reduce manual work."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Partner with us to automate your logistics and boost operational efficiency.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Powered Route Optimization"
+              },
+              {
+                "title": "Smart Warehouse Automation"
+              },
+              {
+                "title": "Generative Document Processing"
+              },
+              {
+                "title": "Real-Time Fleet Monitoring"
+              },
+              {
+                "title": "Dynamic Pricing Intelligence"
+              },
+              {
+                "title": "Computer Vision for Quality Checks"
+              },
+              {
+                "title": "Intelligent Customer Service Bots"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How AI and Automation are Transforming BFSI Operations",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/02/04112143/ai-and-automation-in-bfsi-operations-are-transforming-finance.webp",
+          "path": "https://viitorcloud.com/blog/ai-and-automation-in-bfsi-operations/",
+          "label": "Read more",
+          "imgAlt": "How Augmented Reality is Reshaping Our World"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "How Intelligent Automation in Healthcare Drives Cost Efficiency and Better Patient Outcomes",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/04/07135654/intelligent-automation-in-healthcare.webp",
+          "path": "https://viitorcloud.com/blog/intelligent-automation-in-healthcare/",
+          "label": "Read more",
+          "imgAlt": "Immersive Technology Solution: The Future of Business?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Why is AI-powered process automation necessary for your business?",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/06/ai-business-process-automation.jpg",
+          "path": "https://viitorcloud.com/blog/ai-business-process-automation-transforming-industries/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our AI Automation Expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Let’s Discuss Your AI Project"
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators.",
+      "platforms": [
+        {
+          "title": "AI Development Tools",
+          "logos": [
+            {
+              "altName": "bolt",
+              "path": "/images/ai/bolt-logo.svg"
+            },
+            {
+              "altName": "lovable",
+              "path": "/images/ai/lovable-logo.svg"
+            },
+            {
+              "altName": "v0",
+              "path": "/images/ai/v0-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "AI Native Development IDEs",
+          "logos": [
+            {
+              "altName": "code-rabbit",
+              "path": "/images/ai/code-rabbit-logo.svg"
+            },
+            {
+              "altName": "cursor",
+              "path": "/images/ai/cursor-logo.svg"
+            },
+            {
+              "altName": "replit",
+              "path": "/images/ai/replit-logo.svg"
+            },
+            {
+              "altName": "windsurf",
+              "path": "/images/ai/windsurf-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "AI Workflow Automation",
+          "logos": [
+            {
+              "altName": "botpress",
+              "path": "/images/ai/botpress-logo.svg"
+            },
+            {
+              "altName": "flowise",
+              "path": "/images/ai/flowise-logo.svg"
+            },
+            {
+              "altName": "make",
+              "path": "/images/ai/make-logo.svg"
+            },
+            {
+              "altName": "n8n",
+              "path": "/images/ai/n8n-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Testing Automation Framework",
+          "logos": [
+            {
+              "altName": "testsigma",
+              "path": "/images/ai/testsigma-logo.svg"
+            },
+            {
+              "altName": "test-sprite",
+              "path": "/images/ai/test-sprite-logo.svg"
+            }
+          ]
+        }
+      ]
+    },
+
+    "footerText": "We design intelligent automation solutions that streamline operations, reduce manual effort, and accelerate business outcomes using advanced AI technologies.",
+
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is AI-Driven Automation and how does it benefit modern businesses?",
+          "content": "AI-driven automation combines artificial intelligence with automation technologies to handle complex workflows, reduce manual intervention, and optimize business processes. It helps organizations save time, lower operational costs, and increase accuracy across departments like finance, customer service, HR, and supply chain.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How is AI different from traditional RPA (Robotic Process Automation)? ",
+          "content": "While traditional RPA automates rule-based, repetitive tasks, AI-enhanced automation introduces intelligence into workflows. This means systems can read documents, understand language, make decisions, and even learn from data making it ideal for unstructured processes and dynamic business scenarios.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are some real-world use cases of AI-Driven Automation?",
+          "content": "These applications reduce bottlenecks and improve operational efficiency across industries.",
+          "points": [
+            "Invoice and document processing using IDP",
+            "Customer query handling through intelligent chatbots",
+            "Sales and marketing automation with smart workflows",
+            "AI-powered employee onboarding and HR workflows",
+            "Low-code tools to build internal business apps rapidly"
+          ],
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How quickly can ViitorCloud implement an AI-Driven Automation solution?",
+          "content": "ViitorCloud follows an agile development methodology and uses a pre-built AI framework. This enables us to deliver customized automation solutions—often in 4–6 weeks, depending on the use case and data availability. We focus on fast rollouts and measurable outcomes.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What investment or infrastructure is needed to get started?",
+          "content": "AI-driven automation typically requires cloud-based infrastructure (e.g., AWS, Azure, or GCP), basic integration with your existing systems, and access to business data. Our team helps you assess readiness, plan implementation, and scale gradually making it cost-effective for both SMEs and enterprises.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "head": {
+    "title": "Scale Your Business with Microsoft and ViitorCloud",
+    "content": "ViitorCloud, a Microsoft consulting partner provides services to enterprises as well as assist our clients to make secure and scale on Microsoft.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/partners/microsoft",
+    "ogTitle": "Scale Your Business with Microsoft and ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/partners/microsoft",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud, a Microsoft consulting partner provides services to enterprises as well as assist our clients to make secure and scale on Microsoft.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Scale Your Business with Microsoft and ViitorCloud",
+    "twitterDescription": "ViitorCloud, a Microsoft consulting partner provides services to enterprises as well as assist our clients to make secure and scale on Microsoft.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Scale Your Business with Microsoft and ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1078
+    },
+
+    "hero": {
+      "title": "ViitorCloud as a Microsoft Partner",
+      "description": "Delivering better business processes, innovative architecture for tomorrow's technologies ",
+      "bgImage": "/media/images/partner/partners-details-page/microsoft-partner/banner.webp",
+      "bgImageMobile": "/media/images/partner/partners-details-page/microsoft-partner/banner-m.webp"
+    },
+    "technologies": {
+      "title": "Microsoft Technologies we Specialize In",
+      "card": [
+        {
+          "title": "Microsoft Azure",
+          "description": "Our Azure consulting services are tailored to empower your business with Microsoft's public cloud platform, driving growth and success in a digital landscape.",
+          "path": "/media/images/partner/partner-1.svg"
+        },
+        {
+          "title": "Microsoft security",
+          "description": "Experience unparalleled cyber threat protection through our Microsoft security solutions, leveraging advanced XDR and SIEM capabilities to safeguard your organization.",
+          "path": "/media/images/partner/partner-2.svg"
+        },
+        {
+          "title": "Dynamic 365",
+          "description": "Unlock the potential of Dynamics CRM with our tailored solutions, enabling businesses to effectively manage insights, information, and customer tracking for enhanced productivity.",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "title": "Power BI",
+          "description": "Elevate your business intelligence with Power BI, leveraging robust analytics and visualization capabilities to drive improved outcomes and expand your data-driven decision-making. ",
+          "path": "/media/images/partner/partner-4.svg"
+        },
+        {
+          "title": "Microsoft Managed Services",
+          "description": "Optimize cost, efficiency, security, and compliance with our managed services, providing centralized control and management to ensure your resources are effectively utilized and protected. ",
+
+          "path": "/media/images/partner/partner-5.svg"
+        }
+      ]
+    },
+    "helping": {
+      "title": "Helping Organization to Achieve More with Microsoft",
+      "description": [
+        "ViitorCloud, as a Microsoft consulting partner, provides Microsoft solutions including Azure insights, Azure Git repository, and cloud. With our expertise in .NET, we help organizations with robust solutions, scalability, and reliability to get good returns from Microsoft investment. ",
+        "Our strong belief is in best practices for quality of code, security, control of the version, and development process reliability and maintainability of your application. "
+      ],
+      "button": "Talk to expert",
+      "hrefLink": "#",
+      "popupTitle": "Collaborate with ViitorCloud - Microsoft partner"
+    },
+    "ourExpertise": {
+      "title": "Our Expertise as Microsoft Partner",
+      "description": "Get benefits from our expertise as a certified Microsoft partnership and industry-leading solutions. We believe in a long-term partnership to fulfill industry requirements. ",
+      "img": "/media/images/partner/partners-details-page/microsoft-partner/microsoft-expertise.webp",
+      "imgalt": "Our Expertise",
+      "expertiseList": [
+        "Technical proficiency",
+        "Modernization and migration",
+        "Custom development",
+        "Security and compliance",
+        "Customer support",
+        "Strategic partnership "
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Our Success Stories",
+      "storyCards": [
+        {
+          "title": "A module to make smooth transition between the patient, physician and insurance companies. It is useful for generating billing and settlement of insurance claims. ",
+          "subTitle": "Healthcare solution ",
+          "img": "/media/images/case-study/calopad-cards.webp",
+          "path": "/case-studies/calopad"
+        },
+        {
+          "title": "Solutions to generate valid transporting goods electronic bill. It can generate, update, extend, and cancel as per user requirements. ",
+          "subTitle": "Logistic solution",
+          "img": "/media/images/case-study/live-track.webp",
+          "path": "/case-studies/live-track"
+        },
+        {
+          "title": "A platform that provides full visibility and control over enterprise data dispersed across locations, devices, and applications. ",
+          "subTitle": "Holistic information platform",
+          "img": "/media/images/case-study/eventiz-crm.webp",
+          "path": "/case-studies/eventiz-crm"
+        }
+      ]
+    }
+  }
+}

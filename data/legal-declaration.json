@@ -1,0 +1,43 @@
+{
+  "head": {
+    "title": "Legal Declaration | ViitorCloud Technologies",
+    "content": "ViitorCloud committed to transparency and compliance in our Legal Declaration. Know about our principles and guidelines for a trustworthy experience.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/legal-declaration",
+    "ogTitle": "Legal Declaration | ViitorCloud Technologies ",
+    "ogUrl": "https://viitorcloud.com/legal-declaration",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud committed to transparency and compliance in our Legal Declaration. Know about our principles and guidelines for a trustworthy experience.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Legal Declaration | ViitorCloud Technologies",
+    "twitterDescription": "ViitorCloud committed to transparency and compliance in our Legal Declaration. Know about our principles and guidelines for a trustworthy experience.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Legal Declaration | ViitorCloud Technologies",
+      "ratingValue": "4.6",
+      "ratingCount": 764
+    },
+    "hero": {
+      "title": "Legal Declaimer"
+    },
+    "policy": {
+      "termsOfUse": [
+        {
+          "listTitle": "Limited License",
+          "path": "#limited-license"
+        },
+        {
+          "listTitle": "You agree not to:",
+          "path": "#agree-not"
+        },
+        {
+          "listTitle": "This authorization is not a transfer of title in the materials and copies of the materials and is subject to the following restrictions:",
+          "path": "#authorization"
+        }
+      ]
+    }
+  }
+}

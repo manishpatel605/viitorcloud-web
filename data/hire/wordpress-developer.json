@@ -1,0 +1,767 @@
+{
+  "head": {
+    "title": "Hire Dedicated WordPress Developer | Hire WordPress Experts",
+    "content": "Hire WordPress Developer to build your theme, plugin, & CMS migration and more. Get free consultation from Dedicated WordPress Experts for your WordPress needs!",
+    "keywords": "Hire WordPress developer, WordPress expert for hire, Hire WordPress development team, WordPress experts from India, WordPress web development, WordPress Plugin development, WordPress programming experts",
+    "ogContent": "https://viitorcloud.com/hire-wordpress-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-wordpress-developer",
+    "ogTitle": "Hire Dedicated WordPress Developer | Hire WordPress Experts",
+    "ogUrl": "https://viitorcloud.com/hire-wordpress-developer",
+    "ogDescription": "Hire WordPress Developer to build your theme, plugin, & CMS migration and more. Get free consultation from Dedicated WordPress Experts for your WordPress needs!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire Dedicated WordPress Developer | Hire WordPress Experts",
+    "twitterDescription": "Hire WordPress Developer to build your theme, plugin, & CMS migration and more. Get free consultation from Dedicated WordPress Experts for your WordPress needs!"
+  },
+  "body": {
+    "schema": {
+      "name": "Hire WordPress Developer",
+      "ratingValue": "4.5",
+      "ratingCount": 957
+    },
+    "palette": {
+      "textPrimary": "text-primary",
+      "bgPrimary": "bg-primary",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-blueVeryLight",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-blue100"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-blue.svg",
+    "contentListLogoAlt": "Hiring Bullet Point blue Image ",
+    "hero": {
+      "title": {
+        "first": "Hire ",
+        "second": "WordPress Developers"
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Hire Experienced Developers for Your Project",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "Maximize the Full Potential of Your CMS Website with our WordPress Experts. ViitorCloud is a full service WordPress development agency, We deliver customized WordPress solutions which seamlessly cater to the specific. Our dedicated WordPress developers can build lead WordPress websites that represent your venture and business values."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Why Hire Dedicated ",
+        "second": "WordPress Developer"
+      },
+      "content": [
+        "With a broad spectrum of diverse functionalities offering plugins, WordPress is one of the most widely used open source web development frameworks. We develop comprehensive WordPress solutions whose enhanced usability deliver high-performance and dynamic experience to your audiences.",
+        "Our industry-leading expertise in providing Hire WordPress Developer service aids us to work closely and intensely with the clients to deliver satisfactory solutions. With ViitorCloud, you can easily hire WordPress expert to get customized solutions developed with ease and efficiency."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our WordPress ",
+        "second": "Development Service Includes"
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "YiiDevelopment",
+          "title": "WordPress website development "
+        },
+        {
+          "img": "YiiCustomModules",
+          "title": "WordPress plugin development "
+        },
+        {
+          "img": "IonicMaintenance",
+          "title": "WordPress maintenance and support"
+        },
+        {
+          "img": "WordPressInstallation",
+          "title": "WordPress Installation  and configuration"
+        },
+        {
+          "img": "DataMigration",
+          "title": "WordPress data migration "
+        },
+        {
+          "img": "Customization",
+          "title": "WordPress theme customization"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of ",
+        "second": "Our Wordpress Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "NonProfit",
+          "tabImg": "NonProfit",
+          "logo": "/images/hire-inner/hire-wordpress-developer/nfbc-logo.png",
+          "logoAlt": "NFBC Logo",
+          "content": [
+            "Display upcoming events of church and provides donation facility.Creating a website for your charity or nonprofit can be a daunting task, but with WordPress, It's a remarkably straightforward and affordable process.",
+            " The New Faith Baptist Church website is built with endlessly and effortlessly customizable website. It shows upcoming events and accept online donation with hassle free process."
+          ],
+          "contentList1": [
+            " Built with Premium theme",
+            "WooCommerce Integration",
+            "Payment integration",
+            "Social feed of Facebook to website.",
+            "Customizable slider functionality"
+          ],
+          "contentList2": [
+            "WooCommerce integration and customization for online store ",
+            "Innovative UX for drag and drop for the patient visit information",
+            "Created custom functionality for event management",
+            "Custom theme development with dynamic blocks",
+            "Custom functionality with multi location event map"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#NGO" },
+            { "bgColor": "bg-pinkB", "name": "#Donation" },
+            { "bgColor": "bg-blueB", "name": "#nonprofit" },
+            { "bgColor": "bg-orangeB", "name": "#charitytheme" },
+            { "bgColor": "bg-skyB", "name": "#fundraiseplugin" },
+            { "bgColor": "bg-yellowB", "name": "#WooCommerce" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Education",
+          "tabImg": "Education",
+          "logo": "/images/hire-inner/hire-wordpress-developer/smart-guru-logo.png",
+          "logoAlt": "Smart Guru Logo",
+          "content": [
+            "A Digital platform enabling students to assess their studies using learning tools built on WP.",
+            "Smart guru website gives the information about the school, students,",
+            ""
+          ],
+
+          "contentList1": [
+            "Advance Quiz Management",
+            "Learning trends Analysis",
+            "Calculate Scores Projections ",
+            "Study Topic wise smart analysis",
+            "Content archival (Exams, Results)",
+            "Registration process integration with PayUMoney gateway integration"
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#payumoney" },
+            { "bgColor": "bg-pinkB", "name": "#EducationTheme" },
+            { "bgColor": "bg-blueB", "name": "#quizplugin" },
+            { "bgColor": "bg-orangeB", "name": "#customscorefunction" },
+            { "bgColor": "bg-skyB", "name": "#learningtrend" },
+            { "bgColor": "bg-yellowB", "name": "#assessment" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Telecom",
+          "tabImg": "Telecom",
+          "logo": "/images/hire-inner/hire-wordpress-developer/nimaconnect-logo.png",
+          "logoAlt": "Nima Connect Logo",
+          "content": [
+            "Users can interact with site and admin can add commissions to the generated bills.Nima connect website has platform where user can interact with website through portal.Nima connect has tired of large telecom parties taking the lead and inundating companies with far too expensive services aimed at “customer lock in”."
+          ],
+
+          "contentList1": [
+            "Use of website builder",
+            "Created website with 2 phases",
+            "Integration with premium theme",
+            "Customization in Visual Composer module ",
+            "Customized login with portal using swagger API and configured with WeFact API",
+            "Added new attributes on WeFact API like duration and display swagger data(bills) based on filter."
+          ],
+          "contentList2": [
+            "Realtime content Sync: Video, Audio, Poll, Documents, Interface and Games",
+            "Dynamic form integration",
+            "WebRTC Integration",
+            "Video Webinars. Full-featured, easy-to-use, engaging webinars"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#APIIntegration" },
+            { "bgColor": "bg-pinkB", "name": "#WeFactAPI" },
+            { "bgColor": "bg-blueB", "name": "#swagger" },
+            { "bgColor": "bg-orangeB", "name": "#useportal" },
+            { "bgColor": "bg-skyB", "name": "#PremiumTheme" },
+            { "bgColor": "bg-yellowB", "name": "#Telecom" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "Marketing",
+          "tabImg": "Marketing",
+          "logo": "/images/hire-inner/hire-wordpress-developer/varemar-logo.svg",
+          "logoAlt": "Varemar Logo",
+          "content": [
+            "Varemar is a digital marketing agency and website is built with custom WordPress theme integration and AMP support. ",
+            "SEO friendly most creative animated website shares information of agency, blog and career opportunity to apply directly through the website."
+          ],
+
+          "contentList1": [
+            "Custom creative theme",
+            "Powered by dynamic blocks",
+            "Graphic element Animation ",
+            "AMP with custom AMP contact form",
+            "End-to-end design and development of the platform",
+            "Featured by high quality smooth vector animations using jQuery"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#DigitalAgency" },
+            { "bgColor": "bg-pinkB", "name": "#Animation" },
+            { "bgColor": "bg-blueB", "name": "#AMP" },
+            { "bgColor": "bg-orangeB", "name": "#CustomTheme" },
+            { "bgColor": "bg-skyB", "name": "#SEOfriendly" },
+            { "bgColor": "bg-yellowB", "name": "#VectorAnimation" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": " Info Technology",
+          "tabImg": "ITIcon",
+          "logo": "/images/hire-inner/hire-wordpress-developer/digital-impact-logo.svg",
+          "logoAlt": "Digital Impact Logo",
+          "content": [
+            "Digital Impact website built with collection all feature high-quality design custom SEO friendly theme of WordPress. ",
+            "Digital Impact is a global technology service provider. It helps corporations to automatize their business processes and gain market share using technologies such as robotics process automation, enterprise resource planning, data analytics and ecommerce solutions."
+          ],
+
+          "contentList1": [
+            "Blog creation",
+            "SEO friendly",
+            "Custom CSS animation",
+            "Stripe payment gateway integration",
+            "Multilanguage configuration"
+          ],
+          "contentList2": [
+            "Light weight theme ",
+            "Improved Performance",
+            "customization tool in backend",
+            "Powerful UI and UX WordPress theme integration",
+            "High quality vector animation"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#Services" },
+            { "bgColor": "bg-pinkB", "name": "#SEOfriendly" },
+            { "bgColor": "bg-blueB", "name": "#CustomTheme" },
+            { "bgColor": "bg-orangeB", "name": "#Animation" },
+            { "bgColor": "bg-skyB", "name": "#LightWeight" },
+            { "bgColor": "bg-yellowB", "name": "#ImprovedPerformance" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        },
+        {
+          "tabTitle": "ECommerce",
+          "tabImg": "ECommerce",
+          "logo": "/images/hire-inner/hire-wordpress-developer/nougatdepaname.png",
+          "logoAlt": "Nougatdepaname Logo",
+          "content": [
+            "Nougatdepaname Website built with unique design of custom theme in WordPress. All of used plugins and templates power a flexible and simple interface. ",
+            " Nougatdepaname is online store which sells unique food (Paris Specialty) in the city Paris. The company manufacture of food items and take orders online and deliver it to the customers of Paris."
+          ],
+
+          "contentList1": [
+            "Ease of use ",
+            "Unique design layout ",
+            "Search engine optimized ",
+            "Mobile and user friendly ",
+            "Lower setup and maintenance costs ",
+            "Highly customizable for great flexibility "
+          ],
+
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#WordPress" },
+            { "bgColor": "bg-lightBlueB", "name": "#WooCommerce " },
+            { "bgColor": "bg-pinkB", "name": "#seofriendly " },
+            { "bgColor": "bg-blueB", "name": "#WPML " },
+            { "bgColor": "bg-orangeB", "name": "#Animation" },
+            { "bgColor": "bg-skyB", "name": "#animation " },
+            { "bgColor": "bg-yellowB", "name": "#lightweight" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated Wordpress developers today. Lets' start your Wordpress development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-wordpress-developer/Sobica.jpg",
+          "name": "sobica"
+        },
+        {
+          "path": "/images/hire-inner/hire-wordpress-developer/Smartphone.jpg",
+          "name": "Smartphone"
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key benefits of choosing our ",
+        "second": "WordPress Development Services"
+      },
+      "content": "",
+      "listIcon": "#00a6e0",
+      "benefits": [
+        {
+          "title": "High Quality Coding",
+          "content": "With a seasoned team of WordPress experts from India, we assure that you will always be delivered the functionally rich and robustly coded WordPress solutions ideally matching your custom requirements."
+        },
+        {
+          "title": "100% Satisfaction Guarantee",
+          "content": "We strongly believe that long term client relationships are vital for our growth, and thus, we always cater our clients beyond their expectations and deliver 100% satisfaction."
+        },
+        {
+          "title": "Round the Clock Technical Support",
+          "content": "Being a client-centric organization, we provide our clients with 24X7 technical support through our well-equipped communication system that enables hassle free access to our customer support specialists."
+        },
+        {
+          "title": "Faster Turnaround Time ",
+          "content": "When it comes to complete the projects within stipulated deadlines, we make sure that our clients never have to wait for the solutions delivery. We facilitate our clients with on-time delivery and ensure faster turnaround time."
+        },
+        {
+          "title": "ViitorCloud Wordpress Development Company ",
+          "content": "Being one of the top-notch Wordpress development company in India, ViitorCloud boasts a broad portfolio of projects which have been successfully completed and delivered. We possess the unmatched proficiency in developing customised and tailored web solutions using Wordpress capable of delivering outstanding performance, broader compatibility and user-friendliness."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#00a6e0",
+      "title": {
+        "first": "Why Choose our ",
+        "second": "WordPress Experts"
+      },
+      "subTitle": "To get in progress on your technology project, hire expert Wordpress developers with exceptional skill sets and a result-driven approach.",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life"
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry"
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs"
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference"
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe"
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently"
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": " We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards "
+        },
+        {
+          "title": "End to End Support",
+          "content": " From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful journey for your project"
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire Wordpress Programmer ",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#00a6e0" },
+      "content": "",
+
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["GitHub", "Trello", "JIRA", "Bitbucket"],
+          "column": false
+        },
+        {
+          "title": "Version",
+          "details": [
+            "PHP 5.4",
+            "PHP 5.5",
+            "PHP 7.0",
+            "PHP 7.2",
+            "PHP 7.3",
+            "PHP 7.4",
+            "Wordpress 5.5 to 5.7.2"
+          ],
+          "column": false
+        },
+        {
+          "title": "Third-Party Integration",
+          "details": [
+            "WooCommerce",
+            "PayPal",
+            "Mailchimp",
+            "Razorpay",
+            "Salesforce"
+          ],
+          "column": false
+        },
+        {
+          "title": "Version Control Systems",
+          "details": ["GitHub", "SVN", "BitBucket"],
+          "column": true
+        },
+        {
+          "title": "Database",
+          "details": ["Mysql", "MariaDB"],
+          "column": true
+        },
+        {
+          "title": "Communication Tool",
+          "details": ["Skype", "Slack", "Microsoft Team"],
+          "column": true
+        },
+        {
+          "title": "Coding Standard Tools",
+          "details": ["PHP Code Sniffer", "PHP-CS-Fixes"],
+          "column": true
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs ",
+          "second": "Variety of  hiring Models"
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "In this model, you need to provide us with comprehensive details of your project, and our programmers work on the decided requirements with a fixed price. It is best for definite project demands and not ideal for large-sized project requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In this model, the cost gets fixed as per the working hours needed to complete your project. If your project strategy, scope, and technology requirements are not fixed, select an hourly pricing model which is the most fitting for such a development project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in ",
+        "second": "Wordpress Technology"
+      },
+      "content": "",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Premium Plugin development",
+        "Premium Theme development",
+        "Skilled performance and optimization ",
+        "Website advance security",
+        "Active open-source contribution ",
+        "Seamless site migration ",
+        "Proficient level WordPress skills and WP/WooCommerce plugin and theme customization ",
+        "WordPress with PWA development",
+        "WordPress with AMP "
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": "Can I participate in the screening process while hiring the developer for my project?",
+          "content": " Yes, why not. We always ask our clients if they want to be a part of the screening process.As you invest in our talent, you have the complete right to pick the developer for your project."
+        },
+        {
+          "title": "How can I communicate with the developer whom I have hired? ",
+          "content": " Email, Skype or a call, or whichever channel you feel comfortable with."
+        },
+        {
+          "title": "Do you offer detailed reports which explain that what I am paying for? ",
+          "content": " Yes, we do. Typically, we follow agile methodologies & we always send weekly reports to our clients to update them about the progress made on the project. We provide detailed reports about parts of the project completed during the course of that week."
+        },
+        {
+          "title": " Do you ensure that my personal and professional data would be kept confidential? ",
+          "content": " Yes, sure. We understand that confidentiality of a firm is quite significant, and that's why we always recommend signing NDAs upfront to ensure our clients that their personal and professional information is safe with us. We are an ISO certified company and we completely comprehend the significance of privacy of information."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-laravel-developer",
+          "path": "/images/hire-inner/related-services/laravel-hover.svg",
+          "alt": "Laravel developer"
+        },
+        {
+          "url": "/hire-php-developer",
+          "path": "/images/hire-inner/related-services/php-hover.svg",
+          "alt": "PHP developer"
+        },
+        {
+          "url": "/hire-woocommerce-developer",
+          "path": "/images/hire-inner/related-services/woocommerce-hover.svg",
+          "alt": "WooCommerce developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "Collaboration between AI and Human Values goes a long way",
+          "subTitle": "November 27, 2023 | By Vishal Shukla",
+          "content": "The future of AI and human values holds exciting prospects, and it is our collective responsibility to shape it in a way that benefits everyone.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/Collaboration-between-AI-and-Human-Values.jpg",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/"
+        },
+        {
+          "number": "02",
+          "title": "How to Find Your Right Software Development Partner?",
+          "subTitle": " August 4, 2023 | By Vishal Rajpurohit",
+          "content": "Follow these 6 steps to find the right software development partner who understands your target customers and industry-specific functioning.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/08/How-to-Find-Your-Right-Software-Development-Partner.png",
+          "path": "https://viitorcloud.com/blog/how-to-find-your-right-software-development-partner/"
+        },
+        {
+          "number": "03",
+          "title": "Why Big Brands Need 3D eCommerce Development?",
+          "subTitle": "October 23, 2023 | By Vishal Rajpurohit",
+          "content": "3D eCommerce development allows big brands to create immersive and interactive shopping experiences that boost sales and stay ahead of the competition.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/23172758/Why-Big-Brands-Need-3D-eCommerce-Development.png",
+          "path": "https://viitorcloud.com/blog/why-big-brands-need-3d-ecommerce-development/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the wordpress developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free! ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool. Interview the shortlisted candidates to assess their technical proficiency and suitability with your project needs."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We provide you with the agility to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

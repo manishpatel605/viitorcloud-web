@@ -1,0 +1,160 @@
+{
+  "head": {
+    "title": "CSR initiatives | ARISE by ViitorCloud",
+    "content": "We are making a positive impact through ARISE our CSR initiatives. Know about our community involvement, sustainable practices, and environmental conservation.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/csr",
+    "ogTitle": "CSR initiatives | ARISE by ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/csr",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "We are making a positive impact through ARISE our CSR initiatives. Know about our community involvement, sustainable practices, and environmental conservation.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "CSR initiatives | ARISE by ViitorCloud",
+    "twitterDescription": "We are making a positive impact through ARISE our CSR initiatives. Know about our community involvement, sustainable practices, and environmental conservation.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "CSR initiatives | ARISE by ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1039
+    },
+    "hero": {
+      "bgImage": "/media/images/csr/new-banner.webp",
+      "bgImageMobile": "/media/images/csr/new-banner-m.webp",
+
+      "description": "ARISE (Advancing Responsible actions, Impact and Sustainable Engagements) is an initiative by ViitorCloud that focuses on driving impactful and sustainable activities in corporate social responsibility. ",
+      "smallImg": "/media/images/arise-icon.svg"
+    },
+    "requestQuote": {
+      "title": {
+        "first": "What is ARISE",
+        "second": ""
+      },
+      "content": [
+        "ARISE (Advancing Responsible actions, Impact and Sustainable Engagements) is ideated for promoting responsible actions, creating impactful engagements, and fostering sustainability, with ViitorCloud contributing its expertise in technologies, efforts and resources to empower and enhance the outcomes of the initiatives. "
+      ]
+    },
+    "ourPartners": {
+      "title": "Driving Change Together",
+      "content": "Discover the powerful synergy between ARISE and our foundational allies, as we unite in championing impactful CSR initiatives. Together, we pave the way for sustainable change and social responsibility, shaping a brighter future for all.",
+      "buttonLabel": "Partner with ARISE",
+      "buttonPath": "/contact-us",
+      "logos": [
+        {
+          "altName": "fav-to-life",
+          "path": "/media/images/partner/fav-to-life.svg"
+        },
+        {
+          "altName": "bharati-foundation",
+          "path": "/media/images/partner/bharati-foundation.svg"
+        },
+        {
+          "altName": "ladoo-foundation",
+          "path": "/media/images/partner/ladoo-foundation.svg"
+        },
+        {
+          "altName": "charusat",
+          "path": "/media/images/partner/charusat.svg"
+        },
+        {
+          "altName": "sankalp",
+          "path": "/media/images/partner/sankalp.svg"
+        }
+      ]
+    },
+    "innovateSection": {
+      "title": "Our Focused Area",
+      "storyCards": [
+        {
+          "title": "Encourage employees to actively participate in volunteer activities and contribute to social causes, leveraging their expertise in technology to support and enhance social initiatives.",
+          "subTitle": "Employee Volunteering",
+          "img": "/media/images/csr/employee-volunteering.webp"
+        },
+        {
+          "title": "Implement eco-friendly initiatives within the organization, promoting energy efficiency, waste reduction, and responsible resource management by utilizing technology solutions and expertise.​",
+          "subTitle": "Sustainability Practices",
+          "img": "/media/images/csr/sustainability-practices.webp"
+        },
+        {
+          "title": "Work with non-profit organizations and government agencies to address social challenges, leveraging ViitorCloud's expertise in technologies to develop innovative solutions and drive sustainable social impact.​",
+          "subTitle": "Social Impact Projects",
+          "img": "/media/images/csr/social-impact-projects.webp"
+        },
+        {
+          "title": "Partner with educational institutions or NGOs to offer skill-building programs and opportunities, focusing on technology-related skills to empower individuals and communities for better prospects and sustainable growth.​",
+          "subTitle": "Skill Development",
+          "img": "/media/images/csr/skill-development-events.webp"
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is ARISE?",
+          "content": "ARISE stands for Advancing Responsible actions, Impact, and Sustainable Engagements. It is an initiative by ViitorCloud that focuses on driving impactful and sustainable activities in collaboration with partner organizations to make a positive difference in society. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How does ARISE work with partner organizations?",
+          "content": "ARISE works closely with partner organizations through strategic partnerships. ViitorCloud contributes its technological expertise, tools, and skills to empower social initiatives undertaken by our partners.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What types of initiatives does ARISE support?",
+          "content": "ARISE supports a wide range of initiatives that align with our mission, such as skill development programs, technology enablement, and social impact projects etc. These initiatives aim to address social challenges and create sustainable change.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can my organization partner with ARISE?",
+          "content": "We welcome partnerships with organizations that share our vision for social impact. If your organization is interested in collaborating with ARISE, please reach out to us through our partnership inquiry form, and we will be happy to explore opportunities together.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Provide us with more information about your organization and your proposed collaboration.​",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "help": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Partner with ARISE",
+      "path": "/contact-us"
+    },
+    "latestThinking": {
+      "title": "Events Organized by Us",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Viitorcloud quarterly meet 2023: celebrating achievements and innovation",
+          "description": "This event brought together our exceptional teams from various departments, showcasing their latest projects, celebrating milestones, and fostering a sense of collaboration and innovation.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/08/25111927/Quarterly-Meet-2023.jpg",
+          "path": "https://viitorcloud.com/blog/viitorclouds-quarterly-meet-2023/",
+          "label": "Read more",
+          "imgAlt": "Viitorcloud quarterly meet 2023: celebrating achievements and innovation"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Viitorcloud technologies awarded best tech team of the year 2023 at msme tech india",
+          "description": "Our innovative solutions, cutting-edge technological trends, and commitment to excellence have helped us secure this recognition",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/MSME-Tech-India-Transformation-Award.webp",
+          "path": "https://viitorcloud.com/blog/viitorcloud-wins-msme-tech-india-transformation-award/",
+          "label": "Read more",
+          "imgAlt": "Viitorcloud technologies awarded best tech team of the year 2023 at msme tech india"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Get ready to innovate: viitorcloud announces innoviitor: hackathon 2023!",
+          "description": "“InnoViitor” is a Hackathon Initiative announced by ViitorCloud, which shows that your imagination can turn into reality with dedication, discipline and in this case, of course, lots of coding.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/Hackathon-2023.jpg",
+          "path": "https://viitorcloud.com/blog/hackathon-2023/",
+          "label": "Read more",
+          "imgAlt": "Get ready to innovate: viitorcloud announces innoviitor: hackathon 2023!"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "head": {
+    "head": {
+      "title": "Thank you | Viitorcloud",
+      "content": " Thank you | ViitorCloud: Marketplace, Careers, Leadership, CSR. Follow us for updates ",
+      "keywords": "",
+      "canonicalLink": "https://viitorcloud.com/thank-you",
+      "ogTitle": " Thank you | Viitorcloud",
+      "ogUrl": "https://viitorcloud.com/thank-you",
+      "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+      "ogDescription": " Thank you | ViitorCloud: Marketplace, Careers, Leadership, CSR. Follow us for updates ",
+      "twitterCard": "twittercard",
+      "twitterTitle": "Thank you | Viitorcloud",
+      "twitterDescription": "Thank you | ViitorCloud: Marketplace, Careers, Leadership, CSR. Follow us for updates",
+      "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+    }
+  },
+
+  "body": {
+    "schema": {
+      "name": "Thank you | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1543
+    },
+    "hero": {
+      "bgImage": "/media/images/thank-you/banner.webp",
+      "bgImageMobile": "/media/images/csr/banner-m.webp",
+      "title": "Thank you",
+      "description": "We appreciate your interest in ViitorCloud’s services. Our tech representative will get back to you soon. "
+    },
+    "technologyServices": {
+      "title": "Meanwhile, you can explore: ",
+      "technologyDetails": [
+        {
+          "title": "About Us",
+          "imgPath": "/media/images/thank-you/new-about.webp",
+          "alt": "About Us",
+          "path": "/about-us"
+        },
+        {
+          "title": "Capabilities",
+          "imgPath": "/media/images/thank-you/new-capabilities.webp",
+          "alt": "Capabilities",
+          "path": "/capabilities"
+        },
+        {
+          "title": "Industries",
+          "imgPath": "/media/images/thank-you/new-industry.webp",
+          "alt": "Industries",
+          "path": "/industries"
+        },
+        {
+          "title": "Insights",
+          "imgPath": "/media/images/thank-you/new-insights.webp",
+          "alt": "Insights",
+          "path": "/insights"
+        }
+      ]
+    }
+  }
+}

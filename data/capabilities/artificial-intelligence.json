@@ -1,0 +1,1068 @@
+{
+  "head": {
+    "title": "Custom AI Solutions for Your Business Growth | ViitorCloud",
+    "content": "Our custom AI solutions are designed to supercharge your operations and drive ROI. Partner with ViitorCloud—innovative, tailored, and results-driven.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/artificial-intelligence",
+    "ogTitle": "Custom AI Solutions for Your Business Growth | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/artificial-intelligence",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Our custom AI solutions are designed to supercharge your operations and drive ROI. Partner with ViitorCloud—innovative, tailored, and results-driven. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Custom AI Solutions for Your Business Growth | ViitorCloud",
+    "twitterDescription": "Our custom AI solutions are designed to supercharge your operations and drive ROI. Partner with ViitorCloud—innovative, tailored, and results-driven. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Artificial Intelligence Services | AI Solutions",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "title": "Unleash Your Business Potential with Custom AI Solutions",
+      "description": "Step into the future with ViitorCloud's bespoke Custom AI Solutions. We craft intelligent systems that are not just solutions but catalysts for growth and innovation, giving your business the adaptive edge it needs in a competitive, AI-driven landscape. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/artificial-intelligence/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/artificial-intelligence/new-banner-m.webp",
+      "alt": "technology-consulting"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Artificial intelligence",
+      "button": {
+        "text": "Contact",
+        "link": "/contact-us"
+      },
+      "popupTitle": "Talk to our AI Expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Custom AI Solutions to Accelerate Business Growth ",
+        "second": ""
+      },
+      "content": [
+        "Generic tools miss edge-case realities—process nuances, legacy constraints, and compliance—where Custom AI Solutions tailor intelligence to the business model and amplify what already works best. As an AI solution provider, ViitorCloud maps value-first use cases, aligns stakeholders, and sequences delivery to show early ROI without sacrificing long-term architecture robustness.",
+        "A seasoned custom AI development company pairs domain insight with model design, data pipelines, security, and governance so systems keep performing as data, volume, and rules evolve. ",
+        "With custom machine learning solutions, leaders replace gut feel with prediction, anomaly detection, and recommendations embedded in daily workflows across products, operations, and customer experiences.",
+        "This is practical custom AI development, not experimentation—built to integrate with CRM, ERP, analytics, and cloud, then iterated with telemetry to harden performance and scale. Choose Custom AI Solutions now to defend margins, differentiate faster, and operationalize data advantage before competitors close the gap.",
+        "Momentum matters. Act now. Scale smart. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Utilize creative AI to drive Innovation and Streamline workflow ",
+      "description": "Generative AI is a cutting-edge technology that utilizes deep learning algorithms to create original content such as text, images, audio, and code. ",
+      "button": "Read the report",
+      "path": "/report/utilize-creative-ai-to-drive-innovation-and-streamline-workflow",
+      "img": "/media/images/capabilities-detail/artificial-intelligence/utilize-creative-ai-to-drive-innovation-and-streamline-workflow.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" },
+      { "imgPath": "/media/images/brands/l-b-8.svg", "alt": "brand-33" },
+      { "imgPath": "/media/images/brands/l-b-9.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Experience the future of digital innovation today.",
+      "link": "Partner with us"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/vishalr.webp",
+      "alt": "cto",
+      "description": "As an AI enthusiast, I spearhead our AI initiatives to automate processes, enhance productivity, and enable data-driven decisions in real time. With machine learning and artificial intelligence solutions, we can unlock new levels of efficiency and innovation for your business. Let's embark on an AI-powered transformation journey together with top artificial intelligence companies.",
+      "leadersName": "- Vishal Rajpurohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "title": "AI-powered platform revolutionizes US real estate transaction automation and transparency.",
+          "subTitle": "Automation in Transaction Management Using AI.",
+          "img": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/home-page/aI-innovation-stories-3.png",
+          "path": "https://viitorcloud.com/case-studies/klaviss"
+        },
+        {
+          "title": "AI-driven IoT monitors cow health, temperature, birth, revolutionizing farm management",
+          "subTitle": "Proactive Cattle Health Management Using AI and IoT",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "https://viitorcloud.com/case-studies/cow-monitor"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Custom AI Solutions We Offer ",
+      "description": "Our generative AI development company offers a complete suite of services designed to transform your business through artificial intelligence. From strategy to implementation, we deliver innovative solutions customized to your  unique needs.",
+      "tabs": [
+        {
+          "tabTitle": "AI Consulting and Strategy  ",
+          "title": "AI Consulting and Strategy  ",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-strategy.webp",
+              "alt": "card-1",
+              "title": "AI Consulting and Strategy ",
+              "description": "Not sure where to begin with AI? Our experts surface opportunities and map the path from pilot to scaled impact. We assess data readiness, talent, and KPIs, then build a roadmap aligning objectives, budgets, security, and compliance without slowing momentum. As an AI solution provider, we quantify ROI and de-risk with milestones and governance for Custom AI Solutions development initiatives.",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "AI readiness and opportunity assessment"
+                },
+                {
+                  "title": "Business-focused AI roadmap creation"
+                },
+                {
+                  "title": "Quick-win identification for early value"
+                },
+                {
+                  "title": "ROI estimation and impact projections"
+                },
+                {
+                  "title": "Tech stack and architecture consultation"
+                },
+                {
+                  "title": "Industry-specific strategy alignment"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Machine Learning & AI Development Services ",
+          "title": "Machine Learning & AI Development Services ",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/generative-ai.webp",
+              "alt": "card-1",
+              "title": "Machine Learning & AI Development Services",
+              "description": "Turn data into decisions with custom machine learning solutions that deliver prediction, recommendation, and anomaly detection tuned to the domain. We use modern architectures, MLOps, and explainability to build resilient models across supervised, unsupervised, and reinforcement learning for enterprise reliability. Our AI ML development teams integrate models with systems and dashboards, enabling Custom AI Solutions and accelerating AI development outcomes. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "Predictive and prescriptive analytics"
+                },
+                {
+                  "title": "Supervised, unsupervised & reinforcement learning"
+                },
+                {
+                  "title": "Fraud and anomaly detection systems"
+                },
+                {
+                  "title": "Recommendation engines and classifiers"
+                },
+
+                {
+                  "title": "Explainable AI for trustworthy insights"
+                },
+                {
+                  "title": "Model optimization and tuning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "AI Co-Pilot & Assistant Development ",
+          "title": "AI Co-Pilot & Assistant Development ",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/custom-ai-models.webp",
+              "alt": "card-1",
+              "title": "AI Co-Pilot & Assistant Development ",
+              "description": "Give teams an intelligent co-pilot that summarizes meetings, drafts content, answers questions, and turns knowledge into action inside everyday tools. Our AI automation solutions connect to documents, CRM, ERP, and data lakes, respecting permissions while delivering contextual responses and recommendations. Built as Custom AI Solutions, co-pilots adapt to workflows, learn from feedback, and compound productivity gains across roles and functions. ",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "Custom AI co-pilot for employee productivity"
+                },
+                {
+                  "title": "Natural language interaction and task automation"
+                },
+                {
+                  "title": "Knowledge-driven recommendations"
+                },
+                {
+                  "title": "Meeting summarization & action items extraction"
+                },
+
+                {
+                  "title": "Secure access to internal systems and data"
+                },
+                {
+                  "title": "Voice, chat, or multimodal interface support"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "AI MVP Development ",
+          "title": "AI MVP Development ",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "AI MVP Development ",
+              "description": "Validate the thesis fast with an MVP that proves value, derisks assumptions, and captures stakeholder buy-in before heavy investment commitments. As a custom AI development company, we deliver iterative prototypes, instrumented for learning, that evolve into production-grade systems with governance. Our process aligns budgets, risks, and timelines to scale Custom AI Solutions development from pilot to platform across the enterprise. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "Rapid AI prototyping and PoC delivery"
+                },
+                {
+                  "title": "Core functionality to validate business value"
+                },
+                {
+                  "title": "Iterative approach for feedback and improvement"
+                },
+                {
+                  "title": "Cost-effective and scalable architecture"
+                },
+
+                {
+                  "title": "Short time-to-market for faster testing"
+                },
+                {
+                  "title": "MVP-to-enterprise product evolution support"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "AI Integration",
+          "title": "AI Integration",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "AI Integration",
+              "description": "Integration makes intelligence actionable; our AI integration services wire models into CRM, ERP, warehouses, and analytics for dependable impact everywhere. We implement secure APIs, streaming pipelines, and observability so Custom AI Solutions stay stable, fast, and aligned with change cycles. As an AI solution provider, we also extend AI automation solutions across back-office and front-office workflows without disrupting ongoing operations. ",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "Seamless integration with CRMs, ERPs, and platforms"
+                },
+                {
+                  "title": "Secure API and microservices architecture"
+                },
+                {
+                  "title": "Real-time data flow and automation"
+                },
+                {
+                  "title": "Low-disruption deployment strategy"
+                },
+                {
+                  "title": "System compatibility and performance tuning "
+                },
+                {
+                  "title": "Ongoing monitoring and support"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Data Pipeline Development ",
+          "title": "Data Pipeline Development ",
+          "details": {
+            "blockTitle": "Transform Your Business with Custom AI Solutions Today!",
+            "blockLinkText": "Start Your AI Journey",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Data Pipeline Development ",
+              "description": "Build the foundation for successful custom machine learning solutions with robust data infrastructure. Our data engineering team creates efficient, scalable pipelines that collect, clean, transform, and prepare your data for AI applications. We implement automated workflows that ensure your models receive high-quality, relevant data for training and inference. Our data pipeline solutions include monitoring tools, quality controls, and governance mechanisms that maintain data integrity across your custom AI solutions development lifecycle.",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our AI Expert",
+              "keyPoints": [
+                {
+                  "title": "ETL/ELT data pipeline design and automation"
+                },
+                {
+                  "title": "Real-time and batch processing workflows"
+                },
+                {
+                  "title": "Data cleaning, transformation, and validation"
+                },
+                {
+                  "title": "Integration with cloud data platforms"
+                },
+                {
+                  "title": "Quality assurance and governance mechanisms"
+                },
+                {
+                  "title": "Scalable infrastructure for future model training"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+
+    "cloudServices": {
+      "title": "How custom AI solutions can turn out to be a game-changer",
+      "content": {
+        "first": "Elevate",
+        "second": "",
+        "third": "your industry's operations and customer engagement with our custom AI services "
+      },
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "AI-driven personalization and inventory management are reshaping the retail landscape.",
+            "percentage": "85",
+            "sign": "%",
+            "description": "of retailers report that implementing AI into their customer service has significantly enhanced the customer experience, signalling a move towards more personalized and efficient shopping journeys.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey & Company"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "AI-driven analytics and automation are redefining content delivery and audience engagement in the media sector.",
+            "percentage": "99.48",
+            "signWord": "USD",
+            "description": "Projected to reach USD 99.48 billion by 2030, the global market for AI in this sector underscores its role in transforming content creation, distribution, and audience engagement within the industry.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research - AI In Media & Entertainment Market Size Report, 2030"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Projected to generate up to $150 billion in annual savings for the US economy by enhancing care precision and streamlining processes.",
+            "percentage": "90",
+            "sign": "%",
+            "description": "of healthcare leaders believe AI initiatives are crucial for maintaining competitive market positions",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Accenture & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "AI integration has resulted in a 20% reduction in production costs while increasing productivity and equipment uptime.",
+            "percentage": "93",
+            "sign": "%",
+            "description": "of companies believe AI will be a pivotal technology to drive growth and innovation in the sector",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "e-learning market is expected to reach USD 32.27 billion by 2030, where AI is making learning more adaptive and accessible.",
+            "percentage": "30",
+            "sign": "%",
+            "description": "of institutions and EdTech companies in the sector are actively engaging with AI through implementation or pilot testing, demonstrating a growing interest in AI adoption.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research and HolonIQ"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Our Custom AI Solutions Development Approach ",
+      "description": "Our proven Custom AI Solutions Development Process transforms your business challenges into intelligent, scalable technology that delivers measurable results.",
+      "storyCards": [
+        {
+          "title": "First, we need to really understand your business - your challenges, goals, and data. This helps us find where AI can make the biggest impact.",
+          "subTitle": "Requirement Analysis  ",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Assess your needs and AI readiness",
+            "Identify custom AI solutions",
+            "Evaluation of data",
+            "Define success metrics"
+          ]
+        },
+        {
+          "title": "Next, we will create a tailored plan for your custom machine learning solutions that aligns with what your business actually needs. ",
+          "subTitle": "Solution Design & Planning ",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Design the AI architecture and data workflows",
+            "Choose the right algorithms and tech",
+            "Create a roadmap",
+            "Plan resources and assess risks"
+          ]
+        },
+        {
+          "title": "This is where we roll up our sleeves and build your AI automation solutions using best practices and cutting-edge methods. ",
+          "subTitle": "Development & Model Training",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Develop algorithms and models",
+            "Set up the data processing pipelines",
+            "Train and fine-tune the ML models",
+            "Integrate custom AI solutions development"
+          ]
+        },
+        {
+          "title": "We thoroughly test everything to make sure your custom AI solutions are accurate, perform well, and won't let you down.",
+          "subTitle": "Testing & Validation ",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Model evaluation and performance testing ",
+            "Validate against your requirements",
+            "Verify security and compliance",
+            "Have real users test your AI-powered business solutions"
+          ]
+        },
+        {
+          "title": "Our custom AI development company ensures a smooth launch and provides ongoing support to maximize your long-term value.",
+          "subTitle": "Deployment & Continuous Improvement",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Plan and execute deployment",
+            "Monitoring of model performance",
+            "Regularly update",
+            "Training your team"
+          ]
+        }
+      ]
+    },
+
+    "techConsulting": {
+      "title": "Industry-Specific Custom AI Solutions  ",
+      "tabs": [
+        {
+          "tabTitle": "Logistics ",
+          "title": "Logistics ",
+          "description": [
+            {
+              "paragraph": "Custom AI solutions optimize routes, predict maintenance needs, and automate warehouses, reducing delivery times and operational costs through real-time data analysis and intelligent automation."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Revolutionize Your Supply Chain With AI ",
+              "buttonLabel": "Get Started Today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Route Optimization"
+              },
+              {
+                "title": "Predictive Maintenance"
+              },
+              {
+                "title": "Automated Inventory Tracking"
+              },
+              {
+                "title": "Demand Forecasting"
+              },
+              {
+                "title": "Load Planning "
+              },
+              {
+                "title": "Fraud Detection "
+              },
+              {
+                "title": "Dynamic Pricing"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare ",
+          "title": "Healthcare ",
+          "description": [
+            {
+              "paragraph": "AI transforms diagnostics with faster disease detection, personalized treatment plans, and drug discovery acceleration, improving patient outcomes and reducing hospital readmissions through predictive analytics."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Elevate Patient Care Through Our Custom AI Solutions ",
+              "buttonLabel": "Let’s Talk ",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Medical Imaging Analysis "
+              },
+              {
+                "title": "AI-Driven Drug Discovery "
+              },
+              {
+                "title": "Virtual Health Assistants"
+              },
+              {
+                "title": "Predictive Analytics"
+              },
+              {
+                "title": "Personalized Treatment Plans "
+              },
+              {
+                "title": "EHR Automation "
+              },
+              {
+                "title": "Mental Health Chatbots "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Technology",
+          "title": "Technology",
+          "description": [
+            {
+              "paragraph": "Custom AI development enhances code automation, cybersecurity, and cloud optimization, enabling faster software deployment and fewer breaches via adaptive machine learning models."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Accelerate Innovation with Smart Technology ",
+              "buttonLabel": "Get Started Today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Powered Code Generation "
+              },
+              {
+                "title": "Threat Detection"
+              },
+              {
+                "title": "Cloud Cost Optimization"
+              },
+              {
+                "title": "Predictive Maintenance"
+              },
+              {
+                "title": "RealTime Voice Assistants"
+              },
+              {
+                "title": "Automated QA Testing"
+              },
+              {
+                "title": "Data Pipeline Automation"
+              },
+              {
+                "title": "AI-driven DevOps "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Finance",
+          "title": "Finance",
+          "description": [
+            {
+              "paragraph": "AI automates fraud detection, algorithmic trading, and risk assessment, cutting fraud losses and improving investment returns through real-time sentiment analysis and predictive modeling."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Transform Financial Decision-Making With AI ",
+              "buttonLabel": "Let’s Talk AI",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Fraud Detection"
+              },
+              {
+                "title": "Algorithmic Trading"
+              },
+              {
+                "title": "Chatbots and Virtual Assistants "
+              },
+              {
+                "title": "Regulatory Compliance Automation "
+              },
+              {
+                "title": "Sentiment Analysis"
+              },
+              {
+                "title": "Loan Approval Automation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail ",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "AI drives higher sales through hyper-personalized recommendations, dynamic pricing, and AR try-ons, while reducing inventory costs with demand forecasting "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Boost Sales with Intelligent Retail Solutions ",
+              "buttonLabel": "Get Started Today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Personalized Product Recommendations "
+              },
+              {
+                "title": "Inventory Management"
+              },
+              {
+                "title": "AI Chatbots"
+              },
+              {
+                "title": "Visual Search"
+              },
+              {
+                "title": "Dynamic Pricing"
+              },
+              {
+                "title": "Virtual Fitting Rooms"
+              },
+              {
+                "title": "Fraud Prevention"
+              },
+              {
+                "title": "Supply Chain Optimization"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "We partner with the best of industry leaders to bring you top-notch solutions every time.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators.",
+      "platforms": [
+        {
+          "title": "LLMs",
+          "logos": [
+            {
+              "altName": "anthrop",
+              "path": "/images/ai/anthrop-logo.svg"
+            },
+            {
+              "altName": "deepseek",
+              "path": "/images/ai/deepseek-logo.svg"
+            },
+            {
+              "altName": "gemini",
+              "path": "/images/ai/gemini-logo.svg"
+            },
+            {
+              "altName": "grok",
+              "path": "/images/ai/grok-logo.svg"
+            },
+            {
+              "altName": "hugging-face",
+              "path": "/images/ai/hugging-face-logo.svg"
+            },
+            {
+              "altName": "meta",
+              "path": "/images/ai/meta-logo.svg"
+            },
+            {
+              "altName": "mistral",
+              "path": "/images/ai/mistralai-logo.svg"
+            },
+            {
+              "altName": "ollama",
+              "path": "/images/ai/ollama-logo.svg"
+            },
+            {
+              "altName": "open-ai",
+              "path": "/images/ai/open-ai-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "LLM Inference Engines",
+          "logos": [
+            {
+              "altName": "firecrawl",
+              "path": "/images/ai/fireworks-ai-logo.svg"
+            },
+            {
+              "altName": "groq",
+              "path": "/images/ai/groq-logo.svg"
+            },
+            {
+              "altName": "together-ai",
+              "path": "/images/ai/thogether-ai-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "AI Workflow Automation",
+          "logos": [
+            {
+              "altName": "botpress",
+              "path": "/images/ai/botpress-logo.svg"
+            },
+            {
+              "altName": "flowise",
+              "path": "/images/ai/flowise-logo.svg"
+            },
+            {
+              "altName": "make",
+              "path": "/images/ai/make-logo.svg"
+            },
+            {
+              "altName": "n8n",
+              "path": "/images/ai/n8n-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "AI Native Development IDEs",
+          "logos": [
+            {
+              "altName": "code-rabbit",
+              "path": "/images/ai/code-rabbit-logo.svg"
+            },
+            {
+              "altName": "cursor",
+              "path": "/images/ai/cursor-logo.svg"
+            },
+            {
+              "altName": "replit",
+              "path": "/images/ai/replit-logo.svg"
+            },
+            {
+              "altName": "windsurf",
+              "path": "/images/ai/windsurf-logo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Generative Media Platform",
+          "logos": [
+            {
+              "altName": "black-forest-labs",
+              "path": "/images/ai/black-forest-labs-logo.svg"
+            },
+            {
+              "altName": "fal",
+              "path": "/images/ai/fal-logo.svg"
+            },
+            {
+              "altName": "eplicate",
+              "path": "/images/ai/eplicate-logo.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing the user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven. ",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How Custom AI Solutions for Logistics Drive Efficiency",
+          "description": "Artificial Intelligence (AI) has made remarkable strides in recent years, transforming various aspects of our lives.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/05190304/Custom-AI-solutions-for-logistics.webp",
+          "path": "https://viitorcloud.com/blog/custom-ai-solutions-for-logistics/",
+          "label": "Read more",
+          "imgAlt": "Collaboration between AI and Human Values goes a long way"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Why SMEs Should Choose ViitorCloud for AI Solutions",
+          "description": "Understand how these technologies streamline business processes and revolutionize customer engagement.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/09160855/How-Machine-Learning-and-Ai-for-Revolution.webp",
+          "path": "https://viitorcloud.com/blog/custom-ai-solutions-for-smes/",
+          "label": "Read more",
+          "imgAlt": "How Machine Learning and AI for Revolution of Tech Companies?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "AI-First Platforms for Healthcare: Healthcare Delivery and Patient Outcomes",
+          "description": "There are technology experts working on AI to make it smarter and continuously outweigh itself in its capability of offering tangible benefits.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/03/28161345/ai-first-platforms-for-healthcare-enhance-patient-outcomes.webp",
+          "path": "https://viitorcloud.com/blog/ai-first-platforms-for-healthcare-outcomes/",
+          "label": "Read more",
+          "imgAlt": "How Artificial Intelligence Can Support Your Mobile Apps?"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our AI Expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our AI Expert"
+    },
+    "faqData": {
+      "title": "FAQs",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What makes ViitorCloud’s custom AI solutions unique? ",
+          "content": "ViitorCloud combines industry-specific expertise with tailored AI-powered business solutions, offering end-to-end development from strategy to deployment. Our custom AI development prioritizes scalability and measurable ROI for sustainable growth. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How long does custom AI development take? ",
+          "content": "Timelines vary (3-6+ months) based on project complexity and data readiness. Our phased approach ensures rapid MVP delivery for AI automation solutions, followed by iterative refinements to meet evolving needs. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Is my data secure with ViitorCloud’s AI solutions? ",
+          "content": "Yes. We implement enterprise-grade encryption, access controls, and compliance protocols. Our custom machine learning solutions adhere to GDPR/HIPAA standards, ensuring data integrity throughout development and deployment.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Can you integrate AI with our existing systems?",
+          "content": "Absolutely. We specialize in seamless integration of custom AI solutions with CRMs, ERPs, and legacy systems via secure APIs, ensuring minimal disruption while maximizing operational efficiency. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do you measure the success of AI implementations?",
+          "content": "We track KPIs like cost reduction, process automation rates, and decision-making accuracy. For AI-powered business solutions, we provide detailed ROI analysis and continuous optimization post-deployment.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform today, Lead tomorrow - Dive into the world of AI with ViitorCloud and unlock a future where your business sets the benchmarks."
+  }
+}

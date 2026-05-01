@@ -1,0 +1,235 @@
+{
+  "head": {
+    "title": "Wazir | ViitorCloud",
+    "content": "Explore Wazir, a flexible project management tool offering real-time insights, custom environments, and robust reporting to drive organizational success.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/newfaith",
+    "ogTitle": "Wazir | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/newfaith",
+    "ogDescription": "Explore Wazir, a flexible project management tool offering real-time insights, custom environments, and robust reporting to drive organizational success.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Wazir | ViitorCloud",
+    "twitterDescription": "Explore Wazir, a flexible project management tool offering real-time insights, custom environments, and robust reporting to drive organizational success."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Wazir – Real-Time Project Performance for Businesses ",
+      "bgImage": "/media/images/case-study/wazir.webp",
+      "bgImageMobile": "/media/images/case-study/wazir.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Wazir is a project management tool designed to cater to diverse industry needs. It offers flexibility, easy setup, and transparency with powerful reporting features. Wazir supports business managers, industry leaders, and freelancers from the beginning of a project to its delivery, providing real-time business insights that drive results. Wazir delivers project management solutions for modern teams and helps business right from the onset of a project to its delivery.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The goal was to create a tenant-based project management tool where each new customer registering with Wazir would have their own customized environment that suited their organizational or project-specific needs. The platform needed to deliver key insights, including performance analysis, task management, and real-time reports, helping businesses optimize operations. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Over 10+ years of using various project management tools, the common issues included lack of real-time performance visibility, inconsistent timesheets, and limited clarity on hours spent on tasks. Wazir was developed to overcome these challenges and offer a streamlined solution for modern teams. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "We developed Wazir as a tenant-based online web app that offers a unique environment for each organization. The solution included: ",
+              "points": [
+                {
+                  "title": "Performance Analysis: ",
+                  "description": "A feature to monitor real-time performance of organizations, allowing for better decision-making."
+                },
+                {
+                  "title": "Billable/Non-Billable Task Management: ",
+                  "description": " Improved visibility into running billable and non-billable tasks, ensuring clarity on invoicing and hours."
+                },
+                {
+                  "title": "Timesheet Standardization:  ",
+                  "description": " A unified timesheet format to reduce discrepancies and create consistency across projects."
+                },
+                {
+                  "title": "Custom Reporting: ",
+                  "description": " Real-time reports and summaries of daily activities to provide actionable insights. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Wazir is Different? ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Wazir stands out due to its unique set of features, including: ",
+              "points": [
+                {
+                  "title": "Open Configuration: ",
+                  "description": " Customizable to suit the needs of different organizations."
+                },
+                {
+                  "title": "Daily Activity Summary: ",
+                  "description": " Offers real-time performance analysis and daily summaries for transparency."
+                },
+                {
+                  "title": "User-Friendly Interface: ",
+                  "description": " No training is required, making onboarding simple."
+                },
+                {
+                  "title": "Real-Time Reports: ",
+                  "description": " Easily accessible insights into the status of tasks, time management, and performance."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "While a lot of other players are available in the market, Wazir has its own characteristics and capabilities that engage users more with their team and projects.",
+              "points": [
+                {
+                  "title": "Multi-Company Support: ",
+                  "description": " Used by multiple companies with proven success."
+                },
+                {
+                  "title": "Rigorously Tested: ",
+                  "description": " Using since 2018 with 200+ engineers, with regular updates to improve UI/UX."
+                },
+                {
+                  "title": "Continuous Enhancement: ",  
+                  "description": " Weekly updates and added functionalities ensure Wazir evolves with the users’ needs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS"
+                },
+                { "title": "Backend: ", "description": " Laravel" },
+                { "title": "Integrations: ", "description": " MS Teams, AM Charts, High Charts" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Wazir offers a robust project management solution that helps businesses:",
+              "points": [
+                {
+                  "title": "Monitor Performance:  ",
+                  "description": " Provides insights into real-time performance of tasks and team members."
+                },
+                {
+                  "title": "Task Clarity: ",
+                  "description": "  Clear understanding of billable/non-billable tasks and hours worked, aiding in proper invoicing."
+                },
+                {
+                  "title": "Unified System:",
+                  "description": " Standardized timesheets and real-time reporting create transparency and improve business operations."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Wazir has successfully established itself as a flexible and powerful project management tool. With continuous updates and enhancements, it offers organizations real-time insights, performance tracking, and efficient management of billable and non-billable tasks. The platform's user-friendly design and customization capabilities make it a standout solution for modern teams. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Quality Assurance " },
+            { "title": "DevOps Services " },
+            { "title": "Technology Consulting" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Information Technology " }]
+        }
+      ]
+    }
+  }
+}

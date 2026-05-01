@@ -1,0 +1,252 @@
+{
+  "head": {
+    "title": "HomeFinch: Streamlined Home Service Management Portal ",
+    "content": "HomeFinch offers streamlined job scheduling, real-time technician tracking, and seamless SAP integration for HVAC, plumbing, and electrical services in Dubai. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/homefinch",
+    "ogTitle": "HomeFinch: Streamlined Home Service Management Portal ",
+    "ogUrl": "https://viitorcloud.com/case-studies/homefinch",
+    "ogDescription": "HomeFinch offers streamlined job scheduling, real-time technician tracking, and seamless SAP integration for HVAC, plumbing, and electrical services in Dubai. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "HomeFinch: Streamlined Home Service Management Portal ",
+    "twitterDescription": "HomeFinch offers streamlined job scheduling, real-time technician tracking, and seamless SAP integration for HVAC, plumbing, and electrical services in Dubai. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "HomeFinch – Empowering Home Service Management with an Integrated Digital Platform",
+      "bgImage": "/media/images/case-study/home-finch.webp",
+      "bgImageMobile": "/media/images/case-study/home-finch.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "HomeFinch, based in Dubai and partnered with Emirates Company, provides a wide range of home services, including HVAC, plumbing, electrical, and other maintenance services. ViitorCloud developed an integrated digital platform comprising a web portal and mobile applications, streamlining the management of customer profiles, job requests, technician assignments, and payments.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main objectives of the project were to: ",
+              "points": [
+                {
+                  "title": "Develop a Comprehensive Portal: ",
+                  "description": "Create a web portal to manage customer profiles, technician details, and job requests."
+                },
+                {
+                  "title": "Enable Scheduling and Tracking: ",
+                  "description": "Allow administrators to schedule job requests and assign technicians while providing customers with real-time updates on service progress."
+                },
+                {
+                  "title": "Build Mobile Applications: ",
+                  "description": "Create user-friendly mobile applications for both customers and technicians to facilitate seamless interaction."
+                },
+                {
+                  "title": "Integrate Payment and Invoicing: ",
+                  "description": "Enable the generation of invoices and support secure payment processing."
+                },
+                {
+                  "title": "Implement SAP Integration: ",
+                  "description": "Sync service categories and material prices with the SAP portal for seamless invoice generation."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges emerged during the development of the HomeFinch platform: ",
+              "points": [
+                {
+                  "title": "SAP Integration: ",  
+                  "description": "Syncing service categories, material prices, and generating invoices in alignment with the SAP portal was complex."
+                },
+                {
+                  "title": "Real-Time Technician Assignment: ",  
+                  "description": "Developing a system to assign technicians in real-time while providing live status updates required robust backend architecture."
+                },
+                {
+                  "title": "User Interface Design: ",  
+                  "description": "Ensuring an intuitive and user-friendly interface for customers, technicians, and administrators was essential for the platform's success."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud approached the HomeFinch project with a comprehensive solution:",
+              "points": [
+                {
+                  "title": "Web Portal for Job Request Management: ",
+                  "description": "Developed a user-friendly web portal where administrators could create customer profiles, submit job requests, and assign technicians to specific tasks. Enabled tracking features to monitor the progress of job requests and technician assignments in real-time. "
+                },
+                {
+                  "title": "Mobile Applications for Customers and Technicians: ",
+                  "description": "Created mobile apps for both customers and technicians, allowing customers to submit job requests and track service status. Technicians could access job details, update task progress, and communicate directly with customers through the app. "
+                },
+                {
+                  "title": "Payment and Invoicing Integration: ",
+                  "description": "Implemented features for invoice generation and seamless payment processing through the Paytabs payment gateway. Synced with SAP for accurate invoicing based on services rendered and materials used. "
+                },
+                {
+                  "title": "Live Location Tracking: ",
+                  "description": "Integrated a live location tracking system to provide real-time updates on the technician's whereabouts, enhancing transparency and customer experience. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description":"HomeFinch aimed to revolutionize home service management in Dubai by providing a comprehensive platform that simplifies service requests and technician coordination. As a partner of Emirates Company, they sought to offer a professional and efficient service experience for customers, backed by seamless digital solutions. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The HomeFinch platform delivered significant value by: ",
+              "points": [
+                {
+                  "title": "Streamlining Service Management: ",
+                  "description": "The integrated portal and apps simplified the management of job requests, technician assignments, and invoicing."
+                },
+                {
+                  "title": "Enhancing Customer Experience: ",
+                  "description": "Customers could conveniently request services, track job progress, and make payments, all from their mobile devices."
+                },
+                {
+                  "title": "Optimizing Technician Efficiency: ",
+                  "description": "The app enabled technicians to access job details, update task status, and receive real-time assignments, leading to quicker service delivery. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "HTML, CSS, JavaScript"
+                },
+                { "title": "Backend: ", "description": "Laravel" },
+                {
+                  "title": "Integrations: ",
+                  "description": "SAP, Radar live location tracking, Paytabs payment gateway"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "HomeFinch saw substantial improvements in its operations: ",
+              "points": [
+                {
+                  "title": "Increased Efficiency: ",
+                  "description": "Streamlined service management reduced manual effort and administrative delays. "
+                },
+                {
+                  "title": "Enhanced Customer Satisfaction: ",
+                  "description": "Real-time updates and seamless service coordination improved the overall customer experience."
+                },
+                {
+                  "title": "85% Completion Rate: ",
+                  "description": "Achieved a high rate of job completion through the effective use of the platform. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud's digital solution for HomeFinch empowered the company to provide professional home services efficiently and effectively. By integrating advanced technology with practical features, the platform elevated the standard of home service management in Dubai. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Web Development" },
+            { "title": "Technology Consulting" },
+            { "title": "SAP Integration" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Professional Services/Human Capital" }]
+        }
+      ]
+    }
+  }
+}

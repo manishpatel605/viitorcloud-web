@@ -1,0 +1,1166 @@
+{
+  "head": {
+    "title": "Digital Transformation Consulting Company | Services & Solutions",
+    "content": "Transform your business with our digital transformation consulting expertise. Discover innovative digital transformation services & solutions.",
+    "keywords": "",
+    "canonicalLink": " https://viitorcloud.com/capabilities/digital-transformation",
+    "ogTitle": "Leading Digital Transformation Company | ViitorCloud Solutions",
+    "ogUrl": "https://viitorcloud.com/capabilities/digital-transformation",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Transform your business with our digital transformation consulting expertise. Discover innovative digital transformation services & solutions. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Leading Digital Transformation Company | ViitorCloud Solutions",
+    "twitterDescription": "Transform your business with our digital transformation consulting expertise. Discover innovative digital transformation services & solutions. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Digital Transformation",
+      "ratingValue": "4.8",
+      "ratingCount": 1233
+    },
+    "hero": {
+      "title": "Digital Transformation Consulting Company",
+      "description": "Our digital transformation consulting services help our clients create engaging digital experiences using custom software solutions, AI integration, automation, and analytics. Our digital transformation solutions help businesses embrace technologies and innovation. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/digital-transformation/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/digital-transformation/new-banner-m.webp",
+      "alt": "technology-consulting"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Digital transformation",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our digital transformation expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Digital Transformation Services Company That Empowers You for Digital Future ",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud's digital transformation solutions can help companies identify the gaps in their strategy and invest in the best available technologies, offering key insights to drive digital strategy. Our digital transformation consultants develop the right DX framework by understanding your operating models and matching them with the best industry standards. Using suitable digital transformation technologies, we revamp the customer experience. ",
+        "Our years of experience in providing end-to-end digital transformation consulting services to businesses from various industries drive impactful benefits and transform your business with process automation, data analytics, digital customer engagement, cloud computing, tech product engineering, business restructuring, etc., ",
+        "As a trusted digital business transformation services company, we take a holistic approach that not only addresses your current digital challenges but also makes you future-ready in the ever-changing world. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How tech CEOs can save millions on Next-gen app development",
+      "description": "In the fast-paced realm of technology, CEOs constantly seek innovative ways to enhance efficiency while reducing costs.",
+      "button": "Read the report",
+      "path": "/report/how-tech-ceos-can-save-up-to-millions-on-next-gen-app-development",
+      "img": "/media/images/capabilities-detail/digital-transformation/how-tech-ceos-can-save-up-to-millions-on-next-gen-app-development.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/rohit.webp",
+      "alt": "ceo",
+      "description": "As a visionary behind digital transformation, I envision a future where organizations harness the full potential of technology to revolutionize their operations and deliver exceptional customer experiences. Let's embark on a journey of transformation together and unlock new opportunities for your business. ",
+      "leadersName": "- Rohit Purohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Empowering indie filmmakers worldwide with its innovative OTT platform, revolutionizing film distribution and fostering industry equality.",
+          "subTitle": "Empowering independent filmmakers through innovative OTT platform",
+          "img": "/media/images/case-study/abc-talkies.webp",
+          "path": "/case-studies/abc-talkies"
+        },
+        {
+          "title": "A simple, and safe platform, that allows users to save money by trading items they no longer need for other's items and services.",
+          "subTitle": "A mobile application for trading, swapping & bartering.",
+          "img": "/media/images/case-study/alkmy.webp",
+          "path": "/case-studies/alkmy"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Digital Transformation Consulting Company",
+      "description": "We offer a comprehensive suite of digital transformation services designed to empower businesses of all sizes. Here's how we can help: ",
+      "tabs": [
+        {
+          "tabTitle": "Process Automation",
+          "title": "Process Automation",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/technology-product-engineering.webp",
+              "alt": "card-1",
+              "title": "Process Automation",
+              "description": "As a renowned digital business transformation services provider in India, we know how to identify inefficiencies in your business operations and design smart automation solutions that eliminate manual tasks, reduce errors, and improve overall efficiency. Our approach combines robotic process automation (RPA), machine learning, and artificial intelligence to deliver the best results.  ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Migration",
+          "title": "Cloud Migration",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/blockchain-solutions.webp",
+              "alt": "card-1",
+              "title": "Cloud Migration",
+              "description": "Our consultants will work with you to design a customized cloud strategy. From assessment and planning to migration and ongoing optimization, we help you with seamless transition to the cloud for scalability, flexibility, and cost-efficiency. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Customer Experience Transformation",
+          "title": "Customer Experience Transformation",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/next-gen-applications.webp",
+              "alt": "card-1",
+              "title": "Customer Experience Transformation",
+              "description": "With our digital transformation strategy, we help you create seamless, personalized, and engaging customer experiences. From customer journey mapping and UX design to omnichannel integration and sentiment analysis, our consultants ensure that your customers remain at the heart of your digital transformation journey. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Digital Strategy Consulting",
+          "title": "Digital Strategy Consulting",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Digital Strategy Consulting",
+              "description": "Our digital transformation solutions consultants design a comprehensive digital transformation roadmap after understanding your short-term and long-term vision. We assess your current capabilities, identify gaps, and provide actionable recommendations to drive digital maturity and achieve sustainable growth. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Tech Product Engineering",
+          "title": "Tech Product Engineering",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Tech Product Engineering",
+              "description": "Bring your innovative ideas to life with tech product engineering services from our digital transformation services agency. Our skilled engineers and developers design, develop, and deploy innovative software products and solutions. From concept to launch, we leverage the latest technologies and best practices to deliver high-quality, scalable, and user-centric products that drive business value and exceed customer expectations. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "App Modernization",
+          "title": "App Modernization",
+          "details": {
+            "blockTitle": "Harness the power of Digital transformation with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "App Modernization",
+              "description": "We help businesses to take advantage of digital technologies to modernize their legacy apps. Our experts assess your existing apps, identify gaps and modernize opportunities, and develop a strategic roadmap to incorporate the latest techs like AI, personalized recommendation, and data analysis. With cloud-native solutions, we ensure enhanced performance, user experience, and scalability.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our digital transformation expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "Customer-centric (CX) personalization can drive incremental revenue growth of 5-15% for retailers",
+            "percentage": "75",
+            "sign": "%",
+            "description": "of global business leaders prioritize personalized experiences through data analytics",
+            "button": "Learn More",
+            "link": "https://www.forbes.com/sites/forbestechcouncil/2023/08/24/15-ways-predictive-analytics-can-help-businesses-boost-their-cx/?sh=12c0a62f42d1",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Forbes"
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "details": {
+            "title": "Blockchain helps streamline content distribution and royalty payments, helping the global music industry save $1.2 billion annually by 2025.",
+            "percentage": "75",
+            "sign": "%",
+            "description": "of media executives believe that product engineering is critical for delivering innovative and engaging experiences to audiences",
+            "button": "Learn More",
+            "link": "https://consensys.io/blockchain-use-cases/media-and-entertainment",
+            "bottomTitle": "Source:",
+            "bottomDescription": "IBM and Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "details": {
+            "title": "With 25% existing market share, blockchain is increasingly used in this sector for its efficiency and cost-saving potential.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of biopharma executives agree that future digital platforms need to offer unified experiences across different platforms and spaces.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand View Research and Accenture"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "Manufacturers have increased their digital investment over the past few years",
+            "percentage": "83",
+            "sign": "%",
+            "description": "of manufacturers believe that smart factory solutions will transform the way products are made in five years",
+            "button": "Learn More",
+            "link": "https://www2.deloitte.com/us/en/insights/industry/manufacturing/manufacturing-industry-outlook.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Digitization is expected to drive greater administrative productivity and efficiencies in this sector.",
+            "percentage": "404",
+            "sign": "",
+            "signWord": "USD",
+            "description": "billion is the projected total global expenditure in the EdTech sector by the year 2025.",
+            "button": "Learn More",
+            "link": "https://www.holoniq.com/notes/global-education-technology-market-to-reach-404b-by-2025",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Holon IQ"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Digital government technologies and practices have a transformative impact on the delivery of services to citizens.",
+            "percentage": "50",
+            "sign": "%",
+            "description": "of government agencies are already using chatbots for citizen service.",
+            "button": "Learn More",
+            "link": "https://www.gartner.com/en/articles/what-s-new-in-digital-government-from-the-2022-gartner-hype-cycle",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Gartner"
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven.",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Role of AI in creating immersive and engaging video games",
+          "description": "Role of artificial intelligence in video games and explore how it is revolutionizing the gaming landscape.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        },
+        {
+          "subTitle": "Blog",
+          "description": "Embrace the power of blockchain technology to streamline operations, boost transparency, and gain a competitive edge.",
+          "title": "Blockchain consulting services for your business",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/07/Blockchain-Consulting-Services.webp",
+          "path": "https://viitorcloud.com/blog/blockchain-consulting-for-business/",
+          "label": "Read more",
+          "imgAlt": "Blockchain Consulting Services for Your Business"
+        },
+        {
+          "subTitle": "Blog",
+          "description": "Data-driven marketing for B2B businesses allows you to reach the right people with the right message at the right time.",
+          "title": "Data-Driven marketing for B2B: The key to business success",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/B2B-Data-Driven-Marketing.webp",
+          "path": "https://viitorcloud.com/blog/data-driven-marketing-for-b2b/",
+          "label": "Read more",
+          "imgAlt": "Data-Driven Marketing for B2B: The Key to Business Success"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our digital transformation expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our digital transformation expert"
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Digital Business Transformation Solutions ",
+      "tabs": [
+        {
+          "tabTitle": "Information Technology (IT)",
+          "title": "Information Technology (IT)",
+          "description": [
+            {
+              "paragraph": "As an esteemed digital transformation solutions agency, we help IT companies leverage new technologies to optimize operations, enhance customer experiences, and drive growth. We provide:  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "By 2025, the global cloud computing market is expected to reach $821.7 billion (Source: Gartner)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Cloud migration and optimization"
+              },
+              {
+                "title": "Data analytics and insights"
+              },
+              {
+                "title": "Process automation and optimization"
+              },
+              {
+                "title": "Cybersecurity and risk management"
+              },
+              {
+                "title": "Tech product engineering"
+              },
+              {
+                "title": "App modernization"
+              },
+              {
+                "title": "AI-powered solutions"
+              },
+              {
+                "title": "DevOps implementation"
+              }
+            ]
+          }
+        },
+
+        {
+          "tabTitle": "Logistics",
+          "title": "Logistics",
+          "description": [
+            {
+              "paragraph": "The logistics industry can benefit by hiring top digital business transformation services providers as they help logistics companies to streamline operations, improve efficiency, and enrich customer satisfaction. We offer: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Implementing AI in logistics can lead to a 10-15% reduction in transportation. (Source: McKinsey & Company)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Telematics and internet of things (IoT)"
+              },
+              {
+                "title": "Cloud-based computing"
+              },
+              {
+                "title": "Blockchain technology"
+              },
+              {
+                "title": "Robotic process automation (RPA)"
+              },
+              {
+                "title": "AI-powered predictive analytics"
+              },
+              {
+                "title": "Supply chain visibility and optimization"
+              },
+              {
+                "title": "Warehouse automation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Energy & Utilities",
+          "title": "Energy & Utilities",
+          "description": [
+            {
+              "paragraph": "We help companies in this industry harness digital technologies to optimize operations, improve service delivery, and meet the evolving needs of consumers. We can help you with: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Smart grid technologies can reduce energy losses by up to 10%. (Source: International Energy Agency)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Smart grids"
+              },
+              {
+                "title": "Energy management systems"
+              },
+              {
+                "title": "AI Automation"
+              },
+              {
+                "title": "Renewable energy generation"
+              },
+              {
+                "title": "Predictive maintenance"
+              },
+              {
+                "title": "Customer engagement platforms"
+              },
+              {
+                "title": "Data analytics for demand forecasting"
+              },
+              {
+                "title": "Cybersecurity for critical infrastructure "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Our digital technology transformation solutions for real estate companies help to gain a competitive edge and meet the changing expectations of buyers and tenants. ViitorCloud offers services including: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "PropTech investments are projected to reach a record-breaking $20 billion. (Source: JLL) ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Data and analytics"
+              },
+              {
+                "title": "AI and automation"
+              },
+              {
+                "title": "Business model transformation "
+              },
+              {
+                "title": "VR and AR "
+              },
+              {
+                "title": "Smart building technologies"
+              },
+              {
+                "title": "CRM systems "
+              },
+              {
+                "title": "Digital marketing and lead generation"
+              },
+              {
+                "title": "Property management software"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Public Sector",
+          "title": "Public Sector",
+          "description": [
+            {
+              "paragraph": "Our digital transformation consulting services aim to improve citizen services, increase transparency, and enhance operational efficiency. We offer: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "E-government services can improve citizen satisfaction by up to 20%. (Source: World Bank) ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Self-service government e-portals"
+              },
+              {
+                "title": "Electronic document management"
+              },
+              {
+                "title": "Emergency response alert systems"
+              },
+              {
+                "title": "Predictive analytics"
+              },
+              {
+                "title": "Community engagement platforms"
+              },
+              {
+                "title": "eLearning platforms for employees"
+              },
+              {
+                "title": "eVoting"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Media and Entertainment",
+          "title": "Media and Entertainment",
+          "description": [
+            {
+              "paragraph": "Our digital media transformation solutions help media and entertainment companies in this industry create compelling content, engage audiences, and monetize their offerings. Our solutions are: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Global online video traffic is expected to make up 80% of all internet traffic by 2021 (Source: Cisco)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-powered chatbots"
+              },
+              {
+                "title": "VR/AR for immersive experiences"
+              },
+              {
+                "title": "Blockchain for content rights management"
+              },
+              {
+                "title": "OTT platforms and streaming services"
+              },
+              {
+                "title": "Data analytics for insights"
+              },
+              {
+                "title": "Digital asset management "
+              },
+              {
+                "title": "Cloud-based collaboration tools"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Travel and Hospitality",
+          "title": "Travel and Hospitality",
+          "description": [
+            {
+              "paragraph": "As a renowned digital transformation services and solutions company in India, we help companies in this industry harness the power of technology to stay ahead in a highly competitive market. We offer: "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Mobile travel bookings are projected to account for over 70% of all travel bookings by 2025. (Source: Statista)",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Mobile check-in and smart room controls"
+              },
+              {
+                "title": "AI-powered personalization"
+              },
+              {
+                "title": "Big data and automation"
+              },
+              {
+                "title": "IoT for smart hospitality"
+              },
+              {
+                "title": "Virtual and augmented reality (VR/AR) experiences"
+              },
+              {
+                "title": "Contactless payments and mobile wallets"
+              },
+              {
+                "title": "Chatbots for customer support"
+              },
+              {
+                "title": "Revenue management systems"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Art and Culture",
+          "title": "Art and Culture",
+          "description": [
+            {
+              "paragraph": "Our digital technology solutions help organizations in this field leverage technology to create immersive experiences and reach wider audiences. ViitorCloud can help with:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Virtual museum tours can increase museum visitation by up to 20%. (Source: American Alliance of Museums) ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Virtual museums and galleries"
+              },
+              {
+                "title": "Digital archives and collections management"
+              },
+              {
+                "title": "Interactive installations and exhibitions"
+              },
+              {
+                "title": "AI-powered art creation and curation"
+              },
+              {
+                "title": "Online ticketing and reservations"
+              },
+              {
+                "title": "Digital fundraising and patronage platforms"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "We help healthcare organizations leverage digital technologies to transform care delivery, enhance patient experiences, and drive innovation. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "AI in healthcare has the potential to generate $150 billion in annual savings for the US healthcare system by 2026. (Source: Accenture) ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-transformation-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Electronic health records (EHR) systems"
+              },
+              {
+                "title": "Telemedicine and remote patient monitoring"
+              },
+              {
+                "title": "AI-powered diagnostics and decision support"
+              },
+              {
+                "title": "Blockchain for secure data sharing"
+              },
+              {
+                "title": "IoT for connected medical devices"
+              },
+              {
+                "title": "Patient engagement and wellness platforms"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for a Successful Digital Transformation ",
+      "description": "As an established digital transformation solutions company, ViitorCloud has expertise in all advanced technologies like AI, blockchain, cloud, metaverse, IoT, AR/VR, and many more to offer digital business transformation solutions and services with a properly designed roadmap.",
+      "storyCards": [
+        {
+          "title": "We, as a digital transformation solutions agency, identify your unique business needs and set measurable objectives to align your digital transformation with your overall business strategy and goals. ",
+          "subTitle": "Define & Strategize",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Identify unique business needs",
+            "Establish measurable objectives",
+            "Align with overall business strategy"
+          ]
+        },
+        {
+          "title": "Our digital business transformation consultants define the project scope, plan functionalities in order of importance, choose appropriate technologies, and plan detailed technical architecture with a user-friendly design. ",
+          "subTitle": "Planning & Design",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Determine project scope and priorities",
+            "Choose appropriate technologies and tools",
+            "Create technical architecture and UX design"
+          ]
+        },
+        {
+          "title": "Digital transformation IT services experts develop robust solutions using the best available technologies to ensure the success of your digital transformation initiative and check how it can be seamlessly implemented after rigorous testing. ",
+          "subTitle": "Development & Implementation",
+          "img": "/media/images/projects/development-implementation.webp",
+          "points": [
+            "Develop solutions adhering to standards",
+            "Conduct rigorous testing at each stage",
+            "Implement change management for adoption"
+          ]
+        },
+        {
+          "title": "Once everything is set, as a dedicated digital transformation IT services provider, we make sure that the created business transformative solution is properly deployed and launched. ",
+          "subTitle": "Deployment & Launch",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Build and test solutions thoroughly",
+            "Assist with change management",
+            "Ensure a smooth transition and launch"
+          ]
+        },
+        {
+          "title": "Our team of experts continuously runs performance monitoring to track user data so that we know where improvements are needed and can refine your system. ",
+          "subTitle": "Monitoring & Analysis",
+          "img": "/media/images/projects/monitoring-analysis.webp",
+          "points": [
+            "Continuously monitor system performance",
+            "Analyze user data and feedback",
+            "Pinpoint improvement opportunities"
+          ]
+        },
+        {
+          "title": "We use insights from monitoring and user feedback to adjust and enhance the success of enterprise digital transformation.",
+          "subTitle": "Iteration & Optimization",
+          "img": "/media/images/projects/iteration-optimization.webp",
+          "points": [
+            "Use monitoring insights",
+            "Incorporate user feedback",
+            "Iteratively refine and optimize"
+          ]
+        },
+        {
+          "title": "We embed strong data security and system integrity from the program life cycle to protect sensitive information and inspire trust in its users. ",
+          "subTitle": "Security",
+          "img": "/media/images/projects/security-building-trust.webp",
+          "points": [
+            "Prioritize data security",
+            "Ensure system integrity",
+            "Protect sensitive information"
+          ]
+        },
+        {
+          "title": "ViitorCloud maintains open communication channels amongst key stakeholders, developers, and eventual users of the end products for successful output through collaboration. ",
+          "subTitle": "Communication & Collaboration",
+          "img": "/media/images/projects/communication-collaboration.webp",
+          "points": [
+            "Encourage transparent communication",
+            "Collaborate closely with all parties",
+            "Align everyone toward success"
+          ]
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "SoReal",
+          "title": "Elevating buying experience for real estate properties.",
+          "img": "/media/images/case-study/soreal.webp"
+        },
+        {
+          "title": "Cue in audience with your content at scale.",
+          "subTitle": "Cuenect",
+          "img": "/media/images/case-study/cuenect.webp"
+        },
+        {
+          "title": "Elevate Your Digital Assets with Seamless Management and Intuitive Design.",
+          "subTitle": "DAM - Fotoware",
+          "img": "/media/images/projects/dam-fotoware.webp"
+        },
+        {
+          "title": "A SaaS Platform Offering Seamless Ticket Sales, Robust Analytics, and Mobile Integration for Businesses.",
+          "subTitle": "Everyticket",
+          "img": "/media/images/projects/everyticket.webp"
+        },
+        {
+          "title": "Security and reliability are paramount when it comes to handling sensitive documents, and EveryCRED delivers on both fronts flawlessly.",
+          "subTitle": "EveryCRED",
+          "img": "/media/images/projects/everycred.webp"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Language",
+          "logos": [
+            {
+              "altName": "js",
+              "path": "/images/ai/l-js.svg"
+            },
+            {
+              "altName": "java",
+              "path": "/images/ai/l-java.svg"
+            },
+            {
+              "altName": "php",
+              "path": "/images/ai/l-php.svg"
+            },
+            {
+              "altName": "c-sharp",
+              "path": "/images/ai/l-c-sharp.svg"
+            },
+            {
+              "altName": "python",
+              "path": "/images/ai/l-python.svg"
+            }
+          ]
+        },
+        {
+          "title": "Framework",
+          "logos": [
+            {
+              "altName": "f-react",
+              "path": "/images/ai/f-react.svg"
+            },
+            {
+              "altName": "f-vue",
+              "path": "/images/ai/f-vue.svg"
+            },
+            {
+              "altName": "f-angular",
+              "path": "/images/ai/f-angular.svg"
+            },
+            {
+              "altName": "f-node",
+              "path": "/images/ai/l-node.svg"
+            },
+            {
+              "altName": "f-laravel",
+              "path": "/images/ai/f-laravel.svg"
+            },
+            {
+              "altName": "f-symfonny",
+              "path": "/images/ai/f-symfonny.svg"
+            },
+            {
+              "altName": "f-dot-net-mvc",
+              "path": "/images/ai/f-dot-net-mvc.svg"
+            },
+            {
+              "altName": "f-dot-net-core",
+              "path": "/images/ai/f-dot-net-core.svg"
+            },
+            {
+              "altName": "f-flask",
+              "path": "/images/ai/f-flask.svg"
+            },
+            {
+              "altName": "f-django",
+              "path": "/images/ai/f-django.svg"
+            },
+            {
+              "altName": "f-blazor",
+              "path": "/images/ai/f-blazor.svg"
+            }
+          ]
+        },
+        {
+          "title": "Database",
+          "logos": [
+            {
+              "altName": "d-mysql",
+              "path": "/images/ai/d-mysql.svg"
+            },
+            {
+              "altName": "d-postgrey-sql",
+              "path": "/images/ai/d-postgrey-sql.svg"
+            },
+            {
+              "altName": "redis",
+              "path": "/images/ai/redis.svg"
+            },
+            {
+              "altName": "d-sqlite",
+              "path": "/images/ai/d-sqlite.svg"
+            },
+            {
+              "altName": "d-azure-cosmos-db",
+              "path": "/images/ai/d-azure-cosmos-db.svg"
+            },
+            {
+              "altName": "d-sqlserver",
+              "path": "/images/ai/d-sqlserver.svg"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "logos": [
+            {
+              "altName": "git",
+              "path": "/images/ai/t-git.svg"
+            },
+            {
+              "altName": "t-vs-code",
+              "path": "/images/ai/t-vs-code.svg"
+            },
+            {
+              "altName": "t-pycharm",
+              "path": "/images/ai/t-pycharm.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What digital transformation means? ",
+          "content": "Digital transformation means adopting digital technologies to change how a business operates, enhancing efficiency, customer experiences, and innovation. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why digital transformation is essential for business growth? ",
+          "content": "Digital transformation services enable businesses to streamline operations, improve customer engagement, and stay competitive by adapting to modern technological demands. As a digital transformation services provider, we ensure a smooth and impactful transition. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How digital transformation is driving economic change? ",
+          "content": "Digital transformation fuels economic growth by improving productivity, creating new business models, and enabling companies to innovate faster, boosting industries globally. As a digital transformation consulting service, we can guide businesses through these changes. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are effective digital transformation strategies? ",
+          "content": "Effective digital transformation strategies include adopting cloud solutions, automating workflows, enhancing customer experiences, and investing in data-driven decision-making to drive business success. Engaging with digital transformation services and solutions like ours can make this process seamless. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can ViitorCloud assist with your digital transformation journey? ",
+          "content": "ViitorCloud provides expert digital transformation consulting services to integrate digital technologies, streamline operations, and ensure scalable growth throughout your digital transformation journey. ",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform Now, Thrive Tomorrow: Future-Proof your business with digital transformation at ViitorCloud."
+  }
+}

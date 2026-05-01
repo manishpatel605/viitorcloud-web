@@ -1,0 +1,203 @@
+{
+  "head": {
+    "title": " Innovative Solutions by Viitorcloud",
+    "content": "ViitorCloud brings advanced and simplified solutions for the today and next-gen businesses facing new-age challenges ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/solutions",
+    "ogTitle": "Innovative Solutions by Viitorcloud",
+    "ogUrl": "https://viitorcloud.com/solutions",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud brings advanced and simplified solutions for the today and next-gen businesses facing new-age challenges.",
+    "twitterCard": "twittercard",
+    "twitterTitle": " Innovative Solutions by Viitorcloud ",
+    "twitterDescription": "ViitorCloud brings advanced and simplified solutions for the today and next-gen businesses facing new-age challenges",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Solutions | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1833
+    },
+    "hero": {
+      "title": "Innovative solutions by Viitorcloud",
+      "description": "Transforming ideas into innovative solutions ",
+      "img": "/media/images/capabilities/banner.webp",
+      "imgM": "/media/images/capabilities/banner-m.webp",
+      "button": "Let's talk",
+      "path": "/contact-us"
+    },
+    "innovation": {
+      "title": "Building pioneering technology solutions",
+      "description": "With over a decade of experience driving digital transformation for companies across industries, we have developed productized solutions and IP to accelerate value realization.  Built using scalable and flexible architectures, our solutions seamlessly integrate with existing environments while delivering next-gen capabilities.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "sources": "Mordor Intelligence,McKinsey & Company,Statista,and Gartner",
+      "multipleFactors": [
+        {
+          "counter": 95,
+          "sign": "%",
+          "text": "",
+          "iconPosition": "end",
+          "description": "of our clients recommend our services"
+        },
+        {
+          "counter": 5,
+          "sign": "+",
+          "description": "Average 5+ years of experience",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 500,
+          "description": "Successful projects",
+          "sign": "+",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 10,
+          "sign": "+",
+          "description": "Innovative solutions",
+          "iconPosition": "end"
+        }
+      ]
+    },
+    "exploreSolutions": {
+      "title": "Creative solution for grow business",
+      "description": "ViitorCloud offers solutions ranging from cutting-edge AI to immersive experiences.​",
+      "card": [
+        {
+          "title": "Verifiable credentials",
+          "description": "Streamline identity verification and protect sensitive data.",
+          "img": "/media/images/solutions/verifiable-credentials.webp"
+        },
+        {
+          "title": "Content distribution",
+          "description": "Reach across multiple platforms through our expert content distribution strategies.",
+          "img": "/media/images/solutions/content-distribution.webp"
+        },
+        {
+          "title": "Support and maintenance",
+          "description": "Reliable software support, updates, and bug fixes to ensure seamless operations ",
+          "img": "/media/images/solutions/support-and-maintenance.webp"
+        },
+        {
+          "title": "Customer engagement",
+          "description": "Engage and captivate your audience with interactive content",
+          "img": "/media/images/solutions/customer-engagement.webp"
+        }
+      ],
+      "largeBlock": {
+        "title": "Interactive holograms",
+        "description": "Interactive holographic experiences that engage and amaze.",
+        "img": "/media/images/solutions/interactive-holograms.webp"
+      }
+    },
+    "ourSuccessStory": {
+      "title": "Success stories",
+      "storyCards": [
+        {
+          "title": "The interactive water management experience at Coimbatore Smart City Experience Center for a better understanding and to promote awareness about sustainable water use.",
+          "subTitle": "An Interactive screen experiences",
+          "img": "/media/images/case-study/cscl.webp"
+        },
+        {
+          "title": "Delivered Interactive holographic experience for Noida International Airport, architectural presentations with real-time data integration & interactive simulations. ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "Immersive experience to light a lamp virtually with devices",
+          "subTitle": "ViitorCloud developed the 'Lighting of a Lamp' project for the MAP museum to enhance the event's immersive experience for attendees, allowing to light the lamp virtually in their devices.",
+          "img": "/media/images/case-study/lighting-of-a-lamp.webp"
+        }
+      ]
+    },
+    "industryImpact": {
+      "title": "Driving digital transformation across sectors ",
+      "description": "From streamlining complex processes to revolutionizing customer interactions, our expertise solutions are perfect for your specific needs – in every industry and beyond. ",
+      "industryList": [
+        {
+          "listTitle": "Information technology",
+          "path": "/industries/information-technology",
+          "icon": "IndustriesInformationTechnology"
+        },
+        {
+          "listTitle": "Logistics",
+          "path": "/industries/logistics",
+          "icon": "IndustriesLogistics"
+        },
+        {
+          "listTitle": "Energy and utilities",
+          "path": "/industries/energy-utilities",
+          "icon": "IndustriesEnergy"
+        },
+        {
+          "listTitle": "Real estate",
+          "path": "/industries/real-estate",
+          "icon": "IndustriesRealState"
+        },
+        {
+          "listTitle": "Public sector",
+          "path": "/industries/public-sector",
+          "icon": "IndustriesPublicSector"
+        },
+        {
+          "listTitle": "Media and entertainment",
+          "path": "/industries/media-entertainment",
+          "icon": "IndustriesMedia"
+        },
+        {
+          "listTitle": "Travel and hospitality",
+          "path": "/industries/travel-hospitality",
+          "icon": "IndustriesTravels"
+        },
+        {
+          "listTitle": "Art and culture",
+          "path": "/industries/art-culture",
+          "icon": "IndustriesArtCulture"
+        }
+      ]
+    },
+    "insightsDetails": {
+      "title": "Insights",
+      "largeCard": {
+        "subTitle": "Blog",
+        "title": "Immersive experiences meets success",
+        "description": "It allows developers to create interactive and immersive experiences across various platforms, including PC, console, mobile, and virtual reality. ",
+        "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/09/14134733/Immersive-Experiences-meets-Success.jpg",
+        "path": "https://viitorcloud.com/blog/experience-immersive-solutions/",
+        "label": "Read more",
+        "imgAlt": "Immersive experiences meets success: a showcase of our immersive solutions projects"
+      },
+      "storyCards": [
+        {
+          "title": "How ai museum tour app solutions can change visitors’ experience",
+          "subTitle": "Blog",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/12/AI-Museum-Tour-App-Solutions.jpg",
+          "path": "https://viitorcloud.com/blog/how-ai-museum-tour-app-solutions-can-change-visitors/"
+        },
+        {
+          "title": "Successfully launched 'everyticket' at museum of art & photography (map), bangalore",
+          "subTitle": "Blog",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/03/Successfully-launched-EveryTicket-Feature-image.jpg",
+          "path": "https://viitorcloud.com/blog/successfully-launched-everyticket-at-museum-of-art-photography-map-bangalore/"
+        },
+        {
+          "title": "A CEO's perspective on overcoming digital transformation barriers",
+          "subTitle": "POV",
+          "img": "/media/images/pov/a-ceos-perspective-on-overcoming-digital-transformation-barriers/banner.webp",
+          "path": "https://viitorcloud.com/pov/overcoming-digital-transformation-barriers"
+        },
+        {
+          "title": "A software with User friendly interface to upload and share confidential credentials to verify your identity and keep it secure.",
+          "subTitle": "News",
+          "img": "/media/images/our-b-3.webp",
+          "path": "http://viitorcloud.co/blog/recap-of-the-unforgettable-laravel-event/"
+        }
+      ]
+    },
+
+    "footerText": "Discover how our tech capabilities can transform your business vision into digital success—partner with us for innovation that delivers results."
+  }
+}

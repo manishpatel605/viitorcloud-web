@@ -1,0 +1,255 @@
+{
+  "head": {
+    "title": "Interactive LED Screen App for MAP Museum | ViitorCloud",
+    "content": "Enhance visitor engagement at MAP Museum with an intuitive LED launcher app, enabling seamless access to digital exhibitions and essential MAP web content. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Interactive LED Screen App for MAP Museum | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Enhance visitor engagement at MAP Museum with an intuitive LED launcher app, enabling seamless access to digital exhibitions and essential MAP web content. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Interactive LED Screen App for MAP Museum | ViitorCloud",
+    "twitterDescription": "Enhance visitor engagement at MAP Museum with an intuitive LED launcher app, enabling seamless access to digital exhibitions and essential MAP web content. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Interactive LED Screen App for MAP Museum Exhibits  ",
+      "bgImage": "/media/images/case-study/revolutionizing-museum-experiences.webp",
+      "bgImageMobile": "/media/images/case-study/revolutionizing-museum-experiences.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Museum of Art and Photography (MAP), based in Bangalore, India, partnered with ViitorCloud to transform its digital exhibition section through an intuitive launcher application. The solution aimed to provide visitors with an engaging and seamless experience while navigating multiple applications presented as exhibitions on large LED touch screens. ViitorCloud developed an interactive launcher that aligned with MAP's branding and offered administrative flexibility for managing and updating exhibitions, setting a new standard for museum engagement. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary objectives of the project were to: ",
+              "points": [
+                {
+                  "title": "Develop a Launcher Application for Digital Exhibitions: ",
+                  "description": "Create a user-friendly application to manage and display various locally installed applications as digital exhibitions on LED screens. "
+                },
+                {
+                  "title": "Enable Efficient Administration: ",
+                  "description": "Provide administrative staff with tools to add, update, or delete applications, maintaining MAP's branding consistency."
+                },
+                {
+                  "title": "Integrate an iFrame Feature: ",
+                  "description": "Incorporate an in-app iFrame to allow easy access to important MAP websites while ensuring a cohesive user experience."
+                },
+                {
+                  "title": "Deliver an Engaging Visitor Experience: ",
+                  "description": "Ensure an interactive and immersive journey for museum visitors, making the digital exhibitions both accessible and engaging."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges arose during the project:",
+              "points": [
+                {
+                  "title": "Seamless Hardware & Software Integration: ",
+                  "description": "Ensuring the launcher application could effectively interact with MAP's existing hardware and software infrastructure was critical to delivering a smooth user experience."
+                },
+                {
+                  "title": "Administrative Flexibility: ",
+                  "description": " Developing a platform that allowed easy content management for MAP's staff while ensuring it adhered to the museum’s branding guidelines posed a challenge. "
+                },
+                {
+                  "title": "iFrame Implementation: ",
+                  "description": "Integrating an in-app iFrame required careful planning to maintain a seamless and engaging digital journey without compromising the overall experience. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud provided a comprehensive solution that met all the project requirements: ",
+              "points": [
+                {
+                  "title": "Interactive Launcher Application: ",
+                  "description": "Designed an intuitive launcher interface, allowing visitors to navigate through multiple exhibitions using touch-screen controls. Each application was displayed as an individual exhibition, creating a distinct experience for the audience."
+                },
+                {
+                  "title": "Administrative Flexibility: ",
+                  "description": "Developed a user-friendly administrative panel, enabling staff to easily add, update, or remove exhibitions while maintaining consistency with MAP’s branding. Provided customization features, including the ability to adjust colors and icons to reflect MAP's visual identity. "
+                },
+                {
+                  "title": "iFrame Feature Integration: ",
+                  "description": "Incorporated an in-app iFrame to grant visitors access to key MAP websites, enhancing the overall digital experience. Ensured the iFrame functionality was seamlessly integrated within the application, allowing visitors to explore additional content without disruption.  "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MAP is a renowned art museum in Bangalore, showcasing over 20,000 artworks that span centuries of Indian history. The institution's goal was to leverage technology to offer a dynamic and immersive visitor experience, positioning itself as a leader in digital innovation within the museum space. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The launcher application delivered significant benefits to MAP, including: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement: ",
+                  "description": "The interactive launcher transformed the digital exhibition experience, allowing visitors to explore various exhibitions with ease."
+                },
+                {
+                  "title": "Streamlined Administration: ",
+                  "description": "The user-friendly panel empowered MAP's staff to manage content effectively, ensuring exhibitions remained up-to-date and on-brand. "
+                },
+                {
+                  "title": "Seamless Access to Additional Content: ",
+                  "description": "The integration of the iFrame feature provided a gateway to important MAP websites, further enriching the visitor experience. "
+                },
+                {
+                  "title": "Innovative Brand Positioning: ",
+                  "description": "The digital launcher reinforced MAP's reputation as a forward-thinking institution that embraces cutting-edge technology."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Node.js"
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": "ElectronJS "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MAP Digital Launcher application successfully achieved its objectives: ",
+              "points": [
+                {
+                  "title": "Increased Visitor Interaction:  ",
+                  "description": "The interactive exhibitions provided a captivating experience that encouraged visitor participation."
+                },
+                {
+                  "title": "Administrative Efficiency: ",
+                  "description": "The user-friendly panel made it easy for staff to manage content updates, keeping the exhibitions fresh and engaging."
+                },
+                {
+                  "title": "Enhanced Digital Presence: ",
+                  "description": "The seamless integration of an in-app iFrame allowed visitors to explore MAP's online resources without leaving the application."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud's innovative digital launcher application set a new standard for museum experiences at MAP, making digital exhibitions more accessible and engaging. The successful integration of intuitive navigation, administrative flexibility, and seamless web access has positioned MAP as a leader in embracing technology to enrich the art appreciation journey. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Entertainment "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

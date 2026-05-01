@@ -1,0 +1,691 @@
+{
+  "head": {
+    "title": "Full Stack Development Services | MERN & MEAN stack services",
+    "content": "ViitorCloud is leading in Full-Stack development. We offer Mern-stack, Mean-stack, Laravel, Python, and many more for your business.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/technologies/full-stack-development",
+    "ogTitle": "Full Stack Development Services | MERN & MEAN stack services",
+    "ogUrl": "https://viitorcloud.com/technologies/full-stack-development",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud is leading in Full-Stack development. We offer Mern-stack, Mean-stack, Laravel, Python, and many more for your business.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Full Stack Development Services | MERN & MEAN stack services",
+    "twitterDescription": " ViitorCloud is leading in Full-Stack development. We offer Mern-stack, Mean-stack, Laravel, Python, and many more for your business. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Full Stack Development Service Company | ViitorCloud",
+      "ratingValue": "4.7",
+      "ratingCount": 1067
+    },
+    "hero": {
+      "title": "Full-Stack Development Services ",
+      "description": "Hire Full-stack developers from ViitorCloud to empower your software initiative. We offer you custom full-stack development services, including front-end and back-end development, APIs, Laravel development, web apps, and many more, from our developers, who have extensive experience. ",
+      "button": "Let's discuss right away",
+      "path": "/contact-us",
+      "img": "/media/images/technologies/full-stack/full-stack-1.svg",
+      "imgM": "/media/images/capabilities-detail/artificial-intelligence/banner-m.webp",
+      "alt": "technology-consulting",
+      "popupTitle": "Start Your Full-Stack Development"
+    },
+    "overviewSection": {
+      "title": "Partner with Comprehensive Full Stack Development Services Company ",
+      "description": [
+        "As a renowned full stack company, we empower businesses to achieve their goals with our custom Full stack IT services. ",
+        "For more than 13 years, we have been helping multiple businesses from various industries to fulfill their project requirements with our MERN stack development services, MEAN stack development services, UI design, custom software development, Laravel development, mobile app development, progressive web applications development, API development, Python development, and cross-platform app development. ",
+        "Streamline frontend-to-backend development by hiring ViitorCloud’s full stack developers. We use the latest tools, modern approaches, and advanced technologies to deliver projects. Being a trusted full stack development agency, we make sure our clients get full-fledged end-to-end solutions according to their needs while considering the project cost. ",
+        "In order to make our clients future-ready with our comprehensive full stack development services, we regularly update our methodologies with our dynamic approach and follow the latest web development trends to offer better full-stack software solutions to businesses. Partner with ViitorCloud to get a team of the best full stack developers for faster, steady, future-ready growth.  "
+      ],
+      "multipleFactors": [
+        {
+          "counter": 95,
+          "sign": "%",
+          "text": "",
+          "iconPosition": "end",
+          "description": "of our clients recommend our services"
+        },
+        {
+          "counter": 5,
+          "sign": "+",
+          "description": "Average 5+ years of experience",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 500,
+          "description": "Successful Projects",
+          "sign": "+",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 10,
+          "sign": "+",
+          "description": "Innovative Solutions",
+          "iconPosition": "end"
+        }
+      ]
+    },
+
+    "benefit": {
+      "title": "Advantages of Hiring Our Full-Stack Development Services ",
+      "description": [
+        "Hiring full stack web development services from ViitorCloud has proved beneficial for all our clients. We provide end-to-end full stack development solutions, communicate and collaborate with clients’ teams, and ensure timely delivery. "
+      ],
+      "steps": [
+        {
+          "title": "Save Time and Cost ",
+          "step": "1",
+          "content": "Our full-stack developers have years of experience and a deep understanding of current market trends & updates. We can design and develop applications at a reasonable cost and before the deadline. "
+        },
+        {
+          "title": "Faster Development ",
+          "step": "2",
+          "content": "ViitorCloud’s full-stack developers oversee projects from the beginning to the end and make sure to communicate with clients for regular updates. This means that products or updates can be released faster. "
+        },
+        {
+          "title": "Complete Ownership ",
+          "step": "3",
+          "content": "Hiring full stack developers means they are responsible for the whole project. From developing web applications and resolving bugs to front-end and back-end, they take care of everything. "
+        },
+        {
+          "title": "Higher Visibility ",
+          "step": "4",
+          "content": "Our full stack experts design and deliver dedicated solutions by understanding the entire design structure of the projects. This approach ensures higher visibility in the structure and progress of the projects. "
+        }
+      ],
+      "popup": {
+        "buttonLabel": "Click to Collaborate",
+        "popupTitle": "Talk to Full-Stack Expert"
+      }
+    },
+    "expertise": {
+      "title": "Our Expertise as a Full Stack Development Company ",
+      "description": [
+        "We empower your idea/concept to deployment with our custom full stack web development services. Our developers use their expertise with client specifications and market demands. Our future-ready full stack solutions are scalable and unparalleled in the market. "
+      ],
+      "cards": [
+        {
+          "title": "MERN Stack Development ",
+          "content": "Our expert developers use the power of the MERN stack development (MongoDB, Express.js, React, Node.js) to build dynamic, high-performance web apps with seamless user experience. ",
+          "img": "/media/images/technologies/full-stack/mern.svg",
+          "link": "/"
+        },
+        {
+          "title": "MEAN Stack Development",
+          "content": "As a full stack development services company, we employ MEAN stack development (MongoDB, Express.js, Angular, Node.js) to create strong, scalable, and feature-rich web apps. ",
+          "img": "/media/images/technologies/full-stack/mean.svg",
+          "link": "/"
+        },
+        {
+          "title": "Laravel Development",
+          "content": "Laravel is our USP, and we create very functional and beautiful web apps with it. It is a powerful PHP framework known for being easy to use and flexible. ",
+          "img": "/media/images/technologies/full-stack/laravel.svg",
+          "link": "/"
+        },
+        {
+          "title": "Python Development ",
+          "content": "We use the versatility of Python to create solutions with extensive libraries for diverse functionalities and make sure they are efficient and scalable. ",
+          "img": "/media/images/technologies/full-stack/python.svg",
+          "link": "/"
+        },
+
+        {
+          "title": "Cross-Platform App Development",
+          "content": "Our full-stack experts develop apps that smoothly work across multiple operating systems and optimize development costs. ",
+          "img": "/media/images/technologies/full-stack/cross-platform-app-development.svg",
+          "link": "/"
+        },
+        {
+          "title": "Progressive Web Application Development",
+          "content": "Our experienced full stack developers build progressive web apps (PWA) that work like native apps, ensuring they offer a seamless experience on all devices and platforms.",
+          "img": "/media/images/technologies/full-stack/progressive-web-app.svg",
+          "link": "/"
+        },
+        {
+          "title": "API Development",
+          "content": "As a full stack developer agency, we develop custom APIs as well. Our custom API development ensures seamless interactions with various intermediaries to increase the project value. ",
+          "img": "/media/images/technologies/full-stack/api.svg",
+          "link": "/"
+        },
+        {
+          "title": "Custom Software Development",
+          "content": "Under full stack development solutions and services, we provide custom software development according to clients’ needs and goals. Our solutions ensure business growth and scalability. ",
+          "img": "/media/images/technologies/full-stack/custom-software-development.svg",
+          "link": "/"
+        }
+      ],
+      "connect": {
+        "title": "Build Better Solutions: Start your Full-Stack Development with ViitorCloud ",
+        "buttonLabel": "Let's Work Together",
+        "popupTitle": "Talk to Full-Stack Expert"
+      }
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        },
+        {
+          "title": "Delivered interactive holographic experience for Noida International Airport, revolutionizing architectural presentations.  ",
+          "subTitle": "Interactive Futuristic Holographic Masterplan Simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "  AI-powered real estate platform automates transactions, saves time, costs, boosts transparency and security. ",
+          "subTitle": "Automate Your Real Estate Transaction ",
+          "img": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.",
+          "subTitle": "Smart Energy Management Solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "A software with User friendly interface to upload and share confidential credentials to verify your identity and keep it secure.",
+          "subTitle": "One stop locker to share all the confidential credential igitally",
+          "img": "/media/images/our-b-3.webp"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Virtual Classroom for Students and Teachers",
+          "img": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park"
+        },
+        {
+          "title": "A cutting-edge livestock health management system to help farmers ensure well-being of their livestock, mainly cows.",
+          "subTitle": "Cow health monitoring with IoT Technology  ",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "/case-studies/cow-monitor"
+        },
+
+        {
+          "title": "A serverless digital platform integrating geo-spatial data and enterprise data to boost operational efficiency.",
+          "subTitle": "A digital platform to increase revenue and operational efficiency ",
+          "img": "/media/images/case-study/the-palladium.webp",
+          "path": "/case-studies/the-palladium-group"
+        }
+      ]
+    },
+    "techService": {
+      "title": "Our Expertise in Full Stack Technologies ",
+
+      "tabs": [
+        {
+          "title": "Node + Angular",
+          "descriptionBlock": {
+            "description": "When combined, Node.js and Angular form a popular tech stack for building full-stack web applications. Node.js handles the server-side logic and API creation, while Angular delivers the dynamic and interactive UI on the client-side.",
+            "img": "/media/images/technologies/full-stack/node-angular.svg",
+            "title": "Node + Angular"
+          }
+        },
+        {
+          "title": ".NET Core + Angular",
+          "descriptionBlock": {
+            "description": "Combining .NET Core with Angular allows developers to build scalable and robust web applications. .NET Core provides a powerful backend infrastructure, while Angular offers a comprehensive front-end framework for creating dynamic user interfaces. ",
+            "img": "/media/images/technologies/full-stack/dot-net-angular.svg",
+            "title": ".NET Core + Angular"
+          }
+        },
+        {
+          "title": "Node.js + React",
+          "descriptionBlock": {
+            "description": "Node.js is a server-side JavaScript runtime and React is a popular JavaScript library for building user interfaces. Combining Node.js with React enables developers to create full stack JavaScript applications, with Node.js handling the backend and React powering the frontend. ",
+            "img": "/media/images/technologies/full-stack/node-react.svg",
+            "title": "Node.js + React"
+          }
+        },
+        {
+          "title": "React + .NET Core",
+          "descriptionBlock": {
+            "description": "By combining React with .NET Core, developers can leverage the flexibility and efficiency of React for building interactive user interfaces, while utilizing the robustness and scalability of .NET Core for the backend infrastructure. ",
+            "img": "/media/images/technologies/full-stack/react-dotnet.svg",
+            "title": "React + .NET Core"
+          }
+        },
+        {
+          "title": "Vue.js + Laravel",
+          "descriptionBlock": {
+            "description": "Vue.js is a progressive JavaScript framework for building user interfaces, and Laravel is a PHP web framework known for its elegance and simplicity. Combining Vue.js with Laravel allows developers to create modern and efficient full stack applications with a seamless integration between frontend and backend. ",
+            "img": "/media/images/technologies/full-stack/vue-laravel.svg",
+            "title": "Vue.js + Laravel"
+          }
+        },
+        {
+          "title": "Python + React",
+          "descriptionBlock": {
+            "description": "Python is a versatile programming language and React is a powerful JavaScript library. Combining Python with React enables developers to build full stack applications, leveraging Python's simplicity and wide range of libraries for backend development, and React for creating dynamic and interactive user interfaces. ",
+            "img": "/media/images/technologies/full-stack/python-react.svg",
+            "title": "Python + React"
+          }
+        }
+      ]
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "What Makes Us the Best Full Stack Development Agency? ",
+          "second": ""
+        },
+        "content": [
+          "By partnering with ViitorCloud, you are choosing trust. A dedicated team of full stack developers will help you empower your software initiatives at an hourly pricing model. "
+        ]
+      },
+      "popupTitle": "Start Your Product Engineering Now!",
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "list": [
+              "No hidden pricing",
+              "Monthly costing",
+              "Transparent approach",
+              "Pay only for evaluated work"
+            ],
+            "buttonLabel": "Schedule a Call"
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "list": [
+              "No hidden pricing",
+              "No set up charges",
+              "Milestone based payments",
+              "Fixed costing & deadlines"
+            ],
+            "buttonLabel": "Schedule a Call"
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "list": [
+              "No hidden pricing",
+              "Monthly costing",
+              "Demand-based working hours",
+              "Pay only for evaluated work"
+            ],
+            "buttonLabel": "Schedule a Call"
+          }
+        ]
+      },
+      "button": "Get engaged now"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is a Full-Stack Development Service? ",
+          "content": "Front-end and back-end development are both part of the full-stack Development Service. This means that people with a variety of skills can make web apps that work. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What technologies are used to achieve Full-Stack Web Development?",
+          "content": "Scripts like JavaScript, Python, Ruby, and PHP are used, along with databases like MySQL and MongoDB and frameworks like React, Angular, and Node.js",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How much does Full-Stack Development cost?",
+          "content": " This depends on the features, the time frame, and how hard the project is to finish. Once the needs of the project are known, custom quotes are made. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How is ViitorCloud different from others as a full-stack development service provider?",
+          "content": "Custom solutions, experienced professionals, easy integration, and an unwavering commitment to providing the best full-stack development services are all things that ViitorCloud has to offer. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why choose technology services like Full-Stack Development from ViitorCloud? ",
+          "content": "We are dedicated to providing the best full-stack development services and have a wealth of experience in creating custom solutions that work well with other systems.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Utilize ViitorCloud's expertise to boost your digital presence ",
+      "button": "Start now",
+      "path": "/contact-us"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-15.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-37.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-18.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-28.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-36.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-33.svg", "alt": "brand-33" }
+    ],
+    "fullyCommittedTeam": {
+      "title": "Fully Committed Team",
+      "description": "Right sized team of experts for the right needs.",
+      "card": {
+        "img": "/images/fully-committed.webp",
+        "title": "Core Development Team",
+        "developer": [
+          "Software Developers",
+          "System Architects",
+          "UI/UX Designers"
+        ],
+        "description": "Building core functionalities, adhering to best practices, maintaining code quality.",
+        "buttonLabel": "Let's Work Together",
+        "buttonPath": ""
+      },
+      "detailCards": {
+        "title": "Talent pool team as and when required to support core team",
+        "smallCards": [
+          {
+            "teamName": "Product Management Team",
+            "teamInclude": "Product Managers, Business Analysts, Scrum Masters",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "Product vision and strategy, feature prioritization, backlog management, sprint planning."
+            }
+          },
+          {
+            "teamName": "DevOps Team",
+            "teamInclude": "DevOps Engineers, System Administrators",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "CI/CD setup, infrastructure management, deployment automation, live environment monitoring."
+            }
+          },
+          {
+            "teamName": "Quality Assurance (QA) Team",
+            "teamInclude": "QA Analysts, Test Engineers",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "Test design, manual and automation, testing, bug tracking, performance testing."
+            }
+          }
+        ]
+      }
+    },
+    "exploreMore": {
+      "title": "Explore More",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our technologies",
+          "link": {
+            "name": "Explore",
+            "path": "/technologies"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to Full-Stack Expert"
+        }
+      ]
+    },
+    "technologyDevelopment": {
+      "title": "Related Services",
+      "description": [
+        "As an innovative technology expert, we create stunning software solutions that create impacts."
+      ],
+      "technology": [
+        {
+          "img": "/media/images/technologies/development/microsoft.webp",
+          "alt": "Microsoft development",
+          "button": "Microsoft Development",
+          "path": "/technologies/microsoft-development"
+        },
+        {
+          "img": "/media/images/technologies/development/deveops.webp",
+          "alt": "DevOps & Cloud Automation",
+          "button": "DevOps & Cloud Automation",
+          "path": "/technologies/devops-cloud-automation"
+        },
+        {
+          "img": "/media/images/technologies/development/project-engineer.webp",
+          "alt": "Product Engineering & Delivery",
+          "button": "Product Engineering & Delivery",
+          "path": "/technologies/product-engineering"
+        },
+        {
+          "img": "/media/images/technologies/development/mvp.webp",
+          "alt": "MVP Development",
+          "button": "MVP Development",
+          "path": "/technologies/mvp-development"
+        },
+        {
+          "img": "/media/images/technologies/development/ai-integration.webp",
+          "alt": "AI integration",
+          "button": "AI Integration",
+          "path": "/technologies/ai-integration"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "content": "By leveraging technologies, framework, platforms, tools and languages, we as a full-stack development company ensure that your web or app is created with scalability, efficiency, and performance.",
+      "platforms": [
+        {
+          "title": "Languages",
+          "logos": [
+            {
+              "altName": "python",
+              "path": "/images/ai/l-python.svg"
+            },
+            {
+              "altName": "js",
+              "path": "/images/ai/l-js.svg"
+            },
+            {
+              "altName": "java",
+              "path": "/images/ai/l-java.svg"
+            },
+            {
+              "altName": "php",
+              "path": "/images/ai/l-php.svg"
+            },
+            {
+              "altName": "ruby",
+              "path": "/images/ai/l-ruby.svg"
+            },
+            {
+              "altName": "hugging-face",
+              "path": "/images/ai/l-c-sharp.svg"
+            },
+            {
+              "altName": "go",
+              "path": "/images/ai/l-go.svg"
+            },
+            {
+              "altName": "go",
+              "path": "/images/ai/l-shift.svg"
+            },
+            {
+              "altName": "kotlin",
+              "path": "/images/ai/l-kotlin.svg"
+            }
+          ]
+        },
+        {
+          "title": "Framework",
+          "logos": [
+            {
+              "altName": "react",
+              "path": "/images/ai/f-react.svg"
+            },
+            {
+              "altName": "angular",
+              "path": "/images/ai/f-angular.svg"
+            },
+            {
+              "altName": "node",
+              "path": "/images/ai/l-node.svg"
+            },
+            {
+              "altName": "next",
+              "path": "/images/ai/f-nextjs.svg"
+            },
+            {
+              "altName": "nest",
+              "path": "/images/ai/f-nest.svg"
+            },
+            {
+              "altName": "supabase",
+              "path": "/images/ai/f-supabase.svg"
+            },
+            {
+              "altName": "f-fastapi",
+              "path": "/images/ai/f-fastapi.svg"
+            },
+            {
+              "altName": "f-strapi",
+              "path": "/images/ai/f-strapi.svg"
+            },
+            {
+              "altName": "f-koa",
+              "path": "/images/ai/f-koa.svg"
+            },
+            {
+              "altName": "f-express",
+              "path": "/images/ai/f-express.svg"
+            },
+
+            {
+              "altName": "vue",
+              "path": "/images/ai/f-vue.svg"
+            },
+            {
+              "altName": "f-django",
+              "path": "/images/ai/f-django.svg"
+            },
+            {
+              "altName": "f-flask",
+              "path": "/images/ai/f-flask.svg"
+            },
+            {
+              "altName": "spring",
+              "path": "/images/ai/f-spring-boot.svg"
+            },
+
+            {
+              "altName": "spring",
+              "path": "/images/ai/f-play.svg"
+            },
+            {
+              "altName": "spring",
+              "path": "/images/ai/f-laravel.svg"
+            },
+            {
+              "altName": "spring",
+              "path": "/images/ai/f-symfonny.svg"
+            },
+            {
+              "altName": "spring",
+              "path": "/images/ai/f-swift-ui.svg"
+            }
+          ]
+        },
+        {
+          "title": "Database",
+          "logos": [
+            {
+              "altName": "open-ai",
+              "path": "/images/ai/d-mongo.svg"
+            },
+            {
+              "altName": "d-sqlserver",
+              "path": "/images/ai/d-sqlserver.svg"
+            },
+            {
+              "altName": "redis",
+              "path": "/images/ai/d-firebase.svg"
+            },
+            {
+              "altName": "liama",
+              "path": "/images/ai/d-postgrey-sql.svg"
+            },
+            {
+              "altName": "langchain",
+              "path": "/images/ai/d-mysql.svg"
+            },
+
+            {
+              "altName": "redis",
+              "path": "/images/ai/redis.svg"
+            },
+            {
+              "altName": "d-couch-db",
+              "path": "/images/ai/d-couch-db.svg"
+            },
+            {
+              "altName": "d-amazon-dynemo-db",
+              "path": "/images/ai/d-amazon-dynemo-db.svg"
+            },
+            {
+              "altName": "d-amazon-aurora",
+              "path": "/images/ai/d-amazon-aurora.svg"
+            },
+            {
+              "altName": "d-amazon-red-shift",
+              "path": "/images/ai/d-amazon-red-shift.svg"
+            },
+
+            {
+              "altName": "hugging-face",
+              "path": "/images/ai/d-oracle.svg"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "logos": [
+            {
+              "altName": "numpy",
+              "path": "/images/ai/t-git.svg"
+            },
+            {
+              "altName": "pandas",
+              "path": "/images/ai/t-vs-code.svg"
+            },
+            {
+              "altName": "scikit-learn",
+              "path": "/images/ai/t-ij.svg"
+            },
+            {
+              "altName": "xcgboost",
+              "path": "/images/ai/t-mocha.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-jasmin.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-docer.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-jest.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-kubernetes.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "footerText": "Your one-stop technology development store which is offering full-stack development services that empower your vision."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "head": {
+    "title": "PWC Holo-Selfiee Project | ViitorCloud ",
+    "content": "Engage employees with PwC's Holo-Selfiee Project, an immersive holographic experience fostering connection and excitement across events.  ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/newfaith",
+    "ogTitle": "PWC Holo-Selfiee Project | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/newfaith",
+    "ogDescription": "Engage employees with PwC's Holo-Selfiee Project, an immersive holographic experience fostering connection and excitement across events.  ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "PWC Holo-Selfiee Project | ViitorCloud ",
+    "twitterDescription": "Engage employees with PwC's Holo-Selfiee Project, an immersive holographic experience fostering connection and excitement across events.  "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "PwC Holo-Selfiee Project – Engaging Employees with Holographic Experiences ",
+      "bgImage": "/media/images/case-study/pwc-holo-selfiee.webp",
+      "bgImageMobile": "/media/images/case-study/pwc-holo-selfiee.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud partnered with PwC, in collaboration with Opezee, to implement an innovative employee engagement program through holographic technology. This initiative, termed “Holo-Selfiee,” was designed to elevate employee interaction by using hologram technology to create a unique, immersive experience at multiple PwC events. The Holo-Selfiee program offered employees a chance to capture videos and view their holograms on a specially designed Holo Stage, making it an interactive, memorable experience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary objectives for PwC included: ",
+              "points": [
+                {
+                  "title": "Employee Engagement through Holography: ",
+                  "description": "Utilize immersive technologies to create a memorable experience for employees, fostering engagement and interaction across multiple locations. "
+                },
+                {
+                  "title": "Seamless User Journey: ",
+                  "description": " Design a simple yet impactful user experience for employees to capture and view their own holographic projections on the Holo Stage. "
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Executing the Holo-Selfiee project presented several unique challenges: ",
+              "points": [
+                {
+                  "title": "Interactive Process Design: ",
+                  "description": "Creating a streamlined, engaging, and accessible process for employees to capture their images/videos and view their holograms on stage. "
+                },
+                {
+                  "title": "Multi-Location Scalability: ",
+                  "description": "Ensuring consistent user experience across various event locations and maintaining uniform functionality."
+                },
+                {
+                  "title": "Integration with Mobile Devices: ",
+                  "description": "Implementing a mobile-friendly interface for loading holograms onto the Holo Stage via a unique code system, enhancing user accessibility."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s comprehensive approach to the Holo-Selfiee project included: ",
+              "points": [
+                {
+                  "title": "Photobooth Setup: ",
+                  "description": "Constructed user-friendly, well-lit photobooths equipped with iPads and green backdrops for optimal video capturing at PwC events."
+                },
+                {
+                  "title": "Unique Code System: ",
+                  "description": "Deployed a unique code system for each recorded video, sent to users via SMS, enabling participants to easily access their content and load their holograms onto the Holo Stage."
+                },
+                {
+                  "title": "Mobile Web Application: ",
+                  "description": "Developed an intuitive mobile web page with a simple, engaging UI guiding users through the process of loading their holograms onto the stage. "
+                },
+                {
+                  "title": "Interactive Holo Stage: ",
+                  "description": "Enabled real-time hologram display for a captivating experience, allowing users to view personalized holograms on stage, heightening their connection with the event."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why PwC Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "PwC selected ViitorCloud due to our expertise in developing unique, immersive digital experiences and our ability to seamlessly integrate holographic technology into engaging employee events. Our user-centered approach and efficient implementation ensured that PwC’s vision for employee interaction was fully realized. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS"
+                },
+                { "title": "Backend: ", "description": "Laravel" },
+                { "title": "Integrations: ", "description": "Socket.io, Image processing AI/ML library" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "PwC’s Holo-Selfiee program, presented at events in Gurugram, Bengaluru, and Mumbai, achieved high engagement and a lasting impact:",
+              "points": [
+                {
+                  "title": "Immersive Employee Experience: ",
+                  "description": "Enabled employees to capture personalized holograms, creating a sense of excitement and connection."
+                },
+                {
+                  "title": "Efficient Process and User Journey: ",
+                  "description": " The simplified user interface and code system facilitated seamless user participation."
+                },
+                {
+                  "title": "Scalable Solution: ",
+                  "description": "Successfully deployed across multiple locations, demonstrating consistency in engagement and experience."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s expertise in immersive technology and digital experiences helped PwC create an unforgettable employee engagement program with Holo-Selfiee. This project demonstrated our ability to integrate cutting-edge holographic solutions into meaningful user experiences, enhancing employee interaction. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Technology Consulting  " },
+            { "title": "DevOps Services " },
+            { "title": "Quality Assurance " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Entertainment, Professional Services/Human Capital  " }]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "head": {
+    "title": "KPMG | ViitorCloud",
+    "content": "KPMG India partnered with ViitorCloud to build the SFDB platform, enhancing data accuracy, accessibility, and efficiency for welfare programs.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/kpmg",
+    "ogTitle": "KKPMG | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/kpmg",
+    "ogDescription": "KPMG India partnered with ViitorCloud to build the SFDB platform, enhancing data accuracy, accessibility, and efficiency for welfare programs.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "KKPMG | ViitorCloud",
+    "twitterDescription": "KPMG India partnered with ViitorCloud to build the SFDB platform, enhancing data accuracy, accessibility, and efficiency for welfare programs."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "KPMG - SFDB Platform Development project",
+      "bgImage": "/media/images/case-study/kpmg.webp",
+      "bgImageMobile": "/media/images/case-study/kpmg.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "KPMG India, a leading professional services firm and part of the Big Four, partnered with ViitorCloud to develop the State Family Database(SFDB) platform. This project aims to create a secure, centralized digital repository of resident data for an Indian state to easily identify beneficiaries for various welfare programs. KPMG worked with ViitorCloud's expert software development team to focus on the data ingestion module and the Makkal portal. This collaboration led to significant improvement, which included efficiency, better data accuracy and easier access to essential services for citizens. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "The Story of KPMG India",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "KPMG International Limited, or simply KPMG, is a global professional services network and one of the Big Four accounting firms, alongside Ernst & Young (EY), Deloitte, and PricewaterhouseCoopers (PwC). The name \"KPMG\" stands for \"Klynveld Peat Marwick Goerdeler.\" This initialism was chosen when KMG (Klynveld Main Goerdeler) merged with Peat Marwick in 1987. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client needed help meeting project milestones because the previous agency did not deliver quality development. As a result, they reached out to ViitorCloud for technical help to meet their deadlines. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why KPMG Chose ViitorCloud  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "KPMG India partnered with ViitorCloud to develop the State Family Database (SFDB) platform after evaluating their needs. They needed a reliable technology partner with a dedicated team of software engineers to handle the complexities of centralizing and securing resident data for welfare scheme management. ",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "KPMG explored various options, including other software development firms and in-house solutions. ViitorCloud stood out for our expertise in cloud-based solutions and agile project management. Our focus on delivering high-quality, customized solutions with a great user experience also impressed them.",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "Ultimately, KPMG chose ViitorCloud for our transparency, hiring flexibility, and proven track record of successful project implementations. ",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "How KPMG Used ViitorCloud's Expertise to Transform SFDB Project",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "KPMG partnered with ViitorCloud to enhance the State Family Database (SFDB) platform. We formed a specialized team of data scientists, backend developers, and frontend developers, along with an internal engagement manager, to facilitate effective communication during project delivery. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "Our team demonstrated strong ownership, dedication, and agility, delivering fast, high-quality results. ViitorCloud's agile project management allowed KPMG to adapt quickly to changing requirements, while our cloud-based solutions secured the centralization of resident data for better welfare scheme management. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "One KPMG representative noted, \"ViitorCloud's technical support and commitment to quality made a significant difference in our project’s success. Their team was instrumental in helping us meet our deadlines and improve the platform’s functionality.\" ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "With our support, KPMG successfully addressed their challenges and enhanced the SFDB platform's efficiency and reliability.  ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, React"
+                },
+                { "title": "Backend: ", "description": " Java" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "KPMG saw significant improvements after partnering with ViitorCloud for the State Family Database (SFDB) platform. Our timely and effective solutions addressed their urgent challenges and restored confidence in the project. ",
+              "points": [
+                {
+                  "title": "High-Quality Deliverables: ",
+                  "description": " ViitorCloud delivered the quality of work that the previous agency failed to provide. KPMG received the robust solutions they needed."
+                },
+                {
+                  "title": "Enhanced User Experience: ",
+                  "description": " Our team focused on user experience improvements. The platform became more intuitive and accessible, which added significant value to the overall project."
+                },
+                {
+                  "title": "Optimized Code:",
+                  "description": " We restructured and optimized the project’s code. The changes enhanced performance and efficiency, which contributed to a more reliable platform. "
+                },
+                {
+                  "title": "Effective Communication and Ownership: ",
+                  "description": " ViitorCloud's team demonstrated strong communication skills and took ownership of the project. The collaborative environment kept KPMG informed and engaged."
+                },
+                {
+                  "title": "Breakthrough Results: ",
+                  "description": " In a short timeframe, our team achieved breakthrough results. KPMG saw improvements that met their expectations and positioned them for future success. "
+                }
+              ]
+            },
+            {
+              "title": "",
+              "description": "Overall, the partnership with ViitorCloud resolved KPMG's immediate challenges and established a strong foundation for the SFDB platform's ongoing development and success. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Take the Next Step with ViitorCloud's Expertise ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Are you ready to achieve impressive results like KPMG did with the State Family Database (SFDB) platform? ViitorCloud offers customized solutions that address your unique challenges and improve project efficiency. Our team of experts is committed to providing high-quality work and enhancing user experiences. If you want to learn more about how we can help your organization succeed, visit our contact page or contact our sales team at +918488964723. Let us work together to support your projects and reach your goals. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " Quality Assurance" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Information Technology" }]
+        }
+      ]
+    }
+  }
+}

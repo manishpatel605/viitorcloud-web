@@ -1,0 +1,99 @@
+{
+  "head": {
+    "title": "ViitorCloud Technologies | Partners with OpEzee",
+    "content": "Enabling advanced immersive and holographic experiences to create an impact across industries with us",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/partners/opezee",
+    "ogTitle": "ViitorCloud Technologies | Partners with OpEzee",
+    "ogUrl": "https://viitorcloud.com/partners/opezee",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Enabling advanced immersive and holographic experiences to create an impact across industries with us",
+    "twitterCard": "twittercard",
+    "twitterTitle": "ViitorCloud Technologies | Partners with OpEzee",
+    "twitterDescription": "Enabling advanced immersive and holographic experiences to create an impact across industries with us.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "OpEzee partner ViitorCloud Technologies",
+      "ratingValue": "4.8",
+      "ratingCount": 10699
+    },
+
+    "hero": {
+      "title": "Viitorcloud as an OpEzee Partner",
+      "description": "ViitorCloud and OpEzee are partnered to unlock new dimension of digital experiences",
+      "bgImage": "/media/images/partner/partners-details-page/opezee-partner/banner.webp",
+      "bgImageMobile": "/media/images/partner/partners-details-page/opezee-partner/banner-m.webp"
+    },
+    "technologies": {
+      "title": "With OpEzee Services We Provide",
+      "card": [
+        {
+          "title": "Holographic projection systems",
+          "description": "Harness the power of holography to create awe-inspiring, lifelike projections that seamlessly merge the virtual and real world, revolutionizing the way we perceive and interact with visual content in our physical environment.",
+          "path": "/media/images/partner/partner-1.svg"
+        },
+        {
+          "title": "Holographic display technology",
+          "description": "Experience next-generation holographic displays that push the boundaries of perception, seamlessly blending reality and virtuality, as lifelike projections emerge, blurring the line between the physical and digital realms, unlocking new dimensions of immersive visual experiences.",
+          "path": "/media/images/partner/partner-2.svg"
+        },
+        {
+          "title": "3D modeling and animation",
+          "description": "Unleash the power of precise 3D modeling and lifelike animations to breathe life into your ideas, enabling you to create captivating digital creations that captivate audiences and immerse them in rich, dynamic worlds where imagination knows no bounds, leaving a lasting impact.",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "title": "Real-time rendering and simulation",
+          "description": "Realistic virtual environments powered by cutting-edge real-time rendering and immersive simulations, where every detail comes to life with stunning visuals, creating an unparalleled sense of presence and enabling you to explore, learn, and interact in virtual worlds like never before.",
+          "path": "/media/images/partner/partner-4.svg"
+        }
+      ]
+    },
+    "helping": {
+      "title": "We Enable Immersive Experiences for Your Business with OpEzee",
+      "description": [
+        "We focus on custom-made multi-dimensional solutions to unlock the full potential of immersive technologies to create unforgettable experiences and bring projects to life, allowing you to visualize remarkable detail."
+      ],
+      "button": "Talk to expert",
+      "hrefLink": "#",
+      "popupTitle": "Collaborate with ViitorCloud - Opezee"
+    },
+    "ourExpertise": {
+      "title": "Our OpEzee Expertise",
+      "description": "From consulting on immersive personalization to putting those ideas into reality, we are business enablers with OpEzee holographic solutions to bring realistic experiences to the world.",
+      "img": "/media/images/partner/partners-details-page/opezee-partner/opezee-expertise.webp",
+      "imgalt": "Our Expertise",
+      "expertiseList": [
+        "Holographic projection systems",
+        "Holographic display technology",
+        "3D modeling and animation",
+        "Real-time rendering and simulation"
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Our Success Stories",
+      "storyCards": [
+        {
+          "title": "This innovative showcase utilized cutting-edge holographic technology to bring India's cultural heritage to life and underscore the significance of repatriation through global cooperation.",
+          "subTitle": "G20 Khajuraho holographic experience",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho"
+        },
+        {
+          "title": "Interactive futuristic holographic masterplan simulation for india’s newest noida international airport",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "ViitorCloud delivered an Immersive holographic Solution for Smart City Planning at Defense Expo Ahmedabad 2022 to visualize and interact with the smart city master plan.",
+          "subTitle": "Holographic for Dholera SIR at VG summit-22 & Defense Expo–22",
+          "img": "/media/images/case-study/holographic-experience-for-dholera-at-defense.webp"
+        }
+      ]
+    }
+  }
+}

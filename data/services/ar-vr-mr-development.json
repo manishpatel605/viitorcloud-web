@@ -1,0 +1,391 @@
+{
+  "head": {
+    "title": "Augmented Reality/ Virtual Reality/ Mixed Reality | ViitorCloud",
+    "content": "We offer the best VR AR MR services around the world. Hire our dedicated AR VR MR developers at hourly, weekly or monthly pricing as per your need.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/ar-vr-mr-development",
+    "canonicalLink": "https://viitorcloud.com/ar-vr-mr-development",
+    "ogTitle": "Augmented Reality/ Virtual Reality/ Mixed Reality | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/ar-vr-mr-development",
+    "ogDescription": "We offer the best VR AR MR services around the world. Hire our dedicated AR VR MR developers at hourly, weekly or monthly pricing as per your need.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Augmented Reality/ Virtual Reality/ Mixed Reality | ViitorCloud",
+    "twitterDescription": "We offer the best VR AR MR services around the world. Hire our dedicated AR VR MR developers at hourly, weekly or monthly pricing as per your need."
+  },
+  "body": {
+    "schema": {
+      "name": "Augmented Reality/ Virtual Reality/ Mixed Reality | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 957
+    },
+    "hero": {
+      "title": {
+        "first": "AR / VR / MR",
+        "second": "Service"
+      },
+      "headingTop": "COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Deploying outstanding AR and VR solutions to transform the way the end-users interact and engage with your business.",
+      "description": "",
+      "iconList": [
+        {
+          "icon": "IotDevelopment",
+          "label": "Iot Development",
+          "link": "/services/iot"
+        },
+        {
+          "icon": "RpaDevelopment",
+          "label": "Rpa Development",
+          "link": "/services/rpa"
+        },
+        {
+          "icon": "CloudComputing",
+          "label": "Cloud Computing",
+          "link": "/services/cloud-computing"
+        },
+        {
+          "icon": "ArVrMrDevelopment",
+          "label": "Ar Vr Mr Development",
+          "link": "/services/ar-vr-mr-development"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "AR / VR / MR",
+        "second": "Development Service"
+      },
+      "content": [
+        "With the forecasts about significant rise in the global spending on the XR technology, undoubtedly, the VR and AR will be among the top technology trends in the coming years. While what most companies are developing today, in terms of AR and VR technology is gaming and entertainment, but, gradually businesses are realizing the vast potential that AR/VR powered apps hold for their growth. ",
+        "AR/VR based tools can deliver mesmerizing and unparalleled experiences to end-users at relatively low bandwidth. Whether you want to market new products, create engrossing mobile apps, or develop immersive web solutions, innovative AR/VR solutions can assure promising returns and measurable results. This is why, if you have not thought about leveraging the AR/VR based solutions for your business, it is the perfect time to think about that.",
+        ""
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Why AR / VR / MR Development Service",
+        "second": ""
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon12.svg",
+          "title": "AR VR Prototype Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon1.svg",
+          "title": "AR and VR Solution Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon2.svg",
+          "title": "Custom Mobile App Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon3.svg",
+          "title": "Bespoke Web Solution"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon4.svg",
+          "title": "Software Development and Testing"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon5.svg",
+          "title": "MVP Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon6.svg",
+          "title": "Cross Platform Application Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon7.svg",
+          "title": "Product Catalogs and Demonstration"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon8.svg",
+          "title": "AR VR Consult and Designing"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon9.svg",
+          "title": "3D Unity and WebGL Development"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon10.svg",
+          "title": "Custom UI/UX Design"
+        },
+        {
+          "img": "/images/services-inner/ar-vr-mr/icon11.svg",
+          "title": "Web Based VR Solutions"
+        }
+      ]
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Portfolio Highlights",
+        "second": ""
+      },
+      "button": "ready to get started",
+      "content": "Explore our vast collection of successful projects, showcasing our expertise and innovation. Our technology services are designed to help your business succeed.",
+      "sliderImages": [
+        {
+          "path": "/images/services-inner/Indimoji.webp",
+          "name": "indimoji"
+        },
+        {
+          "path": "/images/services-inner/HawkEyeArchery.webp",
+          "name": "hawkeyeArchey"
+        },
+        {
+          "path": "/images/services-inner/SpaceRanger.webp",
+          "name": "space Ranger"
+        },
+        {
+          "path": "/images/services-inner/portfolio-banner.webp",
+          "name": "Portfolio Banner"
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key Benefits of choosing us",
+        "second": ""
+      },
+      "content": "",
+      "benefits": [
+        {
+          "title": "Time Efficiency",
+          "content": "At ViitorCloud, we completely understand the underlying significance of following the right timeline and thus, greatly emphasize on delivering the projects as per the stipulated deadlines."
+        },
+        {
+          "title": "Remarkable Designs and Development",
+          "content": "We enhance our AR/VR development projects with striking graphics and magnificent graphics to ensure customer engagement and measurable results."
+        },
+        {
+          "title": "Ease of Hiring",
+          "content": "At ViitorCloud, you can hire virtual reality developer and augmented reality developers easily as we offer a very simple and flexible hiring process along with competitive rates."
+        },
+        {
+          "title": "Out-Of-The-Box Business Solutions",
+          "content": "We greatly believe that innovation is the key, and motivate our engineers to come up with unique ideas and out-of-the-box business solutions that can be crafted using progressive tools and techniques."
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated Developers today. Lets' start your Development with us! Let's collaborate to build lasting, positive value together.",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "img": "/media/images/readytoget.webp"
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "How We Work As AR / VR / MR Service Provider",
+        "second": ""
+      },
+      "content": "",
+      "contentList": [
+        "We leverage the modernistic and progressive tools that bring AR/VR and Internet of Things together for creating captivating business solutions.",
+        "With a team of highly experienced and innovative developers, we facilitate end-to-end strategy, designing and AR/VR development services and create immersive applications that can assist you in achieving your business goals.",
+        "Being a leading augmented reality development company, we create a broad gamut of AR solutions ranging from marketing boosters, education solutions, impactful mobile apps, engrossing web solutions, entrancing product demonstrations and much more. "
+      ]
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs",
+          "second": ""
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "When you choose this model, you need to provide us with comprehensive details of your project. Based on it, we will provide a detailed project plan with fixed costing and deadlines. Project-based payments ensure transparency throughout the project, but it isn’t ideal for large-scale projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "If your project strategy, scope, and technology requirements are not yet fixed, choose our hourly pricing model as it provides flexibility for such dynamic development projects. In this model, you need to pay based on the working hours required to complete your project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the Developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps. We have a dedicated team always ready to assist you in selecting the right experts for your project's success.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free!",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Select Developers",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Team integration",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Team scaling",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Our Related Services",
+      "slideImages": [
+        {
+          "url": "/iot",
+          "path": "",
+          "alt": "IoT Development"
+        },
+        {
+          "url": "/rpa",
+          "path": "",
+          "alt": "RPA Development"
+        },
+        {
+          "url": "/cloud-computing",
+          "path": "",
+          "alt": "Cloud Computing Development"
+        },
+        {
+          "url": "/ar-vr-mr-development",
+          "path": "",
+          "alt": "AR VR MR Development"
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How AI and VR, The Next Frontiers of Technology, Are Changing the World",
+          "subTitle": "April 30, 2022| By Mit Shah",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage AR/VR/MR technology to grow, develop and achieve new business avenues. The AR/VR/MR is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/04/Areas-AI-And-VR-Are-Set-To-Revolutionise-feature-image.png",
+          "path": "https://viitorcloud.com/blog/ai-vr-revolutionise/"
+        },
+        {
+          "number": "02",
+          "title": "AR & VR - Extending The Reality With Immersive Technologies",
+          "subTitle": " April 30, 2022 | By Mit Shah",
+          "content": "Virtual reality and Augmented reality are two emerging immersive technologies featuring potential of changing the perception of the scientific world.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2020/07/AR-VR_472x307.jpg",
+          "path": "https://viitorcloud.com/blog/extending-reality-levels-immersive-technologies/"
+        },
+        {
+          "number": "03",
+          "title": "Beyond Boundaries: How AI and VR Combines to Shape the Future",
+          "subTitle": " April 22, 2022 | By Mit Shah",
+          "content": "Demand for AI and VR developers is increasing day by day. These technologies are helpful and deliver immense value.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/04/Why-Do-AI-and-VR-Go-Together-So-Well-feature-image.jpg",
+          "path": "https://viitorcloud.com/blog/ar-vr-together/"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "head": {
+    "title": "Media & Entertainment Tech Solutions | ViitorCloud",
+    "content": "Partner with ViitorCloud for Media & Entertainment tech solutions. Transform your business with advanced technology services tailored for the industry.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries/media-entertainment",
+    "ogTitle": "Media & Entertainment Tech Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries/media-entertainment",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Partner with ViitorCloud for Media & Entertainment tech solutions. Transform your business with advanced technology services tailored for the industry.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Media & Entertainment Tech Solutions | ViitorCloud",
+    "twitterDescription": "Partner with ViitorCloud for Media & Entertainment tech solutions. Transform your business with advanced technology services tailored for the industry.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Media and entertainment ViitorCloud Technologies",
+      "ratingValue": "4.7",
+      "ratingCount": 1377
+    },
+    "hero": {
+      "title": "Media and Entertainment Technological  Solutions",
+      "description": "Innovative solutions for the media & entertainment industry ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/industry-solution/detail-pages/media-and-entertainment/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/detail-pages/media-and-entertainment/new-banner-m.webp",
+      "alt": "Media & entertainment solutions"
+    },
+    "pageHeader": {
+      "title": "Industries",
+      "subTitle": "Media and entertainment",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Set up your initial industry milestones - Media and entertainment",
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#challenges",
+          "label": "Challenges"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        },
+        {
+          "path": "#technology",
+          "label": "Technology"
+        },
+        {
+          "path": "#testimonial",
+          "label": "Testimonial"
+        }
+      ]
+    },
+    "requestQuote": {
+      "content": [
+        "The landscape of the media and entertainment industry is very wide and dynamic.",
+        "Our solutions are designed to empower your vision and enhance your capabilities, ensuring seamless operations, engaging user experiences, and unparalleled success in this competitive market. ",
+        "By understanding your unique challenges and goals, we craft customized strategies that leverage cutting-edge technology and industry best practices to drive innovation, efficiency, and growth. "
+      ]
+    },
+    "goals": {
+      "title": "Accelerate Your Business with Our Innovative Solutions",
+      "description": "Overcome your unique challenges with our custom consultative approach",
+      "list": [
+        {
+          "listTitle": "Various monetization strategies, such as subscriptions, pay-per-view, advertising, and merchandising",
+          "path": "#logistics"
+        },
+        {
+          "listTitle": "An asset segregating platform with access controls, customizable filters, automated workflows, collaboration tools, and scalability.",
+          "path": "#streamlineOperations"
+        },
+        {
+          "listTitle": "Handle high volumes of users, content, and data while maintaining optimal performance and reliability",
+          "path": "#bridgeSkillsGap"
+        }
+      ],
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "popupTitle": "Set up your initial industry milestones - Media and entertainment",
+      "listDetails": [
+        {
+          "id": "logistics",
+          "card": {
+            "listTitle": "Various monetization strategies, such as subscriptions, pay-per-view, advertising, and merchandising",
+            "img": "/media/images/case-study/abc-talkies.webp",
+            "alt": "card-1",
+            "title": "Empowering independent filmmakers through innovative OTT platform",
+            "description": "Created Web based OTT platform for filmmakers to showcase their work to a global audience with various interesting features.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Media and entertainment"
+          }
+        },
+        {
+          "id": "streamlineOperations",
+          "card": {
+            "listTitle": "An asset segregating platform with access controls, customizable filters, automated workflows, collaboration tools, and scalability.",
+            "img": "/media/images/case-study/flash90.webp",
+            "alt": "card-1",
+            "title": "Segregate assets in their FotoWare DAM ",
+            "description": "Flash90 is a platform that employs staff photographers and works with numerous freelance photographers.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Media and entertainment"
+          }
+        },
+        {
+          "id": "bridgeSkillsGap",
+          "card": {
+            "listTitle": "Handle high volumes of users, content, and data while maintaining optimal performance and reliability",
+            "img": "/media/images/case-study/newspicking.webp",
+            "alt": "card-1",
+            "title": "A portal to keep you duly updated with all the current affairs",
+            "description": "Stay Updated with all the latest current affairs in wide ranges of categories from currency to war or Fashion to Education.",
+            "button": "Learn more",
+            "buttonPath": "/",
+            "popupTitle": "Set up your initial industry milestones - Media and entertainment"
+          }
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Approach",
+      "subTitle": "Our client-centric, consultative approach sets us apart in the industry",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "Expert consultation",
+          "step": "1",
+          "content": "We offer expert guidance and recommendations to ensure that our clients make well-informed decisions that align with their goals."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Personalized solutions",
+          "step": "2",
+          "content": "We prioritize understanding our clients' unique needs and challenges to tailor solutions that perfectly fit their requirements."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Proactive communication",
+          "step": "3",
+          "content": "We believe in open and transparent communication throughout the project lifecycle, keeping our clients informed and involved every step of the way."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Continuous support",
+          "step": "4",
+          "content": "Our continuous support and assistance even after project completion ensures that our clients always have a reliable partner to turn to for any IT-related needs."
+        }
+      ]
+    },
+    "technologies": {
+      "title": "Technology We Use",
+      "card": [
+        {
+          "title": "Ar and Vr Applications",
+          "description": "Development platforms like Unity or Unreal Engine for creating immersive experiences in gaming, simulations, and entertainment. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-1.svg",
+          "linkPath": "/capabilities/digital-experiences"
+        },
+        {
+          "title": "Ai and Ml",
+          "description": "Using AI and ML to personalize content, recommendation systems, and predictive analytics. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-2.svg",
+          "linkPath": "/capabilities/artificial-intelligence"
+        },
+        {
+          "title": "Blockchain",
+          "description": "Using Blockchain for secure transactions, digital rights management, and authenticity verification of digital assets. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-3.svg",
+          "linkPath": "/capabilities/digital-transformation"
+        },
+        {
+          "title": "Data and analytics",
+          "description": "Tools such as Hadoop, Spark, or Tableau for analyzing large volumes of data to gain insights and improve decision-making. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-4.svg",
+          "linkPath": "/capabilities/data-analytics"
+        },
+        {
+          "title": "Content management systems",
+          "description": " Using software like WordPress, Drupal, or custom-built CMS to manage digital content efficiently. ",
+          "button": "Know more",
+          "path": "/media/images/partner/partner-5.svg",
+          "linkPath": "/capabilities/digital-transformation"
+        }
+      ]
+    },
+    "employeeSpeaks": {
+      "title": "Client Testimonials ",
+      "employeeInfo": [
+        {
+          "name": "ABC Talkies",
+          "role": "",
+          "content": "Thanks to the innovative web-based OTT platform created by the team at ViitorCloud, independent filmmakers now have a global stage to showcase the work and a wide range of audience. ",
+          "img": "/media/images/industry-solution/detail-pages/logos/abc.svg"
+        },
+        {
+          "name": "Flash90",
+          "role": "",
+          "content": "Flash90 has been instrumental in helping us manage our diverse assets efficiently. The platform's seamless integration of staff photographers and freelance contributors has streamlined our workflow, making asset segregation an easy task.  ",
+          "img": "/media/images/industry-solution/detail-pages/logos/flash90.svg"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Speak directly with our industry expert and give your challenges a destination to find advice and solutions",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

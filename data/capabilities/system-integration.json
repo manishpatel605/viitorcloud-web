@@ -1,0 +1,1075 @@
+{
+  "head": {
+    "title": "System Integration Services | IT Solutions by ViitorCloud",
+    "content": "Boost your business with ViitorCloud’s System Integration Services: API integration, software integration & data integration for seamless digital solutions. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/system-integration-and-modernization",
+    "ogTitle": "System Integration Services | IT Solutions by ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/system-integration-and-modernization",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Boost your business with ViitorCloud’s System Integration Services: API integration, software integration & data integration for seamless digital solutions. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "System Integration Services | IT Solutions by ViitorCloud",
+    "twitterDescription": "Boost your business with ViitorCloud’s System Integration Services: API integration, software integration & data integration for seamless digital solutions. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "System integration Services | AI Solutions",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "title": "System Integration Services",
+      "description": "Viitorcloud delivers comprehensive system integration services that connect your business applications and IT infrastructure seamlessly. Our expert integration solutions help organizations simplify operations and achieve digital excellence.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/system-integration/banner.webp",
+      "imgM": "/media/images/capabilities-detail/system-integration/banner-m.webp",
+      "alt": "system-integration"
+    },
+    "pageHeader": {
+      "title": "Enterprise Practices",
+      "subTitle": "System Integration",
+      "button": {
+        "text": "Contact",
+        "link": "/contact-us"
+      },
+      "popupTitle": "Talk to our System integration expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Partner with the Best System Integration Company",
+        "second": ""
+      },
+      "content": [
+        "Our professional system integration consulting services and implementation solutions help businesses connect disparate systems and applications to create a unified technology ecosystem. Our system integration experts analyze, plan, and deliver custom integration solutions aligning with immediate needs and future business growth.",
+        "Our deep expertise in providing end-to-end system integration services across multiple industries drives operational excellence. It transforms your business processes through enterprise application integration, cloud integration, API management, legacy system modernization, data integration, B2B integration, and custom middleware solutions.",
+        "Partner with a trusted system integration provider for strategic guidance on connecting your business systems in ways that maximize efficiency, reduce operational costs, and support your organization's long-term digital transformation goals."
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Experience the future of digital innovation today.",
+      "link": "Partner with us"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/rohit.webp",
+      "alt": "cto",
+      "description": "System integration transforms fragmented technology landscapes into unified digital ecosystems. When legacy systems connect with modern platforms, data flows seamlessly, processes automate intelligently, and businesses unlock new capabilities. True integration doesn't just connect systems—it orchestrates digital transformation and growth",
+      "leadersName": "- Rohit Purohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "title": "Stay Updated with all the latest current affairs in wide ranges of categories from currency to war or Fashion to Education.",
+          "subTitle": "A portal to keep you duly updated with all the current affairs",
+          "img": "/media/images/case-study/newspicking.webp",
+          "path": "/case-studies/news-picking"
+        },
+        {
+          "title": "Specialized device designed for low powered long distance Data transmission and support integration with existing solutions.",
+          "subTitle": "Streamlining B2B sales with a user-friendly portal",
+          "img": "/media/images/case-study/calopad-cards.webp",
+          "path": "/case-studies/calopad"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a System Integration Company",
+      "description": "Our generative AI development company offers a complete suite of services designed to transform your business through artificial intelligence. From strategy to implementation, we deliver innovative solutions customized to your  unique needs.",
+      "tabs": [
+        {
+          "tabTitle": "Enterprise Application Integration (EAI)",
+          "title": "Enterprise Application Integration (EAI)",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-strategy.webp",
+              "alt": "card-1",
+              "title": "Enterprise Application Integration (EAI)",
+              "description": "As a leading system integration company, we design comprehensive EAI solutions that connect your diverse business applications into a unified ecosystem. With our integration services, we analyze your existing systems and identify opportunities for seamless connectivity. Our integration experts provide a structured implementation roadmap to ensure your organization effectively utilizes our solutions for improved operational efficiency, now and in the future.",
+              "buttonPath": "/",
+              "popupTitle": "Transform your business with our customized integration solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Integration Services ",
+          "title": "Cloud Integration Services ",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/generative-ai.webp",
+              "alt": "card-1",
+              "title": "Cloud Integration Services ",
+              "description": "Our expertise in cloud integration enables businesses to connect cloud-based and on-premises systems effectively. We design custom integration solutions that streamline data flow between various cloud platforms and legacy systems. Our integration services ensure your business stays competitive in the dynamic digital landscape by leveraging the full potential of cloud technologies while maintaining data consistency and security.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Transform your business with our customized integration solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Legacy System Integration",
+          "title": "Legacy System Integration",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/custom-ai-models.webp",
+              "alt": "card-1",
+              "title": "Legacy System Integration",
+              "description": "We specialize in integrating legacy systems with modern applications to protect your existing investments. Our system integration services include analyzing, modernizing, and connecting legacy systems with new technologies without disrupting business operations. By employing advanced integration techniques, we provide solutions that bridge the gap between old and new systems while optimizing performance and reliability.",
+              "buttonPath": "/",
+              "popupTitle": "Transform your business with our customized integration solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "API Integration Solutions",
+          "title": "API Integration Solutions",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "API Integration Solutions",
+              "description": "Our team of integration specialists has extensive experience in developing and implementing API-based integration solutions that connect seamlessly with your existing infrastructure. As an expert system integration provider, we focus on creating scalable, secure APIs that enable efficient data exchange and system communication. Our custom integration solutions ensure robust connectivity and adaptability across different platforms and applications.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Transform your business with our customized integration solutions."
+            }
+          }
+        },
+        {
+          "tabTitle": "Data Integration Services",
+          "title": "Data Integration Services",
+          "details": {
+            "blockTitle": "Transform your business with our customized integration solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Data Integration Services",
+              "description": "We develop comprehensive data integration solutions that unify data from multiple sources into a single, coherent view. Our integration services include designing and implementing data integration frameworks that enable real-time data synchronization and analytics. These solutions enhance data accuracy, reduce redundancy, and enable better decision-making through unified data access.",
+              "buttonPath": "/",
+              "popupTitle": "Transform your business with our customized integration solutions."
+            }
+          }
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "title": "Connect and manage enterprise applications through centralized integration.",
+          "subTitle": "Enterprise Service Bus (ESB) Integration",
+          "img": "/media/images/projects/azure-ai-search-service.webp"
+        },
+        {
+          "title": "Seamlessly integrate cloud and on-premises applications for hybrid solutions.",
+          "subTitle": "Cloud Integration Services",
+          "img": "/media/images/projects/aws-bedrock-llm-service.webp"
+        },
+        {
+          "title": "Enable smooth communication between different systems through API management.",
+          "subTitle": "API Integration Solutions",
+          "img": "/media/images/projects/azure-openai-service.webp"
+        },
+        {
+          "title": "Unify data from multiple sources for consistent business operations.",
+          "subTitle": "Data Integration Platform",
+          "img": "/media/images/projects/talk-with-database.webp"
+        },
+        {
+          "title": "Connect business systems with partners and suppliers efficiently.",
+          "subTitle": "B2B Integration Services",
+          "img": "/media/images/projects/azure-bot-service.webp"
+        },
+        {
+          "title": "Modernize and connect legacy systems with current technologies.",
+          "subTitle": "Legacy System Integration",
+          "img": "/media/images/projects/aws-sagemaker-inference-endpoint-service.webp"
+        },
+        {
+          "title": "Integrate enterprise resource planning systems with other business applications.",
+          "subTitle": "ERP Integration Solutions",
+          "img": "/media/images/projects/ibm-watson-x.webp"
+        },
+        {
+          "title": "Bridge different applications and systems for seamless operations.",
+          "subTitle": "Middleware Integration",
+          "img": "/media/images/projects/google-vertex-studio.webp"
+        },
+        {
+          "title": "Develop tailored integration solutions for unique business needs.",
+          "subTitle": "Custom Integration Solutions",
+          "img": "/media/images/projects/azure-cognitive-ai-service.webp"
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "How custom AI solutions can turn out to be a game-changer",
+      "content": {
+        "first": "Elevate",
+        "second": "",
+        "third": "your industry's operations and customer engagement with our custom AI services "
+      },
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "AI-driven personalization and inventory management are reshaping the retail landscape.",
+            "percentage": "85",
+            "sign": "%",
+            "description": "of retailers report that implementing AI into their customer service has significantly enhanced the customer experience, signalling a move towards more personalized and efficient shopping journeys.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey & Company"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "AI-driven analytics and automation are redefining content delivery and audience engagement in the media sector.",
+            "percentage": "99.48",
+            "signWord": "USD",
+            "description": "Projected to reach USD 99.48 billion by 2030, the global market for AI in this sector underscores its role in transforming content creation, distribution, and audience engagement within the industry.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research - AI In Media & Entertainment Market Size Report, 2030"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Projected to generate up to $150 billion in annual savings for the US economy by enhancing care precision and streamlining processes.",
+            "percentage": "90",
+            "sign": "%",
+            "description": "of healthcare leaders believe AI initiatives are crucial for maintaining competitive market positions",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Accenture & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "AI integration has resulted in a 20% reduction in production costs while increasing productivity and equipment uptime.",
+            "percentage": "93",
+            "sign": "%",
+            "description": "of companies believe AI will be a pivotal technology to drive growth and innovation in the sector",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "e-learning market is expected to reach USD 32.27 billion by 2030, where AI is making learning more adaptive and accessible.",
+            "percentage": "30",
+            "sign": "%",
+            "description": "of institutions and EdTech companies in the sector are actively engaging with AI through implementation or pilot testing, demonstrating a growing interest in AI adoption.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research and HolonIQ"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful System Integration",
+      "description": "As an experienced system integration company, we follow a systematic approach to connect your business systems and applications effectively, ensuring seamless communication and optimal functionality across your organization.",
+      "storyCards": [
+        {
+          "title": "We begin by thoroughly analyzing your existing systems and understanding your integration needs to develop an effective integration strategy.",
+          "subTitle": "System Analysis and Requirements",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Audit current systems and their interfaces",
+            "Identify integration requirements and pain points",
+            "Map data flows between systems"
+          ]
+        },
+        {
+          "title": "We design a comprehensive integration strategy that determines the best methods and approaches to connect your systems effectively.",
+          "subTitle": "Integration Strategy Development",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Select appropriate integration methods (Point-to-Point, ESB, etc.)",
+            "Define communication protocols and standards",
+            "Plan for data synchronization requirements"
+          ]
+        },
+        {
+          "title": "We establish and configure the necessary connections between your systems using appropriate integration methods and tools.",
+          "subTitle": "Connection Setup and Configuration",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Configure system interfaces and endpoints",
+            "Set up data mapping and transformation rules",
+            "Establish secure communication channels"
+          ]
+        },
+        {
+          "title": "We validate all system connections and provide ongoing support to ensure your integrated systems continue to work efficiently.",
+          "subTitle": "Integration Validation and Support",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Verify system communication",
+            "Monitor integration performance",
+            "Provide maintenance and troubleshooting support"
+          ]
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific System Integration Solutions",
+      "tabs": [
+        {
+          "tabTitle": "Information Technology (IT)",
+          "title": "Information Technology (IT)",
+          "icon": "img",
+          "description": [
+            {
+              "paragraph": "As a trusted system integration partner, we help IT companies connect their diverse technology stack to create unified, efficient operations. We provide:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "By 2025, 95% of new digital workloads will be deployed on cloud-native platforms.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Enterprise application integration (EAI)"
+              },
+              {
+                "title": "Cloud system integration"
+              },
+              {
+                "title": "API management and integration"
+              },
+              {
+                "title": "Database integration"
+              },
+              {
+                "title": "Legacy system modernization"
+              },
+              {
+                "title": "Middleware implementation"
+              },
+              {
+                "title": "Cross-platform connectivity"
+              },
+              {
+                "title": "DevOps tools integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "description": [
+            {
+              "paragraph": "Manufacturing companies benefit from our system integration services to connect shop floor systems with enterprise applications for improved efficiency. We offer:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Smart factory initiatives can increase production efficiency by up to 20%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "MES and ERP integration"
+              },
+              {
+                "title": "IoT system integration"
+              },
+              {
+                "title": "Supply chain systems integration"
+              },
+              {
+                "title": "Quality management system integration"
+              },
+              {
+                "title": "Production planning integration"
+              },
+              {
+                "title": "Inventory management integration"
+              },
+              {
+                "title": "Automated data collection"
+              },
+              {
+                "title": "Real-time monitoring systems"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "We help healthcare organizations integrate their clinical and administrative systems for improved patient care and operational efficiency:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated healthcare systems can reduce operational costs by up to 30%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "EMR/EHR system integration"
+              },
+              {
+                "title": "Healthcare IT systems integration"
+              },
+              {
+                "title": "Medical device integration"
+              },
+              {
+                "title": "Laboratory system integration"
+              },
+              {
+                "title": "Pharmacy system integration"
+              },
+              {
+                "title": "Patient portal integration"
+              },
+              {
+                "title": "Insurance system integration"
+              },
+              {
+                "title": "Regulatory compliance integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Financial Services",
+          "title": "Financial Services",
+          "description": [
+            {
+              "paragraph": "Our system integration solutions help financial institutions connect their core banking systems with modern applications:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated banking systems can reduce transaction processing time by up to 50%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Core banking integration"
+              },
+              {
+                "title": "Payment gateway integration"
+              },
+              {
+                "title": "Trading platform integration"
+              },
+              {
+                "title": "Risk management system integration"
+              },
+              {
+                "title": "CRM integration"
+              },
+              {
+                "title": "Mobile banking integration"
+              },
+              {
+                "title": "Regulatory reporting integration"
+              },
+              {
+                "title": "Security systems integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "We assist retailers in connecting their front-end and back-end systems for seamless operations:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated retail systems can improve inventory accuracy by up to 25%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "POS system integration"
+              },
+              {
+                "title": "E-commerce platform integration"
+              },
+              {
+                "title": "Inventory management integration"
+              },
+              {
+                "title": "CRM system integration"
+              },
+              {
+                "title": "Supply chain integration"
+              },
+              {
+                "title": "Payment system integration"
+              },
+              {
+                "title": "Analytics platform integration"
+              },
+              {
+                "title": "Customer service system integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistics & Transportation",
+          "title": "Logistics & Transportation",
+          "description": [
+            {
+              "paragraph": "Our integration solutions help logistics companies connect their tracking, routing, and management systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated logistics systems can reduce operational costs by up to 15%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "TMS integration"
+              },
+              {
+                "title": "WMS integration"
+              },
+              {
+                "title": "Fleet management integration"
+              },
+              {
+                "title": "Route optimization integration"
+              },
+              {
+                "title": "Customer portal integration"
+              },
+              {
+                "title": "Real-time tracking integration"
+              },
+              {
+                "title": "EDI integration"
+              },
+              {
+                "title": "Customs system integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "We help educational institutions integrate their administrative and learning systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated education systems can improve administrative efficiency by up to 40%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Student information system integration"
+              },
+              {
+                "title": "Learning management system integration"
+              },
+              {
+                "title": "Library system integration"
+              },
+              {
+                "title": "Administrative system integration"
+              },
+              {
+                "title": "Alumni management integration"
+              },
+              {
+                "title": "Assessment system integration"
+              },
+              {
+                "title": "Financial system integration"
+              },
+              {
+                "title": "Campus management integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "description": [
+            {
+              "paragraph": "Our integration solutions help government agencies connect various departmental systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Integrated government systems can reduce processing time by up to 35%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Inter-departmental system integration"
+              },
+              {
+                "title": "Citizen service portal integration"
+              },
+              {
+                "title": "Document management integration"
+              },
+              {
+                "title": "Payment system integration"
+              },
+              {
+                "title": "Security system integration"
+              },
+              {
+                "title": "Regulatory compliance integration"
+              },
+              {
+                "title": "E-governance system integration"
+              },
+              {
+                "title": "Public service automation"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "We partner with the best of industry leaders to bring you top-notch solutions every time.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Integration Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Enterprise Service Bus (ESB)",
+          "logos": [
+            {
+              "name": "IBM Integration Bus"
+            },
+            {
+              "name": "MuleSoft"
+            },
+            {
+              "name": "Apache ServiceMix"
+            },
+            {
+              "name": "TIBCO BusinessWorks"
+            },
+            {
+              "name": "Oracle Service Bus"
+            }
+          ]
+        },
+        {
+          "title": "Integration Platform as a Service (iPaaS)",
+          "logos": [
+            {
+              "name": "Dell Boomi"
+            },
+            {
+              "name": "Informatica Cloud"
+            },
+            {
+              "name": "Workato"
+            },
+            {
+              "name": "Microsoft Azure Integration Services"
+            },
+            {
+              "name": "SAP Integration Suite"
+            }
+          ]
+        },
+        {
+          "title": "API Management Platforms",
+          "logos": [
+            {
+              "name": "Apigee"
+            },
+            {
+              "name": "Kong"
+            },
+            {
+              "name": "AWS API Gateway"
+            },
+            {
+              "name": "Azure API Management"
+            },
+            {
+              "name": "MuleSoft API Manager"
+            }
+          ]
+        },
+        {
+          "title": "Middleware Solutions",
+          "logos": [
+            {
+              "name": "WebSphere MQ"
+            },
+            {
+              "name": "RabbitMQ"
+            },
+            {
+              "name": "Apache ActiveMQ"
+            },
+            {
+              "name": "TIBCO Messaging"
+            },
+            {
+              "name": "Oracle Middleware"
+            }
+          ]
+        },
+        {
+          "title": "Data Integration Platforms",
+          "logos": [
+            {
+              "name": "Informatica PowerCenter"
+            },
+            {
+              "name": "Talend"
+            },
+
+            {
+              "name": "Apache NiFi"
+            },
+            {
+              "name": "Oracle Data Integrator"
+            },
+            {
+              "name": "IBM DataStage"
+            }
+          ]
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing the user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven. ",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How augmented reality is reshaping our world",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/07/How-Augmented-Reality-is-Reshaping-Our-World.webp",
+          "path": "https://viitorcloud.com/blog/complete-guide-to-augmented-reality/",
+          "label": "Read more",
+          "imgAlt": "How Augmented Reality is Reshaping Our World"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Immersive technology solution: The future of business?",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/20123145/Immersive-Technology-Solution.webp",
+          "path": "https://viitorcloud.com/blog/3d-immersive-technology-solution/",
+          "label": "Read more",
+          "imgAlt": "Immersive Technology Solution: The Future of Business?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Role of AI in creating immersive and engaging video games.",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our System integration expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our System integration expert"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is system integration?",
+          "content": "System integration is the process of connecting different subsystems and components into a unified whole. It enables seamless communication between various business applications, databases, and software solutions, allowing them to work together as one coordinated system.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the benefits of system integration?",
+          "content": "System integration streamlines business operations by automating data flow, reducing manual work, eliminating data silos, and improving overall efficiency. It helps organizations save time, reduce errors, and make better business decisions through unified access to information.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why is system integration important for businesses?",
+          "content": "In today's digital landscape, businesses rely on multiple software systems and applications. System integration is crucial for ensuring these systems work together effectively, enabling smooth data flow, improving productivity, and providing better customer service through connected operations.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the main types of system integration?",
+          "content": "The main types include point-to-point integration, enterprise application integration (EAI), data integration, and API integration. Each type serves different business needs and can be implemented based on specific requirements and existing infrastructure.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why choose us for system integration solutions?",
+          "content": "Our team brings extensive experience in implementing successful system integration solutions across industries. We offer customized integration strategies, use industry-leading platforms, and provide ongoing support to ensure your systems work together efficiently and reliably.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform today, Lead tomorrow - Dive into the world of AI with ViitorCloud and unlock a future where your business sets the benchmarks."
+  }
+}

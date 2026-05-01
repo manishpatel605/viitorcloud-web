@@ -1,0 +1,92 @@
+{
+  "head": {
+    "title": "Software Development Services | Our Services",
+    "content": "As a Software Development Company, we offer business forwarded services and solutions in Technology & IT consulting, AI Digital Transformation, and Experience.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities",
+    "ogTitle": "Software Development Services | Our Services",
+    "ogUrl": "https://viitorcloud.com/capabilities",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " As a Software Development Company, we offer business forwarded services and solutions in Technology & IT consulting, AI Digital Transformation, and Experience.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Software Development Services | Our Services ",
+    "twitterDescription": "As a Software Development Company, we offer business forwarded services and solutions in Technology & IT consulting, AI Digital Transformation, and Experience.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Press Release of ViitorCloud Technologies",
+      "ratingValue": "4.8",
+      "ratingCount": 1267
+    },
+    "hero": {
+      "category": "Press release",
+      "date": "Jul 28, 2023",
+      "title": "VR & Hologram solutions at DefExpo 2020",
+      "bgImage": "/media/images/press-release/banner.webp",
+      "bgImageMobile": "/media/images/press-release/banner-m.webp",
+      "pdfarea": {
+        "pdf": "/media/images/pdf.svg",
+        "pdfPath": "pdf/SonarQube_Installation.pdf",
+        "pdfName": "VR & Hologram solutions at DefExpo 2020",
+        "pdfSize": "430.41 KB",
+        "button": "Download"
+      },
+      "detailsArea": [
+        {
+          "detailPoints": [
+            "The moment everyone has been waiting for is here – Laracon India 2024 Announcement at the LaraconUS 2023. Calling out every Laravel Enthusiast, web developer, tech expert and entrepreneur! The annual display celebrating all things Laravel is announced for 2024 and is promised to be bigger, better, and even more inspiring than before.",
+            "ViitorCloud, at the recently held Defence Expo 2020 showcased its solutions to add digital capabilities for 3-dimensional geographic intelligence by utilizing virtual reality and hologram technologies. This included Sutra, a multi-user virtual sandbox for terrain analysis & strategizing with features like distance measurement, mapping, military asset allocation and real-time communication among users. ViitorCloud's hologram solution offers improved reconnaissance. This accomplished by taking complex computerized image data and LIDAR scans, which are transformed into a holographic sheet. Not only can users 'look into' the high-quality 3D image of the terrain stored in the hologram sheet, but the technology is simple to use and can be rolled up for easy storage and transportation.",
+            "The 11th biennial edition of DefExpo India- 2020 was held for the first time in Uttar Pradesh capital Lucknow. Domestic and overseas companies at the 11th biennial Defence Expo in Lucknow, Uttar Pradesh saw the adoption of AI, 3D printing, advanced materials like titanium aluminide, augmented reality, cloud and mobile analytics in defence increasing and showcased solutions.",
+            "'In 2018-19, defence exports were ₹10,745 crore, which was seven times the exports in 2016-17. Seeing the success of this Defence expo, I am sure that by 2024 we will achieve the target of five billion dollars in defence exports,' Defence Minister Rajnath Singh said.",
+            "The event offered an excellent opportunity for the Indian defence industry to showcase its capabilities and promote its export potential. The main theme of the DefExpo India- 2020 was 'India: The Emerging Defence Manufacturing Hub' and focus will be on 'Digital Transformation of Defence'.",
+            "'Idea, innovation and incubation of emerging technologies like VR, Hologram and IoT are key to the goal of effective defence capability using indigenized and self-reliant solutions. With our virtual reality and hologram solutions we aim to bring a new perspective in geographical intelligence for the defence forces,' said ViitorCloud CEO Rohit Purohit."
+          ]
+        },
+        {
+          "detailTitle": "About ViitorCloud",
+          "detailPoints": [
+            "ViitorCloud Technologies Pvt. Ltd. started in 2011 is a leader in the application of technology solutions and has been helping their clients with digital transformation whilst creating new avenues for generating value and growth for them. The company provides innovative solutions and services across contemporary cross-platform software development along with expertise in utilizing emerging technologies like AI, IoT, AR/VR, Blockchain and Cloud Computing for multiple platforms and software environments."
+          ]
+        }
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Related News",
+      "storyCards": [
+        {
+          "title": "Our immersive solution enabled Airport stakeholders to simulate master plan of the Airport.",
+          "subTitle": "Case Study | 17 Aug 2023",
+          "img": "/media/images/case-study/nia-holographic-experience.webp"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.Real-time patient tracking via Cloud & Edge improved diagnoses and care strategies.",
+          "subTitle": "Blog | 17 Aug 2023",
+          "img": "/media/images/case-study/colibird.webp"
+        },
+        {
+          "title": "Cloud & Edge combo revolutionized gaming, minimizing delays and attracting a larger player base.",
+          "subTitle": "Report | 17 Aug 2023",
+          "img": "/media/images/our-b-2.webp"
+        },
+        {
+          "title": "A software with User friendly interface to upload and share confidential credentials to verify your identity and keep it secure.",
+          "subTitle": "VerifyChain",
+          "img": "/media/images/our-b-3.webp"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Morven Park",
+          "img": "/media/images/our-b-4.webp"
+        }
+      ]
+    },
+    "stayInKnow": {
+      "img": "/media/images/case-study/colibird.webp",
+      "title": "Stay in the know",
+      "description": "Register for our email newsletter to get the freshest takes, straight to your inbox.",
+      "furtherData": "For further details on how your personal data will be processed and how your consent can be managed, refer to the",
+      "consent": "I consent to processing of my personal data entered above for the purpose of receiving newsletter. refer to the "
+    }
+  }
+}

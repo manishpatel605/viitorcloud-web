@@ -1,0 +1,764 @@
+{
+  "head": {
+    "title": "Technology Consulting Services | Expert Solutions by ViitorCloud",
+    "content": "Elevate your IT strategy with ViitorCloud’s expert technology consulting services and it consulting services—boost efficiency, innovation, and growth.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/technology-consulting",
+    "ogTitle": "Technology Consulting Services | Expert Solutions by ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/technology-consulting",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Elevate your IT strategy with ViitorCloud’s expert technology consulting services and it consulting services—boost efficiency, innovation, and growth.  ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Technology Consulting Services | Expert Solutions by ViitorCloud",
+    "twitterDescription": "Elevate your IT strategy with ViitorCloud’s expert technology consulting services and it consulting services—boost efficiency, innovation, and growth.  ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Technology Consulting Services | Expert Solutions by ViitorCloud",
+      "ratingValue": "4.9",
+      "ratingCount": 1268
+    },
+    "hero": {
+      "title": "Technology Consulting Services",
+      "description": "Our technology consulting services empower businesses to win over digital challenges with strategic IT solutions, cybersecurity implementation, cloud transformation, and innovative tech adoption. Our expert tech consulting services and IT consulting services deliver custom digital transformation strategies for growth and operational excellence. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/technology-consulting/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/technology-consulting/new-banner-m.webp",
+      "alt": "technology-consulting"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Technology consulting",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our technology expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Introduction"
+        },
+
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        },
+
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Top Technology Consulting Company for Digital Growth ",
+        "second": ""
+      },
+      "content": [
+        "As one of the renowned technology consulting firms, we provide comprehensive IT consulting services that help organizations adopt next-gen technologies to become future-ready. Our experienced technology consulting services experts conduct detailed assessments of your current infrastructure, find new opportunities for innovation, and suggest strategic digital transformation investment plans according to business goals. ",
+        "Our tech consulting services include cyber security consulting, product engineering, digital strategy, cloud strategy, digital experience strategy, data analytics, and digital transformation. Modernizing IT infrastructure or enhancing your cybersecurity posture, our IT consulting company has the skills and experience to deliver results. ",
+        "We are an experienced tech consulting company that uses innovative methodologies to design a proper roadmap and deliver transformative solutions that optimize processes, reduce costs, and support digital initiatives.  ",
+        "Partnership with ViitorCloud ensures that every technology investment of yours delivers measurable business value while preparing your organization for the dynamic market. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Why should you opt for low-code for application development? ",
+      "description": "The global low-code development platform market is rapidly growing, expected to reach $26.9 billion by 2023 with a CAGR of 28.1%.",
+      "button": "Read the report",
+      "path": "/report/why-should-you-opt-for-low-code-for-application-development",
+      "img": "/media/images/capabilities-detail/technology-consulting/why-you-should-opt-for-no-code-development.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+
+    "leadersBlog": {
+      "img": "/media/images/leadership/rajnish.webp",
+      "alt": "cto",
+      "description": "Data is the new Oil and to make an informed decision we will have to make sure data is treated as the most critical asset irrespective of industry and domain",
+      "leadersName": "- Rajneesh Modi"
+    },
+
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Milestone – Material Testing Experience for Civil Lab Tests",
+          "subTitle": "Automating material tests with dynamic reporting and logistics.",
+          "img": "/media/images/case-study/milestone.webp",
+          "path": "/case-studies/milestone"
+        },
+        {
+          "title": "Royal Navy Platform with Fotoware DAM Integration",
+          "subTitle": "Streamlined digital asset management with advanced search features.",
+          "img": "/media/images/case-study/royal-navy.webp",
+          "path": "/case-studies/royal-navy"
+        },
+        {
+          "title": "Live Track IoT Solution for Smarter Waste Management",
+          "subTitle": "IoT-powered platform optimizing waste logistics, reducing CO2 emissions, enabling real-time tracking, and ensuring cost efficiency.",
+          "img": "/media/images/case-study/live-track.webp",
+          "path": "/case-studies/live-track"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Technology Consulting Services Company ",
+      "tabs": [
+        {
+          "tabTitle": "Digital Strategy",
+          "title": "Digital Strategy",
+          "details": {
+            "blockTitle": "Harness the power of technology with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/digital-strategy.webp",
+              "alt": "card-1",
+              "title": "Digital Strategy",
+              "description": "As a leading technology consulting services company, we help businesses create a comprehensive digital strategy and our tech consulting services experts conduct a thorough assessment of your current digital capabilities and IT infrastructure, check for new areas for improvement, and design a roadmap for digital transformation. We use advanced techs and methodologies to seamlessly implement digital transformation strategies according to your business needs and goals. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our technology expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "DX Strategy",
+          "title": "DX Strategy",
+          "details": {
+            "blockTitle": "Harness the power of technology with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/dx-strategy.webp",
+              "alt": "card-1",
+              "title": "DX Strategy",
+              "description": "Being among the best IT consulting companies, we help businesses to design and create immersive digital experiences for new-age customers. Our tech consulting services include user experience design, digital platform development, and seamless integration across multiple channels. We also use advanced analytics, Metaverse and AI to create personalized experiences for engagement. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our technology expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Cyber Security",
+          "title": "Cyber Security",
+          "details": {
+            "blockTitle": "Harness the power of technology with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/product-engineering.webp",
+              "alt": "card-1",
+              "title": "Cyber Security",
+              "description": "With our cyber security consulting expertise, we help organizations build strong defense mechanisms against sophisticated, advanced digital threats. We carry out a thorough security assessment, implement advanced protection protocols, and develop instant response strategies. Our technology consulting services make sure your important data, systems, and operations remain protected. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our technology expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Product Engineering",
+          "title": "Product Engineering",
+          "details": {
+            "blockTitle": "Harness the power of technology with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/startups.webp",
+              "alt": "card-1",
+              "title": "Product Engineering",
+              "description": "As one of the trusted technology consulting firms, we transform innovative ideas into market-ready solutions with our advanced tech consulting services. Our product engineering expertise covers everything from conceptualization to deployment. We make sure you can test a software product with all the essential features and make it scalable for the market launch. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our technology expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Industry evolution through tech consulting: See the impact in action",
+      "description": "How technology consulting services can transform your industry",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "Tech transformation can help retailers save up to 20% on run costs",
+            "percentage": "70",
+            "sign": "%",
+            "description": "of Gen Z and millennials are likely to shop more with retailers offering smart store technologies.",
+            "link": "https://learn.g2.com/ ",
+            "bottomTitle": "Source:",
+            "bottomDescription": "G2 Learn Hub"
+          }
+        },
+        {
+          "tabTitle": "Media & Entertainment",
+          "title": "Media & Entertainment",
+          "details": {
+            "title": "Streaming video-on-demand (SVOD) services are leveraging technology to stay competitive, with strategic tech adoption playing a key role",
+            "percentage": "5.4",
+            "sign": "%",
+            "description": "growth in revenue was recorded in 2022, reaching US$2.32 trillion, indicating the sector's robust response to technological advancements.",
+            "link": "https://www.pwc.com/gx/en/industries/tmt/media/outlook.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "Automation and data analytics are driving a new era of smart manufacturing with improved production and reduced downtime",
+            "percentage": "18.7",
+            "sign": "%",
+            "description": "growth in IoT adoption from 2021 to 2028, highlighting the increasing reliance on smart technologies.",
+            "link": "https://www.grandviewresearch.com/industry-analysis/iot-in-manufacturing-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand View Research"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Digital health technologies are transforming healthcare delivery by enhancing patient care and operational efficiencies",
+            "percentage": "76",
+            "sign": "%",
+            "description": "of U.S. hospitals were connecting with patients and consulting practitioners remotely in 2020, reflecting a shift towards virtual healthcare.",
+            "link": "https://www.aha.org/factsheet/telehealth",
+            "bottomTitle": "Source:",
+            "bottomDescription": "American Hospital Association "
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Enhancing learning experiences by developing systems that adapt to individual learning styles, making education more accessible.",
+            "percentage": "374.3",
+            "sign": "",
+            "signWord": "USD",
+            "description": "Projected to reach $374.3 billion by 2026, the global e-learning market showcases the rapid adoption of digitized, personalized educational methods.",
+            "link": "https://www.researchandmarkets.com/reports/5134403/global-e-learning-market-by-technology-by",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Research and Markets"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "The integration of technology in government services is significantly enhancing efficiency and transparency.",
+            "percentage": "1.70",
+            "sign": "",
+            "signWord": "USD",
+            "description": "Expected to reach $1.70 billion by 2030, the global blockchain market in government sectors underscores a significant adoption of secure and transparent digital solutions for governance processes.",
+            "link": "https://www.alliedmarketresearch.com/blockchain-government-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Allied Market Research"
+          }
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Chat GPT App: Reshaping the way we communicate",
+          "description": "ChatGPT app development services can help businesses ultimately drive business growth.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/chat-gtp.jpg",
+          "path": "https://viitorcloud.com/blog/how-chat-gpt-app-is-revolutionizing-the-way/",
+          "label": "Read more",
+          "imgAlt": "Chat GPT App: Reshaping the Way We Communicate"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "10 Intelligent trends that are changing the future of industry",
+          "description": "AI-powered automation systems can analyze vast amounts of data, identify patterns, and make intelligent decisions.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/16174843/How-Intelligent-Automation-Trends-are-Transforming-Businesses.webp",
+          "path": "https://viitorcloud.com/blog/how-intelligent-automation-trends-are-transforming-businesses/",
+          "label": "Read more",
+          "imgAlt": "10 Intelligent Trends that are changing the future of Industry"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Outsourcing software development Pros and Cons",
+          "description": "Outsourcing custom software development continues to rise, companies must carefully evaluate the pros and cons before deciding.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/09/25174853/Outsourcing-Software-Development-Pros-and-Cons.webp",
+          "path": "https://viitorcloud.com/blog/outsourcing-software-development-pros-and-cons/",
+          "label": "Read more",
+          "imgAlt": "Outsourcing Software Development Pros and Cons"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our technology expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our technology expert"
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "Cyber security",
+          "title": "Ensure tight cybersecurity solutions in business operations through cyber security consulting services. ",
+          "img": "/media/images/projects/azure-ai-search-service.webp"
+        },
+        {
+          "title": "Cloud solutions to drive agility and scalability.",
+          "subTitle": "Cloud Consulting ",
+          "img": "/media/images/projects/aws-bedrock-llm-service.webp"
+        },
+        {
+          "title": "Valuable insights into your data to make progressive decisions.",
+          "subTitle": "Data Analytics",
+          "img": "/media/images/projects/azure-openai-service.webp"
+        },
+        {
+          "title": "Ensure compliance and reduce risks with effective IT governance.",
+          "subTitle": "IT Governance & Risk Management ",
+          "img": "/media/images/projects/talk-with-database.webp"
+        },
+        {
+          "title": "Focus on your core business while we handle your IT needs ",
+          "subTitle": "Managed IT Services",
+          "img": "/media/images/projects/azure-bot-service.webp"
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Technology Consulting Services and Solutions",
+      "tabs": [
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "description": [
+            {
+              "paragraph": "IT consulting companies will help optimize manufacturing processes by using automation, IoT, data analytics, and AI for efficiency, quality control, and supply chain management."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Embrace Industry 4.0 - boost productivity, cut costs with digitalization.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Advanced robotics and automation "
+              },
+              {
+                "title": "IoT for real-time equipment monitoring and predictive maintenance"
+              },
+              {
+                "title": "Big data analytics for inventory management"
+              },
+              {
+                "title": "AI and machine learning for quality control"
+              },
+              {
+                "title": "3D printing for rapid prototyping and customized manufacturing"
+              },
+              {
+                "title": "Augmented reality for training"
+              },
+              {
+                "title": "Cybersecurity measures to protect sensitive data"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Energy and Resources",
+          "title": "Energy and Resources",
+          "description": [
+            {
+              "paragraph": "With IT consulting services, energy companies can manage their operations in the best possible way, make them sustainable, enhance customer service through cloud, IoT, advanced analytics, big data, VR, and AR. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "With IoT and AI, reduce energy consumption and emissions.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "IoT sensors for real-time monitoring of assets & infrastructure"
+              },
+              {
+                "title": "Predictive maintenance to reduce downtime"
+              },
+              {
+                "title": "Big data and AI for energy demand forecasting"
+              },
+              {
+                "title": "Cloud computing for scalability"
+              },
+              {
+                "title": "Drones and AI for remote inspection"
+              },
+              {
+                "title": "VR/AR apps for training and remote support"
+              },
+              {
+                "title": "Blockchain for secure energy trading"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "description": [
+            {
+              "paragraph": "Technology strategy & consulting empower educational institutes with learning management systems, student information systems, online learning channels, and compliances laid down to protect students' data. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Personalize learning with AI and analytics - improve student outcomes.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Mobile apps for student engagement and services"
+              },
+              {
+                "title": "Cloud-based learning management systems"
+              },
+              {
+                "title": "AI and learning analytics for a personalized experience"
+              },
+              {
+                "title": "Adopt VR/AR technologies for immersive learning"
+              },
+              {
+                "title": "Cybersecurity measures to protect data privacy"
+              },
+              {
+                "title": "IT support for faculty and staff"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Public Sector",
+          "title": "Public Sector",
+          "description": [
+            {
+              "paragraph": "A tech solutions company can help any government entity with digital transformations that guarantee cost savings, disaster recovery options, business continuity planning, and tight cybersecurity."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Digitize services to save on costs while doubling citizen satisfaction.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Digital services and e-government platforms"
+              },
+              {
+                "title": "Cloud computing for cost savings & scalability"
+              },
+              {
+                "title": "Big data & AI for policy analysis & decision-making"
+              },
+              {
+                "title": "Blockchain for secure record-keeping "
+              },
+              {
+                "title": "IoT for smart city initiatives & infrastructure monitoring"
+              },
+              {
+                "title": "Disaster recovery and business continuity planning"
+              },
+              {
+                "title": "IT training for employees to improve digital literacy"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Medical institutes can benefit from digital strategy consulting services to get healthcare software optimization, cloud migration, software development, IT support, integration, and cybersecurity. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Implement telemedicine and AI diagnostics to improve patient outcomes.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Electronic Health Record (EHR) systems"
+              },
+              {
+                "title": "Telemedicine platforms for remote patient monitoring and consultation"
+              },
+              {
+                "title": "AI & machine learning for imaging analysis and diagnosis"
+              },
+              {
+                "title": "Cybersecurity to protect patient data and ensure HIPAA compliance "
+              },
+              {
+                "title": "Big data analytics for research & population health management"
+              },
+              {
+                "title": "IT support and training for healthcare staff"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Logistic",
+          "title": "Logistic",
+          "description": [
+            {
+              "paragraph": "Tech consulting services in this industry help optimize supply chains, streamline the logistic process, enhance inventory management systems, provide real-time fleet tracking, and set up warehouse automation.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Automate with robotics and IoT for efficiency gains and real-time visibility.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "IoT for real-time tracking of shipments and assets"
+              },
+              {
+                "title": "Use big data analytics for route optimization"
+              },
+              {
+                "title": "Cloud-based transportation management systems"
+              },
+              {
+                "title": "Mobile apps for communication and delivery tracking"
+              },
+              {
+                "title": "Warehouse automation and robotics"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Technology consulting companies will help real estate companies with property management software, virtual tours, data analytics for investment decisions, and automating transactions via blockchain."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Adopt virtual tours and AI to streamline transactions and boost revenue.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Cloud solution for property management software"
+              },
+              {
+                "title": "Virtual tour applications using 3D modeling, AR, and VR"
+              },
+              {
+                "title": "AI and ML to process and analyze contracts"
+              },
+              {
+                "title": "AI-powered chatbots for 24/7 customer service"
+              },
+              {
+                "title": "IoT for smart building management and energy efficiency"
+              },
+              {
+                "title": "Security measures for client data and banking"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful Technology Consulting Services  ",
+      "description": "We are a trusted technology consulting company by global business leaders, and we offer comprehensive tech consulting services to help businesses thrive in the dynamic digital world. Our experienced team of IT consulting experts follows a simple and achievable roadmap for the success of your digital initiatives.  ",
+      "storyCards": [
+        {
+          "title": "Our experienced technology consulting services experts evaluate your current IT infrastructure, look for weak points, analyze business requirements, and find technological gaps to create a foundation for transformation. We also assess readiness to adopt new techs.  ",
+          "subTitle": "Assessment",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Evaluation of current technology infrastructure",
+            "Identification of areas for improvement",
+            "Uncovering growth opportunities"
+          ]
+        },
+        {
+          "title": "ViitorCloud’s tech consulting services team develops a detailed strategic roadmap that outlines the implementation timeline, resource allocation, and technology stack selection. Based on this, our IT consulting services team designs complete, holistic plans for system upgrades, cloud migration, cybersecurity measures, and process optimization.  ",
+          "subTitle": "Strategy Development",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Find right strategies",
+            "Design a customized plan tailored to the goals",
+            "Strategies to overcome challenges"
+          ]
+        },
+        {
+          "title": "As an experienced technology consulting firm, we maintain transparent communication throughout the consulting engagement. Our collaborative approach guarantees that all parties are focused on project goals, timelines, and expected results. With this open communication, all parties are informed and engaged throughout the project lifecycle.  ",
+          "subTitle": "Collaboration",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Close partnership with the business team",
+            "Open and effective communication",
+            "Integration of new strategies into operations "
+          ]
+        },
+        {
+          "title": "Our IT consulting services experts implement the strategic roadmap with proper planning and systematic execution. We employ new technologies to optimize existing systems and provide continuous support for seamless adoption. We also provide regular monitoring for effective implementation of solutions. ",
+          "subTitle": "Execution and Development ",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Execution of designed plan and strategies",
+            "Focus on operational efficiency & minimal disruption",
+            "Monitoring and optimization of implemented solutions"
+          ]
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is technology consulting? ",
+          "content": "Technology consulting helps businesses optimize their technology strategies to meet their goals. Technology consulting services guide businesses through digital transformation, increasing efficiency and driving innovation. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why technology consulting? ",
+          "content": "Technology consulting firms help businesses adopt the right technologies to reduce costs, improve operations, and stay competitive in the digital age.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What does a technology consultant do? ",
+          "content": "As technology consultants, we identify and implement tech solutions customized to solve business challenges. We offer expertise in custom software development, infrastructure management, cybersecurity, and strategic tech guidance to drive innovation and efficiency. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why do businesses need tech consulting? ",
+          "content": "Businesses use tech consulting services to streamline operations, reduce costs, drive innovation, and stay competitive. Consultants from technology consulting companies like ours help them navigate digital transformation and address scaling and security challenges. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can technology consulting partner ViitorCloud help you? ",
+          "content": "ViitorCloud provides technology consulting services that optimize your operations. We streamline workflows, ensure seamless technology integration, and deliver strategies to help your business succeed. ",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

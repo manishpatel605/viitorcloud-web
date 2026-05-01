@@ -1,0 +1,99 @@
+{
+  "head": {
+    "title": "ViitorCloud Technologies | Partners with Fotoware",
+    "content": "We're partnered with a SaaS product Fotoware to provide you smooth access and security of your files, and other digital assets",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/partners/fotoware",
+    "ogTitle": "ViitorCloud Technologies | Partners with Fotoware",
+    "ogUrl": "https://viitorcloud.com/partners/fotoware",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "We're partnered with a SaaS product Fotoware to provide you smooth access and security of your files, and other digital assets",
+    "twitterCard": "twittercard",
+    "twitterTitle": "ViitorCloud Technologies | Partners with Fotoware",
+    "twitterDescription": "We're partnered with a SaaS product Fotoware to provide you smooth access and security of your files, and other digital assets",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Fotoware partner ViitorCloud Technologies",
+      "ratingValue": "4.3",
+      "ratingCount": 10779
+    },
+
+    "hero": {
+      "title": "ViitorCloud as a Partner with Fotoware",
+      "description": "Partnered with Fotoware to smoothen storage and access to your digital assets",
+      "bgImage": "/media/images/partner/partners-details-page/fotoware-partner/banner.webp",
+      "bgImageMobile": "/media/images/partner/partners-details-page/fotoware-partner/banner-m.webp"
+    },
+    "technologies": {
+      "title": "Fotoware Services We Provide",
+      "card": [
+        {
+          "title": "Portal development",
+          "description": "Portal developed with digital assets management integration and new UI experience making the assets public so the media platforms and other sources can use the assets added to the platform with the specific access provided to them.",
+          "path": "/media/images/partner/partner-1.svg"
+        },
+        {
+          "title": "DAM integration",
+          "description": "Achieve seamless integration of digital asset management systems, empowering organizations to efficiently organize, access, and distribute their vast array of digital assets, enabling  workflows, and improved collaboration.",
+          "path": "/media/images/partner/partner-2.svg"
+        },
+        {
+          "title": "Storage and organizer",
+          "description": "Optimize your storage and organization processes by implementing efficient systems that enable easy access, retrieval, and management of your valuable assets, ensuring improved data organization.",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "title": "Assets segregation",
+          "description": "Implement effective assets segregation strategies to ensure proper categorization and separation of resources, for efficient retrieval, thus maximizing productivity and minimizing risks associated with data handling and access.",
+          "path": "/media/images/partner/partner-4.svg"
+        }
+      ]
+    },
+    "helping": {
+      "title": "Make Your Digital Assets Storage Smoother and Slacked with Fotoware",
+      "description": [
+        "The platform offers a seamless solution for effortlessly storing, organizing, and deploying all your digital assets, such as photos, videos, documents, graphics, and other files."
+      ],
+      "button": "Talk to expert",
+      "hrefLink": "#",
+      "popupTitle": "Collaborate with ViitorCloud - Fotoware"
+    },
+    "ourExpertise": {
+      "title": "Our Fotoware Expertise",
+      "description": "Our focus is on ensuring the success of your project storage through SaaS products. We enable easy and seamless access to the digital assets of your business, retrieving valuable files, and facilitating smooth workflows.",
+      "img": "/media/images/partner/partners-details-page/fotoware-partner/fotoware-expertise.webp",
+      "imgalt": "Our Expertise",
+      "expertiseList": [
+        "Fotoware as a service (SaaS)",
+        "Fotoware in private cloud",
+        "Fotoware at premises"
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Our Success Stories",
+      "storyCards": [
+        {
+          "title": "ViitorCloud created a platform through which the Royal Navy makes the assets public for media platforms and other sources can use the assets added to the platform with specific access.",
+          "subTitle": "Navy's public asset sharing with media and other sources, granting them authorized access.",
+          "img": "/media/images/case-study/royal-navy.webp",
+          "path": "/case-studies/royal-navy"
+        },
+        {
+          "title": "A public engagement platform to empower individuals and communities to connect with their local governments and build stronger and healthier communities.",
+          "subTitle": " A public engagement platform connecting communities and government",
+          "img": "/media/images/case-study/civy.webp",
+          "path": "/case-studies/civy"
+        },
+        {
+          "title": "ViitorCloud created a platform that employs staff photographers and works with numerous freelance photographers.",
+          "subTitle": "Segregate assets in their FotoWare DAM ",
+          "img": "/media/images/case-study/flash90.webp",
+          "path": "/case-studies/flash90"
+        }
+      ]
+    }
+  }
+}

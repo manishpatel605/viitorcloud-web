@@ -1,0 +1,213 @@
+{
+  "head": {
+    "title": "LCFS Website | ViitorCloud  ",
+    "content": "Discover how LCFS’s custom WordPress site boosts global reach, with online donations, event booking, and content sharing for greater community impact. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/newfaith",
+    "ogTitle": "LCFS Website | ViitorCloud  ",
+    "ogUrl": "https://viitorcloud.com/case-studies/newfaith",
+    "ogDescription": "Discover how LCFS’s custom WordPress site boosts global reach, with online donations, event booking, and content sharing for greater community impact. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "LCFS Website | ViitorCloud  ",
+    "twitterDescription": "Discover how LCFS’s custom WordPress site boosts global reach, with online donations, event booking, and content sharing for greater community impact. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "LCFS Website: Enhanced Digital Presence & Engagement ",
+      "bgImage": "/media/images/case-study/lcfs.webp",
+      "bgImageMobile": "/media/images/case-study/lcfs.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "LCFS (Lutheran Child and Family Services) approached ViitorCloud to develop a comprehensive online platform that would enhance their digital presence and provide key functionalities such as managing services, events, donations, and more. The website was designed to centralize all of LCFS's online activities, creating a seamless experience for users while supporting the organization's mission to serve the community.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The objective of the project was to transition LCFS’s offline newsletters and scattered information into a unified online platform. The website needed to include features for online donations, an e-commerce platform, event booking, and comprehensive management of services and content. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The key challenge was transforming LCFS’s existing offline content and newsletters into a dynamic, fully integrated online platform. The goal was to ensure the platform was scalable, user-friendly, and capable of managing all of LCFS’s digital needs while promoting global exposure. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a fully functional WordPress CMS with custom features designed to handle: ",
+              "points": [
+                {
+                  "title": "Orders and Event Booking: ",
+                  "description": "A streamlined platform that allows users to book events and make purchases easily."
+                },
+                {
+                  "title": "Online Donations: ",
+                  "description": "Integrated a secure donation system to allow users to contribute online."
+                },
+                {
+                  "title": "Content Management: ",
+                  "description": " Simplified management of the organization’s online content, including services, events, and downloadable resources."
+                },
+                {
+                  "title": "Global Exposure:  ",
+                  "description": "  The platform was designed to boost LCFS's online presence, providing them with broader visibility and reach."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "LCFS is a well-established nonprofit organization in the USA, dedicated to serving individuals and families through various programs and services. They required a custom website to showcase their services, manage events, and enable donations, all while maintaining a strong online presence.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why LCFS Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "LCFS selected ViitorCloud due to the team's expertise in developing custom WordPress solutions. ViitorCloud’s ability to meet specific client needs, from integrating donations to event management, ensured the success of the project. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS"
+                },
+                { "title": "Backend: ", "description": " Wordpress" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The new website has delivered significant benefits to LCFS:",
+              "points": [
+                {
+                  "title": "Unified Platform:  ",
+                  "description": " LCFS now has a single, streamlined online platform for managing services, events, and donations."
+                },
+                {
+                  "title": "Enhanced Global Exposure: ",
+                  "description": "  The new platform increased the organization’s online visibility and credibility."
+                },
+                {
+                  "title": "Efficient Event Booking:",
+                  "description": " The platform allows users to easily book events and engage with LCFS’s offerings."
+                },
+                {
+                  "title": "Secure Online Donations: ",
+                  "description": " A secure donation feature allows users to contribute effortlessly, supporting LCFS’s mission."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The LCFS website provides a comprehensive solution for managing donations, events, and services, while offering a platform that enhances the organization’s global presence. ViitorCloud’s custom WordPress development has allowed LCFS to transition from offline content to an online hub that supports their mission of serving communities."
+            }
+          ]
+        }
+      ],
+      "clientTestimonial": {
+        "description": "\"ViitorCloud has exceeded our expectations in delivering a custom WordPress website for LCFS. The team's expertise and attention to detail have resulted in a professional and user-friendly website that perfectly represents our organization. Thank you for your outstanding work!\"",
+        "clientName": "",
+        "clientPosition": ""
+      },
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Quality Assurance " },
+            { "title": "DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Non-Profit / Philanthropy / CSR " }]
+        }
+      ]
+    }
+  }
+}

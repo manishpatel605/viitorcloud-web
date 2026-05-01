@@ -1,0 +1,602 @@
+{
+  "head": {
+    "title": "Hire React Native Developer | Dedicated React Native Experts",
+    "content": "Hire React Native Developer from us to develop top-class mobile and web apps. Our React Native Experts focused on delivering unsurpassed customer experience.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-react-native-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-react-native-developer",
+    "ogTitle": "Hire React Native Developer | Dedicated React Native Experts",
+    "ogUrl": "https://viitorcloud.com/hire-react-native-developer",
+    "ogDescription": "Hire React Native Developer from us to develop top-class mobile and web apps. Our React Native Experts focused on delivering unsurpassed customer experience.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire React Native Developer | Dedicated React Native Experts",
+    "twitterDescription": "Hire React Native Developer from us to develop top-class mobile and web apps. Our React Native Experts focused on delivering unsurpassed customer experience."
+  },
+  "body": {
+    "schema": {
+      "name": "Hire React Native Developer",
+      "ratingValue": "4.5",
+      "ratingCount": 957
+    },
+    "palette": {
+      "textPrimary": "text-primary",
+      "bgPrimary": "bg-primary",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-blueVeryLight",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-blue100"
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-blue.svg",
+    "contentListLogoAlt": "Hiring Bullet Point blue Image ",
+    "hero": {
+      "title": {
+        "first": "Hire React Native Developer",
+        "second": ""
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Hire Experienced Developers for Your Project",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Outstanding Solution"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": " Continuous Improvisation"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Personalize Approach"
+        }
+      ],
+      "description": "Hire Dedicated React Native Experts to develop visceral, visibly attractive, and completely functional cross-platform app that can be handily deployed on both iOS and Android platforms."
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Why Hire ",
+        "second": "React Native Developer"
+      },
+      "content": [
+        "React Native is designed to ease the development of cross platform mobile applications with greater efficiency and unmatched speed.",
+        "The businesses having their target audience segregated onto an array of mobile platforms can leverage this outstanding development framework to create engaging solutions and feature rich user interfaces using declarative components.",
+        "VitorCloud is a leading React Native development company that leads its clients from the conception of the app idea to its launch in the market. With a team of experienced developers with outstanding creativity, we have shaped an array ofimmersive mobile apps helping the businesses reach & engage their target audience.",
+        "If you are looking for a customised solution that is not only user friendly but also highly robust and secure from the backend, we can provide you the best-in-class development services."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Our React Native Development",
+        "second": "Service Includes"
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon3.svg",
+          "title": "Custom Android App Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon4.svg",
+          "title": "UI/UX Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon5.svg",
+          "title": "Mobile Applications Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon6.svg",
+          "title": "Enterprise Mobility Solutions"
+        },
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon1.svg",
+          "title": "Cross Platform App Development"
+        },
+        {
+          "img": "/images/hire-inner/hire-react-native-developer/icon2.svg",
+          "title": "Bespoke iOS Applications"
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Industry Expertise Of ",
+        "second": "Our React Native Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Product",
+          "tabImg": "Travel",
+          "logo": "/images/hire-inner/hire-react-native-developer/wazir-logo.png",
+          "logoAlt": "Wazir logo",
+          "content": [
+            "An easy-to-use project management tool was needed, so Wazir was born. A flexible, user-friendly, transparent tool, Wazir has excellent reporting features and caters to diverse industry needs, industry leaders, business managers, and freelancers.",
+            "Wazir enables modern teams to manage projects and helps businesses from the start to the finish of a project. Wazir's reporting capabilities transform the way projects and progress are managed by businesses of all kinds.​​​​",
+            "Wazir's one-fit solution for project management offers a powerful solution for all businesses."
+          ],
+
+          "contentList1": [
+            "Organization Management",
+            "Finance Management",
+            "Project Management"
+          ],
+          "contentList2": [
+            "Business Management",
+            "Human Resources",
+            "Configuration Management"
+          ],
+          "contentList3": [
+            "Role Management",
+            "Time Tracking Management",
+            "Organization Reports"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#ReactNative" },
+            { "bgColor": "bg-lightBlueB", "name": "#MySQL" },
+            { "bgColor": "bg-pinkB", "name": "#Redis" },
+            { "bgColor": "bg-blueB", "name": "#LeaveManagement" },
+            { "bgColor": "bg-orangeB", "name": "#ProjectManagement" },
+            { "bgColor": "bg-skyB", "name": "#Laravel" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated React native developers today. Lets' start your React native development with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-react-native-developer/VeView.jpg",
+          "name": "GSM Dashboard"
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key Benefits of Choosing our ",
+        "second": "React Developers"
+      },
+      "content": "",
+      "listIcon": "#00a6e0",
+      "benefits": [
+        {
+          "title": "ENTERPRISE LEVEL MOBILITY SOLUTIONS",
+          "content": "By emphasising on improved customer engagement and robust applications, we deliver avant-garde enterprise level mobility solutions delivering high ROls."
+        },
+        {
+          "title": "WELL-STRUCTURED DEVELOPMENT ROADMAP",
+          "content": "We follow a well-structured approach towards development and use the best development methodologies to deliver a high-quality business solution faster to market."
+        },
+        {
+          "title": "FLEXIBLE HIRING PROCESS",
+          "content": "At ViitorCloud, we believe in making the hiring process simple so that our clients can hire React Native developer with greater ease and flexibility."
+        },
+        {
+          "title": "FOCUS ON DATA SECURITY",
+          "content": "While we ensure that the developed applications are astonishingly user-friendly and engaging, we deploy highly robust security mechanisms in place to ensure that your data stays secure."
+        },
+        {
+          "title": "VITORCLOUD REACT NATIVE DEVELOPMENT COMPANY",
+          "content": "In today's fast paced business environment, every organisation needs dynamic presence and target their audiences or customers on diverse mobile platforms. One of the best ways to reach your customers or audiences faster on an array of platforms ins through cross-platform applications developed with the frameworks like React Native that enable faster turnaround time and code re-utilisation. We, at VitorCloud understand that businesses need to stay connected with their audiences and help you succeed in this by designing immersive applications that deliver exceptional experience. By integrating the key system enterprise, providing superior development & post development support, creating innovative designs and integrating data security with user-friendliness, we deliver progressive business solutions with measurable results."
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#00a6e0",
+      "title": {
+        "first": "Why Hire Dedicated React Native Developers From ",
+        "second": "ViitorCloud"
+      },
+      "subTitle": "To get in progress on your technology project, hire expert React Native developers with exceptional skill sets and a result-driven approach.",
+      "contentList": [
+        {
+          "title": "10 Years Of Expertise ",
+          "content": "With over a decade of experience in developing, designing and strategizing, we help you leverage the latest technology to bring your vision to life"
+        },
+        {
+          "title": "Outstanding Team",
+          "content": "We are home to a vast pool of development and design experts who have honed their craft through years of hands-on experience in the industry"
+        },
+        {
+          "title": "Simple Hiring Process",
+          "content": "We strive to make our hiring process streamlined and hassle-free. We offer flexible engagement models tailored to meet your specific needs"
+        },
+        {
+          "title": "No Time Zone Restriction ",
+          "content": "Our team of programmers, developers and designers is readily available to serve clients worldwide, no matter the time difference"
+        },
+        {
+          "title": "Timely Delivery ",
+          "content": "With our commitment to meeting deadlines, you can trust us to complete your projects within the agreed-upon timeframe"
+        },
+        {
+          "title": "Incessant Support & Maintenance",
+          "content": "Our dedicated team provides 24/7 support and advanced troubleshooting services, ensuring that your systems always run smoothly and efficiently"
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We ensure successful outcomes. Through rigorous testing and quality assurance processes, we guarantee a result that meets the highest standards "
+        },
+        {
+          "title": "End to End Support",
+          "content": "From conceptualization to deployment and beyond, we provide comprehensive assistance, ensuring a smooth and successful journey for your project"
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Hire React Native Programmer",
+        "second": "With Full Stack Expertise"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#00a6e0" },
+      "content": "",
+
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["GitLab", "GitHub Project", "Trello", "JIRA"],
+          "column": false
+        },
+        {
+          "title": "Testing",
+          "details": ["@testing-library/react-native", "react-test-renderer"],
+          "column": false
+        },
+        {
+          "title": "UI Library",
+          "details": [
+            "Native Base",
+            "Material Kit React Native",
+            "React Native Elements",
+            "Lottie for React Native",
+            "React Native Vector Icons"
+          ],
+          "column": false
+        },
+
+        {
+          "title": "Version Control Systems",
+          "details": ["GitHub", "GitLab", "BitBucket"],
+          "column": true
+        },
+        {
+          "title": "IDE",
+          "details": ["Visual Studio Code", "Sublime Text", "Atom"],
+          "column": true
+        },
+        {
+          "title": "Coding Standard Tools",
+          "details": ["ESLint", "Prettier", "Prop-types", "Husky"],
+          "column": false
+        },
+        {
+          "title": "Application state management",
+          "details": ["React-Redux", "Middleware's (Redux thunk & Redux saga)"],
+          "column": false
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs ",
+          "second": "Variety of  hiring Models"
+        },
+        "showGetButton": false,
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "In this model, you need to provide us with comprehensive details of your project, and our programmers work on the decided requirements with a fixed price. It is best for definite project demands and not ideal for large-sized project requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In this model, the cost gets fixed as per the working hours needed to complete your project. If your project strategy, scope, and technology requirements are not fixed, select an hourly pricing model which is the most fitting for such a development project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in ",
+        "second": "React Native Technology"
+      },
+
+      "userImage": "/images/hire-inner/developer.svg",
+      "content": "React makes no assumptions about the rest of your technology stack, it's easy to try it out on a small feature in an existing project​.",
+      "contentList": [
+        "Customized Development",
+        "Experties in modern front-end build pipelines and tools",
+        "Flexible Payment Options",
+        "Expertise in Building Rich User Interfaces",
+        "Ensure High quality graphic standards and Brand consistency",
+        "Experties in RESTful and GraphQL base services",
+        "Optimizing components for a wide range of device screen ratios and resolutions.",
+        "Following React Native Best Practices: Modern ECMAScript, ESLint and Prettier, Husky on lint-staged, PropTypes"
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": " Can I participate in the screening process while hiring the developer for my project? ",
+          "content": "Yes, why not. We always ask our clients if they want to be a part of the screening process.As you invest in our talent, you have the complete right to pick the developer for your project."
+        },
+        {
+          "title": " How can I communicate with the developer whom I have hired? ",
+          "content": "Email, Skype or a call, or whichever channel you feel comfortable with."
+        },
+        {
+          "title": " Do you offer detailed reports which explain that what I am paying for? ",
+          "content": "Yes, we do. Typically, we follow agile methodologies & we always send weekly reports to our clients to update them about the progress made on the project. We provide detailed reports about parts of the project completed during the course of that week."
+        },
+        {
+          "title": " Do you ensure that my personal and professional data would be kept confidential? ",
+          "content": "Yes, sure. We understand that confidentiality of a firm is quite significant, and that's why we always recommend signing NDAs upfront to ensure our clients that their personal and professional information is safe with us. We are an ISO certified company and we completely comprehend the significance of privacy of information."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-javascript-developer",
+          "path": "/images/hire-inner/related-services/javascript-hover.svg",
+          "alt": "JavaScript developer"
+        },
+        {
+          "url": "/hire-angularjs-developer",
+          "path": "/images/hire-inner/related-services/angularjs-hover.svg",
+          "alt": "AngularJS developer"
+        },
+        {
+          "url": "/hire-node-js-developer",
+          "path": "/images/hire-inner/related-services/nodejs-hover.svg",
+          "alt": "NodeJS developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How to Patent an Idea for an App? Only Guide You Need to Refer",
+          "subTitle": "13th June, 2023 | By Vishal Rajpurohit",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage Blockchain technology to grow, develop and achieve new business avenues. The blockchain is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/How-to-Patent-an-Idea-for-an-App-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-patent-an-idea-for-an-app/"
+        },
+        {
+          "number": "02",
+          "title": "How Chat GPT App is Revolutionizing the Way We Communicate ",
+          "subTitle": " 7th June, 2023 | By Vishal Rajpurohit",
+          "content": "The current web ecosystem gives a limited control to users over how their data is used. While innumerable users are now sharing their data on social media and search engines, these platforms, in turn, are selling this confidential data of the users to advertisers...",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/chat-gtp.jpg",
+          "path": "https://viitorcloud.com/blog/how-chat-gpt-app-is-revolutionizing-the-way/"
+        },
+        {
+          "number": "03",
+          "title": "How to Choose the Best Metaverse Development Company? ",
+          "subTitle": " May 4, 2023 | By Vishal Rajpurohit",
+          "content": "It is crucial to select the ideal Metaverse Development Company for achieving success and to define the purpose to identify the best-suited company.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/05/Best-Metaverse-Development-Company-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-choose-the-best-metaverse-development-company/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the React Native developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free! ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool. Interview the shortlisted candidates to assess their technical proficiency and suitability with your project needs."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We provide you with the agility to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    }
+  }
+}

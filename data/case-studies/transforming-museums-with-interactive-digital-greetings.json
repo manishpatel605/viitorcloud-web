@@ -1,0 +1,264 @@
+{
+  "head": {
+    "title": "MAP Digital Greetings App | ViitorCloud ",
+    "content": "Experience MAP Museum's interactive greetings app: personalize animated greetings with AI customization and share them instantly for a memorable visit. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "MAP Digital Greetings App | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Experience MAP Museum's interactive greetings app: personalize animated greetings with AI customization and share them instantly for a memorable visit. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "MAP Digital Greetings App | ViitorCloud ",
+    "twitterDescription": "Experience MAP Museum's interactive greetings app: personalize animated greetings with AI customization and share them instantly for a memorable visit. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Transforming Museums with Interactive Digital Greetings: A ViitorCloud Success Story  ",
+      "bgImage": "/media/images/case-study/transforming-museums-with-interactive-digital-greetings.webp",
+      "bgImageMobile": "/media/images/case-study/transforming-museums-with-interactive-digital-greetings.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud partnered with the Museum of Art and Photography (MAP) to revolutionize visitor engagement through an innovative digital greetings application. The project aimed to transform MAP's collection of artistic treasures into interactive digital greetings accessible on large digital screens within the museum. Visitors could customize and share greetings for different occasions, adding a personal touch to their experience. The solution included AI-based customization using Python libraries to keep the content fresh and dynamic. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary objectives of the project were to: ",
+              "points": [
+                {
+                  "title": "Develop a Digital Greetings App: ",
+                  "description": "Create an intuitive application categorizing greetings by occasion and accessible on large digital screens."
+                },
+                {
+                  "title": "Enable Personalization: ",
+                  "description": "Allow visitors to customize greetings with personal messages and recipient details."
+                },
+                {
+                  "title": "Implement AI for Customization: ",
+                  "description": "Utilize AI-based methods for cloud-based customization, ensuring content evolves over time."
+                },
+                {
+                  "title": "Facilitate Seamless Sharing: ",
+                  "description": "Ensure visitors could share personalized greetings via email, complete with sender details."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project presented several challenges:",
+              "points": [
+                {
+                  "title": "Content Transformation: ",
+                  "description": "Converting static artworks and artifacts into engaging, animated digital greetings required creativity and technical skill."
+                },
+                {
+                  "title": "Personalization Interface: ",
+                  "description": " Designing a user-friendly interface for visitors to easily customize greetings while maintaining the app's intuitive nature posed a challenge. "
+                },
+                {
+                  "title": "Scalability: ",
+                  "description": "The app needed to accommodate a growing repository of high-quality greetings as MAP continued to expand its collection."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud approached the project with a comprehensive solution to address all client requirements: ",
+              "points": [
+                {
+                  "title": "Dynamic Content Transformation: ",
+                  "description": "The design team worked closely with MAP to transform static artworks into visually engaging digital greetings, incorporating animations and interactive elements. "
+                },
+                {
+                  "title": "Intuitive Digital Greetings App: ",
+                  "description": "The app categorized greetings by occasion, making it easy for visitors to navigate and select a greeting from the large digital screens. "
+                },
+                {
+                  "title": "Personalized Experience: ",
+                  "description": "Visitors could customize greetings with personal messages and recipient details, enhancing the emotional connection and making each greeting unique. "
+                },
+                {
+                  "title": "AI-Based Customization: ",
+                  "description": "Python-based AI libraries were integrated for cloud-based customization, automatically updating greetings with elements based on visitor preferences to keep the content dynamic. "
+                },
+                {
+                  "title": "Email Sharing: ",
+                  "description": "Implemented a seamless process for sharing personalized greetings via email, ensuring a smooth user experience. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MAP, a private art museum in Bangalore, houses over 20,000 artworks, spanning centuries and representing diverse art forms. The museum aimed to use digital innovation to deepen visitor engagement and attract a broader audience by leveraging technology to create interactive experiences. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The digital greetings application delivered significant value to MAP: ",
+              "points": [
+                {
+                  "title": "Enhanced Visitor Engagement: ",
+                  "description": "The interactive app attracted a younger audience, making the museum experience more immersive."
+                },
+                {
+                  "title": "Dynamic Content Evolution: ",
+                  "description": "AI-based customization kept the repository of greetings fresh and relevant. "
+                },
+                {
+                  "title": "Scalability for Long-Term Use: ",
+                  "description": "The solution's design ensured it could support a growing collection of digital greetings. "
+                },
+                {
+                  "title": "Personalized Touch: ",
+                  "description": "Visitors could add a personal touch to their museum experience by creating and sharing unique, customized greetings."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, Angular"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Node.js"
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": "Python-based video customization "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MAP Digital Greetings Application successfully achieved its objectives: ",
+              "points": [
+                {
+                  "title": "Increased Visitor Interaction:  ",
+                  "description": "The application provided an interactive platform, enhancing visitor engagement with digital greetings."
+                },
+                {
+                  "title": "Dynamic Content Management: ",
+                  "description": "The AI integration ensured that the greeting options continued to evolve, maintaining visitor interest."
+                },
+                {
+                  "title": "Seamless Sharing Capabilities: ",
+                  "description": " Visitors were able to easily share their personalized greetings via email."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud's digital greetings application transformed the way visitors engaged with MAP, bringing a new level of interactivity and personalization to the museum experience. By combining creative content transformation with advanced AI customization, the solution effectively modernized MAP's engagement strategy, setting a benchmark for digital innovation in the museum sector. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Video Customization Integration " },
+            { "title": " Web Development " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Entertainment, Culture and Heritage  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

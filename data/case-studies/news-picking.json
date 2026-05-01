@@ -1,0 +1,359 @@
+{
+  "head": {
+    "title": "News picking | ViitorCloud ",
+    "content": "Learn how News picking delivers personalized news based on user preferences, allowing news picking, channel creation, and tracking the most popular articles. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/news-picking",
+    "ogTitle": "News picking | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/news-picking",
+    "ogDescription": "Learn how News picking delivers personalized news based on user preferences, allowing news picking, channel creation, and tracking the most popular articles. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "News picking | ViitorCloud ",
+    "twitterDescription": "Learn how News picking delivers personalized news based on user preferences, allowing news picking, channel creation, and tracking the most popular articles. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "News picking - To Be Updated with the Latest Current Affairs in the World  ",
+      "bgImage": "/media/images/case-study/newspicking-app.webp",
+      "bgImageMobile": "/media/images/case-study/newspicking-app.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "ABC Talkies is India's pioneering film tech company aiming to revolutionize the film industry by providing a free trade market for independent, amateur, and new filmmakers to showcase their work and monetize their creations.  ",
+        "The company was founded by a team of professionals with extensive experience in the film industry, business, technology, and finance, with the vision of empowering filmmakers and providing equal opportunities in the industry. ",
+        "Our client is an experienced professional with a remarkable 22-year career in creative communication and design. They've worked with various industries and even collaborated with government bodies, including the Prime Minister's Office.   "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The team at ABC Talkies set out with a simple yet ambitious goal – to create a platform that would enable independent filmmakers to showcase their work to a global audience and earn from their art.  ",
+        "They aimed to bring about a revolution in the film industry, where all filmmakers would have an equal chance to showcase their work and thrive.  ",
+        "They were in search of a company that could help turn their vision into reality, a partner capable of developing a cutting-edge OTT platform that could cater to various web and mobile devices, support multiple user roles, provide usage analytics and insights, and ensure scalability and security. "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "The web OTT platform was developed to enable filmmakers to upload and showcase their work globally. The platform was built from scratch using modern technological frameworks and architecture. ",
+        "The ABC Talkies platform has been a resounding success. Since its launch, the platform has attracted over 100,000 filmmakers and has generated over $1 million in revenue. The platform has also been featured in publications such as The Hindu, The Indian Express, and Variety. "
+      ],
+      "details": [
+        {
+          "title": "Content Upload and Management ",
+          "description": "The platform allows filmmakers to upload their content, manage metadata, and organize their portfolios effectively by providing a user-friendly interface. "
+        },
+        {
+          "title": "Monetization Channels ",
+          "description": "The platform supports various monetization channels such as subscription-based models, pay-per-view, and ad-based revenue streams. It facilitates the seamless integration of payment gateways and advertising networks to enable filmmakers to monetize their creations. "
+        },
+        {
+          "title": "Security Features ",
+          "description": "Implementing DRM (Digital Rights Management) and content protection technologies to safeguard films from piracy and unauthorized distribution. It ensures that filmmakers' intellectual property rights are protected, and their content is securely distributed.  "
+        },
+        {
+          "title": "User Analytics and Insights  ",
+          "description": "The platform offers comprehensive analytics and insights into user behavior, viewership patterns, and engagement metrics. This data empowers filmmakers to make informed decisions about content distribution, audience targeting, and monetization strategies. "
+        },
+        {
+          "title": "Personalized User Experience ",
+          "description": "Providing personalized recommendations, content curation, and user guidance based on viewers' preferences and viewing history. This enhances user engagement and satisfaction, leading to increased content consumption and revenue generation.  "
+        },
+        {
+          "title": "Multi-Device Compatibility  ",
+          "description": "Ensuring that the platform is accessible across a wide range of devices, including web browsers, smartphones, tablets, smart TVs, and other connected devices. This maximizes the reach and accessibility of filmmakers' content to a global audience.  "
+        },
+        {
+          "title": "Unbiased Reviews  ",
+          "description": "The ratings for the films are done by curators who are not from the film industry. ABC Talkies has carefully chosen curators from all walks of life to review films that are uploaded on the platform. Once a film is uploaded on the platform, these curators review the film within the next 24-72 hours. "
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "The team at Viitorcloud has shown dedication, professionalism, and a deep understanding of our industry, which has resulted in a platform that is empowering independent filmmakers like never before. ",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Empowering independent filmmakers to showcase their work and monetize their creations ",
+        "Providing a free trade market for independent, amateur, and new filmmakers ",
+        "Revolutionizing the film industry by offering equal opportunities to filmmakers ",
+        "Enabling filmmakers to succeed in the industry through a next-generation OTT platform ",
+        "Facilitating a seamless user experience across different web and mobile browsers ",
+        "Offering personalized guidance and support to enhance the user experience ",
+        "Providing insightful analytics and usage data for successful monetization of creative work  "
+      ],
+      "description": [
+        "The platform has been revolutionizing the film industry and offering multiple benefits: "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "ABC Talkies successfully achieved its goal of revolutionizing independent film distribution by providing a robust OTT platform that has empowered filmmakers, transformed the industry, and facilitated the transition into the digital era. ",
+        "The platform's cutting-edge features and user-friendly interface facilitated a seamless experience for both filmmakers and viewers, leading to a significant increase in the visibility and success of independent films.  ",
+        "The platform's success has led to increased opportunities for independent, amateur, and new filmmakers, marking a significant transition into the digital world and setting a new standard for film distribution. "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "News picking is a news web application designed to provide users with the latest news based on their interests. The platform categorizes news across a broad spectrum, from finance to fashion and education to world affairs. Users can pick news articles for future reference, view the most popular news picked by others. Additionally, Admin users can create custom channels, to categorize the news based on different subjects.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client required a web app that would:",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": " ",
+                  "description": "Deliver the latest news tailored to user's interests."
+                },
+                {
+                  "title": " ",
+                  "description": "Enable users to pick and save news articles for later"
+                },
+                {
+                  "title": " ",
+                  "description": "Display the most viewed and picked news within the system."
+                },
+                {
+                  "title": " ",
+                  "description": "Admin panel to create new channels, tags and categories   to display on the web app for the end users."
+                },
+                {
+                  "title": " ",
+                  "description": "AI generated news taking references from the scraper data."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Key challenges for the project include:"
+            },
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Data Scraping: ",
+                  "description": "The system needed to fetch the latest news from various scrapers daily. Each source had its own way of providing data, leading to inconsistent formats."
+                },
+                {
+                  "title": "Duplicate Records: ",
+                  "description": "Handling duplicate news records was a significant challenge, as the data collected from multiple sources often overlapped."
+                },
+                {
+                  "title": "Bulk Data Handling: ",
+                  "description": "The system processed large volumes of data, so performance optimization was crucial to ensure fast loading times and a smooth user experience."
+                },
+                {
+                  "title": "Custom Algorithms: ",
+                  "description": "Developing algorithms to deliver relevant, productive news results tailored to user preferences for tags and categories was a priority."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a robust and intuitive news web application and an admin panel that addressed the client’s requirements:",
+              "points": [
+                {
+                  "title": "Data Scraping: ",
+                  "description": "Integrated third-party scrapers to fetch news from multiple sources, ensuring that the platform delivers the latest updates."
+                },
+                {
+                  "title": "AI-Based News: ",
+                  "description": "Using a scraper, the AI refines the news data collected and presents it on the website. The option to add prompts for news generation is available exclusively through the admin panel."
+                },
+                {
+                  "title": "News Customization: ",
+                  "description": "Implemented a news filtering system allowing users to receive news updates based on their interests and preferences."
+                },
+                {
+                  "title": "Popular News: ",
+                  "description": "Developed a module to track and display the most viewed and picked news within the platform."
+                },
+                {
+                  "title": "Picked articles: ",
+                  "description": "Developed a feature enabling users to pick the news articles for later reference, enhancing personalized content curation."
+                },
+
+                {
+                  "title": "Custom Channels: ",
+                  "description": "Enabled admin users to create custom channels and choose the specific nature of news articles they want to follow."
+                },
+                {
+                  "title": "Custom Algorithms: ",
+                  "description": "Developed custom algorithms to ensure that users receive the most relevant and tailored news content. "
+                },
+                {
+                  "title": "Performance Optimization: ",
+                  "description": "Developed custom algorithms to ensure that users receive the most relevant and tailored news content. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why News picking Chose ViitorCloud.",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client chose ViitorCloud due to their experience in developing scalable web applications, expertise in data scraping and algorithm development, and ability to deliver a highly customized solution. ViitorCloud’s approach to handling bulk data efficiently and providing a smooth user experience was crucial to the success of the project.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " React"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": " Python, Machine Learning "
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": " 3rd-party data scrapers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Although the project is still in progress, key outcomes from Phase 1 development include:",
+              "points": [
+                {
+                  "title": "User-Centric Experience: ",
+                  "description": " Users can now browse the latest news tailored to their preferences, pick articles for future reference, and create custom channels."
+                },
+                {
+                  "title": "Efficient Data Management: ",
+                  "description": " The system processes large volumes of news data daily, providing users with the latest information without performance issues."
+                },
+                {
+                  "title": "Customized News Algorithms: ",
+                  "description": " Users receive personalized news updates based on their interests, improving overall engagement and satisfaction."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The News picking platform is on its way to becoming a go-to source for personalized news, providing users with tailored updates across various categories. ViitorCloud’s ability to handle complex data scraping, duplicate record management, and performance optimization ensures that the platform delivers a seamless user experience."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development" },
+            { "title": "UI/UX Design" },
+            { "title": "Devops Services" },
+            { "title": "Technology Consulting" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " News & Media" }]
+        }
+      ]
+    }
+  }
+}

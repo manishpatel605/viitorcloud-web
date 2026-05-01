@@ -1,0 +1,342 @@
+{
+  "head": {
+    "title": "Top IT Consulting & Solutions | ViitorCloud Experts",
+    "content": "Partner with ViitorCloud for expert IT consulting & solutions. We deliver innovative, tailored IT strategies to thrust your business forward. Discover how!",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries/information-technology",
+    "ogTitle": " IT consulting and solution| ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries/information-technology",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Partner with ViitorCloud for expert IT consulting & solutions. We deliver innovative, tailored IT strategies to thrust your business forward. Discover how!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Top IT Consulting & Solutions | ViitorCloud Experts",
+    "twitterDescription": " Partner with ViitorCloud for expert IT consulting & solutions. We deliver innovative, tailored IT strategies to thrust your business forward. Discover how! ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Information Technology ViitorCloud Technologies",
+      "ratingValue": "4.9",
+      "ratingCount": 1111
+    },
+    "hero": {
+      "title": "Information Technology Solutions",
+      "description": "Turning complex IT challenges into scalable digital opportunities",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/industry-solution/detail-pages/information-technology/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/detail-pages/information-technology/new-banner-m.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Industries",
+      "subTitle": "Information technology",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Set up your initial industry milestones - Information technology",
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#challenges",
+          "label": "Challenges"
+        },
+        {
+          "path": "#oursolutions",
+          "label": "Our Solutions"
+        },
+        {
+          "path": "#approach",
+          "label": "Approach"
+        }
+      ]
+    },
+    "requestQuote": {
+      "content": [
+        "Cutting-edge AI development solutions are accelerating software innovation and cybersecurity protection. Intelligent code generation and automated testing reduce development cycles while advanced threat detection prevents security breaches proactively. Our cloud-native platforms integrate machine learning capabilities that optimize performance, automate DevOps workflows, and enhance system reliability through predictive maintenance and intelligent resource management for competitive technological advancement. "
+      ]
+    },
+    "benefit": {
+      "title": "CHALLENGES THE TECHNOLOGY INDUSTRY FACES",
+      "description": [
+        "As innovation accelerates, tech companies face mounting pressure to stay secure, agile, and scalable. From complex AI rollouts to cloud migration hurdles, today’s technology leaders must overcome deep-rooted legacy issues and rising cyber threats to stay ahead. "
+      ],
+      "steps": [
+        {
+          "title": "CYBERSECURITY THREATS ",
+          "step": "1",
+          "content": "Sophisticated ransomware, phishing attacks, and data breaches are becoming more complex, making businesses increasingly vulnerable to cyberattacks."
+        },
+        {
+          "title": "AI INTEGRATION COMPLEXITY",
+          "step": "2",
+          "content": "Over 90% of enterprises face significant challenges integrating AI into existing tech stacks, including provisioning difficulties and lack of implementation frameworks."
+        },
+        {
+          "title": "LEGACY MODERNIZATION",
+          "step": "3",
+          "content": "Outdated systems limit innovation capabilities and cannot handle demands of modern cloud-based applications or agile development workflows effectively."
+        },
+        {
+          "title": "CLOUD MIGRATION MANAGEMENT",
+          "step": "4",
+          "content": "Complex cloud adoption processes require ongoing infrastructure management efforts while ensuring scalability, performance optimization, and cost control."
+        }
+      ],
+      "popup": {
+        "buttonLabel": "Click to Collaborate",
+        "popupTitle": "Start Your AI Journey"
+      }
+    },
+    "techConsulting": {
+      "title": "Our Solutions",
+      "description": "Revolutionize training & safety with digital customer experience like immersive VR simulations for your workforce. Optimize operations with digital twin solutions. ",
+      "tabs": [
+        {
+          "tabTitle": "Custom AI Solutions",
+          "title": "Custom AI Solutions",
+          "description": [
+            {
+              "paragraph": "Custom AI development enhances code automation, cybersecurity, and cloud optimization, enabling faster software deployment and fewer breaches via adaptive machine learning models."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Accelerate and adopt innovation with intelligent, custom AI solutions.",
+              "buttonLabel": "Start Your AI Journey",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Powered Code Generation"
+              },
+              {
+                "title": "Threat Detection"
+              },
+              {
+                "title": "Cloud Cost Optimization"
+              },
+              {
+                "title": "Predictive Maintenance"
+              },
+
+              {
+                "title": "Real-time Voice Assistants"
+              },
+              {
+                "title": "Automated QA Testing"
+              },
+
+              {
+                "title": "Data Pipeline Automation"
+              },
+              {
+                "title": "AI-Driven DevOps"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "SaaS Product Engineering  ",
+          "title": "SaaS Product Engineering  ",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering empowers tech companies with scalable development, AI-enhanced capabilities, and continuous optimization services that accelerate innovation cycles and enhance user experiences. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Build smarter products with scalable end-to-end SaaS product engineering.",
+              "buttonLabel": "Talk to Our Expert",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Multi-Tenant Architectures"
+              },
+              {
+                "title": "API Integration Hubs"
+              },
+              {
+                "title": "AI-Powered User Analytics"
+              },
+              {
+                "title": "Intelligent Automation Tools"
+              },
+
+              {
+                "title": "Performance Optimization"
+              },
+              {
+                "title": "Continuous Deployment"
+              },
+
+              {
+                "title": "Feature Experimentation"
+              },
+              {
+                "title": "Security Compliance Automation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "AI-Driven Automation Solutions",
+          "title": "AI-Driven Automation Solutions ",
+          "description": [
+            {
+              "paragraph": "Supercharge IT operations with AI-driven automation and smart tools that minimize repetitive tasks and accelerate delivery cycles while improving accuracy and efficiency."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Streamline dev cycles with AI-driven automation tools.",
+              "buttonLabel": "Let’s Automate Now ",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "AI-Powered Code Generation & Review"
+              },
+              {
+                "title": "Intelligent Chatbots for IT Support"
+              },
+              {
+                "title": "Automated Data Classification & Processing"
+              },
+              {
+                "title": "Generative Insights from IT Logs"
+              },
+
+              {
+                "title": "Smart Testing & QA Automation"
+              },
+              {
+                "title": "Predictive Help Desk Solutions"
+              },
+              {
+                "title": "Intelligent Ticket Routing"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "System Integration & Modernization ",
+          "title": "System Integration & Modernization ",
+          "description": [
+            {
+              "paragraph": "We empower IT companies with enterprise system integration that aligns with agile development, cloud transformation, and AI-driven modernization strategies. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Modernize tech stacks with our seamless system integration services. ",
+              "buttonLabel": "Schedule a Call Now ",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Enterprise Application Integration (EAI)"
+              },
+              {
+                "title": "Cloud-Native Platform Integration"
+              },
+
+              {
+                "title": "API Management and Microservices"
+              },
+              {
+                "title": "DevOps & GitOps Toolchain Integration"
+              },
+
+              {
+                "title": "Legacy System Modernization"
+              },
+              {
+                "title": "Middleware Implementation"
+              },
+
+              {
+                "title": "Database Integration and Unification"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Approach",
+      "subTitle": "Our client-centric, consultative approach sets us apart in the industry",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "Expert consultation",
+          "step": "1",
+          "content": "We offer expert guidance and recommendations to ensure that our clients make well-informed decisions that align with their goals."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Personalized solutions",
+          "step": "2",
+          "content": "We prioritize understanding our clients' unique needs and challenges to tailor solutions that perfectly fit their requirements."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Proactive communication",
+          "step": "3",
+          "content": "We believe in open and transparent communication throughout the project lifecycle, keeping our clients informed and involved every step of the way."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Continuous support",
+          "step": "4",
+          "content": "Our continuous support and assistance even after project completion ensures that our clients always have a reliable partner to turn to for any IT-related needs."
+        }
+      ]
+    },
+
+    "latestThinking": {
+      "title": "Blogs",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "title": "AI in Information Technology – How Artificial Intelligence is Used in IT",
+          "description": "Custom AI solutions revolutionizing logistics operations through enhanced efficiency and optimization.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/08/ai-in-information-technology.jpg",
+          "path": "https://viitorcloud.com/blog/ai-in-information-technology/ ",
+          "label": "Read more",
+          "imgAlt": "AI in Information Technology – How Artificial Intelligence is Used in IT"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "7 Innovative AI Use Cases in Information Technology",
+          "description": "Read how our custom AI solutions empower SMEs with tailored technology for enhanced business growth.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/09/innovative-ai-use-cases-in-information-technology.jpg",
+          "path": "https://viitorcloud.com/blog/ai-use-cases-in-information-technology/",
+          "label": "Read more",
+          "imgAlt": "7 Innovative AI Use Cases in Information Technology "
+        },
+        {
+          "subTitle": "Blog",
+          "title": "How Can AI Be Beneficial to Information Technology Startups?",
+          "description": "Read how our custom AI solutions empower SMEs with tailored technology for enhanced business growth.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2024/08/how-can-ai-be-beneficial-to-information-technology-startups.jpg",
+          "path": "https://viitorcloud.com/blog/benefits-of-ai-in-information-technology/",
+          "label": "Read more",
+          "imgAlt": "Powerful AI use cases in logistics industries "
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Turn your toughest industry challenges into tangible results — speak with our expert.",
+      "button": "Schedule a Meeting Now",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

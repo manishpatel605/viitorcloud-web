@@ -1,0 +1,280 @@
+{
+  "head": {
+    "title": "Laravel Managed Teams: Hire Certified Full-Stack Developers",
+    "content": "Elevate your projects with ViitorCloud's Laravel Managed Teams. Our dedicated, certified full-stack developers deliver innovative solutions and excellence.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/onboard-managed-impact-teams",
+    "ogTitle": "Laravel Managed Teams: Hire Certified Full-Stack Developers",
+    "ogUrl": "https://viitorcloud.com/onboard-managed-impact-teams",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Elevate your projects with ViitorCloud's Laravel Managed Teams. Our dedicated, certified full-stack developers deliver innovative solutions and excellence.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Laravel Managed Teams: Hire Certified Full-Stack Developers",
+    "twitterDescription": "Elevate your projects with ViitorCloud's Laravel Managed Teams. Our dedicated, certified full-stack developers deliver innovative solutions and excellence.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Laravel Managed Teams: Hire Certified Full-Stack Developers",
+      "ratingValue": "4.8",
+      "ratingCount": 1011
+    },
+    "hero": {
+      "title": "Managed Impact Team of Artisans ",
+      "description1": "Hire a dedicated team of Laravel-certified full-stack talent, globally recognized for delivering innovative solutions and excellence in project outcomes.",
+      "button": "Let’s talk",
+      "path": "/contact-us",
+      "buttonImg": "/media/images/impact-teams/arrow-down-animation.gif",
+      "whyUsText" : "Why?"
+    },
+    "about": {
+      "description": "By 2026, 80% of organizations that effectively combine insourced and outsourced software engineering teams through clear roles and responsibilities will see 30% improvement in team productivity",
+      "author": "– Gartner"
+    },
+    "hire": {
+      "description": "Hire our Laravel-certified experts and transform your vision!",
+      "button": "Hire Now",
+      "path": "/contact-us"
+      
+    },
+    "empoweryour": {
+      "description": "Empower your business—hire our Laravel-certified talent now!",
+      "button": "Let’s connect",
+      "path": "/contact-us"
+      
+    },
+    "innovation": {
+      "title": "ViitorCloud’s Laravel Expertise ",
+      "cardData": [
+        {
+          "name": "50+ projects delivered using Laravel full stack ",
+          "paths": "/",
+          "imagePath": "/media/images/impact-teams/laravel-expertise-1.webp"
+        },
+        {
+          "name": "Top-ranked open-source packages with 20,000+ installs",
+          "paths": "/",
+          "imagePath": "/media/images/impact-teams/laravel-expertise-2.webp"
+        },
+        {
+          "name": "Laravel community contributor since v4.2 (2016)",
+          "paths": "/",
+          "imagePath": "/media/images/impact-teams/laravel-expertise-3.webp"
+        },
+        {
+          "name": "Transformed enterprise operations with strategic Laravel solutions ",
+          "paths": "/",
+          "imagePath": "/media/images/impact-teams/laravel-expertise-4.webp"
+        }
+      ]
+    },
+    "clientGet": {
+      "title": "What our clients get",
+      "storyCards": [
+        {
+          "title": "Focus on Quality Assurance (C2Q) and seamless integration with your existing teams and processes. ",
+          "subTitle": "Dedicated Engagement Manager​ ",
+          "img": "/media/images/impact-teams/dedicated-engagement-manager.webp"
+        },
+        {
+          "title": "Tailored onboarding ensures cultural alignment, communication enhancement, security compliance, and quality assurance workshops.",
+          "subTitle": "Tailored Onboarding ",
+          "img": "/media/images/impact-teams/continuous-improvement-programs​.webp"
+        },
+        {
+          "title": "Ongoing training programs to keep teams updated with latest technologies and industry trends. ",
+          "subTitle": "Continuous Improvement Programs​ ",
+          "img": "/media/images/impact-teams/rectangle-11954-679cc899ad1b3.webp"
+        }
+      ]
+    },
+    "ourCore": {
+      "title": "Our 7 core capabilities",
+      "card": [
+        {
+          "number": "01",
+          "textBold": "Platform Engine",
+          "text2": "Designing scalable backends and integrating seamless RESTful APIs, fortify authorization, ACL, to enable robust enterprise-level solutions across multiple platforms."
+        },
+        {
+          "number": "02",
+          "textBold": "Cutting-Edge JS Frameworks",
+          "text2": "Seasoned integrating Laravel’s API with front-end frameworks like Livewire, Vue js, React, Angular for full-stack development."
+        },
+        {
+          "number": "03",
+          "textBold": "Database Engine",
+          "text2": "Expertise in using Eloquent ORM for efficient data handling, optimization, and seamless management across diverse database systems."
+        },
+        {
+          "number": "04",
+          "textBold": "Performance Optimization",
+          "text2": "Leveraging advanced caching like Octane, Redis, Memcached and query optimization techniques, combined with rigorous quality assurance to ensure high performance and reliability."
+        },
+        {
+          "number": "05",
+          "textBold": "Modern Deployment",
+          "text2": "Leveraging DevOps practices and tools like Laravel Forge and Vapor for automated deployments and environment management, ensuring streamlined and efficient application deployment."
+        },
+        {
+          "number": "06",
+          "textBold": "Load Resilience",
+          "text2": "Managing high traffic loads effectively through microservices, Laravel's job queues, and Horizon, ensuring smooth and scalable operations."
+        },
+        {
+          "number": "07",
+          "textBold": "System Observability",
+          "text2": "Employing comprehensive monitoring and logging practices to track application health, detect issues, and ensure reliability across systems."
+        }
+      ]
+    },
+    "laravelEcosystem": {
+      "title": "Laravel Ecosystem Expertise",
+      "description": "In our journey, ViitorCloud Laravel Team has mastered with the Laravel Ecosystem, delivering business solutions that is integrated with cutting-edge frontend frameworks, optimized databases, clean code standards, and scalable cloud infrastructure.",
+      "card": [
+        {
+          "imagePath": "/media/images/impact-teams/livewire%205.svg",
+          "name": "Livewire"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/sanctum.svg",
+          "name": "Sanctum"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/forge.svg",
+          "name": "Forge"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/vapor.svg",
+          "name": "Vapor"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/telescope.svg",
+          "name": "Telescope"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/jetstream.svg",
+          "name": "Jetstream"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/nova.svg",
+          "name": "Nova"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/horizon.svg",
+          "name": "Horizon"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/breeze.svg",
+          "name": "Breeze"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/reverb.svg",
+          "name": "Reverb"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/pint.svg",
+          "name": "Pint"
+        },
+        {
+          "imagePath": "/media/images/impact-teams/socialite.svg",
+          "name": "Socialite"
+        }
+        
+      ]
+    },
+
+    "whyToWork": {
+      "title": " Why to Work with ViitorCloud for Laravel ",
+      "card": [
+        {
+          "imagePath": "/media/images/impact-teams/global-leadership.svg",
+          "text1": "Managed by",
+          "textBold": "Global Leadership",
+          "text2": "from Europe, USA, Mauritius and India."
+        },
+        {
+          "imagePath": "/media/images/impact-teams/build-laravel-community.svg",
+          "text1": "Key players in India to ",
+          "textBold": "build Laravel Community",
+          "text2": "of thousands of artisans."
+        },
+        {
+          "imagePath": "/media/images/impact-teams/eu-and-us.svg",
+          "text1": "",
+          "textBold": "13+ years",
+          "text2": "serving EU & US markets with cultural awareness."
+        },
+        {
+          "imagePath": "/media/images/impact-teams/global-experience.svg",
+          "text1": "",
+          "textBold": "Global Experience ",
+          "text2": "across multiple industries."
+        }
+      ]
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Managed Teams? ",
+      "card": [
+        {
+          "title": "Global Experience ",
+          "description": "Proven success with medium to large enterprises across multiple industries "
+        },
+        {
+          "title": "Resilient Infrastructure ",
+          "description": "Security-first approach refined through global client engagements "
+        },
+        {
+          "title": "Specialized Talent ",
+          "description": "Access to rare Laravel expertise that's hard to find and retain "
+        }
+      ]
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/dp-world-big.svg", "alt": "DP World" },
+      { "imgPath": "/media/images/brands/adnoc-big.svg", "alt": "Adnoc" },
+      { "imgPath": "/media/images/brands/kpmg.svg", "alt": "KPMG" },
+      { "imgPath": "/media/images/brands/gameforce.svg", "alt": "Gameforce" },
+      {
+        "imgPath": "/media/images/brands/royal-navy-big.svg",
+        "alt": "RoyalNavy"
+      },
+      { "imgPath": "/media/images/brands/ciheam.svg", "alt": "Ciheam" },
+      { "imgPath": "/media/images/brands/marideal.svg", "alt": "Marideal" },
+      { "imgPath": "/media/images/brands/seed.svg", "alt": "Seed" },
+      {
+        "imgPath": "/media/images/brands/palladium-big.svg",
+        "alt": "Palladium"
+      },
+      {
+        "imgPath": "/media/images/brands/weekly-hotels.svg",
+        "alt": "Weekly Hotels"
+      },
+      {
+        "imgPath": "/media/images/brands/fivetolife.svg",
+        "alt": "Five to life"
+      },
+      {
+        "imgPath": "/media/images/brands/nia-big.svg",
+        "alt": "Noida Internation Airport"
+      },
+      { "imgPath": "/media/images/brands/calenso.svg", "alt": "Calenso" },
+      {
+        "imgPath": "/media/images/brands/arrived-outdoors.svg",
+        "alt": "Arrived Outdoors"
+      },
+      { "imgPath": "/media/images/brands/peroni.svg", "alt": "Peroni" },
+      { "imgPath": "/media/images/brands/klaviss.svg", "alt": "Klaviss" },
+      {
+        "imgPath": "/media/images/brands/logix-health.svg",
+        "alt": "LogixHealth"
+      },
+      { "imgPath": "/media/images/brands/morven-park.svg", "alt": "MorvenPark" }
+    ],
+    "contactBlock": {
+      "description": "A Deloitte survey found that 57% of organizations use managed services to gain access to specialized skills and expertise not available internally. ",
+      "title": "Talk to Our Experts",
+      "buttonPath": "/contact-us"
+    }
+  }
+}

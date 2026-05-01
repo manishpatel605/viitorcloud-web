@@ -1,0 +1,990 @@
+{
+  "head": {
+    "title": "SaaS Product Engineering | Scalable Software Solutions",
+    "content": "Unlock growth with expert SaaS Product Engineering Services. We build secure, scalable, and user-centric software solutions for startups, SMBs, and enterprises.",
+    "keywords": "SaaS Product Engineering, SaaS Product Development, SaaS Product Engineering Services, SaaS Product Engineering Company, SaaS Product Engineering Solutions, SaaS Product Engineering Tools, SaaS Product Engineering Platforms, SaaS Product Engineering Software, SaaS Product Engineering Development, SaaS Product Engineering Consulting, SaaS Product Engineering Implementation, SaaS Product Engineering Integration, SaaS Product Engineering Development Company, SaaS Product Engineering Development Services, SaaS Product Engineering Development Solutions, SaaS Product Engineering Development Tools, SaaS Product Engineering Development Platforms, SaaS Product Engineering Development Software, SaaS Product Engineering Development Consulting, SaaS Product Engineering Development Implementation, SaaS Product Engineering Development Integration",
+    "canonicalLink": "https://viitorcloud.com/capabilities/saas-product-engineering",
+    "ogTitle": "SaaS Product Engineering | Scalable Software Solutions",
+    "ogUrl": "https://viitorcloud.com/capabilities/saas-product-engineering",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Unlock growth with expert SaaS Product Engineering Services. We build secure, scalable, and user-centric software solutions for startups, SMBs, and enterprises.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "SaaS Product Engineering | Scalable Software Solutions",
+    "twitterDescription": "Unlock growth with expert SaaS Product Engineering Services. We build secure, scalable, and user-centric software solutions for startups, SMBs, and enterprises.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "SaaS Product Engineering | Scalable Software Solutions",
+      "ratingValue": "4.5",
+      "ratingCount": 1443
+    },
+    "hero": {
+      "title": "Architect Your Future with Expert SaaS Product Engineering ",
+      "description": "Propel your business forward with our elite digital product engineering services. We deliver scalable, secure, and user-centric cloud software, offering a full spectrum of SaaS product engineering solutions designed to accelerate your growth from MVP to enterprise scale. ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/saas-product-engineering/saas-product-engineering-services1.webp",
+      "imgM": "/media/images/capabilities-detail/saas-product-engineering/saas-product-engineering-services-mobile.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Digital experiences",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our SaaS Expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Transform Your Business Ideas with SaaS Product Engineering Services ",
+        "second": ""
+      },
+      "content": [
+        "Selecting the right tech partner decides the future of a business. A top-tier SaaS product development company aligns architecture, usability, security, and SaaS product management to revenue goals and regulatory realities across industries. ",
+        "ViitorCloud blends SaaS product engineering with SaaS application development services and SaaS development services to deliver cloud-native, multi-tenant, and telemetry-rich systems designed for sustained ARR, lower TCO, and faster iteration cycles.",
+        "As an experienced SaaS development company, we architect frameworks for performance, observability, and zero-trust while embedding SaaS product development discipline into releases, experiments, and user feedback loops. This approach spans SaaS software development, CI/CD, compliance, and lifecycle excellence—supported by SaaS consulting services and digital product engineering services that reduce risk and compress time-to-value. ",
+        "As a trusted SaaS product development company, we also elevate SaaS product engineering with AI-driven insights and scalable automation, ensuring each release compounds learning and market impact. With proven SaaS product management and digital product engineering services, ViitorCloud transforms modernization into a measurable growth engine that leaders can confidently scale. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/neil.webp",
+      "alt": "cto",
+      "description": "Successful SaaS engineering transforms ambitious business visions into scalable digital realities. We architect intelligent, user-centric platforms that continuously evolve with your growing business needs, turning complex operational challenges into sustainable competitive advantages through strategic innovation and ongoing performance optimization excellence.",
+      "leadersName": "- Neil Patel"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Advanced booking platform streamlines scheduling, customizes widgets, integrates services, and enhances efficiency.",
+          "subTitle": "Customizable Appointment Booking Platform for Businesses.",
+          "img": "/media/images/case-study/calenso.webp",
+          "path": "/case-studies/calenso"
+        },
+        {
+          "title": "Smart energy management platform uses IoT, analytics to improve building efficiency, security",
+          "subTitle": "IoT & Analytics Powering Smart Energy Management for Buildings",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "subTitle": "A Mobile Application for Trading, Swapping & Bartering",
+          "title": "Mobile platform enables bartering, trading used items, reducing waste, building safe community.",
+          "img": "/media/images/case-study/klaviss.webp",
+          "path": "/case-studies/klaviss"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "SaaS Product Engineering Solutions We Offer",
+      "tabs": [
+        {
+          "tabTitle": "End-to-End SaaS Development ",
+          "title": "End-to-End SaaS Development ",
+          "details": {
+            "blockTitle": "Reinvent Your Business Through Strategic SaaS Product Engineering!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/ui-ux-development.webp",
+              "alt": "card-1",
+              "title": "End-to-End SaaS Development",
+              "description": "As a SaaS product development company, we deliver backbone architecture, back-end services, intuitive front-ends, optimized databases, and resilient cloud deployment engineered for security and elasticity from day one. Our SaaS product engineering covers API-first design, integrations, observability, and SLAs, unifying SaaS software development with agile delivery that adapts rapidly to change. This is pragmatic SaaS product development with governance that keeps quality high and roadmaps predictable across environments and teams. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our SaaS Expert",
+              "keyPoints": [
+                {
+                  "title": "Scalable microservices-based architecture"
+                },
+                {
+                  "title": "Frontend and backend development"
+                },
+                {
+                  "title": "Cloud-native deployment with CI/CD pipelines"
+                },
+                {
+                  "title": "Database optimization and management"
+                },
+                {
+                  "title": "RESTful and GraphQL API development"
+                },
+                {
+                  "title": "Agile project management for rapid delivery"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "AI-First SaaS Solutions",
+          "title": "AI-First SaaS Solutions",
+          "details": {
+            "blockTitle": "Reinvent Your Business Through Strategic SaaS Product Engineering!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/immersive-experiences.webp",
+              "alt": "card-1",
+              "title": "AI-First SaaS Solutions",
+              "description": "We infuse applications with ML, NLP, and predictive intelligence so platforms learn, personalize, and automate with guardrailed accuracy, guided by an expert SaaS product development company. Our SaaS product engineering leverages AI-driven analytics to streamline operations while SaaS development services and SaaS application development services deliver secure, explainable outcomes. As a digital product engineering company, we pair AI innovation with compliance and performance, turning insight into continuous product advantage. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our SaaS Expert",
+              "keyPoints": [
+                {
+                  "title": "Embedded machine learning for smarter features"
+                },
+                {
+                  "title": "NLP for intelligent chat, search, and support"
+                },
+                {
+                  "title": "AI-based personalization and content recommendations"
+                },
+                {
+                  "title": "Predictive analytics for proactive decision-making"
+                },
+                {
+                  "title": "Intelligent automation for repetitive workflows"
+                },
+                {
+                  "title": "Scalable AI model integration within SaaS platforms"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "SaaS Support, Maintenance & Optimization",
+          "title": "SaaS Support, Maintenance & Optimization",
+          "details": {
+            "blockTitle": "Reinvent Your Business Through Strategic SaaS Product Engineering!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "SaaS Support, Maintenance & Optimization",
+              "description": "A SaaS product development company doesn’t end at launch; we provide proactive monitoring, updates, security patches, and performance tuning to maximize uptime and satisfaction. Our SaaS product engineering teams operationalize telemetry and incident response while SaaS development services ensure change management stays smooth across releases. Lifecycle excellence fuses SaaS software development with disciplined SaaS product management to maintain velocity without sacrificing stability.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our SaaS Expert",
+              "keyPoints": [
+                {
+                  "title": "24/7 performance monitoring and incident response"
+                },
+                {
+                  "title": "Security patching and vulnerability management"
+                },
+                {
+                  "title": "Load balancing and uptime optimization"
+                },
+                {
+                  "title": "Continuous performance tuning and code refactoring"
+                },
+                {
+                  "title": "Feature updates and backward compatibility"
+                },
+                {
+                  "title": "SLA-driven support and technical assistance"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "tabTitle": "Mobile and Web Platform Development",
+          "title": "Mobile and Web Platform Development",
+          "details": {
+            "blockTitle": "Reinvent Your Business Through Strategic SaaS Product Engineering!",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/interactive-games-and-simulations.webp",
+              "alt": "card-1",
+              "title": "Mobile and Web Platform Development",
+              "description": "As a SaaS product development company, we craft responsive, high-performance web and mobile experiences with PWA capabilities that keep experiences consistent across devices. Our SaaS product engineering approach uses modern frameworks, secure APIs, and cloud patterns to deliver native-like speed via the convenience of web deployment. This unified strategy streamlines costs and accelerates releases, powered by digital product engineering services and SaaS application development services. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our SaaS Expert",
+              "keyPoints": [
+                {
+                  "title": "Cross-platform mobile & web development"
+                },
+                {
+                  "title": "Progressive Web Apps (PWA) with offline capabilities"
+                },
+                {
+                  "title": "Responsive UI/UX design for all screen sizes"
+                },
+                {
+                  "title": "Native-like performance using Flutter, React Native"
+                },
+                {
+                  "title": "API-first architecture for mobile-backend integration"
+                },
+                {
+                  "title": "Optimized builds for fast load times and performance"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+
+    "cloudServices": {
+      "title": "Explore industry-specific advantages and trends",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "E-commerce sales grew 16.2% globally in 2022, reaching $5.7 trillion. ",
+            "percentage": "64",
+            "sign": "%",
+            "description": "of retailers are investing in artificial intelligence (AI) to personalize the shopping experience.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/markets/413/e-commerce/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Telehealth appointments increased by 3,242% during the COVID-19 pandemic.",
+            "percentage": "3,242",
+            "sign": "%",
+            "description": "is being used to diagnose diseases, develop new drugs, and personalize patient care.",
+            "button": "Learn More",
+            "link": "https://www.mckinsey.com/industries/healthcare/our-insights/telehealth-a-quarter-trillion-dollar-post-covid-19-reality",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Adaptive learning platforms are creating educational content to individual student needs. ",
+            "percentage": "337.0",
+            "sign": "$",
+            "description": "The online education market is expected to reach $337.0 billion by 2025.",
+            "button": "Learn More",
+            "link": "https://www.grandviewresearch.com/industry-analysis/blockchain-technology-healthcare-market",
+            "bottomTitle": "Source:",
+            "bottomDescription": " Business Wire"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "Virtual reality (VR) and augmented reality (AR) are expected to generate $209.2 billion in revenue by 2025.",
+            "percentage": "70",
+            "sign": "%",
+            "description": "of Gen Z consumers use social media platforms to discover new music and TV shows.",
+            "button": "Learn More",
+            "link": "https://www.statista.com/outlook/amo/ar-vr/worldwide",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Statista"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "The Industrial Internet of Things (IIoT) market is expected to reach $1.1 trillion by 2028.  ",
+            "percentage": "",
+            "sign": "",
+            "signWord": "",
+            "description": "Robots are taking over repetitive tasks on factory floors, leading to increased productivity and efficiency.",
+            "button": "Learn More",
+            "link": "https://www.marketsandmarkets.com/Market-Reports/industrial-internet-of-things-market-129733727.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "MarketsandMarkets"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Chatbots are being used to answer citizen questions and provide government services. Blockchain technology is being explored for secure data storage and sharing.",
+            "percentage": "95",
+            "sign": "%",
+            "description": "of population worry about the potential theft or online leaks of their sensitive health data.",
+            "button": "Learn More",
+            "link": "https://www.weforum.org/agenda/2023/12/healthcare-data-breaches-blockchain-cybersecurity/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "World Economic Forum"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Our SaaS Product Engineering Approach",
+      "description": "ViitorCloud's SaaS Product Engineering process delivers robust cloud solutions through strategic, iterative development stages that ensure business success.",
+      "storyCards": [
+        {
+          "title": "We begin by thoroughly understanding your business objectives, target users, and market position to create a strategic roadmap for your SaaS software development. This homework phase is crucial for SaaS application development.",
+          "subTitle": "Understanding & Strategy Planning ",
+          "img": "/media/images/projects/define-strategize.webp",
+          "points": [
+            "Stakeholder interviews and workshop sessions",
+            "Market analysis and competitive positioning",
+            "End-user persona development and journey mapping",
+            "Feature prioritization and define MVP "
+          ]
+        },
+        {
+          "title": "Here's where we map out the technical blueprint and user experience. This is the foundation of SaaS product engineering success. We sweat the details so you don't have to.",
+          "subTitle": "Architecture & Design",
+          "img": "/media/images/projects/planning-design.webp",
+          "points": [
+            "Cloud infrastructure planning and selection ",
+            "Database architecture and data modeling ",
+            "Security framework implementation",
+            "User interface and experience design",
+            "API design and integration planning"
+          ]
+        },
+        {
+          "title": "We don't disappear for months and then surprise you with a finished product. Our SaaS application development services break work into manageable chunks, gathering your feedback throughout the development lifecycle.",
+          "subTitle": "Agile Development & Iteration",
+          "img": "/media/images/projects/asset-assessment.webp",
+          "points": [
+            "Sprint planning and execution ",
+            "Continuous integration and deployment",
+            "Regular demo sessions and feedback loops",
+            "Iterative enhancement based on user testing",
+            "Quality assurance and automated testing"
+          ]
+        },
+        {
+          "title": "Quality is a non-negotiable part of our SaaS product development services. We test everything from performance to security, ensuring a solution you can trust. ",
+          "subTitle": "Testing & Quality Assurance  ",
+          "img": "/media/images/projects/deployment-launch.webp",
+          "points": [
+            "Functional and regression testing",
+            "Performance and load testing",
+            "Security vulnerability assessment",
+            "Cross-browser and cross-device compatibility",
+            "User acceptance testing"
+          ]
+        },
+        {
+          "title": "Our SaaS product development company provides seamless deployment and establishes systems for ongoing monitoring, maintenance, and enhancement of your SaaS solution.",
+          "subTitle": "Deployment & Continuous Improvement  ",
+          "img": "/media/images/projects/expectation-measurement-matrix.webp",
+          "points": [
+            "Rolling out in phases to minimize disruption",
+            "Performance monitoring and analytics setup",
+            "User onboarding and training support ",
+            "Regular security updates and patches",
+            "Data-driven optimization and feature enhancement"
+          ]
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+
+    "partnersAndTechnologies": {
+      "title": "Digital Technologies & Platforms",
+      "content": "Our digital product engineering services leverage cutting-edge technologies to deliver robust, scalable solutions. We utilize comprehensive tech stacks to create innovative products.",
+      "platforms": [
+        {
+          "title": "Languages",
+          "logos": [
+            {
+              "altName": "python",
+              "path": "/images/ai/l-python.svg"
+            },
+            {
+              "altName": "java",
+              "path": "/images/ai/l-java.svg"
+            },
+            {
+              "altName": "php",
+              "path": "/images/ai/l-node.svg"
+            }
+          ]
+        },
+        {
+          "title": "Framework",
+          "logos": [
+            {
+              "altName": "django",
+              "path": "/images/ai/f-django.svg"
+            },
+            {
+              "altName": "spring-boot",
+              "path": "/images/ai/f-spring-boot.svg"
+            },
+            {
+              "altName": "express",
+              "path": "/images/ai/f-express.svg"
+            }
+          ]
+        },
+        {
+          "title": "Database",
+          "logos": [
+            {
+              "altName": "open-ai",
+              "path": "/images/ai/d-mysql.svg"
+            },
+
+            {
+              "altName": "liama",
+              "path": "/images/ai/d-postgrey-sql.svg"
+            },
+            {
+              "altName": "langchain",
+              "path": "/images/ai/d-mongo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "logos": [
+            {
+              "altName": "numpy",
+              "path": "/images/ai/t-jira.svg"
+            },
+            {
+              "altName": "pandas",
+              "path": "/images/ai/t-asana.svg"
+            },
+            {
+              "altName": "scikit-learn",
+              "path": "/images/ai/t-jenkins.svg"
+            },
+            {
+              "altName": "xcgboost",
+              "path": "/images/ai/t-gitlab.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-azure-devops.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-prometheus.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-grafna.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-confluence.svg"
+            }
+          ]
+        }
+      ]
+    },
+
+    "techConsulting": {
+      "title": "Industry-Specific SaaS Product Engineering Solutions",
+      "description": "Revolutionize training & safety with digital customer experience like immersive VR simulations for your workforce. Optimize operations with digital twin solutions. ",
+      "tabs": [
+        {
+          "tabTitle": "Logistics",
+          "title": "Logistics",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering delivers end-to-end supply chain platforms, AI-powered predictive analytics, and continuous optimization services to revolutionize logistics operations with real-time visibility and process automation."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Engineer Smarter Supply Chains That Deliver! ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "End-to-end shipping platform "
+              },
+              {
+                "title": "Supply chain visibility "
+              },
+              {
+                "title": "AI route optimization"
+              },
+              {
+                "title": "Predictive maintenance "
+              },
+              {
+                "title": "Inventory optimization "
+              },
+              {
+                "title": "Real-time analytics "
+              },
+              {
+                "title": "Logistics workflow automation "
+              },
+              {
+                "title": "Compliance monitoring"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare ",
+          "title": "Healthcare ",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering services transform healthcare delivery with secure end-to-end platforms, AI-powered diagnostic tools, and continuous optimization that streamlines care while maintaining strict regulatory compliance. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Build Healthcare Solutions That Transform Care! ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Patient management systems"
+              },
+              {
+                "title": "Patient management systems "
+              },
+              {
+                "title": "Telemedicine infrastructure "
+              },
+              {
+                "title": "AI diagnostic assistance "
+              },
+              {
+                "title": "Clinical workflow optimization"
+              },
+              {
+                "title": "Regulatory compliance automation "
+              },
+              {
+                "title": "Healthcare data exchange "
+              },
+              {
+                "title": "Remote monitoring platforms "
+              },
+              {
+                "title": "Predictive care analytics "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Technology",
+          "title": "Technology ",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering empowers tech companies with scalable development, AI-enhanced capabilities, and continuous optimization services that accelerate innovation cycles and enhance user experiences."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Accelerate Innovation With SaaS Engineering Excellence!",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Multi-tenant architectures "
+              },
+              {
+                "title": "API integration hubs "
+              },
+              {
+                "title": "AI-powered user analytics"
+              },
+              {
+                "title": "Intelligent automation tools "
+              },
+              {
+                "title": "Performance optimization "
+              },
+              {
+                "title": "Continuous deployment "
+              },
+              {
+                "title": "Feature experimentation"
+              },
+              {
+                "title": "Security compliance automation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Finance ",
+          "title": "Finance ",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering solutions revolutionize financial services through secure end-to-end platforms, AI-powered analytics, and continuous optimization ensuring regulatory compliance while enhancing customer experiences. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Engineer Secure Financial Solutions That Scale! ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Digital banking platform "
+              },
+              {
+                "title": "Payment processing system "
+              },
+              {
+                "title": "AI fraud detection  "
+              },
+              {
+                "title": "Risk assessment engine"
+              },
+              {
+                "title": "Regulatory compliance automation"
+              },
+              {
+                "title": "Financial data optimization"
+              },
+              {
+                "title": "Transaction monitoring"
+              },
+              {
+                "title": "Customer experience enhancement"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "description": [
+            {
+              "paragraph": "Our SaaS product engineering transforms retail through unified commerce platforms, AI-powered personalization engines, and continuous optimization that creates seamless omnichannel experiences and maximizes conversion rates. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Transform Shopping Experiences Through SaaS Engineering!",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/digital-experiences-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Omnichannel commerce platform "
+              },
+              {
+                "title": "Inventory management system  "
+              },
+              {
+                "title": "AI customer analytics"
+              },
+              {
+                "title": "Personalized recommendations "
+              },
+              {
+                "title": "Sales performance optimization "
+              },
+              {
+                "title": "PLoyalty program automation"
+              },
+              {
+                "title": "Dynamic pricing engine "
+              },
+              {
+                "title": "Order fulfillment optimization "
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "What is SaaS Product Engineering and Why is it Crucial for Business Success?",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/12120452/saas-product-engineering-is-crucial-for-business-success.webp",
+          "path": "https://viitorcloud.com/blog/saas-product-engineering-for-business-success/",
+          "label": "Read more",
+          "imgAlt": "What is SaaS Product Engineering and Why is it Crucial for Business Success?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Transforming Patient Care: The Power of End-to-End SaaS Product Engineering for Healthcare",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/21172714/saas-product-engineering-for-healthcare.webp",
+          "path": "https://viitorcloud.com/blog/saas-product-engineering-for-healthcare/",
+          "label": "Read more",
+          "imgAlt": "Transforming Patient Care: The Power of End-to-End SaaS Product Engineering for Healthcare"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Data Engineering Solutions for Logistics: Harnessing Big Data for Smarter Decisions",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/02/24180637/data-engineering-solutions-for-logistics.webp",
+          "path": "https://viitorcloud.com/blog/data-engineering-solutions-for-logistics/",
+          "label": "Read more",
+          "imgAlt": "Data Engineering Solutions for Logistics: Harnessing Big Data for Smarter Decisions"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our SaaS Expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Empower your SaaS product with next-gen AI capabilities—customized for your market.",
+      "popupTitle": "Start with an AI Strategist"
+    },
+
+    "footerText": "We engineer intelligent, AI-driven SaaS products that are scalable, secure, and built for the future of digital business.",
+    "faqData": {
+      "title": "FAQs",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What makes ViitorCloud's SaaS Product Engineering approach unique? ",
+          "content": "ViitorCloud delivers excellence through our Pod system-dedicated teams of product managers, engineers, and designers collaborating on your SaaS product development. This accelerates delivery while ensuring quality and personalized solutions. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How does ViitorCloud integrate AI into SaaS solutions?  ",
+          "content": "Our SaaS product engineering embeds AI throughout your application, creating intelligent solutions that learn from user behavior. We implement machine learning, predictive analytics, and natural language processing for smarter business outcomes.  ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What industries benefit from ViitorCloud's SaaS expertise?  ",
+          "content": "ViitorCloud delivers specialized SaaS application development services across logistics, healthcare, technology, finance, and retail sectors. Our industry-specific expertise ensures solutions address unique challenges while maximizing growth opportunities.  ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What's included in ViitorCloud's End-to-End SaaS Development?  ",
+          "content": "Our SaaS software development covers everything from strategic planning and user-centered design to agile development, testing, deployment, and post-launch support. We transform concepts into market-ready products with ongoing enhancement. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How does ViitorCloud ensure long-term SaaS product success?   ",
+          "content": "As a leading SaaS product development company, we provide continuous support with proactive monitoring, regular updates, and performance optimization. We ensure your product stays secure, relevant, and aligned with evolving business needs.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

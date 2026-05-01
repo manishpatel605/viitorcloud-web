@@ -1,0 +1,259 @@
+{
+  "head": {
+    "title": "MR Solution for Real Estate Insurance Training | ViitorCloud ",
+    "content": "MR solution on HoloLens provides realistic training for insurance adjusters, enabling them to assess property damage with intuitive 3D visuals. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "MR Solution for Real Estate Insurance Training | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "MR solution on HoloLens provides realistic training for insurance adjusters, enabling them to assess property damage with intuitive 3D visuals. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "MR Solution for Real Estate Insurance Training | ViitorCloud ",
+    "twitterDescription": "MR solution on HoloLens provides realistic training for insurance adjusters, enabling them to assess property damage with intuitive 3D visuals. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "MR Solution for Real-Estate Insurance Adjuster Training ",
+      "bgImage": "/media/images/case-study/plrb-mr-solution-for-real-estate-insurance.webp",
+      "bgImageMobile": "/media/images/case-study/plrb-mr-solution-for-real-estate-insurance.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client partnered with ViitorCloud to develop a Mixed Reality (MR) solution using Microsoft HoloLens, aimed at training insurance adjusters in the real-estate industry. The solution provides an interactive 360° virtual environment of a house where users can learn about building materials, assess damage types, and measure the intensity of damage. By leveraging the gaze, gesture, and voice command inputs available on HoloLens, the app delivers a realistic and intuitive training experience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary goal of the project was to create a Mixed Reality training solution that: ",
+              "points": [
+                {
+                  "title": "Educates Insurance Adjusters: ",
+                  "description": "Allows users to learn about different building materials used in Western houses."
+                },
+                {
+                  "title": "Damage Assessment Training: ",
+                  "description": "Teaches adjusters about the various types of potential damage and how to measure their intensity."
+                },
+                {
+                  "title": "Ease of Use: ",
+                  "description": "Ensures the solution is intuitive and easy to learn, even for users unfamiliar with MR technology."
+                },
+                {
+                  "title": "High Visual Quality: ",
+                  "description": "Delivers an immersive and visually appealing experience."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The key challenge was to design an MR application that is:",
+              "points": [
+                {
+                  "title": "Simple and Intuitive: ",
+                  "description": "Ensuring the app is user-friendly for adjusters with no prior MR experience. "
+                },
+                {
+                  "title": "High Visual Quality: ",
+                  "description": "Balancing visual fidelity while maintaining performance for a smooth experience."
+                },
+                {
+                  "title": "Realistic Interactivity: ",
+                  "description": "Providing realistic training simulations to improve the learning process for damage assessment."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed an MR training app using Microsoft HoloLens, incorporating: ",
+              "points": [
+                {
+                  "title": "3D Virtual House Environment: ",
+                  "description": "A visually immersive training environment that allows users to explore different areas of a house and interact with various elements."
+                },
+                {
+                  "title": "Gaze, Gesture, and Voice Control: ",
+                  "description": "Enabling multiple input methods for a flexible and engaging user experience. "
+                },
+                {
+                  "title": "High-Quality Visuals: ",
+                  "description": "Implementing realistic 3D models and textures to simulate different materials and damage types. "
+                },
+                {
+                  "title": "Intuitive User Interface: ",
+                  "description": "Designed to be straightforward and easy to navigate for users of all skill levels."
+                },
+                {
+                  "title": "Damage Simulation and Measurement Tools: ",
+                  "description": "Allowing users to visualize different types of damage and measure their severity using realistic tools and techniques."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "A custom software development company based in Orlando, Florida, with over 21 years of experience in web and mobile app development. Specializing in creating tailored software solutions for diverse industries, including real estate and education.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MR solution offers a unique and effective way for insurance adjusters to: ",
+              "points": [
+                {
+                  "title": "Learn Real-World Skills: ",
+                  "description": "Simulate real-life scenarios, enabling better understanding and preparation for fieldwork."
+                },
+                {
+                  "title": "Reduce Training Time: ",
+                  "description": "Provide a hands-on learning experience without the need for physical training environments."
+                },
+                {
+                  "title": "Improve Assessment Accuracy: ",
+                  "description": "Train adjusters to recognize and measure damage accurately. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Design: ",
+                  "description": "3D Design, UI/UX"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Unity"
+                },
+                {
+                  "title": "Integration: ",
+                  "description": "MRTK 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MR solution has successfully: ",
+              "points": [
+                {
+                  "title": "Enhanced Training Efficiency: ",
+                  "description": "Enabled a more engaging and practical learning experience for insurance adjusters."
+                },
+                {
+                  "title": "Reduced Learning Curve: ", 
+                  "description": "Provided an easy-to-use interface that has been well-received by users. "
+                },{
+                  "title": "Improved Damage Assessment Skills: ", 
+                  "description": " Equipped trainees with the knowledge and tools needed to assess real-world damage scenarios accurately."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Mixed Reality training solution developed by ViitorCloud has set a new benchmark for real-estate insurance adjuster training. By providing an immersive, interactive, and realistic learning environment, it has significantly improved the quality and efficiency of training programs. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Customer Experience Design " },
+            { "title": " 3D Design " },
+            { "title": " Technology Consulting " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Real Estate, Information Technology, Education "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

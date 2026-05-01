@@ -1,0 +1,160 @@
+{
+  "head": {
+    "title": "Contact Us | ViitorCloud Technologies",
+    "content": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/contact-us",
+    "ogTitle": " Contact Us | ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/contact-us",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Contact Us | ViitorCloud Technologies",
+    "twitterDescription": "Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Contact Us | ViitorCloud Technologies ",
+      "ratingValue": "4.8",
+      "ratingCount": 678
+    },
+    "hero": {
+      "bgImage": "/media/images/contact-us/banner-new.webp",
+      "bgImageMobile": "/media/images/contact-us/banner-new-m.webp",
+      "title": "Let’s collaborate to create impactful solutions together.",
+      "description": "We would love to hear from you.",
+      "qrCode": "/media/images/contact-us/qr-code.webp",
+      "bannerDataList":[
+        {
+          "description1":"Join",
+          "description2":"Our Team"
+        },
+        {
+          "description1":"HIRE",
+          "description2":"OUR EXPERTISE"
+        },
+        {
+          "description1":"PARTNER",
+          "description2":"WITH US"
+        }
+      ]
+    },
+    "contactDetails": {
+      "details": [
+        {
+          "title": "Request For Proposal",
+          "description": "Have a project in mind and need our expertise? Let's start the conversation. We're committed to providing detailed and timely responses.",
+          "pathName": "support@viitorcloud.com",
+          "path": "support@viitorcloud.com",
+          "icon": "GmailIcon"
+        },
+        {
+          "title": "Careers",
+          "description": "Discover your next career opportunity and learn more about our vibrant company culture by connecting with our HR team.",
+          "pathName": "careers@viitorcloud.com",
+          "path": "careers@viitorcloud.com",
+          "icon": "GmailIcon"
+        },
+        {
+          "title": "Media",
+          "description": "If you're looking for insights, interviews, or have a PR opportunity, our communications team is ready to engage with you.",
+          "pathName": "support@viitorcloud.com",
+          "path": "support@viitorcloud.com",
+          "icon": "GmailIcon"
+        },
+        {
+          "title": "Partnership",
+          "description": "Interested in a partnership? We are on the lookout for like-minded collaborators. Learn how our partner program can benefit us both. ",
+          "pathName": "support@viitorcloud.com",
+          "path": "support@viitorcloud.com",
+          "icon": "GmailIcon"
+        }
+      ],
+      "popup": {
+        "title": "Connect With Us",
+        "description": "Let’s talk about how digital can work for your business."
+      },
+      "smallTitle": "Have a query, an idea, or just want to connect? We’re all ears!",
+      "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. ",
+      "button": "Connect with Us",
+      "path": "/contact-us"
+    },
+    "generalInquiries": {
+      "title": "General Inquiries",
+      "description": "Whether you have a detailed project in mind or just a spark of an idea, our team is ready to assist. Upon receiving your inquiry, we guarantee a response within 48 business hours. Connect With Us Directly.",
+      "inquiryDetail": [
+        {
+          "link": "+918488964723",
+          "pathName": "(+91) 84889 64723",
+          "name": "Toll-free number",
+          "type": "tel"
+        },
+        {
+          "link": "support@viitorcloud.com",
+          "pathName": "support@viitorcloud.com",
+          "name": "Support Email",
+          "type": "mailto"
+        },
+        {
+          "link": "careers@viitorcloud.com",
+          "pathName": "careers@viitorcloud.com",
+          "name": "Career Email",
+          "type": "mailto"
+        }
+      ]
+    },
+    "location": {
+      "title": "Global Reach With Local Presence",
+      "description": "Our offices around the world seamlessly integrate global innovation with local market insights.",
+      "map": "/media/images/contact-us/map.svg",
+      "country": [
+        {
+          "countryFlag": "/media/images/usa.svg",
+          "addressList": [
+            {
+              "countryName": "Virginia, USA",
+              "address": "1900 Reston Metro Plaza, 6th floor, Reston, 20190"
+            },
+            {
+              "countryName": "Atlanta, USA",
+              "address": "8735 Dunwoody Place Ste R, Atlanta, GA 30350, USA"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/india.svg",
+          "addressList": [
+            {
+              "countryName": "Ahmedabad, IN",
+              "address": "Avdhesh House, 301-303, opp. Gurudwara, Bodakdev, Ahmedabad, Gujarat 380054"
+            },
+            {
+              "countryName": "Bangalore, IN",
+              "address": "712 - 6th Floor, Oxford Towers, Kodihalli, Bengaluru, ​Karnataka 560008"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/mauritius.svg",
+          "addressList": [
+            {
+              "countryName": "Viitorcloud Technologies (Mauritius) Ltd ",
+              "address": "C/O Investia Corporate Service, Suite 008, Ebene Junction, Rue de la Democratie, Ebene, 72201 Mauritius"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/europe-flag.svg",
+          "addressList": [
+            {
+              "countryName": "Lucerne, Switzerland",
+              "address": "Sonnmatthof 3, 6023 Rothenburg LU, Switzerland"
+            }
+          ]
+        }
+      ]
+    },
+    "footerText": "We are here to turn your visions into reality—get in touch and let's create the future together! "
+  }
+}

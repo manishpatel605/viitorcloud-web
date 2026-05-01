@@ -1,0 +1,221 @@
+{
+  "head": {
+    "title": "Dune C360 | ViitorCloud ",
+    "content": "Dune C360’s ML solution visualizes customer behavior, predicts trends, and empowers data-driven decisions to boost eCommerce efficiency and success. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Dune C360 | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Dune C360’s ML solution visualizes customer behavior, predicts trends, and empowers data-driven decisions to boost eCommerce efficiency and success. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Dune C360 | ViitorCloud ",
+    "twitterDescription": "Dune C360’s ML solution visualizes customer behavior, predicts trends, and empowers data-driven decisions to boost eCommerce efficiency and success. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Dune C360 Machine Learning Solution",
+      "bgImage": "/media/images/case-study/dune-c360.webp",
+      "bgImageMobile": "/media/images/case-study/dune-c360.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Dune C360, developed by ViitorCloud, is a Machine Learning (ML) solution enabling businesses to visualize customer activities on e-commerce platforms. This advanced tool provides predictive insights based on historical data, helping companies understand customer behaviors and preferences, enhancing decision-making, and personalizing user experiences across sales, marketing, and support channels.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Dune C360 was designed to answer critical questions for businesses venturing into big data, analytics, and data-driven decision-making. This tool allows companies to extract valuable insights and make informed decisions using data. By leveraging information from various sources like web browsing, social media, and surveys, companies can improve products and services, leading to competitive advantages and economic gains. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary goal of Dune C360 is to predict user behavior by analyzing browsing and purchasing patterns. This prediction provides businesses with actionable insights to drive effective decision-making through intuitive graphs and data modeling. The solution required building a seamless data pipeline, integrating ML and deep learning models, and ensuring real-time data flow for predictive accuracy. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "To meet the client’s needs, ViitorCloud developed Dune C360, an ML-powered platform that aggregates and analyzes customer data to create a unified, 360-degree view of each customer:",
+              "points": [
+                {
+                  "title": "Data Integration and Preprocessing: ",
+                  "description": "Aggregated data from various sources into AWS S3, followed by data cleaning and preprocessing, ensuring accuracy in model training. "
+                },
+                {
+                  "title": "Real-Time Customer Insights: ",
+                  "description": " Utilized AWS Neptune and Sagemaker to visualize graphs of customer interactions, offering departments like sales and marketing real-time insights."
+                },
+                {
+                  "title": "Custom ML Model Implementation:  ",
+                  "description": "Created a pipeline using Neptune ML for training and testing models to ensure the solution’s predictive capabilities matched user behavior patterns. "
+                },
+                {
+                  "title": "Feature Importance and Evaluation Metrics: ",
+                  "description": " Selected relevant features to train the model, assessing each feature's impact on user prediction and business decision-making. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "A client want a data solution that combines raw data with AI and user experience algorithms, promoting intuitive data interactions. This approach enhances user trust and helps businesses leverage data insights effectively.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Dune C360 empowers businesses by providing:",
+              "points": [
+                {
+                  "title": "Centralized Customer Insights: ",
+                  "description": "A comprehensive, single-source view of customer behavior and preferences. "
+                },
+                {
+                  "title": "Data-Driven Decision-Making: ",
+                  "description": "Informed business choices backed by ML predictions on customer journeys. "
+                },
+                {
+                  "title": "Enhanced User Experience: ",
+                  "description": " Personalization across each touchpoint in the customer journey. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Cloud Infrastructure: ",
+                  "description": " AWS S3, Neptune, Sagemaker, VPC"
+                },
+                {
+                  "title": "Machine Learning: ",
+                  "description": " Custom ML algorithms for customer behavior prediction"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Dune C360 provided significant business value by:  ",
+              "points": [
+                {
+                  "title": "Improving Decision-Making:  ",
+                  "description": " Provided actionable insights for informed decision-making in sales and marketing. "
+                },
+                {
+                  "title": "Enhancing Customer Experience:  ",
+                  "description": " Enabled personalized engagement through accurate behavior predictions.  "
+                },
+                {
+                  "title": "Streamlining Data Management:",
+                  "description": " Simplified data handling and visualization for a holistic view of customer journeys. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s Dune C360 solution has transformed the way companies interact with customer data, facilitating informed, data-driven decisions and offering a predictive edge in the competitive e-commerce landscape. Dune C360’s real-time data insights empower businesses to elevate customer experiences and streamline operations. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " AI/ML Development " },
+            { "title": " AWS Services  " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Information Technology, Ecommerce, FMCG & Retail, Marketing  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "head": {
+    "title": "Grow Your Business with AWS and ViitorCloud",
+    "content": "As an AWS consulting partner, offers services to businesses and assist our clients with transformations that dynamically and securely scale on AWS.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/partners/aws",
+    "ogTitle": "Grow Your Business with AWS and ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/partners/aws",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "As an AWS consulting partner, offers services to businesses and assist our clients with transformations that dynamically and securely scale on AWS.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Grow Your Business with AWS and ViitorCloud",
+    "twitterDescription": "As an AWS consulting partner, offers services to businesses and assist our clients with transformations that dynamically and securely scale on AWS.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Grow Your Business with AWS and ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 908
+    },
+
+    "hero": {
+      "title": "ViitorCloud as AWS Partner",
+      "description": "ViitorCloud and AWS partners to transform your tech journey",
+      "bgImage": "/media/images/partner/partners-details-page/aws-partner/banner.webp",
+      "bgImageMobile": "/media/images/partner/partners-details-page/aws-partner/banner-m.webp"
+    },
+    "technologies": {
+      "title": "AWS Services We Provide",
+      "card": [
+        {
+          "title": "AWS migration",
+          "description": "Our AWS migration solution helps you cut costs and safeguard your bottom line. By running your OS and enterprise applications on the AWS platform, you eliminate expensive on-premises server installations and management.",
+          "path": "/media/images/partner/partner-1.svg"
+        },
+        {
+          "title": "AWS open search",
+          "description": "Partner with us to unlock the full potential of your data, gain valuable insights for informed decision-making, accelerate operational efficiency, and foster a culture of innovation within your organization.",
+          "path": "/media/images/partner/partner-2.svg"
+        },
+        {
+          "title": "AWS well-architected",
+          "description": "As certified architects, we analyze performance, reliability, security, cost, and operations, providing valuable insights to upgrade your architecture for success and optimize for peak performance.",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "title": "Application modernization",
+          "description": "Leverage cloud-native capabilities to accelerate innovation, mitigate risk, expedite time to market, and efficiently manage the cost of application modernization, enabling faster and more cost-effective transformation.",
+          "path": "/media/images/partner/partner-4.svg"
+        },
+        {
+          "title": "AWS DevOps",
+          "description": "AWS DevOps services encompass a suite of tools and practices designed to enhance an organization's capacity to deliver applications and services rapidly, enabling high-velocity development and deployment capabilities.",
+          "path": "/media/images/partner/partner-5.svg"
+        },
+        {
+          "title": "AWS managed services",
+          "description": "AWS infrastructure, encompassing tasks such as resource provisioning, monitoring, patching, backup, and security. This service ensures the reliable and secure operation of AWS resources without the need for extensive in-house management and maintenance efforts.",
+          "path": "/media/images/partner/partner-5.svg"
+        },
+        {
+          "title": "AWS serverless development",
+          "description": "Partner with us to unlock the full potential of your data, gain valuable insights for informed decision-making, accelerate operational efficiency, and foster a culture of innovation within your organization.",
+          "path": "/media/images/partner/partner-5.svg"
+        }
+      ]
+    },
+    "helping": {
+      "title": "Build Your Digital Core with AWS Partner",
+      "description": [
+        "As a certified AWS Consulting Partner, ViitorCloud is skilled in Migration, Well-Architected Framework (WAF), and Service Delivery. With our assistance, we are helping enterprises to become more agile and develop reliable applications and platforms in the AWS cloud. Our assets and frameworks boost our clients' cloud transformation efforts.",
+        "With over 300+ authorized AWS partners, including 100+ certified AWS specialists, we are creating a strong strength in AWS Practice across different transformation streams and a dedicated AWS CoE."
+      ],
+      "button": "Talk to expert",
+      "hrefLink": "#",
+      "popupTitle": "Collaborate with ViitorCloud - AWS partner"
+    },
+    "ourExpertise": {
+      "title": "Our Expertise as AWS Partner",
+      "description": "We believe in a cooperative partnership model that redefines the industry niche. Our business alliance is focused on making long-term relations with our clients.",
+      "img": "/media/images/partner/partners-details-page/aws-partner/aws-expertise.webp",
+      "imgalt": "Our Expertise",
+      "expertiseList": [
+        "Architect and solutions",
+        "Security awareness",
+        "Advance AWS services",
+        "Core principles and cost management",
+        "Proactive communication",
+        "Collaborative teamwork"
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Our Success Stories",
+      "storyCards": [
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        },
+        {
+          "title": "Delivered innovating Customer-Centric web portal for HVAC, Plumbing, and Electrical Solutions to transform the way of home services in Dubai.",
+          "subTitle": "HomeFinch",
+          "img": "/media/images/case-study/home-finch.webp",
+          "path": "/case-studies/homefinch"
+        }
+      ]
+    }
+  }
+}

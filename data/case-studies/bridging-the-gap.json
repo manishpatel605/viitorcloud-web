@@ -1,0 +1,195 @@
+{
+  "head": {
+    "title": "Calopad Cards | ViitorCloud",
+    "content": "Streamline B2B sales with the Calopad Cards portal—enhance tracking, manage partners, and drive revenue through an efficient, user-friendly platform.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/bridging-the-gap",
+    "ogTitle": "Calopad Cards | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/bridging-the-gap",
+    "ogDescription": "Streamline B2B sales with the Calopad Cards portal—enhance tracking, manage partners, and drive revenue through an efficient, user-friendly platform.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Calopad Cards | ViitorCloud",
+    "twitterDescription": "Streamline B2B sales with the Calopad Cards portal—enhance tracking, manage partners, and drive revenue through an efficient, user-friendly platform."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Calopad Cards - User Friendly B2B Portal Boosted Sales and Enhanced Tracking ",
+      "bgImage": "/media/images/case-study/bridging-the-gap.webp",
+      "bgImageMobile": "/media/images/case-study/bridging-the-gap.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Calopad Cards is a B2B portal designed to streamline sales and enhance tracking for the Calopad device. The portal features three main components: Admin login, Partner login, and a customer-facing widget. Admins can create and manage partner accounts (shopkeepers, chemists, physiotherapists), generate cards, and track revenue via a dashboard. Partners can activate cards, monitor revenue, and manage stock. Customers purchase cards from partners, access the widget by scanning the card, verify their code, and provide details to redeem the card. The backend order process is powered by Shopify.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary goal of the Calopad B2B portal was to drive sales of the Calopad device through a streamlined, user-friendly platform. The client needed a solution that made B2B sales management simple, efficient, and effective, while providing real-time tracking and a seamless user experience. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "One of the main challenges was developing a backend system capable of handling complex revenue and profit calculations and displaying them in real-time on the admin dashboard. Ensuring seamless integration between partners, customers, and the backend system while maintaining ease of use was a priority. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a B2B portal that leveraged NodeJS for backend development and Angular for the frontend, providing an intuitive user interface and ensuring smooth navigation for all stakeholders. ",
+              "points": [
+                {
+                  "title": "Admin Dashboard: ",
+                  "description": "Provides comprehensive control, allowing admins to create and manage partners, track revenue, generate cards, and set up accounts."
+                },
+                {
+                  "title": "Partner Login: ",
+                  "description": " Enables partners to activate cards and monitor key financial data such as revenue and stock status."
+                },
+                {
+                  "title": "Customer Widget:  ",
+                  "description": " Integrates with the partner’s website as an iFrame, allowing customers to scan cards, verify codes, and input details to redeem their purchases."
+                }
+              ],
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "By integrating Shopify into the backend, we ensured a smooth order processing system for customers, further enhancing the portal's functionality. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Calopad Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Calopad partnered with ViitorCloud due to their expertise in creating complex, yet user-friendly digital solutions. ViitorCloud’s ability to build a responsive platform with real-time calculations and seamless integration ensured that the Calopad B2B portal would meet both user and business needs. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Angular"
+                },
+                { "title": "Backend: ", "description": " Node.js" },
+                { "title": "Integrations: ", "description": " Shopify" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Calopad B2B portal has significantly boosted the company’s ability to manage sales, track revenue, and streamline customer transactions. Key outcomes include: ",
+              "points": [
+                {
+                  "title": "Enhanced User Experience:  ",
+                  "description": " The platform’s easy-to-use interface has improved overall user engagement and satisfaction."
+                },
+                {
+                  "title": "Real-Time Data: ",
+                  "description": " Admins and partners can now track revenue and profit in real time, improving decision-making and operational efficiency."
+                },
+                {
+                  "title": "Seamless Order Fulfillment: ",
+                  "description": " Shopify integration has automated the order process, reducing manual work and speeding up fulfillment for customers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Calopad Cards B2B portal has revolutionized the sales process for Calopad by providing an intuitive and efficient platform that simplifies sales management, enhances tracking, and streamlines customer interactions.  "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development " },
+            { "title": " Quality Assurance " },
+            { "title": " UI/UX Design" },
+            { "title": " DevOps Services" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Healthcare, Fitness & Sports" }]
+        }
+      ]
+    }
+  }
+}

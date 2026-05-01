@@ -1,0 +1,229 @@
+{
+  "head": {
+    "title": "Tavelio: Share Travel Experiences and Connect with Friends ",
+    "content": "Explore Tavelio, a travel-sharing app for friends to log trips, rate destinations, and share travel tips. A seamless way to connect and inspire wanderlust. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/tavelio",
+    "ogTitle": "Tavelio: Share Travel Experiences and Connect with Friends ",
+    "ogUrl": "https://viitorcloud.com/case-studies/tavelio",
+    "ogDescription": "Explore Tavelio, a travel-sharing app for friends to log trips, rate destinations, and share travel tips. A seamless way to connect and inspire wanderlust. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Tavelio: Share Travel Experiences and Connect with Friends ",
+    "twitterDescription": "Explore Tavelio, a travel-sharing app for friends to log trips, rate destinations, and share travel tips. A seamless way to connect and inspire wanderlust. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Tavelio - Designing and Developing a Travel Experience Sharing Platform",
+      "bgImage": "/media/images/case-study/tavelio.webp",
+      "bgImageMobile": "/media/images/case-study/tavelio.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Tavelio is a mobile platform developed to connect a group of travel enthusiast friends, allowing them to share tips, rate places, and document their travel experiences. The platform serves as a virtual travel diary where friends can log trips, share insights, rate destinations, and provide recommendations. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The objective was to design and develop a user-friendly mobile application enabling a group of friends to share travel experiences, recommend places, and rate visited locations. The project prioritized a budget-friendly approach while simplifying complex workflows, ensuring scalability for future features, and delivering a seamless user experience.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main challenges for the Tavelio project included: ",
+              "points": [
+                {
+                  "title": "User-Friendly Flow: ",
+                  "description": "Simplifying a complex application flow to enhance ease of use." 
+                },
+                {
+                  "title": "Budget Constraints: ",
+                  "description": "Designing a cost-effective solution given the client’s budget limits." 
+                },
+                {
+                  "title": "PWA Compatibility: ",
+                  "description": "Creating a Progressive Web App (PWA) that operates effectively across devices without separate app installation." 
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered an innovative and budget-friendly solution:",
+              "points": [
+                {
+                  "title": "Progressive Web App (PWA): ",
+                  "description": "We developed a PWA that offers a streamlined and responsive user experience across devices. This choice reduced development costs and enabled cross-platform compatibility, eliminating the need for separate app development."
+                },
+                {
+                  "title": "User-Centric Interface: ",
+                  "description": "Designed with simplicity in mind, the application provides an intuitive interface that allows users to easily navigate and document their travel experiences."
+                },
+                {
+                  "title": "Responsive & Offline Capabilities: ",
+                  "description": "The PWA leverages responsive web technologies to provide offline access and high accessibility, ensuring users can access and share content from anywhere."
+                }
+              ],
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "Key Features:  ",
+              "points": [
+                {
+                  "title": "Trip Logging & Rating: ",
+                  "description": "Users can log trips, rate destinations, and provide helpful travel tips."
+                },
+                {
+                  "title": "Real-Time Notifications: ",
+                  "description": "Integrated push notifications to keep users updated on new tips, ratings, or messages."
+                },
+                {
+                  "title": "Google Maps Integration: ",
+                  "description": "Seamless navigation with Google Maps, enabling users to explore places with accurate directions and location details."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Tavelio Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Tavelio chose ViitorCloud for our ability to deliver cost-effective, high-quality solutions within a tight budget and timeline. Our expertise in developing PWAs with a focus on user experience aligned perfectly with Tavelio’s goals for an engaging travel-sharing platform. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "Angular"
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Node.js"
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": "Google Maps API, User Reviews, Multi-language support, Push Notifications"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Tavelio now has a robust platform for connecting travel enthusiasts, enabling users to: ",
+              "points": [
+                {
+                  "title": "Seamlessly Share & Discover: ",
+                  "description": "Share travel insights, rate places, and offer personalized recommendations effortlessly."
+                },
+                {
+                  "title": "Enjoy a Cross-Device Experience: ",
+                  "description": "The PWA ensures accessibility across mobile and desktop devices without requiring downloads."
+                },
+                {
+                  "title": "Stay Engaged with Friends: ",
+                  "description": "Real-time notifications and messaging keep users connected and engaged in sharing travel experiences."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud successfully developed Tavelio’s travel-sharing PWA, allowing friends to connect, share tips, and enhance their travel experiences. With its user-friendly design, seamless integration, and cost-effective approach, Tavelio exemplifies how technology can bridge connections within travel communities."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Progressive Web App Development" },
+            { "title": "Mobile App Development" },
+            { "title": "DevOps Services" },
+            { "title": "Quality Assurance" },
+            { "title": "Technology Consulting" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Travel and Hospitality" }]
+        }
+      ]
+    }
+  }
+}

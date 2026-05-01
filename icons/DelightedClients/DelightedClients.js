@@ -1,0 +1,41 @@
+export default function DelightedClients(props) {
+  return (
+    <svg
+      height="64px"
+      id="icon5"
+      version="1.1"
+      viewBox="0 0 64 64"
+      width="64px"
+      x="0px"
+      xmlns="http://www.w3.org/2000/svg"
+      y="0px"
+      fill="transparent"
+      {...props}>
+      <g>
+        <path
+          stroke="currentColor"
+          d="M62.9,32c0,17.1-13.8,30.9-30.9,30.9S1.1,49.1,1.1,32S14.9,1.1,32,1.1S62.9,14.9,62.9,32z"></path>
+        <path
+          stroke="currentColor"
+          strokeLinecap="round"
+          d="M42.8,45.4c-2.6,2.6-6.1,4.1-9.9,4.2c-3.8,0-7.3-1.4-9.9-4"></path>
+        <path
+          stroke="currentColor"
+          strokeLinecap="round"
+          d="M28.6,17.2c-5.3-3.2-11.9-3.2-17.1,0"></path>
+        <path
+          stroke="currentColor"
+          strokeLinecap="round"
+          d="M53,17.1c-4.8-2.9-10.8-2.9-15.6,0"></path>
+        <path
+          stroke="currentColor"
+          strokeLinecap="round"
+          d="M40.8,26.4c0,0,4.5,4.4,9.4,0"></path>
+        <path
+          stroke="currentColor"
+          strokeLinecap="round"
+          d="M13.5,26.4c0,0,4.5,4.4,9.4,0"></path>
+      </g>
+    </svg>
+  );
+}

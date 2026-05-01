@@ -1,0 +1,411 @@
+{
+  "head": {
+    "title": "About ViitorCloud | Significant Tech consultation & solutions",
+    "content": "Learn about our expertise, commitment to excellence, and client-centric approach to drive your digital transformation",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/about-us",
+    "ogTitle": "About ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/about-us",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Founded in 2009, We are a team of 200+ professionals serving over 80+ clients and 400+ solutions in software development and Tech consulting around the globe. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "About ViitorCloud | Significant Tech consultation & solutions",
+    "twitterDescription": "Learn about our expertise, commitment to excellence, and client-centric approach to drive your digital transformation",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "About ViitorCloud | Significant Tech consultation & solutions",
+      "ratingValue": "4.8",
+      "ratingCount": 1011
+    },
+    "hero": {
+      "videoPath": "/media/video/compnay-video-banner.mp4",
+      "title": "Your Trusted Tech Partner",
+      "description": "Transforming Businesses Since 2011",
+      "mobileVideoPath": "/media/video/compnay-banner-video-mobile.mp4",
+      "bgImage": "/media/images/about-us/new-banner.webp",
+      "bgImageMobile": "/media/images/about-us/new-banner-m.webp",
+      "buttonLabelSecond": {
+        "buttonLabel": "Talk to Expert",
+        "buttonPath": "/contact-us",
+        "smallTitle": "AHave a query, an idea, or just want to connect? We’re all ears!",
+        "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+      },
+      "buttonImg": "/media/images/scroll-icon.svg"
+    },
+    "pageHeader": {
+      "title": "Discover a world of innovation with us today",
+      "subTitle": "",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#about",
+          "label": "about"
+        },
+        {
+          "path": "#brand",
+          "label": "brand"
+        },
+        {
+          "path": "#vision",
+          "label": "Vision"
+        },
+        {
+          "path": "#recognitions",
+          "label": "Recognitions"
+        },
+        {
+          "path": "#coreValues",
+          "label": "Core Values"
+        },
+        {
+          "path": "#partners",
+          "label": "Partners"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Making Businesses Future-Ready with Next-Gen Tech Solutions ",
+      "subTitle": "Shaping Tomorrow, Today! ",
+      "description": [
+        "With 13+ years of trusted expertise, we have been transforming businesses with emerging technologies to make businesses ready for tomorrow.  ",
+        "We are a global team delivering results with integrity, quality, and creativity. Our technology solutions and consultation help businesses relevant in the dynamic digital world. ",
+        "Join our fast-growing, customer-centric company and achieve operational efficiency and higher ROI across diverse industries. "
+      ],
+      "consultingFirm": {
+        "title": "A Global Technology Solution & Consulting Firm",
+        "description": "We are your partners in delivering gilt-edged consultation and Solutions for digital transformation, digital experience services, AI, Metaverse, and more.",
+        "buttonText": "Connect and conquer",
+        "path": "https://viitorcloud.com/contact-us"
+      },
+      "cardsInfo": {
+        "block_1": {
+          "count": "300",
+          "sign": "+",
+          "description": "Global customers",
+          "img": "/media/images/box-1.webp"
+        },
+        "block_2": {
+          "title": "Located in",
+          "count": "4",
+          "sign": "+",
+          "description": "Global locations",
+          "img": "/media/images/box-2.webp"
+        },
+        "block_3": {
+          "title": "Established in",
+          "count": "2011",
+          "img": "/media/images/box-4.webp"
+        },
+        "block_4": {
+          "title": "Many of our clients rank among the worlds",
+          "description": " Fortune 500 Companies.",
+          "img": "/media/images/box-5.webp"
+        },
+        "block_5": {
+          "title": "Talent pool",
+          "count": "250+",
+          "sign": "",
+          "description": "Global customers",
+          "img": "/media/images/box-3.webp"
+        }
+      }
+    },
+    "ourBrand": {
+      "title": "Our Brand",
+      "subTitle": "Shaping tomorrow, today!",
+      "content": "We are a reflection of our unwavering commitment to excellence and innovation. We believe in the power of purpose, people, and performance, which are the cornerstones of our brand identity. With a global presence and a passion for pioneering new horizons, we lead by example, empowering modern businesses to live better life day by day. We drive sustainable transformation while inspiring leadership to champion equality and embrace the future. We invite you to explore our brand's ethos and discover what sets us apart."
+    },
+    "ourMissionAndVision": {
+      "title": "ViitorCloud is a niche technology player and works with clients to grow by instilling innovations and exceeding expectations.",
+      "button": "Have a look",
+      "path": "https://www.youtube.com/watch?v=xe-qWITxcw8",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/media/images/about-us/our-mission-vision.webp",
+      "cards": [
+        {
+          "title": "Vision",
+          "content": "Empower organizations and people worldwide with exceptional digital solutions in ever changing world"
+        },
+        {
+          "title": "Mission",
+          "content": "Perform and deliver inspiring results with creativity, quality and integrity, NOW!"
+        }
+      ]
+    },
+    "recognizedLeader": {
+      "title": "Our Industry Accolades and Recognitions",
+      "content": "We stand as a recognized industry leader, celebrated and awarded year after year by esteemed institutions. Our trove of awards and certifications reflects our unwavering commitment to excellence in digital solutions.",
+      "cardData": [
+        {
+          "title": "Best Tech Team of the Year award",
+          "content": "at Tech India Transformation Award, 2023.",
+          "imagePath": "/media/images/about-us/award-4.webp"
+        },
+        {
+          "title": "Best Enterprise of the Year (Technology)",
+          "content": "during MSME India Business Convention, 2022.",
+          "imagePath": "/media/images/about-us/best-enterprise-of-the-year-technology.webp"
+        },
+        {
+          "title": "ViitorCloud",
+          "content": "Safest Website, Receives 2022 SAFEST CONTENT AWARD",
+          "imagePath": "/media/images/about-us/safest-website-receives-2022-safest-content-award.webp"
+        },
+        {
+          "title": "Small Enterprise of the Year",
+          "content": "during MSME India Business Convention, 2021.",
+          "imagePath": "/media/images/about-us/award-1.webp"
+        },
+        {
+          "title": "Best Tech Team of the Year",
+          "content": "award at Tech India Transformation Award, 2021.",
+          "imagePath": "/media/images/about-us/award-3.webp"
+        },
+        {
+          "title": "The 10 most",
+          "content": "reliable ar vr solution providers 2021.",
+          "imagePath": "/media/images/about-us/the-10-most-reliable-ar-vr-solution-providers-2021.webp"
+        },
+        {
+          "title": "Good Firms 2021",
+          "content": "Both top AR and worldwide game development companies - ViitorCloud",
+          "imagePath": "/media/images/about-us/top-ar-game-development-companies-2021.webp"
+        },
+        {
+          "title": "Technology Provider of the Year",
+          "content": "8th National Awards for Small and Medium Emerging Business, India",
+          "imagePath": "/media/images/about-us/technology-provider-of-the-year-8th-national-awards-for-small-and-medium-emerging-business.webp"
+        },
+        {
+          "title": "Best work place of the year",
+          "content": "in the field of IT and ITIES 2019",
+          "imagePath": "/media/images/about-us/best-work-place-of-the-year-in-the-field-of-it-and-ities-2019.webp"
+        },
+        {
+          "title": "Gold Sponsor",
+          "content": "9th IMIC, Aurangabad, India - Showcasing IOT Analytics & Smart Irrigation",
+          "imagePath": "/media/images/about-us/gold-sponsor-9th-imic-aurangabad-india-showcasing-iot-analytics-smart-irrigation.webp"
+        }
+      ]
+    },
+    "coreValues": {
+      "title": "Core Values",
+      "content": "Our core values serve as the guiding principles that direct our conduct, whether on an individual or corporate level.",
+      "path": "https://viitorcloud.com/contact-us",
+      "values": [
+        {
+          "title": "Quality",
+          "content": "Our commitment to quality is as enduring as a diamond",
+          "icon": "Quality"
+        },
+        {
+          "title": "Inclusivity",
+          "content": "We anchor inclusivity in everything we do",
+          "icon": "Inclusivity"
+        },
+        {
+          "title": "Integrity",
+          "content": "We are integrated as one ViitorCloud by our core values",
+          "icon": "Integrity"
+        },
+        {
+          "title": "Creativity",
+          "content": "We are talented by mind and creative at heart, driving innovation in all we do",
+          "icon": "Creativity"
+        },
+        {
+          "title": "Morality",
+          "content": "We take inspiration from the steadfast nature of elephant and uphold the highest standards of morality in all our endeavors",
+          "icon": "Morality"
+        }
+      ]
+    },
+    "leaderShip": {
+      "title": "Leadership",
+      "content": "Our executive team is BOLD, CONFIDENT, and INNOVATIVE. Meet our leaders who drive ViitorCloud's success with their unyielding passion and determination. ",
+      "cardData": [
+        {
+          "position": "CEO",
+          "name": "Rohit Purohit",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/viitorohit" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/purohitrohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/rohit-p.webp"
+        },
+        {
+          "position": "CTO",
+          "name": "Vishal Rajpurohit",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/vishal_viitor" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/vishalrajpurohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/vishal-r.webp"
+        },
+        {
+          "position": "Director of Consulting",
+          "name": "Rajneesh Modi",
+          "paths": [
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/rajneesh-modi-48366a15/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/chief-3.webp"
+        },
+        {
+          "position": "Director of Cloud Services",
+          "name": "Pritesh Hathi",
+          "paths": [
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/priteshhathi/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/pritesh-hathi.webp"
+        },
+        {
+          "position": "Director of Consulting",
+          "name": "Suketu Modi",
+          "paths": [
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/suketu-modi-26a98ba/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/chief-1.webp"
+        },
+        {
+          "position": "Director Of Consulting",
+          "name": "Marvin Felder",
+          "paths": [
+            {
+              "icon": "Linkedin",
+              "link": "https://ch.linkedin.com/in/feldmarv"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/marvin-felder.webp"
+        },
+        {
+          "position": "Vice President",
+          "name": "Neil Patel ",
+          "paths": [
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/neilrp82/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/chief-2.webp"
+        },
+        {
+          "position": "Vice President",
+          "name": "Vishal Shukla",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/viitorcloud" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/vishal-shukla-73b4bb56?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/sishal-s.webp"
+        },
+        {
+          "position": "Director of Consulting",
+          "name": "Sanjivee Muthoora",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/viitorcloud" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/smuthoora/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/sanjivee.webp"
+        }
+      ]
+    },
+    "arise": {
+      "title": " Our Social Responsibility",
+      "logo": "/media/images/about-us/arise.webp",
+      "subTitle": "Advancing Responsible actions, Impact and Sustainable Engagements",
+      "content": "ARISE is ideated for promoting responsible actions, creating impactful engagements, and fostering sustainability, with ViitorCloud contributing its expertise in technologies, efforts and resources to empower and enhance the outcomes of the initiatives.",
+      "cardData": [
+        {
+          "title": "Employee Volunteering",
+          "description": "Encourage employees to actively participate in volunteer activities and contribute to social causes, leveraging their expertise in technology to support and enhance social initiatives. ",
+          "backgroundImg": "/media/images/about-us/arise-1.webp"
+        },
+        {
+          "title": "Sustainability Practices",
+          "description": "Implement eco-friendly initiatives within the organization, promoting energy efficiency, waste reduction, and responsible resource management by utilizing technology solutions and expertise.",
+          "backgroundImg": "/media/images/about-us/arise-2.webp"
+        },
+        {
+          "title": "Social Impact Projects",
+          "description": "Work with non-profit organizations and government agencies to address social challenges, leveraging ViitorCloud's expertise in technologies to develop innovative solutions and drive sustainable social impact.",
+          "backgroundImg": "/media/images/about-us/arise-3.webp"
+        },
+        {
+          "title": "Skill development events",
+          "description": "Partner with educational institutions or NGOs to offer skill-building programs and opportunities, focusing on technology-related skills to empower individuals and communities for better prospects and sustainable growth.",
+          "backgroundImg": "/media/images/about-us/arise-4.webp"
+        }
+      ],
+      "button": "Partner with ARISE",
+      "path": "https://viitorcloud.com/contact-us"
+    },
+    "partners": {
+      "title": "Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "footerText": "Transforming challenges into opportunities with boldness and creativity. Join us if you're ready to turn your passion into impact."
+  }
+}

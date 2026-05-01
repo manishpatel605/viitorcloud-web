@@ -1,0 +1,192 @@
+{
+  "head": {
+    "title": "MAP Collection Experience | ViitorCloud",
+    "content": "Discover the MAP Collection Experience: explore and manage over 9,000 artifacts digitally with full-screen and zoom features in a user-friendly desktop app.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/bridging-the-gap",
+    "ogTitle": "MAP Collection Experience | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/bridging-the-gap",
+    "ogDescription": "Discover the MAP Collection Experience: explore and manage over 9,000 artifacts digitally with full-screen and zoom features in a user-friendly desktop app.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "MAP Collection Experience | ViitorCloud",
+    "twitterDescription": "Discover the MAP Collection Experience: explore and manage over 9,000 artifacts digitally with full-screen and zoom features in a user-friendly desktop app."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "MAP Collection Experience – Enabling Access to a Vast Digital Artifact Collection ",
+      "bgImage": "/media/images/case-study/cumulus-collection-experience.webp",
+      "bgImageMobile": "/media/images/case-study/cumulus-collection-experience.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Cumulus Collection Experience involved converting over 9,000 artifacts including art portraits, models, and more into digital formats and creating a desktop application to display them. This application allows users to explore the entire collection, view artifacts in full-screen, zoom for a closer look, and add them to their personal collection by receiving details via email. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main goal of the project was to digitize the vast collection of artifacts and display them in a user-friendly desktop application. This digital transformation aimed to provide easy access to the artifacts, allowing users to explore the collection, zoom in for detailed views, and manage their personal selections through email. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "One of the biggest challenges was showcasing more than 9,000 artifacts under one digital platform. We needed to create a solution that could not only store and display this vast collection efficiently but also allow users to interact with the artifacts in a meaningful way. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a desktop application using Electron JS with HTML and CSS for the frontend and Node.js for the backend. Key features included: ",
+              "points": [
+                {
+                  "title": "Artifact Display: ",
+                  "description": "All 9,000+ artifacts were digitized and integrated into the application, allowing users to browse the collection easily."
+                },
+                {
+                  "title": "Full-Screen View and Zoom: ",
+                  "description": " Implemented functionality for users to view artifacts in full-screen mode and zoom in for a closer, detailed look."
+                },
+                {
+                  "title": "Email Integration:  ",
+                  "description": "  Integrated AWS SES for email functionality, enabling users to receive details about selected artifacts directly in their inbox."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why MAP Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client, Museum of Art and Photography (MAP) in Bangalore, selected ViitorCloud due to their expertise in creating scalable digital solutions. ViitorCloud’s ability to handle large-scale data and integrate advanced features like zoom and email functionality ensured that the project’s goals were met. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Html, CSS"
+                },
+                { "title": "Backend: ", "description": " Node.js" },
+                { "title": "Integrations: ", "description": " AWS SES for email functionality" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MAP Collection Experience provides users with a seamless and interactive way to explore over 9,000 artifacts in the collection. Key outcomes include: ",
+              "points": [
+                {
+                  "title": "Comprehensive Access:  ",
+                  "description": " Users can now view and navigate all artifacts in one place, enhancing the accessibility of MAP's extensive collection."
+                },
+                {
+                  "title": "Enhanced User Interaction: ",
+                  "description": " Zoom and full-screen functionalities allow users to examine artifacts in detail, enriching their overall experience. "
+                },
+                {
+                  "title": "Streamlined Email Integration: ",
+                  "description": " AWS SES integration enables users to manage their selections efficiently and receive detailed information via email."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Cumulus Collection Experience transformed a vast collection of physical artifacts into an engaging digital platform. By combining efficient data handling, interactive features, and email integration, ViitorCloud created a solution that makes this incredible collection accessible to a broader audience. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Technology Consulting" },
+            { "title": " DevOps Services" },
+            {"title":"Quality Assurance "}
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Cultural Heritage, Museums & Art " }]
+        }
+      ]
+    }
+  }
+}

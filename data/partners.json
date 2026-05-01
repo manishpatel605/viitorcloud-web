@@ -1,0 +1,151 @@
+{
+  "head": {
+    "title": "Our partners | ViitorCloud",
+    "content": "We collaborated with reputed tech companies ensure that the best foundation for your technological services, solutions and software projects.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/partners",
+    "ogTitle": "Our partners | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/partners",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "We collaborated with reputed tech companies ensure that the best foundation for your technological services, solutions and software projects.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Our partners | ViitorCloud",
+    "twitterDescription": "We collaborated with reputed tech companies ensure that the best foundation for your technological services, solutions and software projects.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Our partners | ViitorCloud",
+      "ratingValue": "4.9",
+      "ratingCount": 918
+    },
+    "hero": {
+      "title": "Partners in Enterprise Technologies Innovation",
+      "description": "Providing strategic partnership to elevate and uplift enterprises digital transformations and technologies",
+      "bgImage": "/media/images/partner/partners-page/new-banner.webp",
+      "bgImageMobile": "/media/images/partner/partners-page/new-banner-m.webp"
+    },
+    "specialization": {
+      "title": "Our Partners",
+      "description": "Every Business works and competes differently; our partner ecosystem is designed to deliver the perfect solution to meet the diverse requirements of our clients worldwide. Our collaborative and client-centric approach includes a wide range of partners from various industries.",
+      "card": [
+        {
+          "title": "Viitorcloud + Microsoft",
+          "description": "Bridge the gap between on-premises and cloud with Viitorcloud's expert guidance and Microsoft's trusted solutions. Modernize your IT landscape seamlessly.",
+          "button": "Know more",
+          "path": "/media/images/partner/partners-page/partner-2.svg",
+          "linkPath": "/partners/microsoft"
+        },
+        {
+          "title": "Viitorcloud + AWS",
+          "description": "Explore cloud innovation with Viitorcloud's expertise and AWS's scalable, secure infrastructure. Power your digital transformation journey.",
+          "button": "Know more",
+          "path": "/media/images/partner/partners-page/partner-1.svg",
+          "linkPath": "/partners/aws"
+        },
+        {
+          "title": "ViitorCloud + IBM",
+          "description": "Our collaboration with IBM as their silver partner leads to a suite of solutions, strategies and service consulting designed to drive digital transformation across industries, streamline operations, and enhance efficiency.",
+          "path": "/media/images/partner/partners-page/partner-10.svg"
+        },
+
+        {
+          "title": "Viitorcloud + eMerchantPay",
+          "description": "Accept payments globally with ease. Viitorcloud's secure cloud infrastructure and eMerchantPay's payment gateway empower seamless transactions.",
+          "path": "/media/images/partner/partners-page/partner-6.svg",
+          "linkPath": "#"
+        },
+        {
+          "title": "Viitorcloud + Opezee",
+          "description": "Bringing our experience and expertise with OpEzee’ platform in delivering the most creative cloud solutions.",
+          "button": "Know more",
+          "path": "/media/images/partner/partners-page/partner-4.svg",
+          "linkPath": "/partners/opezee"
+        },
+        {
+          "title": "Viitorcloud + FotoWare",
+          "description": "Effortlessly secure and manage digital assets with Viitorcloud's cloud expertise, enhancing FotoWare's DAM platform for efficient content management",
+          "button": "Know more",
+          "path": "/media/images/partner/partners-page/partner-5.svg",
+          "linkPath": "/partners/fotoware"
+        },
+        {
+          "title": "Viitorcloud + Tesla Suit",
+          "description": "Unleash the future of training and simulation with Viitorcloud's cloud expertise, elevating Tesla Suit's haptic technology for revolutionary experiences.",
+          "path": "/media/images/partner/partners-page/partner-3.svg"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest thinking",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Agile development for rapid success",
+          "description": "Discover the power of Agile Development in accelerating your projects. Embrace microservices architecture",
+          "img": "/media/images/capabilities/perspectives.webp",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/",
+          "label": "Read more",
+          "imgAlt": "Agile Development for Rapid Success"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "AI-driven insights: unleashing business potential ",
+          "description": "Uncover the untapped potential of your data with AI-driven insights. Leverage the prowess of Machine Learning ...",
+          "img": "/media/images/capabilities/whitepapers.webp",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/",
+          "label": "Read more",
+          "imgAlt": "AI-Driven Insights: Unleashing Business Potential "
+        }
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        },
+        {
+          "title": "Delivered Interactive holographic experience for Noida International Airport, revolutionizing architectural presentations.  ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "  AI-powered real estate platform automates transactions, saves time, costs, boosts transparency and security. ",
+          "subTitle": "Automate your real estate transaction ",
+          "img": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Virtual classroom for students and teachers",
+          "img": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park"
+        },
+        {
+          "title": "A cutting-edge livestock health management system to help farmers ensure well-being of their livestock, mainly cows.",
+          "subTitle": "Cow health monitoring with IoT technology  ",
+          "img": "/media/images/our-b-5.webp",
+          "path": "/case-studies/cow-monitor"
+        },
+
+        {
+          "title": "A serverless digital platform integrating geo-spatial data and enterprise data to boost operational efficiency.",
+          "subTitle": "A digital platform to increase revenue and operational efficiency ",
+          "img": "/media/images/case-study/the-palladium.webp",
+          "path": "/case-studies/the-palladium-group"
+        }
+      ]
+    }
+  }
+}

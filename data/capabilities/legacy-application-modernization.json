@@ -1,0 +1,1146 @@
+{
+  "head": {
+    "title": "Legacy Application Modernization Services | ViitorCloud",
+    "content": "Transform your systems with ViitorCloud's legacy application modernization services—legacy system modernization and application modernization for growth. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/legacy-application-modernization",
+    "ogTitle": "Legacy Application Modernization Services | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/capabilities/legacy-application-modernization",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Transform your systems with ViitorCloud's legacy application modernization services—legacy system modernization and application modernization for growth. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Legacy Application Modernization Services | ViitorCloud",
+    "twitterDescription": "Transform your systems with ViitorCloud's legacy application modernization services—legacy system modernization and application modernization for growth. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Artificial Intelligence Services | AI Solutions",
+      "ratingValue": "4.9",
+      "ratingCount": 1354
+    },
+    "hero": {
+      "title": "Legacy Application Modernization Services",
+      "description": [
+        "Legacy application modernization services help organizations revitalize aging systems through cloud migration, architectural optimization, and strategic transformation. Modernize critical apps Enhance, minimize risk, maximize value."
+      ],
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/legacy-application-modernization/banner.webp",
+      "imgM": "/media/images/capabilities-detail/legacy-application-modernization/banner-m.webp",
+      "alt": "legacy-application-modernization"
+    },
+    "pageHeader": {
+      "title": "Enterprise Practices",
+      "subTitle": "System Integration",
+      "button": {
+        "text": "Contact",
+        "link": "/contact-us"
+      },
+      "popupTitle": "Talk to our Legacy application moderization expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+        {
+          "path": "#industry",
+          "label": "Industry"
+        },
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Legacy Application Modernization Solutions That Future-Proof Your Enterprise",
+        "second": ""
+      },
+      "content": [
+        "Our legacy system modernization services help organizations identify outdated systems and technologies that hinder growth, enabling strategic investments in modern solutions that drive business value. Our experienced IT modernization consulting team develops comprehensive modernization roadmaps by analyzing your existing architecture and aligning it with industry best practices. We transform legacy applications through proven modernization approaches including replatforming, refactoring, and cloud migration for legacy applications.",
+        "With decades of experience providing end-to-end legacy application modernization solutions across diverse industries, we deliver tangible benefits through strategic system upgrades, cloud adoption, API integration, microservices architecture, enhanced security, and optimized performance. Our legacy software transformation expertise helps organizations reduce technical debt while preserving critical business functionality.",
+        "As a trusted legacy system integration and modernization partner, we take a systematic approach that addresses immediate technical challenges and also ensures your applications remain adaptable and scalable for years to come. Our custom legacy application upgrade services are designed to enhance business agility while minimizing disruption to your operations."
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "How to become digital-first for customer service ",
+      "description": "In today's rapidly evolving digital landscape, businesses are challenged to meet the expectations of customers who seek seamless, convenient, and personalized experiences.",
+      "button": "Read the report",
+      "path": "/report/how-to-become-digital-first-for-customer-service",
+      "img": "/media/images/capabilities-detail/digital-exp/how-to-become-digital-first-for-customer-service-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Experience the future of digital innovation today.",
+      "link": "Partner with us"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/rohit.webp",
+      "alt": "ceo",
+      "description": "As a visionary behind digital transformation, I envision a future where organizations harness the full potential of technology to revolutionize their operations and deliver exceptional customer experiences. Let's embark on a journey of transformation together and unlock new opportunities for your business. ",
+      "leadersName": "- Rohit Purohit"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Empowering indie filmmakers worldwide with its innovative OTT platform, revolutionizing film distribution and fostering industry equality.",
+          "subTitle": "Empowering independent filmmakers through innovative OTT platform",
+          "img": "/media/images/case-study/abc-talkies.webp",
+          "path": "/case-studies/abc-talkies"
+        },
+        {
+          "title": "A simple, and safe platform, that allows users to save money by trading items they no longer need for other's items and services.",
+          "subTitle": "A mobile application for trading, swapping & bartering.",
+          "img": "/media/images/case-study/alkmy.webp",
+          "path": "/case-studies/alkmy"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Legacy Application Modernization Company",
+      "description": "Our generative AI development company offers a complete suite of services designed to transform your business through artificial intelligence. From strategy to implementation, we deliver innovative solutions customized to your  unique needs.",
+      "tabs": [
+        {
+          "tabTitle": "Assessment and Strategy Planning",
+          "title": "Assessment and Strategy Planning",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-strategy.webp",
+              "alt": "card-1",
+              "title": "Assessment and Strategy Planning",
+              "description": "As expert providers of legacy system modernization services, we conduct comprehensive assessments of your existing systems to identify technical debt, security vulnerabilities, and performance bottlenecks. Our consultants develop detailed modernization strategies that align with your business objectives while minimizing risks and operational disruptions.",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        },
+        {
+          "tabTitle": "Cloud Migration and Integration",
+          "title": "Cloud Migration and Integration",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/generative-ai.webp",
+              "alt": "card-1",
+              "title": "Cloud Migration and Integration",
+              "description": "Our legacy application modernization solutions include end-to-end cloud migration services. We evaluate your applications for cloud readiness, select the optimal migration approach (rehost, replatform, or refactor), and execute the transition while ensuring seamless integration with your existing systems. Our expertise in cloud migration for legacy applications ensures enhanced scalability and cost optimization.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        },
+        {
+          "tabTitle": "Architecture Modernization",
+          "title": "Architecture Modernization",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/custom-ai-models.webp",
+              "alt": "card-1",
+              "title": "Architecture Modernization",
+              "description": "We transform monolithic systems into modern, microservices-based architectures. Our custom legacy application upgrade services include API development, database modernization, and code refactoring to improve system flexibility and maintainability while preserving critical business logic.",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        },
+        {
+          "tabTitle": "Application Security Enhancement",
+          "title": "Application Security Enhancement",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Application Security Enhancement",
+              "description": "Our IT modernization consulting services prioritize security in every modernization initiative. We implement robust security measures, update authentication systems, encrypt sensitive data, and ensure compliance with industry regulations to protect your modernized applications from evolving threats.",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        },
+        {
+          "tabTitle": "Performance Optimization",
+          "title": "Performance Optimization",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Performance Optimization",
+              "description": "Using advanced tools and methodologies, we optimize your legacy applications for improved speed, reliability, and user experience. Our legacy software transformation approach includes code optimization, database tuning, and infrastructure updates to enhance overall system performance.",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        },
+        {
+          "tabTitle": "Continuous Maintenance and Support",
+          "title": "Continuous Maintenance and Support",
+          "details": {
+            "blockTitle": "Transform Your Legacy Systems with Our Expert Solutions",
+            "card": {
+              "img": "/media/images/capabilities-detail/ai-offering/ai-native-applications.webp",
+              "alt": "card-1",
+              "title": "Continuous Maintenance and Support",
+              "description": "We provide ongoing support and maintenance services to ensure your modernized applications remain efficient and up-to-date. Our team monitors system performance, implements updates, and provides rapid response to any issues, ensuring maximum uptime and optimal functionality.",
+              "buttonPath": "/",
+              "popupTitle": "Transform Your Legacy Systems with Our Expert Solutions"
+            }
+          }
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "SoReal",
+          "title": "Elevating buying experience for real estate properties.",
+          "img": "/media/images/case-study/soreal.webp"
+        },
+        {
+          "title": "Cue in audience with your content at scale.",
+          "subTitle": "Cuenect",
+          "img": "/media/images/case-study/cuenect.webp"
+        },
+        {
+          "title": "Elevate Your Digital Assets with Seamless Management and Intuitive Design.",
+          "subTitle": "DAM - Fotoware",
+          "img": "/media/images/projects/dam-fotoware.webp"
+        },
+        {
+          "title": "A SaaS Platform Offering Seamless Ticket Sales, Robust Analytics, and Mobile Integration for Businesses.",
+          "subTitle": "Everyticket",
+          "img": "/media/images/projects/everyticket.webp"
+        },
+        {
+          "title": "Security and reliability are paramount when it comes to handling sensitive documents, and EveryCRED delivers on both fronts flawlessly.",
+          "subTitle": "EveryCRED",
+          "img": "/media/images/projects/everycred.webp"
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "How custom AI solutions can turn out to be a game-changer",
+      "content": {
+        "first": "Elevate",
+        "second": "",
+        "third": "your industry's operations and customer engagement with our custom AI services "
+      },
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "AI-driven personalization and inventory management are reshaping the retail landscape.",
+            "percentage": "85",
+            "sign": "%",
+            "description": "of retailers report that implementing AI into their customer service has significantly enhanced the customer experience, signalling a move towards more personalized and efficient shopping journeys.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "McKinsey & Company"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "AI-driven analytics and automation are redefining content delivery and audience engagement in the media sector.",
+            "percentage": "99.48",
+            "signWord": "USD",
+            "description": "Projected to reach USD 99.48 billion by 2030, the global market for AI in this sector underscores its role in transforming content creation, distribution, and audience engagement within the industry.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research - AI In Media & Entertainment Market Size Report, 2030"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Projected to generate up to $150 billion in annual savings for the US economy by enhancing care precision and streamlining processes.",
+            "percentage": "90",
+            "sign": "%",
+            "description": "of healthcare leaders believe AI initiatives are crucial for maintaining competitive market positions",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Accenture & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "AI integration has resulted in a 20% reduction in production costs while increasing productivity and equipment uptime.",
+            "percentage": "93",
+            "sign": "%",
+            "description": "of companies believe AI will be a pivotal technology to drive growth and innovation in the sector",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "PwC & Deloitte"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "e-learning market is expected to reach USD 32.27 billion by 2030, where AI is making learning more adaptive and accessible.",
+            "percentage": "30",
+            "sign": "%",
+            "description": "of institutions and EdTech companies in the sector are actively engaging with AI through implementation or pilot testing, demonstrating a growing interest in AI adoption.",
+            "button": "Learn more",
+            "link": "/",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Grand view research and HolonIQ"
+          }
+        }
+      ]
+    },
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for Successful Legacy Application Modernization",
+      "description": "As experienced providers of legacy system modernization services, we follow a comprehensive roadmap that ensures successful transformation of your legacy systems using modern technologies, cloud platforms, and best practices.",
+      "storyCards": [
+        {
+          "title": "Our legacy application modernization solutions begin with a thorough evaluation of your existing systems to determine the best modernization approach.",
+          "subTitle": "Assessment & Analysis",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Analyze current system architecture",
+            "Identify technical debt and risks",
+            "Assess business impact and ROI"
+          ]
+        },
+        {
+          "title": "Our IT modernization consulting team creates a detailed modernization strategy that aligns with your business objectives and technical requirements.",
+          "subTitle": "Strategy Development",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Define modernization goals",
+            "Select appropriate modernization approach",
+            "Create risk mitigation plans"
+          ]
+        },
+        {
+          "title": "We design the target architecture that will support your modernized applications while ensuring scalability and maintainability.",
+          "subTitle": "Architecture Planning ",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Design modern system architecture",
+            "Plan integration strategies",
+            "Define technology stack"
+          ]
+        },
+        {
+          "title": "Our legacy software transformation experts implement the chosen modernization approach, whether it's rehosting, refactoring, or complete rebuilding.",
+          "subTitle": "Modernization Execution",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Execute modernization strategy",
+            "Implement new technologies",
+            "Ensure data integrity during transition"
+          ]
+        },
+        {
+          "title": "Comprehensive testing ensures your modernized applications meet all functional and performance requirements.",
+          "subTitle": "Testing & Validation",
+          "img": "/media/images/projects/transforming-raw-data.webp",
+          "points": [
+            "Conduct thorough testing",
+            "Validate business functionality",
+            "Perform security assessments"
+          ]
+        },
+        {
+          "title": "Our expertise in cloud migration for legacy applications ensures a smooth transition to modern cloud platforms.",
+          "subTitle": "Cloud Migration",
+          "img": "/media/images/projects/model-selection-and-engineering.webp",
+          "points": [
+            "Execute cloud migration strategy",
+            "Optimize cloud infrastructure",
+            "Ensure seamless integration"
+          ]
+        },
+        {
+          "title": "Our custom legacy application upgrade services include continuous optimization to enhance system performance.",
+          "subTitle": "Performance Optimization",
+          "img": "/media/images/projects/al-model-training.webp",
+          "points": [
+            "Monitor system performance",
+            "Optimize code and databases",
+            "Enhance user experience"
+          ]
+        },
+        {
+          "title": "We provide comprehensive training and ongoing support to ensure successful adoption of modernized systems.",
+          "subTitle": "Training & Support",
+          "img": "/media/images/projects/deployment-and-beyond.webp",
+          "points": [
+            "Train end users",
+            "Document new processes",
+            "Provide continuous support"
+          ]
+        }
+      ]
+    },
+    "clientReview": {
+      "clients": {
+        "logo": "/media/images/palladium.svg",
+        "logoAlt": "palladium",
+        "description": [
+          "“The platform (built by ViitorCloud)  gives control to decision makers by providing actionable insights of real estate contracts and to negotiate renewals or new contracts with higher revenue.​”"
+        ],
+        "position": "CEO",
+        "address": "The Palladium Group, India",
+        "imageSrc": "/media/images/voice-of-client.webp",
+        "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​"
+      }
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Legacy Application Modernization Solutions",
+      "tabs": [
+        {
+          "tabTitle": "Banking & Financial Services",
+          "title": "Banking & Financial Services",
+          "icon": "img",
+          "description": [
+            {
+              "paragraph": "As experts in legacy system modernization services, we help financial institutions modernize their core banking systems and critical applications. We provide:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "By modernizing core banking systems, banks can reduce operational costs by up to 25%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Core banking system modernization"
+              },
+              {
+                "title": "Legacy mainframe modernization"
+              },
+              {
+                "title": "Regulatory compliance updates"
+              },
+              {
+                "title": "Digital banking platform integration"
+              },
+              {
+                "title": "Payment system modernization"
+              },
+              {
+                "title": "Security enhancement"
+              },
+              {
+                "title": "Cloud migration for legacy applications"
+              },
+              {
+                "title": "API-based integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Insurance",
+          "title": "Insurance",
+          "description": [
+            {
+              "paragraph": "Our legacy application modernization solutions help insurance companies transform their legacy systems to meet modern customer expectations. We offer:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Insurance companies can reduce claims processing time by 50% through modernization",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Policy management system modernization"
+              },
+              {
+                "title": "Claims processing modernization"
+              },
+              {
+                "title": "Legacy system integration"
+              },
+              {
+                "title": "Cloud-based insurance platforms"
+              },
+              {
+                "title": "Customer portal modernization"
+              },
+              {
+                "title": "Data migration and integration"
+              },
+              {
+                "title": "Digital workflow implementation"
+              },
+              {
+                "title": "Real-time analytics integration"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "description": [
+            {
+              "paragraph": "We provide custom legacy application upgrade services to help manufacturers modernize their operational systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Modern manufacturing systems can improve operational efficiency by up to 20%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "ERP system modernization"
+              },
+              {
+                "title": "Production planning system updates"
+              },
+              {
+                "title": "Supply chain application modernization"
+              },
+              {
+                "title": "Quality management system integration"
+              },
+              {
+                "title": "IoT platform integration"
+              },
+              {
+                "title": "Inventory management modernization"
+              },
+              {
+                "title": "Shop floor system upgrades"
+              },
+              {
+                "title": "Predictive maintenance implementation"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "description": [
+            {
+              "paragraph": "Our IT modernization consulting services help healthcare organizations transform their legacy applications while ensuring compliance:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Legacy system modernization can reduce healthcare IT costs by 30%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "EHR system modernization"
+              },
+              {
+                "title": "Patient management system updates"
+              },
+              {
+                "title": "Healthcare data integration"
+              },
+              {
+                "title": "Compliance and security updates"
+              },
+              {
+                "title": "Telemedicine platform integration"
+              },
+              {
+                "title": "Laboratory system modernization"
+              },
+              {
+                "title": "Medical billing system updates"
+              },
+              {
+                "title": "Patient portal development"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Retail & E-commerce",
+          "title": "Retail & E-commerce",
+          "description": [
+            {
+              "paragraph": "Our legacy software transformation solutions help retailers modernize their business systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Modern retail systems can improve inventory accuracy by up to 99%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "POS system modernization"
+              },
+              {
+                "title": "Inventory management updates"
+              },
+              {
+                "title": "E-commerce platform integration"
+              },
+              {
+                "title": "Customer loyalty system upgrades"
+              },
+              {
+                "title": "Order management modernization"
+              },
+              {
+                "title": "Supply chain system integration"
+              },
+              {
+                "title": "Payment system updates"
+              },
+              {
+                "title": "Omnichannel capability enhancement"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Transportation & Logistics",
+          "title": "Transportation & Logistics",
+          "description": [
+            {
+              "paragraph": "We help modernize critical systems in the transportation sector:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Modernized logistics systems can reduce operational costs by 15%",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Fleet management system updates"
+              },
+              {
+                "title": "Routing application modernization"
+              },
+              {
+                "title": "Tracking system integration"
+              },
+              {
+                "title": "Warehouse management updates"
+              },
+              {
+                "title": "Customer portal modernization"
+              },
+              {
+                "title": "Mobile app integration"
+              },
+              {
+                "title": "Real-time analytics implementation"
+              },
+              {
+                "title": "Documentation system upgrades"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Government & Public Sector",
+          "title": "Government & Public Sector",
+          "description": [
+            {
+              "paragraph": "Our legacy application modernization solutions help government agencies transform their aging systems:"
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Government agencies can save up to 40% in IT costs through modernization",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/ai-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Citizen service portal modernization"
+              },
+              {
+                "title": "Document management system updates"
+              },
+              {
+                "title": "Tax processing system modernization"
+              },
+              {
+                "title": "Public safety system integration"
+              },
+              {
+                "title": "Benefits management system updates"
+              },
+              {
+                "title": "Regulatory compliance updates"
+              },
+              {
+                "title": "Data security enhancement"
+              },
+              {
+                "title": "Cloud migration services"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Technology Partners",
+      "content": "At ViitorCloud, we collaborate with leading technology providers and cloud platforms to deliver comprehensive legacy application modernization solutions. Our strategic partnerships enable us to offer cutting-edge modernization tools, cloud migration expertise, and enterprise-grade solutions that ensure successful digital transformation of your legacy systems.",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Legacy Systems We Modernize:",
+      "platforms": [
+        {
+          "title": "Legacy Languages:",
+          "logos": [
+            {
+              "name": "COBOL"
+            },
+            {
+              "name": "Fortran"
+            },
+            {
+              "name": "Visual Basic"
+            },
+            {
+              "name": "Pascal"
+            },
+            {
+              "name": "RPG"
+            },
+            {
+              "name": "PL/I"
+            },
+            {
+              "name": "PowerBuilder"
+            },
+            {
+              "name": "Delphi"
+            }
+          ]
+        },
+        {
+          "title": "Legacy Platforms & Databases:",
+          "logos": [
+            {
+              "name": "Mainframe Systems"
+            },
+            {
+              "name": "AS/400"
+            },
+            {
+              "name": "Oracle Forms"
+            },
+            {
+              "name": "Informix"
+            },
+            {
+              "name": "DB2"
+            },
+            {
+              "name": "FoxPro"
+            },
+            {
+              "name": "Sybase"
+            },
+            {
+              "name": "Progress DB"
+            }
+          ]
+        },
+        {
+          "title": "Cloud Platforms:",
+          "logos": [
+            {
+              "name": "AWS"
+            },
+            {
+              "name": "Microsoft Azure"
+            },
+            {
+              "name": "Google Cloud"
+            },
+            {
+              "name": "IBM Cloud"
+            },
+            {
+              "name": "Oracle Cloud"
+            }
+          ]
+        },
+        {
+          "title": "Modern Languages & Frameworks:",
+          "logos": [
+            {
+              "name": "Java/Spring Boot"
+            },
+            {
+              "name": "Python/Django"
+            },
+            {
+              "name": "Node.js/Express"
+            },
+            {
+              "name": ".NET Core"
+            },
+            {
+              "name": "React"
+            },
+            {
+              "name": "Angular"
+            },
+            {
+              "name": "Vue.js"
+            },
+            {
+              "name": "Microservices Architecture"
+            }
+          ]
+        },
+        {
+          "title": "Modern Databases:",
+          "logos": [
+            {
+              "name": "PostgreSQL"
+            },
+            {
+              "name": "MongoDB"
+            },
+
+            {
+              "name": "MySQL"
+            },
+            {
+              "name": "Redis"
+            },
+            {
+              "name": "Cassandra"
+            },
+            {
+              "name": "Amazon DynamoDB"
+            },
+            {
+              "name": "Azure Cosmos DB"
+            }
+          ]
+        },
+        {
+          "title": "Modernization Tools & Technologies:",
+          "logos": [
+            {
+              "name": "Docker"
+            },
+            {
+              "name": "Kubernetes"
+            },
+
+            {
+              "name": "Jenkins"
+            },
+            {
+              "name": "Terraform"
+            },
+            {
+              "name": "Azure DevOps"
+            },
+            {
+              "name": "AWS Migration Tools"
+            },
+            {
+              "name": "Cloud Native Tools"
+            },
+            {
+              "name": "API Integration Tools"
+            }
+          ]
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing the user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven. ",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How augmented reality is reshaping our world",
+          "description": "The Augmented Reality start-ups are projected to touch more than a billion in a few years.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/07/How-Augmented-Reality-is-Reshaping-Our-World.webp",
+          "path": "https://viitorcloud.com/blog/complete-guide-to-augmented-reality/",
+          "label": "Read more",
+          "imgAlt": "How Augmented Reality is Reshaping Our World"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Immersive technology solution: The future of business?",
+          "description": "These technologies are blurring the lines between physical reality and virtual reality",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/20123145/Immersive-Technology-Solution.webp",
+          "path": "https://viitorcloud.com/blog/3d-immersive-technology-solution/",
+          "label": "Read more",
+          "imgAlt": "Immersive Technology Solution: The Future of Business?"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Role of AI in creating immersive and engaging video games.",
+          "description": "Find how technology companies are harnessing the potential of AI in video games to deliver more immersive experiences to their users.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Harness the power of analytics to unlock actionable insights and drive strategic decisions. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Modernize your legacy applications with our expertise",
+          "link": {
+            "name": "Get Started",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to future-proof your business systems with proven modernization solutions?",
+          "link": {
+            "name": "Schedule a Consultation",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our Legacy application moderization expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our Legacy application moderization expert"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is legacy application modernization and why is it critical for businesses?",
+          "content": "Legacy application modernization involves transforming outdated software systems into modern, efficient solutions that meet current business needs. This process is crucial as outdated systems can significantly impact business performance through increased maintenance costs, security risks, and reduced operational efficiency, making it essential for companies looking to maintain competitiveness in today's digital landscape.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What are the key benefits of modernizing legacy systems?",
+          "content": "Modernizing legacy systems delivers significant advantages including enhanced security, improved performance, and reduced maintenance costs. Organizations can expect better scalability, increased business agility, and seamless integration with modern technologies, ultimately leading to improved customer experience and operational efficiency.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How do I know if my business needs legacy system modernization services?",
+          "content": "Organizations can identify the need for modernization when their current systems show signs of high maintenance costs, security vulnerabilities, poor performance, or integration difficulties with newer technologies. If your system lacks vendor support, causes frequent errors, or struggles to meet current business requirements, it's time to consider legacy system modernization services.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What approaches are available for legacy application modernization?",
+          "content": "Legacy application modernization offers various approaches including rehosting, replatforming, refactoring, and complete system replacement. The choice depends on factors such as business objectives, technical requirements, and resource availability, with each approach offering different levels of transformation and modernization benefits.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can professional IT modernization consulting services help with the transformation process?",
+          "content": "Professional IT modernization consulting services provide expert guidance throughout the transformation journey, from initial assessment to implementation and support. These services help organizations minimize risks, optimize resources, and ensure successful modernization while maintaining business continuity and achieving desired outcomes.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    },
+    "footerText": "Transform today, Lead tomorrow - Dive into the world of AI with ViitorCloud and unlock a future where your business sets the benchmarks."
+  }
+}

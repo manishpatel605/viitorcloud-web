@@ -1,0 +1,229 @@
+{
+  "head": {
+    "title": "CSCL | ViitorCloud",
+    "content": "Explore CSCL’s interactive water management screens at Coimbatore Smart City, engaging visitors in games, quizzes, and learning on sustainable water use.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "CSCL | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Explore CSCL’s interactive water management screens at Coimbatore Smart City, engaging visitors in games, quizzes, and learning on sustainable water use.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "CSCL | ViitorCloud",
+    "twitterDescription": "Explore CSCL’s interactive water management screens at Coimbatore Smart City, engaging visitors in games, quizzes, and learning on sustainable water use."
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "CSCL - Interactive Water Management Experience in Coimbatore ",
+      "bgImage": "/media/images/case-study/cscl.webp",
+      "bgImageMobile": "/media/images/case-study/cscl.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Coimbatore Smart City Experience Center features an engaging and educational interactive experience focusing on water management. The project consists of eight distinct screens, each displaying a small application centered on different aspects of water management, such as natural water resources, average consumption, city water bodies, seasonal variations, and water treatment. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description":"The experience is designed to educate visitors through quizzes, games, and interactive animations, making the learning process fun and informative. The ultimate goal is to promote awareness of water conservation and sustainable water use in Coimbatore. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "To create an interactive and engaging experience for visitors at the Coimbatore Smart City Experience Center, focused on educating the public about the importance of water management and encouraging sustainable practices within the city. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary challenge was developing a collection of interactive experiences that could accommodate multiple visitors at the same time while educating them on Coimbatore’s water management efforts. The system needed to support knowledge-gaining activities in an engaging way and raise awareness of the Smart City mission."
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "We approached the project with a focus on delivering a seamless user experience across 55\" touch-based LED screens. Key features of our solution included: ",
+              "points": [
+                {
+                  "title": "Simple UX: ",
+                  "description": "Designed specifically for touch-based screens, ensuring smooth navigation and interaction for all visitors."
+                },
+                {
+                  "title": "Lightweight Applications: ",
+                  "description": " Optimized to run efficiently on basic computer systems."
+                },
+                {
+                  "title": "Interactive Animations and Quizzes:  ",
+                  "description": " Engaged visitors with quizzes and visually stimulating animations to keep them interested."
+                },
+                {
+                  "title": "Special Effects (SFX): ",
+                  "description": " Added sound effects for a more immersive experience."
+                },
+                {
+                  "title": "Water Usage Calculator: ",
+                  "description": " Allowed visitors to calculate average water usage for individual families."
+                },
+                {
+                  "title": "Puzzles and Games: ",
+                  "description": " Used interactive puzzles to make learning about water management fun and educational."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Coimbatore Smart City Limited (CSCL), a public incorporated company, is responsible for initiatives under the Smart City Mission. This interactive water management project is part of their broader effort to improve infrastructure and sustainability in Coimbatore. CSCL focuses on providing innovative and engaging ways to educate the public on water conservation and management. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Interactive Water Management Experience adds significant value to Coimbatore’s water conservation efforts by:",
+              "points": [
+                {
+                  "title": "Raising Awareness: ",
+                  "description": " Visitors leave with a deeper understanding of the importance of water conservation and management."
+                },
+                {
+                  "title": "Fun Learning: ",
+                  "description": " The interactive experience makes learning about water management enjoyable and accessible to all visitors."
+                },
+                {
+                  "title": "City-Wide Contribution: ",
+                  "description": " The project is a key element in Coimbatore's broader mission to promote sustainable water use and conservation practices among its residents."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Unity"
+                },
+                { "title": "Interactive Elements: ", "description": " Quizzes, animations, puzzles, SFX" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Interactive Water Management Experience has been well-received by visitors at the Coimbatore Smart City Experience Center, effectively raising awareness about water management and conservation. Key results include:",
+              "points": [
+                {
+                  "title": "Increased Engagement: ",
+                  "description": " The interactive screens draw in visitors and encourage active participation in learning about water management."
+                },
+                {
+                  "title": "Enhanced Understanding: ",
+                  "description": "  Visitors leave with a clear understanding of Coimbatore’s water resources, treatment processes, and ways they can contribute to sustainable water usage."
+                },
+                {
+                  "title": "Popular Attraction: ",
+                  "description": " The experience has become a popular element at the Smart City Experience Center, contributing to the city’s overall water conservation efforts."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The CSCL Interactive Water Management Experience successfully combines education and engagement, offering an innovative way to promote water conservation in Coimbatore. By delivering interactive screens with quizzes, games, and calculators, ViitorCloud has helped CSCL create a platform that informs visitors and fosters sustainable practices. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Desktop Application Development " },
+            { "title": " UI/UX Design  " },
+            { "title": " Technology Consulting " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Public Sector " }]
+        }
+      ]
+    }
+  }
+}

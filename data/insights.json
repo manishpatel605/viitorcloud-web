@@ -1,0 +1,264 @@
+{
+  "head": {
+    "title": "Insights: Where Knowledge Meets Innovation",
+    "content": "Level up your understanding with us - ViitorCloud's insights unfold compelling case studies, white papers, captivating blogs, and client success stories.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/insights",
+    "ogTitle": "Insights: Where Knowledge Meets Innovation",
+    "ogUrl": "https://viitorcloud.com/insights",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Level up your understanding with us - ViitorCloud's insights unfold compelling case studies, white papers, captivating blogs, and client success stories.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Insights: Where Knowledge Meets Innovation",
+    "twitterDescription": "Level up your understanding with us - ViitorCloud's insights unfold compelling case studies, white papers, captivating blogs, and client success stories.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Insights: Where Knowledge Meets Innovation",
+      "ratingValue": "4.8",
+      "ratingCount": 1048
+    },
+    "hero": {
+      "title": "Explore Insights that are shaping the future ",
+      "description": "We believe the exchange of knowledge fuels collective growth.",
+      "videoPath": "/media/video/insights-video-banner.mp4",
+      "mobileVideoPath": "/media/video/insights-banner-video-mobile.mp4",
+      "bgImage": "/media/images/insights/new-banner.webp",
+      "bgImageMobile": "/media/images/insights/new-banner-m.webp",
+      "buttonLabelSecond": {
+        "buttonLabel": "Talk to Expert",
+        "buttonPath": "/contact-us",
+        "smallTitle": "Have a query, an idea, or just want to connect? We’re all ears!",
+        "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+      },
+      "buttonImg": "/media/images/scroll-icon.svg"
+    },
+    "industriesExpertise": {
+      "industriesExpertiseTitle": {
+        "first": "Industry Expertise Of ",
+        "second": "Our Ar/Vr Developer"
+      },
+      "tabs": [
+        {
+          "tabTitle": "+ Topic",
+          "catList": [
+            { "name": "Artificial Intelligence" },
+            { "name": "Digital Transformation" },
+            { "name": "Digital Experiences" },
+            { "name": "Metaverse" },
+            { "name": "Technology consulting" }
+          ]
+        },
+        {
+          "tabTitle": "+ Industry",
+          "catList": [
+            { "name": "Information Technology" },
+            { "name": "Logistics" },
+            { "name": "Energy and Utilities" },
+            { "name": "Real Estate" },
+            { "name": "Public Sector" },
+            { "name": "Media and Entertainment" },
+            { "name": "Travel and Hospitality" },
+            { "name": "Art and Culture" }
+          ]
+        },
+        {
+          "tabTitle": "+ Content Type",
+          "catList": [{ "name": "Blog" }, { "name": "Case Study" }]
+        }
+      ]
+    },
+    "innovateSection": {
+      "title": "Featured Insights",
+      "storyCards": [
+        {
+          "title": "The Impact of AI on Different Industries",
+          "subTitle": "Reports",
+          "img": "/media/images/whitepaper/whitepaper.webp",
+          "path": "/report/the-impact-of-ai-on-different-industries"
+        },
+        {
+          "title": "A CEO's perspective on overcoming digital transformation barriers",
+          "subTitle": "Points of view",
+          "img": "/media/images/pov/a-ceos-perspective-on-overcoming-digital-transformation-barriers/banner.webp",
+          "path": "https://viitorcloud.com/pov/overcoming-digital-transformation-barriers"
+        },
+        {
+          "title": "Collaboration between ai and human values goes a long way",
+          "subTitle": "Blog",
+          "img": "/media/images/blog/collaboration-between-aI-and-human-values.webp",
+          "path": "https://viitorcloud.com/blog"
+        },
+        {
+          "title": "G20 Khajuraho holographic experience",
+          "subTitle": "Case study",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "https://viitorcloud.com/case-studies/g20-khajuraho"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Artificial Intelligence",
+            "Blog",
+            "Information Technology"
+          ],
+          "title": "Why are Ethics in Artificial Intelligence Required for Maintaining Balance?",
+          "description": "Ethics in Artificial Intelligence demand careful consideration to maintain boundaries and responsibilities of AI development and deployment.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/12/How-Ethics-in-Artificial-Intelligence-Maintain-the-Balance.webp",
+          "path": "https://viitorcloud.com/blog/ethics-in-artificial-intelligence/",
+          "label": "Deep Dive",
+          "imgAlt": "Ethics in Artificial Intelligence"
+        },
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Artificial Intelligence",
+            "Blog",
+            "Information Technology"
+          ],
+          "title": "Collaboration between AI and Human Values goes a long way",
+          "description": "The future of AI and human values holds exciting prospects, and it is our collective responsibility to shape it in a way that benefits everyone.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/Collaboration-between-AI-and-Human-Values.webp",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/",
+          "label": "Deep Dive",
+          "imgAlt": "Collaboration between AI and Human Values"
+        },
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Artificial Intelligence",
+            "Technology Consulting",
+            "Blog",
+            "Information Technology"
+          ],
+          "title": "How AI in Cybersecurity Helps Companies Protect Digital Assets",
+          "description": "AI in cybersecurity is revolutionizing the way tech companies protect themselves from cyber threats. Learn how AI is used to safeguard your valuable data.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/06142301/How-AI-in-Cybersecurity-Helps-Companies.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-cybersecurity-help-companies/",
+          "label": "Deep Dive",
+          "imgAlt": "AI in Cybersecurity"
+        },
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Artificial Intelligence",
+            "Blog",
+            "Information Technology"
+          ],
+          "title": "How Humans Perceive and Interact with Artificial Intelligence",
+          "description": "Understand the Mindset Behind human’s Interaction with Artificial Intelligence for Enriched Experiences and understand the psychology of AI.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/02173959/How-Human-Psychology-Interacts-with-Artificial-Intelligence.webp",
+          "path": "https://viitorcloud.com/blog/how-human-psychology-interacts-with-artificial-intelligence/",
+          "label": "Deep Dive",
+          "imgAlt": "How Humans Perceive and Interact with Artificial Intelligence"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Digital Experiences", "Blog", "Real Estate"],
+          "title": "How Immersive Technologies Can Save Real Estate During the Present Crisis?",
+          "description": "Learn how Immersive Technologies in Real Estate can save time and money and deliver an engaging experience in today’s digital World.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/08/How-Immersive-Technologies-Can-Save-Real-Estate-During-the-Present-Crisis.webp",
+          "path": "https://viitorcloud.com/blog/immersive-technologies-and-real-estate/",
+          "label": "Deep Dive",
+          "imgAlt": "Immersive Technologies"
+        },
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Digital Experiences",
+            "Blog",
+            "Information Technology",
+            "Media and Entertainment"
+          ],
+          "title": "The Role of AI in Creating More Immersive and Engaging Video Games",
+          "description": "AI in video games is changing the way games are developed and played, creating more immersive gaming experiences for every player.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/11135221/How-AI-in-Video-Games-is-Reshaping-the-Gaming-Industry.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-video-games-is-reshaping-the-gaming-industry/",
+          "label": "Deep Dive",
+          "imgAlt": "Immersive Technologies"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Digital Experiences", "Blog"],
+          "title": "Why Big Brands Need 3D eCommerce Development in 2024?",
+          "description": "3D eCommerce development allows big brands to create immersive and interactive shopping experiences that boost sales and stay ahead of the competition.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/23172815/Why-Big-Brands-Need-3D-eCommerce-Development.webp",
+          "path": "https://viitorcloud.com/blog/why-big-brands-need-3d-ecommerce-development/",
+          "label": "Deep Dive",
+          "imgAlt": "3D eCommerce Development"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Digital Experiences", "Blog", "Real Estate"],
+          "title": "How Real Estate 3D Rendering Development is a Game Changer",
+          "description": "Real Estate 3D rendering developments allow marketers to showcase properties through immersive and interactive visualizations for marketing and sales.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/12/How-Real-Estate-3D-Rendering-Development-is-a-Game-Changer.webp",
+          "path": "https://viitorcloud.com/blog/real-estate-3d-rendering-development/",
+          "label": "Deep Dive",
+          "imgAlt": "Real Estate 3D Rendering Development"
+        },
+        {
+          "subTitle": "Blog",
+          "category": [
+            "Digital Transformation",
+            "Blog",
+            "Information Technology"
+          ],
+          "title": "How Can Blockchain Consulting Services Enhance Your Business Performance?",
+          "description": "Learn how blockchain consulting services can help your business improve performance, streamline operations, and enhance security.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/07/Blockchain-Consulting-Services.webp",
+          "path": "https://viitorcloud.com/blog/blockchain-consulting-for-business/",
+          "label": "Deep Dive",
+          "imgAlt": "Blockchain Consulting Services"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Digital Transformation", "Blog"],
+          "title": "Top Blockchain Trends That Will Impact Your Business in 2024",
+          "description": "Blockchain has had a revolutionary impact on almost every industry in the past year. Know Top Blockchain Trends in 2024",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/09/Top-Blockchain-Trends-That-Will-Impact-Your-Business.webp",
+          "path": "https://viitorcloud.com/blog/top-blockchain-trends-for-business/",
+          "label": "Deep Dive",
+          "imgAlt": "Blockchain Trends"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Digital Transformation", "Blog"],
+          "title": "Five Ways Blockchain Can Transform Traditional Business",
+          "description": "Blockchain is currently the new buzzword in the field of technology. Five Ways Blockchain Can Transform Traditional Business",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/11/Blockchain-Can-Transform-Traditional-Business.webp",
+          "path": "https://viitorcloud.com/blog/blockchain-transform-traditional-business/",
+          "label": "Deep Dive",
+          "imgAlt": "Blockchain business Services"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Metaverse", "Blog", "Information Technology"],
+          "title": "A Few Ways How The Metaverse Will Change Your Life",
+          "description": "Metaverse is going to change the whole digital world within a few years. Metaverse is a digital world to interact with each one.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/02/Few-Ways-How-The-Metaverse-Will-Change-Your-Life.webp",
+          "path": "https://viitorcloud.com/blog/how-metaverse-will-change-life/",
+          "label": "Deep Dive",
+          "imgAlt": "Metaverse Will Change Your Life"
+        },
+        {
+          "subTitle": "Blog",
+          "category": ["Metaverse", "Blog"],
+          "title": "Understanding The Metaverse Through Real World Example",
+          "description": "Metaverse is a virtual world where we can perform all activities virtually from our home. Metaverse is a new trend in the digital world.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2022/03/Understanding-The-Metaverse-Through-Real-World-Example.webp",
+          "path": "https://viitorcloud.com/blog/understanding-metaverse/",
+          "label": "Deep Dive",
+          "imgAlt": "Metaverse Real World Example"
+        }
+      ]
+    },
+    "footerText": "We are here to turn your visions into reality—get in touch and let's create the future together!"
+  }
+}

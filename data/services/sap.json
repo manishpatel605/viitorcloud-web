@@ -1,0 +1,386 @@
+{
+  "head": {
+    "title": "SAP Development | SAP Consulting Services",
+    "content": "ViitorCloud is one of the best SAP development companywhich provides best SAP software &amp; SAP Consultingservices. Hire SAP developers for your project today!",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/sap",
+    "canonicalLink": "https://viitorcloud.com/sap",
+    "ogTitle": "SAP Development | SAP Consulting Services",
+    "ogUrl": "https://viitorcloud.com/sap",
+    "ogDescription": "ViitorCloud is one of the best SAP development companywhich provides best SAP software &amp; SAP Consultingservices. Hire SAP developers for your project today!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "SAP Development | SAP Consulting Services",
+    "twitterDescription": "ViitorCloud is one of the best SAP development companywhich provides best SAP software &amp; SAP Consultingservices. Hire SAP developers for your project today!"
+  },
+  "body": {
+    "schema": {
+      "name": "SAP Development | SAP Consulting Services",
+      "ratingValue": "4.6",
+      "ratingCount": 900
+    },
+    "hero": {
+      "title": {
+        "first": "Sap",
+        "second": "Consulting Service"
+      },
+      "headingTop": "COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Re-invent business processes, boost productivity, enhance collaboration and transform workflows with SAP driven solutions.",
+      "description": "",
+      "iconList": [
+        {
+          "icon": "JavaDevelopment",
+          "label": "Java Development",
+          "link": "/services/java"
+        },
+        {
+          "icon": "Sap",
+          "label": "Sap Development",
+          "link": "/services/sap"
+        },
+        {
+          "icon": "AiMiDevelopment",
+          "label": "Ai Mi  Development"
+        },
+        {
+          "icon": "BlockChainDevelopment",
+          "label": "Blockchain Customization",
+          "link": "/services/blockchain"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Sap",
+        "second": "Development Service"
+      },
+      "content": [
+        "Re-invent business processes, boost productivity, enhance collaboration and transform workflows with SAP driven solutions.",
+        "SAP, undoubtedly is one of the leading ERP solutions being used by enterprises across the globe. Scalability, real-time analytics, lower cost of ownership, cloud capabilities and seamless implementation are amongst the most vital aspects that make SAP one of the most in-demand Enterprise Resource Planning solutions.",
+        "Today, when every business is emphasizing on digitally transforming itself, they need a robust solution that can streamline the business processes across the organization, and what else can do it better than SAP. Moreover, it enables tailored solutions for every business depending on its size and niche.",
+        "Every organization that is seeking flexibility and ease-of-access, needs productivity solutions that can ensure utmost security as well. SAP comes equipped with features and expertise capable of significantly lowering down the number of cyber threats that your organization is prone to."
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "Why Sap Service",
+        "second": ""
+      },
+      "content": "",
+
+      "serviceBlock": [
+        {
+          "img": "/images/services-inner/sap/icon7.svg",
+          "title": "Business Workflow Optimization"
+        },
+        {
+          "img": "/images/services-inner/sap/icon8.svg",
+          "title": "Cloud Based SAP Solutions"
+        },
+        {
+          "img": "/images/services-inner/sap/icon9.svg",
+          "title": "SAP Enterprise Portal Management"
+        },
+        {
+          "img": "/images/services-inner/sap/icon10.svg",
+          "title": "SAP product Lifecycle Management"
+        },
+        {
+          "img": "/images/services-inner/sap/icon11.svg",
+          "title": "SAP based SCM Solutions"
+        },
+        {
+          "img": "/images/services-inner/sap/icon12.svg",
+          "title": "SAP ABAB Development"
+        },
+        {
+          "img": "/images/services-inner/sap/icon1.svg",
+          "title": "Bespoke SAP Development"
+        },
+        {
+          "img": "/images/services-inner/sap/icon2.svg",
+          "title": "SAP ABAB Application Development"
+        },
+
+        {
+          "img": "/images/services-inner/sap/icon3.svg",
+          "title": "SAP Integration Services"
+        },
+
+        {
+          "img": "/images/services-inner/sap/icon4.svg",
+          "title": "Custom SAP Business Solutions"
+        },
+
+        {
+          "img": "/images/services-inner/sap/icon5.svg",
+          "title": "SAP ABAB Data Migration"
+        },
+        {
+          "img": "/images/services-inner/sap/icon6.svg",
+          "title": "SAP Based Reporting Solutions Development"
+        }
+      ]
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Portfolio Highlights",
+        "second": ""
+      },
+      "button": "ready to get started",
+      "content": "Explore our vast collection of successful projects, showcasing our expertise and innovation. Our technology services are designed to help your business succeed.",
+      "sliderImages": [
+        {
+          "path": "/images/services-inner/sap/SAP-B1.jpg",
+          "name": "sap b1 "
+        },
+        {
+          "path": "/images/services-inner/sap/SAP-Analytics.jpg",
+          "name": "sap analytics"
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "key Benefits of choosing us",
+        "second": ""
+      },
+      "content": "",
+      "benefits": [
+        {
+          "title": "We Offer Flexibility",
+          "content": "We understand that every business and project has its own requisites. So, we offer flexible hiring and engagement models when you hire SAP developer at ViitorCloud."
+        },
+        {
+          "title": "Futuristic Business Solutions",
+          "content": "While developing business solutions we not only consider the requisites of the projects but also ensure that the solutions are scalable, can be evolved and have the potential for feature-enhancement."
+        },
+        {
+          "title": "Client-Centric Services",
+          "content": "We are a client-centric firm and work holistically to offer customized services to each client as per their specific requirements."
+        },
+        {
+          "title": "End-To End Business Solutions",
+          "content": "Our expertise lies in delivering end-to-end SAP based business solutions. We take complete responsibility right from the conceptualization phase, work thoroughly through the development lifecycle and deliver comprehensive solutions."
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated developers today. Lets' start your project with us!",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "img": "/media/images/readytoget.webp"
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "How We Work As An SAP Service Provider",
+        "second": ""
+      },
+      "content": "",
+      "contentList": [
+        "We offer a broad gamut of SAP solutions ranging from SAP system landscape optimization to Enterprise-Grade multi-cloud SAP offerings.",
+        "Our team of experts leverage their experience to accelerate the development and transformation journey for our clients, and deliver business solutions with matchless customer experience.",
+        "We deploy progressive development approach and engage in constant evolution of the business solutions that focus on adding value to the product through every iteration."
+      ]
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Hiring Models for Your Needs",
+          "second": ""
+        },
+        "content": [
+          "Explore our range of hiring models and choose the model that best suits your requirements,",
+          " ensuring flexibility and convenience in building your dream team or executing your project."
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you get a full-time team solely focused on your project, ensuring timely delivery. Paying a monthly fee, you receive transparent costing and a transparent approach, ensuring you pay only for the evaluated work without any hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "When you choose this model, you need to provide us with comprehensive details of your project. Based on it, we will provide a detailed project plan with fixed costing and deadlines. Project-based payments ensure transparency throughout the project, but it isn’t ideal for large-scale projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "If your project strategy, scope, and technology requirements are not yet fixed, choose our hourly pricing model as it provides flexibility for such dynamic development projects. In this model, you need to pay based on the working hours required to complete your project.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the blockchain developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps. We have a dedicated team always ready to assist you in selecting the right Blockchain experts for your project's success.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Our Hiring Process",
+      "subTitle": "Take a look at our simple 4-step process to hire dedicated developers from ViitorCloud. Our hiring process is designed to ensure seamless and efficient collaboration between us and our valued clients. Partner with us and build your dream teach team hassle-free!",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "Initiate communication and we will understand your project needs to align our resources to your vision."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "Select Developers",
+          "step": "2",
+          "content": "Hire best-in-class developers from our talent pool and engage with finest brains."
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "Team integration",
+          "step": "3",
+          "content": "Our developers are now your core team members, taking on assigned tasks and providing daily updates."
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "Team scaling",
+          "step": "4",
+          "content": "We allow you to resize your team as per your project’s needs; you may expand or downsize the team."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Our Related Services",
+      "slideImages": [
+        {
+          "url": "/blockchain",
+          "path": "",
+          "alt": "Blockchain Customization"
+        },
+        {
+          "url": "/sap",
+          "path": "",
+          "alt": "Sap Development"
+        },
+        {
+          "url": "/java",
+          "path": "",
+          "alt": "Java Development"
+        },
+        {
+          "url": "",
+          "path": "",
+          "alt": "Ai Mi  Development"
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How to Patent an Idea for an App? Only Guide You Need to Refer",
+          "subTitle": "13th June, 2023 | By Vishal Rajpurohit",
+          "content": "Slowly and steadily various industries across the globe are planning to leverage Blockchain technology to grow, develop and achieve new business avenues. The blockchain is not that new name in the technology world and in the field of cryptocurrency it has already carved its niche.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/06/How-to-Patent-an-Idea-for-an-App-Inner-image.jpg",
+          "path": "https://viitorcloud.com/blog/how-to-patent-an-idea-for-an-app/"
+        },
+        {
+          "number": "02",
+          "title": "The Changing Face of Mobile App Development",
+          "subTitle": "13th November, 2021 | By Vishal Shukla",
+          "content": "Modern technologies like AI, virtual reality, and IoT have faced many developments and this all results in the changing face of Mobile App Development",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2021/11/The-Changing-Face-of-Mobile-App-Development-Thumbnil.jpg",
+          "path": "https://viitorcloud.com/blog/changing-the-face-of-mobile-app-development/"
+        },
+        {
+          "number": "03",
+          "title": "How Artificial Intelligence Can Support Your Mobile Apps?          ",
+          "subTitle": "October 21, 2020   | By Vishal Shukla",
+          "content": "Find out the benefits and risks of nearshore mobile app development in Mexico, and how to choose the right software development outsourcing partner.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2020/10/AI_472x307-1.jpg",
+          "path": "https://viitorcloud.com/blog/how-artificial-intelligence-can-support-your-mobile-apps/"
+        }
+      ]
+    }
+  }
+}

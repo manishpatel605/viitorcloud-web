@@ -1,0 +1,226 @@
+{
+  "head": {
+    "title": " Support and maintenance | ViitorCloud",
+    "content": "Revolutionize remote support with augmented solutions for virtual guidance and efficient maintenance tasks. Streamline processes and enhance engineering experience",
+    "keywords": "",
+    "canonicalLink": " https://viitorcloud.com/solutions/support-maintenance ",
+    "ogTitle": "Support and maintenance | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/solutions/support-maintenance",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Revolutionize remote support with augmented solutions for virtual guidance and efficient maintenance tasks. Streamline processes and enhance engineering experience",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Support and maintenance | ViitorCloud",
+    "twitterDescription": "Revolutionize remote support with augmented solutions for virtual guidance and efficient maintenance tasks. Streamline processes and enhance engineering experience",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Content Distribution | ViitorCloud",
+      "ratingValue": "4.7",
+      "ratingCount": 1444
+    },
+    "hero": {
+      "title": "System and maintenance",
+      "description": "Virtual guidance through augmented solutions",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/solutions/support-and-maintenance.webp",
+      "bgImageMobile": "/media/images/solutions/support-and-maintenance.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Solutions",
+      "subTitle": "Interactive holograms",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Introduction"
+        },
+        {
+          "path": "#features",
+          "label": "Features"
+        },
+        {
+          "path": "#advantages",
+          "label": "Advantages"
+        },
+        {
+          "path": "#innovation",
+          "label": "Innovation"
+        },
+        {
+          "path": "#solutions",
+          "label": "Solutions"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Revolutionizing Remote Support",
+        "second": ""
+      },
+      "content": [
+        "Augmented reality technology to provide virtual guidance and support for engineers working on remote sites.",
+        "Our innovative solutions eliminate the need for physical travel, saving time, reducing costs, and improving overall efficiency. Streamline support process and minimize downtime by seamlessly connecting engineers with subject matter experts through our augmented solutions."
+      ]
+    },
+    "realLifeApp": {
+      "title": "Real life applications",
+
+      "accordionData": [
+        {
+          "title": "Augmented Support Hub",
+          "content": "Connect engineers with subject matter experts, troubleshooting guides, and real-time augmented reality guidance.",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Remote Maintenance Assistance",
+          "content": "Empower engineers with virtual guidance for accurate and efficient maintenance tasks. ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Augmented Training Simulations",
+          "content": " Remote training through immersive augmented reality simulations for hands-on learning.  ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Enhanced Engineering Experience",
+          "content": "Transform the way engineers access support, training, and documentation with Real Assist's augmented solutions. ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Key Components",
+      "subTitle": "Augmented reality remote guidance feature",
+      "steps": [
+        {
+          "icon": "SolutionsIssuer",
+          "title": "Augmented reality remote assistance",
+          "content": "Virtual guidance for engineers with multi-user support and versatile annotation options. "
+        },
+        {
+          "icon": "SolutionsHolder",
+          "title": "Augmented Support Hub",
+          "content": "Connect engineers with subject matter experts and real-time augmented reality guidance. "
+        },
+        {
+          "icon": "SolutionsVerifier",
+          "title": "Remote Maintenance Assistance",
+          "content": "Empower engineers with virtual guidance for accurate and efficient maintenance tasks. "
+        },
+        {
+          "icon": "SolutionsResolver",
+          "title": "Augmented Training Simulations",
+          "content": "Remote training through immersive augmented reality simulations for hands-on learning. "
+        }
+      ]
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "advantagesSlider": {
+      "title": "Advantages of verifiable credentials",
+      "card": [
+        {
+          "title": "Educational Content Enhancement",
+          "description": "Process lecture notes, identify key concepts, and generate relevant questions and answers for interactive quizzes and study materials. ",
+          "path": "/media/images/solutions/detail/portability.svg"
+        },
+        {
+          "title": "Customer Support Knowledge Base",
+          "description": "Analyze support documents, identify common queries, and generate accurate answers to automate responses and improve customer support. ",
+          "path": "/media/images/solutions/detail/versatility.svg"
+        },
+        {
+          "title": "Legal Document Analysis",
+          "description": "Extract relevant information, identify legal clauses, and generate questions related to legal implications for efficient review and summarization of legal documents.  ",
+          "path": "/media/images/solutions/detail/security.svg"
+        },
+        {
+          "title": "Multilingual Content Understanding",
+          "description": "Extract and analyze content in multiple languages, enabling users to understand and interact with content in their preferred language. ",
+          "path": "/media/images/solutions/detail/security.svg"
+        },
+        {
+          "title": "Social Media Sentiment Analysis",
+          "description": "Perform sentiment analysis on social media comments, categorize them, and generate insights to gauge public sentiment and adjust marketing strategies accordingly. ",
+          "path": "/media/images/solutions/detail/security.svg"
+        }
+      ]
+    },
+    "goals": {
+      "title": "Your challenges are our goals ",
+      "description": "Explore the tailored solutions designed for your industry. Uncover the transformative impact of our services on businesses ",
+      "list": [
+        {
+          "listTitle": "Remote assistance software that can solve any issues with virtual guidance  ",
+          "path": "#realassist"
+        }
+      ],
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "listDetails": [
+        {
+          "id": "realassist",
+          "card": {
+            "listTitle": "Remote assistance software that can solve any issues with virtual guidance ",
+            "img": "/media/images/our-b-7.webp",
+            "alt": "card-1",
+            "title": "Real Assist",
+            "description": "Augmented Reality guidance solution that reduces the unnecessary service visits, reduces the service costs and customers experience. ",
+            "button": "Learn more",
+            "buttonPath": "/"
+          }
+        }
+      ]
+    },
+    "globalEnterprise": {
+      "title": "Trusted by global enterprises",
+      "description": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success.",
+      "logos": [
+        { "imgPath": "/media/images/brands/l-17.svg", "alt": "brand-17" },
+        { "imgPath": "/media/images/brands/l-30.svg", "alt": "brand-30" },
+        { "imgPath": "/media/images/brands/l-14.svg", "alt": "brand-14" },
+        { "imgPath": "/media/images/brands/l-22.svg", "alt": "brand-22" }
+      ]
+    },
+    "exploreSolutions": {
+      "title": "Innovative solutions to grow your business ",
+      "description": "Offering a range of solutions for diverse requirements. ",
+      "card": [
+        {
+          "title": "Interactive Holograms",
+          "description": "Interactive holographic experiences that engage and amaze. ",
+          "img": "/media/images/solutions/verifiable-credentials.webp"
+        },
+        {
+          "title": "Content Distributions",
+          "description": "Reach across multiple platforms through our expert content distribution strategies.  ",
+          "img": "/media/images/solutions/content-distribution.webp"
+        },
+        {
+          "title": "Support and maintenance",
+          "description": "Reliable software support, updates, and bug fixes to ensure seamless operations ",
+          "img": "/media/images/solutions/support-and-maintenance.webp"
+        },
+        {
+          "title": "Customer engagement",
+          "description": "Engage and captivate your audience with interactive content",
+          "img": "/media/images/solutions/customer-engagement.webp"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

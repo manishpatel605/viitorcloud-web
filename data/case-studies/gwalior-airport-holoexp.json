@@ -1,0 +1,236 @@
+{
+  "head": {
+    "title": "Gwalior Airport Holographic Digital Twin Solution | ViitorCloud ",
+    "content": "ViitorCloud’s holographic digital twin for Gwalior Airport allows decision-makers to interactively visualize the master plan, enhancing engagement and insights.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Gwalior Airport Holographic Digital Twin Solution | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "ViitorCloud’s holographic digital twin for Gwalior Airport allows decision-makers to interactively visualize the master plan, enhancing engagement and insights.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Gwalior Airport Holographic Digital Twin Solution | ViitorCloud ",
+    "twitterDescription": "ViitorCloud’s holographic digital twin for Gwalior Airport allows decision-makers to interactively visualize the master plan, enhancing engagement and insights."
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Gwalior Airport HoloExp - Immersive Digital Twin Solution for Gwalior Airport ",
+      "bgImage": "/media/images/case-study/gwalior-airport-holoexp.webp",
+      "bgImageMobile": "/media/images/case-study/gwalior-airport-holoexp.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a state-of-the-art holographic digital twin solution for Gwalior Airport, enabling decision-makers to interactively explore the master plan within a visually striking and immersive holographic environment. This lightweight solution incorporated real-time data feeds, providing a dynamic experience that allowed stakeholders to visualize future project phases and receive up-to-date information. The digital twin was showcased during the foundation stone laying ceremony of the new terminal, attended by high-profile dignitaries, including the Union Home Minister, Chief Minister, and Aviation Minister. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Airports Authority of India (AAI) aimed to find an innovative solution for presenting the future development plans of Gwalior Airport’s new terminal. Key objectives included: ",
+              "points": [
+                {
+                  "title": "Engaging Presentation: ",
+                  "description": "Creating an interactive and visually engaging experience for decision-makers to navigate the master plan." 
+                },
+                {
+                  "title": "owcasing Future Development: ",
+                  "description": "Providing a forward-thinking approach to illustrate the future impact of the airport project. " 
+                },
+                {
+                  "title": "Real-Time Data Integration: ",
+                  "description": " Including real-time data feeds for a dynamic, interactive, and informative presentation." 
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Traditional architectural presentations, such as CAD files, are often outdated and challenging to understand. Common issues included: ",
+              "points": [
+                {
+                  "title": "Large File Sizes: ",
+                  "description": "Complex CAD files can be difficult to load and navigate."
+                },
+                {
+                  "title": "Limited Interactivity: ",
+                  "description": " Standard presentations lack interactivity and real-time data integration. "
+                },
+                {
+                  "title": "Visualization Constraints: ",
+                  "description": " Conventional methods fail to offer an immersive view of the full project impact. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud addressed these challenges with a comprehensive holographic digital twin platform, featuring: ",
+              "points": [
+                {
+                  "title": "Immersive 3D Environment: ",
+                  "description": "Developed a lightweight and visually appealing holographic model, making it easy to interact with and navigate."
+                },
+                {
+                  "title": "Dynamic Visualizations: ",
+                  "description": " Offered interactive walkthroughs of the airport master plan, allowing decision-makers to experience different future phases in an engaging manner. "
+                },
+                {
+                  "title": "Seamless Experience:  ",
+                  "description": " Delivered a solution optimized for quick loading and ease of use, even in a large-scale event setting."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Airports Authority of India (AAI) is a statutory body under the Ministry of Civil Aviation, responsible for managing civil aviation infrastructure in India. AAI oversees the development, maintenance, and modernization of airport facilities and provides air traffic management services across the country. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition  ",
+          "innerDetail": [
+            {
+              "title": "Design and Development ",
+              "description": "ViitorCloud utilized 3D design and Axiom Holographic Technology to create a realistic digital twin of Gwalior Airport, capturing every detail for an immersive experience.",
+              "points": []
+            },
+            {
+              "title": "Interactive Features ",
+              "description": "The digital twin allowed for interactive walkthroughs, enabling stakeholders to explore various aspects of the airport and understand future design elements. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Design: ",
+                  "description": " 3D Design"
+                },
+                {
+                  "title": "Frontend: ",
+                  "description": "Axiom Holographic Technology"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s digital twin solution successfully: ",
+              "points": [
+                {
+                  "title": "Elevated the Presentation:  ",
+                  "description": " Delivered an interactive and immersive experience that captivated attendees, including top government officials."
+                },
+                {
+                  "title": "Facilitated Better Decisions:  ",
+                  "description": " Helped stakeholders visualize the project’s future impact, aiding in strategic planning and decision-making. "
+                },
+                {
+                  "title": "Highlighted AAI's Forward-Thinking Approach: ",
+                  "description": "Demonstrated AAI's commitment to utilizing cutting-edge technology for infrastructure development."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s holographic digital twin solution for Gwalior Airport set a new standard for infrastructure presentations in the public sector. The immersive and interactive experience allowed stakeholders to engage with the master plan in an innovative way, paving the way for better decision-making and project planning. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Euclidean Holographic Technology " },
+            { "title": " 3D Design " },
+            { "title": " Design and Development " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Public Sector "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

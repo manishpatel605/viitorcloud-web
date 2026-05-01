@@ -1,0 +1,58 @@
+{
+  "head": {
+    "title": "Cookie Policy | ViitorCloud Technologies",
+    "content": "Know about how ViitorCloud use cookies to optimize your experience, analyze traffic and personalize content. Visit our cookie policy now!",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/cookie-policy",
+    "ogTitle": "Terms of Use | ViitorCloud Technologies ",
+    "ogUrl": "https://viitorcloud.com/cookie-policy",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Know about how ViitorCloud use cookies to optimize your experience, analyze traffic and personalize content. Visit our cookie policy now!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Cookie Policy | ViitorCloud Technologies",
+    "twitterDescription": "Know about how ViitorCloud use cookies to optimize your experience, analyze traffic and personalize content. Visit our cookie policy now!",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Cookie Policy | ViitorCloud Technologies",
+      "ratingValue": "4.6",
+      "ratingCount": 842
+    },
+    "hero": {
+      "title": "Cookies Policy",
+      "description": "Last Updated: January 2024",
+      "bgImage": "/media/images/privacy-policy/banner.webp",
+      "bgImageMobile": "/media/images/privacy-policy/banner-m.webp"
+    },
+    "policy": {
+      "termsOfUse": [
+        {
+          "listTitle": "What are cookies and how do they function?",
+          "path": "#what-cookies"
+        },
+        {
+          "listTitle": "What is the purpose of using cookies and similar technologies?",
+          "path": "#similar-technologies"
+        },
+        {
+          "listTitle": "What types of cookies are utilized on ViitorCloud Website?",
+          "path": "#utilized-types-of-cookies"
+        },
+        {
+          "listTitle": "How long will cookies remain stored on my device? ",
+          "path": "#cookie-stored-device"
+        },
+        {
+          "listTitle": "Does ViitorCloud employ any tracking technologies similar to cookies? ",
+          "path": "#similar-cookies"
+        },
+        {
+          "listTitle": "How can you control and remove cookies and similar technologies from ViitorCloud Website? ",
+          "path": "#remove-cookies-similar-technologies"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,757 @@
+{
+  "head": {
+    "title": "Hire JavaScript Developer | Top JavaScript Programmers",
+    "content": "Hire JavaScript Developer USA for your front-end solutions. Our JavaScript programmers use updated JS technology for custom development. Get a free quote now!",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/hire-javascript-developer",
+    "canonicalLink": "https://viitorcloud.com/hire-javascript-developer",
+    "ogTitle": "Hire JavaScript Developer | Top JavaScript Programmers",
+    "ogUrl": "https://viitorcloud.com/javascript-developerr",
+    "ogDescription": "Hire JavaScript Developer USA for your front-end solutions. Our JavaScript programmers use updated JS technology for custom development. Get a free quote now!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hire JavaScript Developer | Top JavaScript Programmers",
+    "twitterDescription": "Hire JavaScript Developer USA for your front-end solutions. Our JavaScript programmers use updated JS technology for custom development. Get a free quote now!"
+  },
+  "body": {
+    "schema": {
+      "name": "Hire JavaScript Developer",
+      "ratingValue": "4.5",
+      "ratingCount": 937
+    },
+    "palette": {
+      "textPrimary": "text-yellow150",
+      "bgPrimary": "bg-yellow50",
+      "textSecondary": "text-blueVeryLight",
+      "bgSecondary": "bg-yellow50",
+      "textTertiary": "text-blue100",
+      "bgTertiary": "bg-yellow350 "
+    },
+    "contentListLogo": "/images/hire-inner/hireing-bullet-yellow.svg",
+    "contentListLogoAlt": "Hiring Bullet Point yellow Image ",
+    "hero": {
+      "title": {
+        "first": "Hire ",
+        "second": "JavaScript Developers"
+      },
+      "bannerImage": "/images/hire-inner/hire-mobile-developers.jpg",
+      "headingTop": " COLLABORATE • INNOVATE • BUILD • SUCCEED",
+      "headingBottom": "Build dynamic, responsive and high-performing applications with our expert JavaScript developers.",
+      "iconList": [
+        {
+          "icon": "OutStandingSolution",
+          "label": "Award-Winning Solutions"
+        },
+        {
+          "icon": "CostEffectiveDevelopment",
+          "label": "Cost-Effective Development"
+        },
+        {
+          "icon": "Improvisation",
+          "label": "Continuous Improvement"
+        },
+        {
+          "icon": "PersonalizeApproach",
+          "label": "Streamlined Approach"
+        }
+      ],
+      "description": "Hire JavaScript Developer from a top JavaScript development company to create cutting-edge, feature-rich, and scalable web applications. Our dedicated JavaScript developers are ready to integrate seamlessly into your team to provide customized solutions to your unique business needs. With expertise in custom JavaScript development, our developers deliver high-quality solutions that propel your business forward. ",
+      "buttonText": "Get Your Free Quote Today!",
+      "countsBlock": [
+        {
+          "label": "Years of Experience ",
+          "value": "13",
+          "sign": "+"
+        },
+        {
+          "label": "Talents Pool",
+          "value": "210",
+          "sign": "+"
+        },
+        {
+          "label": "Global Clients",
+          "value": "300",
+          "sign": "+"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Hire JavaScript Developers for ",
+        "second": "High-Performance Web Application Solutions"
+      },
+      "content": [
+        "Hire JavaScript developers to leverage our extensive expertise and receive custom JavaScript web solutions customized to your business needs. Our skilled and experienced JavaScript developers specialize in building dynamic, responsive and scalable solutions that drive growth and innovation.",
+        "As a top JavaScript development company, we have a dedicated team of JS developers proficient in using advanced tech stacks to deliver robust, reliable and exceptional results. ",
+        "When you hire JavaScript developers from ViitorCloud Technologies, you gain access to high-performance web solutions designed to align with your goals. Choose to hire JavaScript programmers on an hourly, part-time or full-time contract basis to create impactful web applications that enhance user engagement and business efficiency. ",
+        "For world-class results, hire dedicated JavaScript developers from us who excel in providing industry-specific solutions that elevate your business to the next level. "
+      ]
+    },
+    "developmentService": {
+      "title": {
+        "first": "JavaScript Development ",
+        "second": "Services We Offer"
+      },
+      "content": "JavaScript is one of the most versatile and widely adopted programming languages, powering dynamic and interactive web experiences. As a top JavaScript development company, we provide cutting-edge JavaScript development services that enhance user engagement, scalability and business efficiency. ",
+
+      "serviceBlock": [
+        {
+          "img": "Interactive",
+          "title": "Custom JavaScript Web Development",
+          "content": "Our team delivers custom JavaScript web development services to create dynamic, responsive, and user-friendly applications that align with your business needs. "
+        },
+        {
+          "img": "RichJavascript",
+          "title": "Single-Page Application (SPA) Development",
+          "content": "Build fast, smooth, and interactive SPAs with our expertise in JavaScript frameworks like React, Angular, and Vue.js. We focus on delivering exceptional user experiences with quick loading times and seamless navigation."
+        },
+        {
+          "img": "VisualEffect",
+          "title": "JavaScript Plugin Development",
+          "content": "Enhance the functionality of your existing applications with our JavaScript plugin development services. Our developers develop custom plugins to boost application performance and scalability. "
+        },
+        {
+          "img": "Graphics",
+          "title": "JavaScript Migration and Upgrade Services ",
+          "content": "Seamlessly migrate your existing applications to the latest JavaScript frameworks and libraries with our migration services. Ensure enhanced functionality, security and compatibility. "
+        },
+        {
+          "img": "DynamicAndInteractive",
+          "title": "JavaScript Enterprise Solutions",
+          "content": "Our developers build secure, scalable and performance-driven enterprise-grade applications using advanced JavaScript technologies. "
+        },
+        {
+          "img": "Responsive",
+          "title": "JavaScript Maintenance and Support Services",
+          "content": "Ensure your applications remain robust and up-to-date with our comprehensive maintenance and support services. We proactively resolve issues and ensure high performance. "
+        },
+        {
+          "img": "DynamicAndInteractive",
+          "title": "JavaScript Consulting Services",
+          "content": "Our consulting team helps you choose the best JavaScript technologies, frameworks, and strategies to maximize your application’s potential and achieve your goals. "
+        },
+        {
+          "img": "Responsive",
+          "title": "Front-End Development ",
+          "content": "Create stunning, responsive, and interactive front-end interfaces with our expert JS developers who excel in integrating modern UI/UX trends with robust JavaScript libraries and frameworks. "
+        }
+      ]
+    },
+    "industriesExpertise": {
+      "title": {
+        "first": "Success Stories of ",
+        "second": "Our Experts JavaScript Developers"
+      },
+      "tabs": [
+        {
+          "tabTitle": "Travel",
+          "tabImg": "Travel",
+          "logo": "",
+          "logoText": "LOGISTICS",
+          "content": [
+            "This web and mobile application keeps end to end tracking of an consignement and perform all the process required for transit consignment to consignee to customer which includes customer request, recieve cargo to port, storage on warehouse, ship into vessel, delivery etc...",
+            "",
+            ""
+          ],
+
+          "contentList1": [
+            "Live tracking of Vessel & Cargoes",
+            "Warehouse operations management",
+            "Port operations management"
+          ],
+          "contentList2": [
+            "Vessel Information management regarding cargo updates ",
+            "Payment system"
+          ],
+          "technology": [
+            { "bgColor": "bg-purpleB", "name": "#Camera" },
+            { "bgColor": "bg-lightBlueB", "name": "#QRCodeScanner" },
+            { "bgColor": "bg-pinkB", "name": "#BarcodeGenerator" },
+            { "bgColor": "bg-blueB", "name": "#SignaturePad" },
+            { "bgColor": "bg-orangeB", "name": "#FaceRecognition" },
+            { "bgColor": "bg-skyB", "name": "#DustJS" },
+            { "bgColor": "bg-yellowB", "name": "#TailwindCSS" },
+            { "bgColor": "bg-purpleB", "name": "#OnsenUI" }
+          ],
+          "connectWithUs": "https://viitorcloud.com/contact-us"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Ready To ",
+        "second": "Get Started"
+      },
+      "button": "let's Connect",
+      "content": "Is your mind full of ideas? Connect with our professional and highly dedicated JavaScript developers today. Lets' start your JavaScript development with us!",
+
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "/images/hire-inner/ready-to-go-banner.svg",
+      "subContent": "Let's collaborate to build lasting, positive value together.",
+      "img": "/media/images/readytoget.webp"
+    },
+    "ourPortfolio": {
+      "title": {
+        "first": "Our Portfolio",
+        "second": "And Expertise"
+      },
+      "button": "ready to get started",
+      "content": "Get access to the industry-best developers for hire to scale quicker and fast-track the software development process.",
+      "sliderImages": [
+        {
+          "path": "/images/hire-inner/hire-javascript-developer/Digital-impact.jpg",
+          "name": "Digital impact portfolio image "
+        },
+        {
+          "path": "/images/hire-inner/hire-javascript-developer/Shitcoin-graveyard.jpg",
+          "name": "Shitcoin graveyard portfolio image"
+        },
+        {
+          "path": "/images/hire-inner/hire-javascript-developer/Bag2Bag.jpg",
+          "name": "Bag2Bag portfolio image"
+        }
+      ]
+    },
+    "keyBenefits": {
+      "title": {
+        "first": "Key Benefits of Choosing Our ",
+        "second": "JavaScript Experts"
+      },
+      "content": "Ready to unlock the power of JavaScript? Partner with our experienced JavaScript developers for custom web solutions tailored to your business goals.",
+      "listIcon": "#fbcd69",
+      "benefits": [
+        {
+          "title": "Technical Proficiency ",
+          "content": "Our team of expert JavaScript developers specializes in modern JavaScript frameworks and libraries like React.js, Angular, and Vue.js. With 13+ years of experience, we deliver dynamic and interactive web solutions that boost your business efficiency and user satisfaction. "
+        },
+        {
+          "title": "Straight Point of Contact ",
+          "content": "At ViitorCloud, we provide a Single Point of Contact (SPOC) for every project. This ensures seamless communication, quick decision-making, and smooth project management. Our SPOC works closely with your team to align project goals and guarantee successful outcomes. "
+        },
+        {
+          "title": "Practiced Teams",
+          "content": "Our highly skilled and versatile JavaScript developers are adept at handling the complete development lifecycle—from ideation to deployment and beyond. Whether it’s a small feature enhancement or a large-scale application, our developers ensure precision and quality at every stage. "
+        },
+        {
+          "title": "Flexible Work Models & Customization ",
+          "content": "Hire JavaScript developers from ViitorCloud on flexible models that fit your project requirements. Whether you need full-time, part-time, or project-based developers, we provide tailored solutions. From building interactive UIs to integrating third-party APIs, our developers bring your ideas to life."
+        },
+        {
+          "title": "Innovative JavaScript Development Solutions ",
+          "content": "As a leading JavaScript development company, ViitorCloud offers cutting-edge solutions to clients worldwide. Our developers leverage advanced JavaScript technologies to craft web and mobile applications that are scalable, secure, and performance-driven. "
+        },
+        {
+          "title": "Global Trust and Recognition",
+          "content": "With a proven track record of delivering high-quality JavaScript development services, ViitorCloud is trusted by global clients. Hire JavaScript developers or a dedicated team to build solutions that accelerate your business growth. "
+        }
+      ]
+    },
+    "whyHire": {
+      "borderColor": "#eebc4e",
+      "title": {
+        "first": "Why Hire a Dedicated JavaScript Developer ",
+        "second": "from ViitorCloud"
+      },
+      "subTitle": "If you’re looking to take your tech project to the next level, hire dedicated JavaScript developers from ViitorCloud who possess excellent skills and are focused on delivering results. We offer flexible and scalable JavaScript development services to help your business succeed in the digital world.",
+      "contentList": [
+        {
+          "title": "13+ Years of Experience",
+          "content": "ViitorCloud has over 13 years of experience in providing JavaScript development solutions. Our team helps you implement the latest technologies, turning your ideas into functional and dynamic web applications that exceed expectations."
+        },
+        {
+          "title": "Energetic Expert Team ",
+          "content": "We have a talented team of JavaScript developers, designers, and experts who have honed their skills through years of experience. Our developers are ready to take on your project, whether it’s building interactive web pages, dynamic user interfaces, or scalable applications. "
+        },
+        {
+          "title": "Easy Hiring Process",
+          "content": "Our hiring process is simple and hassle-free. Whether you’re looking for a fixed-price engagement or prefer an hourly-based model, we offer flexible options tailored to meet your specific needs. "
+        },
+        {
+          "title": "No Time Zone Issues",
+          "content": "Our JavaScript development team works seamlessly with clients worldwide, regardless of time zone differences. This allows us to meet your project timelines while providing real-time updates and communication. "
+        },
+        {
+          "title": "On-Time Delivery",
+          "content": "We understand the importance of deadlines. You can count on us to deliver your JavaScript project on time, ensuring that your web applications are up and running as planned without any delays."
+        },
+        {
+          "title": "Continuous Support & Maintenance",
+          "content": "We provide ongoing support and maintenance services to ensure the smooth operation of your JavaScript web applications. Our team is available 24/7 to address any issues and keep your system running efficiently. "
+        },
+        {
+          "title": "Quality Assurance ",
+          "content": "We prioritize quality at every step. Our experienced QA team ensures that your JavaScript project meets the highest standards. From bug fixes to performance optimization, we ensure a seamless experience for your users. "
+        },
+        {
+          "title": "Full Support",
+          "content": "From the initial consultation to the final launch and beyond, we offer full support throughout your JavaScript development project. You can rely on our team to be with you every step of the way, delivering tailored solutions for your unique needs. "
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "/images/hire-inner/why-vc-info.svg",
+        "man": "/images/hire-inner/man.svg",
+        "codeIcon1": "/images/hire-inner/pink-box.svg",
+        "codeIcon2": "/images/hire-inner/blue-box.svg",
+        "leavesPlant": "/images/hire-inner/plant.svg",
+        "rightHand": "/images/hire-inner/right-hand.svg",
+        "leftHand": "/images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "CLient"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "/images/hire-inner/statistic-pattern.svg"
+    },
+    "hireDeveloperWithExpertise": {
+      "title": {
+        "first": "Technical Expertise of Our ",
+        "second": "Experienced JavaScript Developer"
+      },
+      "expertiseColor": { "primary": "#1a1f32", "secondary": "#fbcd69" },
+      "content": "When you hire JavaScript developers from ViitorCloud, you are getting experts in the latest JavaScript technologies and frameworks. Our team has extensive experience in building custom, dynamic applications customized to business needs, ensuring scalability and superior performance. ",
+
+      "expertiseList": [
+        {
+          "title": "Project Management Tools",
+          "details": ["Redmine", "Wazir", "Jira", "Mantis Bug Tracker"],
+          "column": false
+        },
+        {
+          "title": "IDE",
+          "details": [
+            "Eclipse",
+            "Intellij Idea",
+            "VS Code",
+            "Notepad++",
+            "Atom",
+            "Storm"
+          ],
+          "column": false
+        },
+        {
+          "title": "Packages & Libraries",
+          "details": [
+            "Camera",
+            "QR Code Scanner",
+            "Barcode Generator",
+            "Signature Pad",
+            "Face Recognition"
+          ],
+          "column": false
+        },
+        {
+          "title": "UI Frameworks",
+          "details": ["Bootstrap", "Tailwind CSS", "Material UI", "OnsenUI"],
+          "column": false
+        },
+        {
+          "title": "APIs Tools",
+          "details": ["Postman", "Swagger", "Rest Client"],
+          "column": false
+        },
+        {
+          "title": "Version Control",
+          "details": [
+            "Gerrit",
+            "Jenkins",
+            "Docker",
+            "BitBucket",
+            "Tortoise SVN"
+          ],
+          "column": false
+        },
+        {
+          "title": "Unit Testing",
+          "details": ["JEST​", "Karma​"],
+          "column": true
+        },
+        {
+          "title": "Template Engine",
+          "details": ["DUST", "Marko​​", "Mustache"],
+          "column": true
+        }
+      ],
+      "developerBanner": "/images/hire-inner/collage1.jpg"
+    },
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Cost to Hire JavaScript Developer for ",
+          "second": "Custom JavaScript Web Solutions "
+        },
+        "content": [
+          "Every business has its own unique challenges and goals, and at ViitorCloud, we understand that. To help meet these needs effectively, we offer three flexible hiring models for hiring JavaScript developers. Whether you're looking to hire dedicated JavaScript developers or prefer more flexible services, we have the right solutions tailored to your specific requirements, budget, and timeline. "
+        ]
+      },
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "paragraph": "With our dedicated team model, you will get a full-time team focused solely on your project. Pay a monthly fee with transparent pricing and no hidden charges.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Transparent approach",
+              "Pay Only For Evaluated Work"
+            ]
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "paragraph": "With our fixed price model, our developers work on a decided requirement with a fixed price with full details of your projects.",
+            "list": [
+              "No Hidden Pricing",
+              "No Set Up Charges",
+              "Milestone Based Payments",
+              "Fixed Costing & Deadlines"
+            ]
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "paragraph": "In our hourly pricing model, cost is based on hours needed to complete your project. It is best fit for projects with changing requirements.",
+            "list": [
+              "No Hidden Pricing",
+              "Monthly Costing",
+              "Demand-based Working Hours",
+              "Pay Only For Evaluated Work"
+            ]
+          }
+        ]
+      }
+    },
+    "developerExpertise": {
+      "title": {
+        "first": "Our Developers Expertise in ",
+        "second": "JavaScript Technology"
+      },
+      "content": "Our developers are proficient in blockchain technology and can create innovative solutions for various domains.",
+      "userImage": "/images/hire-inner/developer.svg",
+      "contentList": [
+        "Highly Proficient in ECMAScript 5/6 Development",
+        "Cross platform app development",
+        "Best Coding Practices",
+        "Optimize performance of an application",
+        "Responsive & Adaptive architecture",
+        "Custom frameworks built on Core JavaScript",
+        "Built Own custom libraries for DataGrid, Forms, Validations",
+        "Code Migration to Front end frameworks React/Angular"
+      ],
+      "animationImages": {
+        "firstImg": "/images/hire-inner/robot-face.svg",
+        "secondImg": "/images/hire-inner/robot-body.svg",
+        "thirdImg": "/images/hire-inner/robot-faceline.svg"
+      },
+      "developerBanner": "/images/hire-inner/collage2.jpg"
+    },
+    "commitmentAssurance": {
+      "title": {
+        "first": "our commitments ",
+        "second": "Assurance"
+      },
+      "certificateImg": "/images/hire-inner/certfied.svg",
+      "customerSatisfaction": "/images/hire-inner/customer-satisfaction.svg"
+    },
+    "faq": {
+      "background": "/images/hire-inner/faq-back-pattern.svg",
+      "title": {
+        "first": "Frequently Asked  ",
+        "second": "Questions"
+      },
+      "accordionContent": [
+        {
+          "title": "Can your JavaScript developers help me finish my incomplete app development project? ",
+          "content": "Yes, our JavaScript developers are skilled at picking up where previous developers left off. We ensure a smooth transition and complete your JavaScript project on time and according to your specifications."
+        },
+        {
+          "title": "How much does it cost to hire a JavaScript developer? ",
+          "content": "We offer flexible pricing models based on your project needs. You can hire developers with over 3+ years of experience, and if you need a team, we provide customized rates. Please contact us for a detailed quote tailored to your requirements."
+        },
+        {
+          "title": "Do your JavaScript developers follow SEO-friendly design and development practices?",
+          "content": "Yes, our JavaScript developers follow SEO best practices to enhance your website’s visibility and performance. We ensure that your web applications are optimized for search engines by using proper site structures, server-side rendering, schema markups, and other SEO techniques."
+        },
+        {
+          "title": "Will the hired JavaScript developers work according to my time zone? ",
+          "content": "Yes, our developers can work in your time zone (EST/PST/CST/MST) to ensure smooth communication, on-time delivery, and consistent progress. Feel free to reach out to discuss your project’s time zone preferences."
+        },
+        {
+          "title": "Do you provide support and maintenance services after deployment?",
+          "content": "Absolutely! We provide ongoing support and maintenance to ensure your JavaScript-based application runs smoothly. Our services include bug fixing, performance optimization, and updates to meet evolving needs."
+        },
+        {
+          "title": "Do you provide NDA and IP protection for my project? ",
+          "content": "Yes, we respect your privacy and intellectual property. When you hire our JavaScript developers, you will own 100% of your project, including NDA, copyright, source code, and any confidential information. Your project’s security is our priority."
+        }
+      ]
+    },
+    "relatedHireServices": {
+      "title": "Related Hiring Services",
+      "slideImages": [
+        {
+          "url": "/hire-html5-developer",
+          "path": "/images/hire-inner/related-services/html5-hover.svg",
+          "alt": "Html5 developer"
+        },
+        {
+          "url": "/hire-angularjs-developer",
+          "path": "/images/hire-inner/related-services/angularjs-hover.svg",
+          "alt": "Angular js developer"
+        },
+        {
+          "url": "/hire-node-js-developer",
+          "path": "/images/hire-inner/related-services/nodejs-hover.svg",
+          "alt": "Node js developer"
+        }
+      ]
+    },
+    "meetTeam": {
+      "title": {
+        "first": "Meet Our",
+        "second": "Heros"
+      },
+      "bannerImg": "/images/hire-inner/our_heros.jpg"
+    },
+    "trialBlock": {
+      "icon": "/images/hire-inner/days-vector.svg",
+      "title": {
+        "first": "15 Days ",
+        "second": "Trial"
+      },
+      "contactUsUrl": "https://viitorcloud.com/contact-us",
+      "content": [
+        "We offer a risk-free 15 days trial to our clients. You will only need to pay if you are satisfied with our web and app development solutions and wish to continue your product development with us.",
+        "Let us help you at each stage of the product development cycle to develop intuitive, functional and robust applications."
+      ]
+    },
+    "latestBlog": {
+      "title": {
+        "first": "Our Latest",
+        "second": "Blogs"
+      },
+      "content": "content",
+      "blog": [
+        {
+          "number": "01",
+          "title": "How to Find Your Right Software Development Partner?",
+          "subTitle": " August 4, 2023 | By Vishal Rajpurohit",
+          "content": "Follow these 6 steps to find the right software development partner who understands your target customers and industry-specific functioning.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/08/How-to-Find-Your-Right-Software-Development-Partner.png",
+          "path": "https://viitorcloud.com/blog/how-to-find-your-right-software-development-partner/"
+        },
+        {
+          "number": "02",
+          "title": "How AI in Cybersecurity Helps Companies Protect Digital Assets",
+          "subTitle": " October 6, 2023 | By Vishal Shukla",
+          "content": "AI in cybersecurity is revolutionizing the way tech companies protect themselves from cyber threats. Learn how AI is used to safeguard your valuable data.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/06142242/How-AI-in-Cybersecurity-Helps-Companies.png",
+          "path": "https://viitorcloud.com/blog/how-ai-in-cybersecurity-help-companies/"
+        },
+        {
+          "number": "03",
+          "title": "Collaboration between AI and Human Values goes a long way",
+          "subTitle": "November 27, 2023 | By Vishal Shukla",
+          "content": "The future of AI and human values holds exciting prospects, and it is our collective responsibility to shape it in a way that benefits everyone.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/Collaboration-between-AI-and-Human-Values.jpg",
+          "path": "https://viitorcloud.com/blog/collaboration-between-ai-and-human-values/"
+        }
+      ]
+    },
+    "developmentMethodologies": {
+      "title": {
+        "first": "Realize Business Benefits by Leveraging Our Innovative",
+        "second": "Development Methodologies"
+      },
+      "subTitle": {
+        "first": "Delivering Business Benefits by Leveraging Innovative",
+        "second": " Development Methodologies"
+      },
+      "content": "Our clients can effortlessly hire the JavaScript developers at ViitorCloud at the terms that fit them the best and in the five straightforward steps.",
+      "MethodologyImg": {
+        "path": "/images/hire-inner/diagram-1.png",
+        "name": "Methodology "
+      },
+      "tabsIcon": "/images/hire-inner/sprite-windows.png",
+      "tabs": [
+        {
+          "title": "Project Requisites Discussion",
+          "content": "Our technology specialists discuss the project requirements with the clients and comprehensively review all the project needs. A dedicated developer or team best fit for the project is then appointed."
+        },
+        {
+          "title": " Project Analysis and Specifications",
+          "content": "Our specialists thoroughly analyze your project needs to deliver the best solutions that perfectly match your project requisites and specifications."
+        },
+        {
+          "title": "Engagement Model Selection",
+          "content": "Based on the project analysis and consultation offered by our specialists, you can hire our developers and consultants while selecting the best fit engagement model."
+        },
+        {
+          "title": "Terms and Timelines Plan",
+          "content": "Timely execution of any project within the needed terms is of extreme significance for our team. We make sure that the project is accomplished within the decided timelines and terms."
+        },
+        {
+          "title": " Get Started with the Project",
+          "content": "Once all the essential facets and terms are decided, we swiftly get started with your technology project."
+        }
+      ]
+    },
+    "caseStudy": {
+      "content": "Our case studies provide real-world examples of our problem-solving approach, technical prowess, and commitment to delivering exceptional results. Explore our collection of insightful case studies that showcase our expertise and innovative solutions. And gain valuable insights into how we have successfully addressed complex challenges across various industries. So, are you ready to discover the power of our solutions?"
+    },
+    "hiringProcess": {
+      "title": "Simple 4 Step Process to Hire JavaScript Developer from ViitorCloud",
+      "subTitle": "At ViitorCloud, we’ve simplified the process to hire JavaScript developers, ensuring a smooth and efficient collaboration. With our hassle-free approach, you can build your dream tech team quickly and efficiently customized to your project’s specific needs. Let’s see our straightforward 4-step process: ",
+      "steps": [
+        {
+          "icon": "Inquiry",
+          "title": "INQUIRY",
+          "step": "1",
+          "content": "We begin by understanding your project’s specific requirements, challenges and goals. This helps us align our skills with your needs and ensures that we can recommend the right solutions and developers to meet your objectives."
+        },
+        {
+          "icon": "SelectBlockchainDevelopers",
+          "title": "SELECT DEVELOPER",
+          "step": "2",
+          "content": "Choose from our pool of experienced JavaScript developers. You can interview candidates, review their portfolios and select the developers who are the best fit for your project and team. Our team members are experts in the latest JavaScript technologies, ready to deliver high-quality solutions. "
+        },
+        {
+          "icon": "TeamIntegration",
+          "title": "TEAM INTEGRATION",
+          "step": "3",
+          "content": "Once you've selected your developers, they integrate seamlessly into your team and start working on your project. Our developers will provide you with daily updates and communicate regularly to ensure you're kept in the loop every step of the way. "
+        },
+        {
+          "icon": "TeamScaling",
+          "title": "TEAM SCALING",
+          "step": "4",
+          "content": "We offer flexible engagement models that allow you to scale your team as needed. Whether you need to add more developers or reduce the size of your team, we make it easy to adjust the team size based on your project’s changing requirements. "
+        }
+      ]
+    },
+    "contactUs": {
+      "title": "Take the first step",
+      "content": "Let's talk about how digital can work for your business.",
+      "steps": [
+        {
+          "title": "Fill up your details",
+          "content": "Get custom solution, recommendations, and estimates.",
+          "no": "01"
+        },
+        {
+          "title": "What's the Next ?",
+          "content": "Will reach you within a minimal time.",
+          "no": "02"
+        }
+      ]
+    },
+    "brands": [
+      {
+        "imgPath": "/media/images/brands/adnoc-logo-white.svg",
+        "alt": "brand-2"
+      },
+      {
+        "imgPath": "/media/images/brands/dp-world-white.svg",
+        "alt": "brand-15"
+      },
+      {
+        "imgPath": "/media/images/brands/indian-gov-white.svg",
+        "alt": "brand-37"
+      },
+      {
+        "imgPath": "/media/images/brands/gameforge-white.svg",
+        "alt": "brand-18"
+      },
+      { "imgPath": "/media/images/brands/kpmg-white.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/aia-white.svg", "alt": "brand-36" },
+      {
+        "imgPath": "/media/images/brands/palladium-white.svg",
+        "alt": "brand-33"
+      }
+    ],
+    "industryImpact": {
+      "title": "Our JavaScript Developer’s Industry Experience",
+      "description": "At ViitorCloud Technologies, we offer highly skilled JavaScript developers to businesses worldwide. Our experienced developers work with product owners across diverse industries to provide fast and cost-effective JavaScript web development solutions. With our extensive knowledge and expertise, our dedicated JavaScript developers create dynamic applications customized to meet the needs of various sectors, including: ",
+      "industryList": [
+        {
+          "listTitle": "Startups",
+          "path": "/"
+        },
+        {
+          "listTitle": "Oil & Gas ",
+          "path": "/"
+        },
+        {
+          "listTitle": "Logistics",
+          "path": "/"
+        },
+        {
+          "listTitle": "Energy and Utilities ",
+          "path": "/"
+        },
+        {
+          "listTitle": "Real Estate ",
+          "path": "/"
+        },
+        {
+          "listTitle": "Media and Entertainment ",
+          "path": "/industries/media-entertainment"
+        },
+        {
+          "listTitle": "Travel and Hospitality",
+          "path": "/industries/travel-hospitality"
+        },
+        {
+          "listTitle": "BFSI Solutions ",
+          "path": "/"
+        },
+        {
+          "listTitle": "Healthcare",
+          "path": "/"
+        },
+        {
+          "listTitle": "Education",
+          "path": "/"
+        },
+        {
+          "listTitle": "Retail",
+          "path": "/"
+        },
+        {
+          "listTitle": "Information Technology ",
+          "path": "/"
+        },
+        {
+          "listTitle": "Manufacturing ",
+          "path": "/"
+        },
+        {
+          "listTitle": "E-Commerce",
+          "path": "/"
+        },
+        {
+          "listTitle": "Marketing & Advertising",
+          "path": "/"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "head": {
+    "title": "ViitorCloud Services for Business Growth | Our Capabilities",
+    "content": "ViitorCloud offers business-oriented solutions and services in Tech Consulting, AI, Digital Transformation & Experiences, Metaverse, and Cloud service.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities",
+    "ogTitle": "Our Services for Business Growth | ViitorCloud's Capabilities",
+    "ogUrl": "https://viitorcloud.com/capabilities",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud offers business-oriented solutions and services in Tech consulting, AI, Digital Experiences, Transformation, Metaverse, and Cloud service.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Our Services for Business Growth | ViitorCloud's Capabilities",
+    "twitterDescription": "ViitorCloud offers business-oriented solutions and services in Tech consulting, AI, Digital Experiences, Transformation, Metaverse, and Cloud service.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Our Services for Business Growth | ViitorCloud's Capabilities",
+      "ratingValue": "4.8",
+      "ratingCount": 1108
+    },
+    "hero": {
+      "title": "Reform Your Business with Intelligent AI Solutions ",
+      "description": "Automate operations, enhance decisions, and drive innovation with enterprise-ready AI.",
+      "videoPath": "/media/video/capabilities-banner-video.mp4",
+      "button": "Let's talk",
+      "path": "/contact-us",
+      "mobileVideoPath": "/media/video/capabilities-banner-video-mobile.mp4",
+      "bgImage": "/media/images/capabilities/new-banner.webp",
+      "bgImageMobile": "/media/images/capabilities/new-banner-m.webp",
+      "buttonLabelSecond": {
+        "buttonLabel": "Talk to Expert",
+        "buttonPath": "/contact-us",
+        "smallTitle": "Have a query, an idea, or just want to connect? We’re all ears!",
+        "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+      },
+      "buttonImg": "/media/images/scroll-icon.svg"
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Who we are!",
+        "second": ""
+      },
+      "content": [
+        "In today's fast-paced and hyper-competitive business landscape, organizations are constantly striving to stay ahead of the curve, adapt to evolving market dynamics, and harness the full potential of digital technologies. Amid this transformative journey, ViitorCloud has emerged as a trusted partner, providing cutting-edge IT solutions and consulting services that empower businesses to thrive in the digital age.",
+        "ViitorCloud is a forward-thinking IT solution and consulting service provider with a mission to enable organizations to address the ever-evolving challenges and opportunities in their industries. Our commitment to innovation, excellence, and customer-centricity has established us as a leader in the realm of digital transformation."
+      ]
+    },
+    "capabilities": {
+      "title": "Services",
+      "description": "Power your business with AI to innovate and lead. Check out our services and select a suitable one that meets your requirements and goals.",
+      "tabs": [
+        {
+          "title": "Custom AI Solutions",
+          "icon": "TechnologyConsulting",
+          "descriptionBlock": {
+            "description": "We deliver end-to-end custom AI solutions tailored to your unique business challenges. From AI consulting and machine learning to AI assistants, integration, and industry-specific applications, we design scalable, data-driven systems that deliver measurable results. Our solutions boost efficiency, automate processes, and future-proof your operations through intelligent, secure, and seamlessly integrated AI technologies.",
+            "button": "Explore Custom AI Solutions",
+            "path": "/capabilities/artificial-intelligence",
+            "img": "/media/images/home/capabilities/adnoc.webp",
+            "title": "Transforming operations with digital technologies",
+            "subTitle": "Consulting services for a Centralized Command & Control Center to enhance efficiency and automation in oil production.",
+            "list": [
+              "AI Integration",
+              "AI Consulting and Strategy",
+              "Machine Learning & AI Development Services",
+              "AI MVP Development",
+              "AI Co-Pilot & Assistant Development",
+              "Data Pipeline Development"
+            ]
+          }
+        },
+        {
+          "title": "SaaS Product Engineering",
+          "icon": "DigitalTransformation",
+          "descriptionBlock": {
+            "description": "We deliver robust, scalable, and AI-first SaaS product engineering services tailored for startups to enterprises. From MVPs to enterprise-grade platforms, we build cloud-native solutions that drive innovation, user satisfaction, and business growth. Our end-to-end SaaS development approach ensures rapid delivery, seamless integration, and long-term performance through continuous support and intelligent optimization..",
+            "button": "Explore SaaS Product Engineering",
+            "path": "capabilities/saas-product-engineering",
+            "img": "/media/images/case-study/marideal.webp",
+            "title": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+            "subTitle": "A comprehensive platform, empowering hotel partners in Mauritius with critical insights for informed decision-making.",
+            "list": [
+              "End-to-End SaaS Development",
+              "AI-First SaaS Solutions",
+              "SaaS Support, Maintenance & Optimization",
+              "Mobile and Web Platform Development"
+            ]
+          }
+        },
+        {
+          "title": "AI-Driven Automation",
+          "icon": "ArtificialIntelligence",
+          "descriptionBlock": {
+            "description": "We empower businesses with AI-driven automation solutions that transform manual processes into intelligent, self-optimizing workflows. From GenAI and RPA hybrids to low-code apps and document processing, our automation experts design scalable systems that boost productivity, accuracy, and innovation. We help enterprises modernize operations, reduce costs, and unlock competitive growth through custom, AI-powered automation.",
+            "button": "Explore AI-Driven Automation",
+            "path": "/capabilities/ai-driven-automation",
+            "img": "/media/images/case-study/colibird.webp",
+            "title": "Smart energy management solutions",
+            "subTitle": "Integration of advanced sensors, communication networks, and intelligent control systems.",
+            "list": [
+              "GenAI Workflow Automation",
+              "RPA + AI Hybrid Automation",
+              "Low-Code Business Apps",
+              "Intelligent Document Processing (IDP)"
+            ]
+          }
+        },
+        {
+          "title": "System Integration and Modernization",
+          "icon": "BigData",
+          "descriptionBlock": {
+            "description": "We offer enterprise-grade system integration services that unify cloud, legacy, and on-premise systems into a seamless digital ecosystem. We specialize in API-driven connectivity, cloud migration, microservices, and modernization—ensuring real-time data flow, operational agility, and scalability. Our tailored approach enables businesses to streamline operations, reduce complexity, and drive intelligent digital transformation.",
+            "button": "Explore System Integration and Modernization",
+            "path": "capabilities/system-integration-and-modernization",
+            "img": "/media/images/case-study/golf-trolley.webp",
+            "title": "Revolutionizing the golfing experience with AI-powered guidance",
+            "subTitle": "Innovative AI solution for golf course segmentation using satellite imagery to provide real-time guidance to golfers.",
+            "list": [
+              "Cloud Integration & Migration",
+              "Legacy System Modernization",
+              "API Development & Integration",
+              "Cloud-Native App Modernization",
+              "DevOps & GitOps Services",
+              "Microservices Architecture",
+              "Tech Team Augmentation"
+            ]
+          }
+        }
+      ]
+    },
+    "digitalTransform": {
+      "title": "The Time for Artificial Intelligence Adoption is NOW!",
+      "description": [
+        "92% of companies claim AI is a top priority in their business plans, yet only 1% of business leaders call their companies “mature” on the deployment spectrum. Most companies are still experimenting with implementation strategies.",
+        "Artificial intelligence is not just a technological upgrade but an ongoing transformative journey that delivers measurable results across businesses of all sizes."
+      ],
+      "buttonLabel": "Tap into our software engineering services",
+      "multipleFactors": [
+        {
+          "counter": "391",
+          "sign": "$",
+          "text": "billion",
+          "description": "Projected AI Software Market Size by 2030"
+        },
+        {
+          "counter": "35.9",
+          "sign": "%",
+          "description": "Annual Market Growth Rate (CAGR) 2025-2030",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 89,
+          "description": "Small Businesses Using AI Tools",
+          "sign": "%",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 133,
+          "text": "million",
+          "description": "New Jobs to be Created by AI by 2030",
+          "iconPosition": "end"
+        }
+      ],
+      "sources": "McKinsey, World Economic Forum, ABI Research, ICIC, and Gartner",
+      "descriptionSecond": "Our commitment extends beyond implementing technology. We provide strategic consultation and customized solutions designed to understand your unique business needs and align AI capabilities with your strategic objectives.",
+      "contactBlock": {
+        "description": "Ready to begin your AI journey with proven expertise?  ",
+        "title": "Contact us",
+        "path": "https://viitorcloud.com/contact-us"
+      }
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our wide array of digital services, designed to advance your business in today's tech-savvy world",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Expert guidance and support in leveraging technology to achieve business goals, improve operations, and drive innovation.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Helping businesses adapt to the digital age by integrating digital technology into all areas of their operations.",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Leveraging machine learning, natural language processing, and other AI techniques to help businesses automate processes. ",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Data and analytics",
+          "subTitle": "Helping in collecting, managing, and analyzing large volumes of data to gain valuable insights for better decision-making and strategic planning. ",
+          "img": "/media/images/capabilities/data.webp",
+          "path": "/capabilities/data-analytics",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud",
+          "subTitle": "The power of cloud computing for scalability, flexibility, and cost-efficiency in managing their IT infrastructure and applications. ",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Creating engaging and seamless digital experiences through user-centric design, intuitive interfaces, and personalized interactions across various digital platforms.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Providing expertise in exploring and implementing solutions within the emerging metaverse space. ",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "Our Success Stories",
+      "storyCards": [
+        {
+          "title": "Interactive futuristic holographic masterplan simulation for India's newest Noida international airport ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "ABC talkies reshapes indie film distribution with innovative OTT platform, empowering filmmakers globally. ",
+          "subTitle": "Empowering independent filmmakers through innovative OTT platform",
+          "img": "/media/images/case-study/abc-talkies.webp",
+          "path": "/case-studies/abc-talkies"
+        },
+        {
+          "title": "Automate the transaction between multiple parties and reduce the execution time with complete transparency, traceability, and immutability",
+          "subTitle": "Automate your real estate transaction ",
+          "img": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Virtual classroom for students and teachers ",
+          "img": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park"
+        },
+        {
+          "title": "A cutting-edge livestock health management system to help farmers ensure well-being of their livestock, mainly cows.",
+          "subTitle": "Cow health monitoring with IoT technology",
+          "img": "/media/images/our-b-5.webp",
+          "path": "/case-studies/cow-monitor"
+        },
+        {
+          "title": "Reviving the past: using holographic technology to showcase india's cultural heritage and the importance of repatriation",
+          "subTitle": "G20 Khajuraho holographic experience",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho"
+        }
+      ]
+    },
+    "experienceDigital": {
+      "title": "Delivering High-Quality Strategies and Solutions",
+      "experienceDetails": [
+        {
+          "title": "Initial consultation to understand client requirements, goals, and challenges. ",
+          "imgPath": "/media/images/capabilities/solutions-01.webp",
+          "alt": "Initial consultation to understand client requirements, goals, and challenges. "
+        },
+        {
+          "title": "Collaborating with clients to refine design concepts and ensure alignment.",
+          "imgPath": "/media/images/capabilities/solutions-02.webp",
+          "alt": "Collaborating with clients to refine design concepts and ensure alignment."
+        },
+        {
+          "title": "Agile development methodology to facilitate flexibility and adaptability.",
+          "imgPath": "/media/images/capabilities/solutions-03.webp",
+          "alt": "Agile development methodology to facilitate flexibility and adaptability."
+        },
+        {
+          "title": "Deployment of the product to staging to final production.",
+          "imgPath": "/media/images/capabilities/solutions-04.webp",
+          "alt": "Deployment of the product to staging to final production."
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How Custom AI Solutions for Logistics Drive Efficiency",
+          "description": "Custom AI solutions revolutionizing logistics operations through enhanced efficiency and optimization.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/05/05190304/Custom-AI-solutions-for-logistics.webp",
+          "path": "https://viitorcloud.com/blog/custom-ai-solutions-for-logistics/",
+          "label": "Read more",
+          "imgAlt": "Google launches gemini AI, boost your productivity and creativity"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Why SMEs Should Choose ViitorCloud for AI Solutions",
+          "description": "Read how our custom AI solutions empower SMEs with tailored technology for enhanced business growth.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/04/01121841/custom-ai-solutions-for-smes-viitorcloud.webp",
+          "path": "https://viitorcloud.com/blog/custom-ai-solutions-for-smes/",
+          "label": "Read more",
+          "imgAlt": "AI-driven insights: unleashing business potential "
+        }
+      ]
+    },
+    "voiceOfTrust": {
+      "title": "Client experiences: know what they have to say",
+      "clients": [
+        {
+          "logo": "/media/images/palladium-new.svg",
+          "logoAlt": "palladium",
+          "description": "“The platform (built by ViitorCloud)  gives control to decision makers by providing actionable insights of real estate contracts and to negotiate renewals or new contracts with higher revenue.​”",
+          "position": "CEO",
+          "address": "The Palladium Group, India",
+          "imageSrc": "/media/images/voice-of-client.webp",
+          "descriptionSecond": "ViitorCloud delivered serverless digital platform that integrates geo-spatial data and enterprise data and workflow to provide insights enabling government agency for effective decision making of it’s estate operations.​",
+          "path": "/case-studies/the-palladium-group",
+          "button": "Read case study"
+        }
+      ]
+    },
+    "journey": {
+      "description": "Solving today’s problems with a futuristic tomorrow-ready technology and mindset. Join hands to develop the best possible strategy, collaborate, and move further on your journey of success. ",
+      "alt": "journey",
+      "buttonLabel": "Take a step",
+      "path": "/contact-us",
+      "img": "/media/images/journey.webp"
+    },
+    "ourCustomer": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+
+    "footerText": "We're a forward-thinking IT and technology service company, driven by a vision for the future."
+  }
+}

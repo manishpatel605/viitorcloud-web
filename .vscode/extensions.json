@@ -1,0 +1,7 @@
+{
+    "recommendations": [
+        "sonarsource.sonarlint-vscode",
+        "streetsidesoftware.code-spell-checker",
+        "esbenp.prettier-vscode"
+    ]
+}

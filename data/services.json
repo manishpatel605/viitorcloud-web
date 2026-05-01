@@ -1,0 +1,205 @@
+{
+  "head": {
+    "title": "Contact Us | ViitorCloud Technologies",
+    "content": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/contact-us",
+    "ogTitle": " Contact Us | ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/contact-us",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Contact Us | ViitorCloud Technologies",
+    "twitterDescription": "Contact us for your business project and we will connect within business days. We do confidential all your submitted information.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Contact Us | ViitorCloud Technologies ",
+      "ratingValue": "4.8",
+      "ratingCount": 678
+    },
+    "hero": {
+      "bgImage": "/media/images/services/services-banner.webp",
+      "bgImageMobile": "/media/images/services/services-banner-m.webp",
+      "title": "Our Offerings",
+      "description": "Expert Solutions For All Your Requirements"
+    },
+    "footerText": "We are here to turn your visions into reality—get in touch and let's create the future together! ",
+    "technologiesWrapper": {
+      "details": [
+        {
+          "title": "Technology",
+          "technology": [
+            {
+              "title": "Cross-Platform App",
+              "img": "/media/images/services/cross-platform.webp",
+              "alt": "Cross-Platform App",
+              "link": "/services/cross-platform-app-development"
+            },
+            {
+              "title": "AR VR MR Development",
+              "img": "/media/images/services/ar-vr-mr.webp",
+              "alt": "AR VR MR Development",
+              "link": "/services/ar-vr-mr-development"
+            },
+            {
+              "title": "3D Games",
+              "img": "/media/images/services/3d-game.webp",
+              "alt": "3D Games",
+              "link": "/services/3d-games"
+            },
+            {
+              "title": "IOT",
+              "img": "/media/images/services/iot.webp",
+              "alt": "IOT",
+              "link": "/services/iot"
+            },
+            {
+              "title": "java",
+              "img": "/media/images/services/java.webp",
+              "alt": "java",
+              "link": "/services/java"
+            },
+            {
+              "title": "Blockchain",
+              "img": "/media/images/services/block-chain.webp",
+              "alt": "Blockchain",
+              "link": "/services/blockchain"
+            },
+            {
+              "title": "Rpa",
+              "img": "/media/images/services/rpa.webp",
+              "alt": "rpa",
+              "link": "/services/rpa"
+            },
+            {
+              "title": "Cloud Computing",
+              "img": "/media/images/services/cloud-computing.webp",
+              "alt": "Cloud Computing",
+              "link": "/services/cloud-computing"
+            },
+            {
+              "title": "Android App Development",
+              "img": "/media/images/services/android-app.webp",
+              "alt": "Android App Development",
+              "link": "/services/android-app-development"
+            },
+            {
+              "title": "Ios App Development",
+              "img": "/media/images/services/ios-app-development.webp",
+              "alt": "Ios App Development",
+              "link": "/services/ios-app-development"
+            },
+            {
+              "title": "Open Source Customization",
+              "img": "/media/images/services/open-source-customized.webp",
+              "alt": "Open Source Customization",
+              "link": "/services/open-source-customization"
+            },
+            {
+              "title": "Sap",
+              "img": "/media/images/services/sap.webp",
+              "alt": "Sap",
+              "link": "/services/sap"
+            }
+          ]
+        },
+        {
+          "title": "DESIGN",
+          "technology": [
+            {
+              "title": "UI/UX design",
+              "img": "/media/images/services/ui-ux.webp",
+              "alt": "UI/UX design",
+              "link": "/services/application-ui-ux-design"
+            },
+            {
+              "title": "Prototyping Services",
+              "img": "/media/images/services/proto-type-services.webp",
+              "alt": "Prototyping Services",
+              "link": "/services/prototyping-services"
+            },
+            {
+              "title": "Brand Identity Services",
+              "img": "/media/images/services/brand-identity-services.webp",
+              "alt": "Brand Identity Services",
+              "link": "/services/brand-identity-services"
+            },
+            {
+              "title": "Character Design",
+              "img": "/media/images/services/character-design.webp",
+              "alt": "Character Design",
+              "link": "/services/character-design"
+            },
+            {
+              "title": "E-commerce",
+              "img": "/media/images/services/ecommerce.webp",
+              "alt": "E-commerce",
+              "link": "/services/e-commerce-development"
+            },
+            {
+              "title": "Enterprise Applications",
+              "img": "/media/images/services/enterprice-application.webp",
+              "alt": "Enterprise Applications",
+              "link": "/services/enterprise-applications"
+            },
+            {
+              "title": "Game Design",
+              "img": "/media/images/services/game-design.webp",
+              "alt": "Game Design",
+              "link": "/services/game-design"
+            },
+            {
+              "title": "Graphic Design",
+              "img": "/media/images/services/grafic-design.webp",
+              "alt": "Graphic Design",
+              "link": "/services/graphic-design-services"
+            }
+          ]
+        },
+        {
+          "title": "Services",
+          "technology": [
+            {
+              "title": "Ppc Services",
+              "img": "/media/images/services/ppc-service.webp",
+              "alt": "Ppc Services",
+              "link": "/services/ppc-services"
+            },
+            {
+              "title": "Quality Assurance",
+              "img": "/media/images/services/quality-assurance.webp",
+              "alt": "Quality Assurance",
+              "link": "/services/quality-assurance"
+            },
+            {
+              "title": "Responsive Web Design",
+              "img": "/media/images/services/responsive-web-design.webp",
+              "alt": "Responsive Web Design",
+              "link": "/services/responsive-webdesign-services"
+            },
+            {
+              "title": "Search Engine Marketing",
+              "img": "/media/images/services/search-engine-marketing.webp",
+              "alt": "Search Engine Marketing",
+              "link": "/services/search-engine-marketing"
+            },
+            {
+              "title": "Search Engine Optimization",
+              "img": "/media/images/services/seo.webp",
+              "alt": "Search Engine Optimization",
+              "link": "/services/search-engine-optimization"
+            },
+            {
+              "title": "Social Media Marketing Services",
+              "img": "/media/images/services/social-marketing.webp",
+              "alt": "Social Media Marketing Services",
+              "link": "/services/social-media-marketing-services"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

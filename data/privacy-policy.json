@@ -1,0 +1,74 @@
+{
+  "head": {
+    "title": "Privacy Policy | ViitorCloud Technologies",
+    "content": "ViitorCloud is dedicated to upholding your privacy rights, ensuring that your autonomy and personal freedom are safeguarded and remain unviolated.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/privacy-policy",
+    "ogTitle": "Privacy Policy | ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/privacy-policy",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " ViitorCloud is dedicated to upholding your privacy rights, ensuring that your autonomy and personal freedom are safeguarded and remain unviolated.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Privacy Policy | ViitorCloud Technologies",
+    "twitterDescription": "ViitorCloud is dedicated to upholding your privacy rights, ensuring that your autonomy and personal freedom are safeguarded and remain unviolated.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Privacy Policy | ViitorCloud Technologies",
+      "ratingValue": "4.8",
+      "ratingCount": 1104
+    },
+    "hero": {
+      "title": "Your privacy, our priority",
+      "description": "Last updated: January 2024",
+      "bgImage": "/media/images/privacy-policy/banner.webp",
+      "bgImageMobile": "/media/images/privacy-policy/banner-m.webp"
+    },
+    "policy": {
+      "termsOfUse": [
+        {
+          "listTitle": "Information We Collect",
+          "path": "#information-we-collect"
+        },
+        {
+          "listTitle": "How We Use Your Information",
+          "path": "#how-we-use-your-information"
+        },
+        {
+          "listTitle": "Security and Liability Disclaimer",
+          "path": "#security-liability-disclaimer"
+        },
+        {
+          "listTitle": "Data Sharing",
+          "path": "#data-sharing"
+        },
+        {
+          "listTitle": "Cookies and Tracking Technologies",
+          "path": "#cookies-tracking"
+        },
+        {
+          "listTitle": "Third-Party Disclosure",
+          "path": "#third-party-disclosure"
+        },
+        {
+          "listTitle": "User Rights and Choices",
+          "path": "#user-rights-choices"
+        },
+        {
+          "listTitle": "Usage of TrueDepth API",
+          "path": "#usage-of-trueDepth"
+        },
+        {
+          "listTitle": "Your Consent",
+          "path": "#your-consent"
+        },
+        {
+          "listTitle": "Changes to this Privacy Policy",
+          "path": "#changes-privacy-policy"
+        }
+      ]
+    }
+  }
+}

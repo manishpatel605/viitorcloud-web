@@ -1,0 +1,338 @@
+{
+  "head": {
+    "title": "ViitorCloud: Leading Laravel Solutions at Laracon EU 2025",
+    "content": "Join ViitorCloud at Laracon EU 2025! Discover innovative Laravel solutions and expertise for startups and enterprises. Schedule a meeting today!",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/laracon-eu",
+    "ogTitle": "ViitorCloud: Leading Laravel Solutions at Laracon EU 2025",
+    "ogUrl": "https://viitorcloud.com/laracon-eu",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Join ViitorCloud at Laracon EU 2025! Discover innovative Laravel solutions and expertise for startups and enterprises. Schedule a meeting today!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "ViitorCloud: Leading Laravel Solutions at Laracon EU 2025",
+    "twitterDescription": "Join ViitorCloud at Laracon EU 2025! Discover innovative Laravel solutions and expertise for startups and enterprises. Schedule a meeting today!",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Laracon EU",
+      "ratingValue": "4.8",
+      "ratingCount": 1011
+    },
+    "hero": {
+      "title": "We Make Businesses Future Ready, Today! ",
+      "description1": "We are a niche technology provider empowering startups and enterprises with Laravel expertise for 13+ years. Exhibiting at ",
+      "descriptionTitle":"Laracon EU 2025 ",
+      "description2":"to connect.",
+      "subTitle": "Empowering Startups and Enterprises with Laravel-Centric Innovations",
+      "bgImage": "/media/images/about-us/laracon-banner.webp",
+      "bgImageMobile": "/media/images/about-us/laracon-banner-mobile.webp",
+      "button": "Schedule a meeting",
+      "path": "https://outlook.office.com/bookwithme/user/6dfb2f01a1954fce94c34048ef728a52%40viitor.cloud?anonymous"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/dp-world-big.svg", "alt": "DP World" },
+      { "imgPath": "/media/images/brands/adnoc-big.svg", "alt": "Adnoc" },
+      { "imgPath": "/media/images/brands/kpmg.svg", "alt": "KPMG" },
+      { "imgPath": "/media/images/brands/gameforce.svg", "alt": "Gameforce" },
+      {
+        "imgPath": "/media/images/brands/royal-navy-big.svg",
+        "alt": "RoyalNavy"
+      },
+      { "imgPath": "/media/images/brands/ciheam.svg", "alt": "Ciheam" },
+      { "imgPath": "/media/images/brands/marideal.svg", "alt": "Marideal" },
+      { "imgPath": "/media/images/brands/seed.svg", "alt": "Seed" },
+      {
+        "imgPath": "/media/images/brands/palladium-big.svg",
+        "alt": "Palladium"
+      },
+      {
+        "imgPath": "/media/images/brands/weekly-hotels.svg",
+        "alt": "Weekly Hotels"
+      },
+      {
+        "imgPath": "/media/images/brands/fivetolife.svg",
+        "alt": "Five to life"
+      },
+      {
+        "imgPath": "/media/images/brands/nia-big.svg",
+        "alt": "Noida Internation Airport"
+      },
+      { "imgPath": "/media/images/brands/calenso.svg", "alt": "Calenso" },
+      {
+        "imgPath": "/media/images/brands/arrived-outdoors.svg",
+        "alt": "Arrived Outdoors"
+      },
+      { "imgPath": "/media/images/brands/peroni.svg", "alt": "Peroni" },
+      { "imgPath": "/media/images/brands/klaviss.svg", "alt": "Klaviss" },
+      {
+        "imgPath": "/media/images/brands/logix-health.svg",
+        "alt": "LogixHealth"
+      },
+      { "imgPath": "/media/images/brands/morven-park.svg", "alt": "MorvenPark" }
+    ],
+    "contactBlock": {
+      "description": "Check out our portfolio to explore how our innovative Laravel solutions and cutting-edge technologies have transformed businesses globally.",
+      "title": "Explore Our Success Stories ",
+      "buttonPath": "https://viitorcloud.com/case-studies"
+    },
+    "leaderShip": {
+      "title": "Meet Our Leadership Team at Laracon EU 2025",
+      "subTitle": "Bold. Confident. Innovative. ",
+      "content": "Meet our leadership team at Laracon EU that drives ViitorCloud's strategic and operational success. ",
+      "cardData": [
+        {
+          "position": "Chief executive officer",
+          "name": "Rohit Purohit",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/viitorohit" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/purohitrohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/rohit-p.webp"
+        },
+        {
+          "position": "Chief Technical Officer",
+          "name": "Vishal Rajpurohit",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://twitter.com/vishal_viitor" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/vishalrajpurohit?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/vishal-r.webp"
+        },
+        {
+          "position": "Director",
+          "name": "Marvin Felder",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://x.com/feldmarv" },
+            {
+              "icon": "Linkedin",
+              "link": "https://ch.linkedin.com/in/feldmarv"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/marvin-felder.webp"
+        },
+        {
+          "position": "Laravel Team Lead",
+          "name": "Ruchit Patel",
+          "paths": [
+            { "icon": "TwitterX", "link": "https://x.com/ruchit288" },
+            {
+              "icon": "Linkedin",
+              "link": "https://www.linkedin.com/in/about-ruchit-patel/"
+            }
+          ],
+          "flag": ["/media/images/india.webp"],
+          "imagePath": "/media/images/about-us/ruchit-patel.webp"
+        }
+      ]
+    },
+    "location": {
+      "title": "Global Reach With Local Presence",
+      "description": "Our global offices connects local markets to our innovative technologies.",
+      "map": "/media/images/contact-us/map.svg",
+      "country": [
+        {
+          "countryFlag": "/media/images/usa.svg",
+          "addressList": [
+            {
+              "countryName": "Virginia, USA",
+              "address": "1900 Reston Metro Plaza, 6th floor, Reston, 20190"
+            },
+            {
+              "countryName": "Atlanta, USA",
+              "address": "8735 Dunwoody Place Ste R, Atlanta, GA 30350, USA"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/india.svg",
+          "addressList": [
+            {
+              "countryName": "Ahmedabad, IN",
+              "address": "Avdhesh House, 301-303, opp. Gurudwara, Bodakdev, Ahmedabad, Gujarat 380054"
+            },
+            {
+              "countryName": "Bangalore, IN",
+              "address": "712 - 6th Floor, Oxford Towers, Kodihalli, Bengaluru, ​Karnataka 560008"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/mauritius.svg",
+          "addressList": [
+            {
+              "countryName": "Viitorcloud Technologies (Mauritius) Ltd ",
+              "address": "C/O Investia Corporate Service, Suite 008, Ebene Junction, Rue de la Democratie, Ebene, 72201 Mauritius"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/europe-flag.svg",
+          "addressList": [
+            {
+              "countryName": "Lucerne, Switzerland",
+              "address": "Sonnmatthof 3, 6023 Rothenburg LU, Switzerland"
+            }
+          ]
+        },
+        {
+          "countryFlag": "/media/images/netherlands-flag.svg",
+          "addressList": [
+            {
+              "countryName": "Netherlands",
+              "comingsoon": "coming Soon!",
+              "address": "ViitorCloud is proud to announce our upcoming office in the Netherlands—bringing us closer to our European clients and partners. "
+            }
+          ]
+        }
+      ],
+      "contactBlock": {
+        "description": "Ready to Innovate and drive an impact?",
+        "title": "Partner with Us  ",
+        "buttonPath": "/contact-us"
+      }
+    },
+    "innovation": {
+      "title": "We Innovative with ABCD",
+      "cardData": [
+        {
+          "name": "Artificial Intelligence",
+          "paths": "/",
+          "imagePath": "/media/images/about-us/ai.webp"
+        },
+        {
+          "name": "Blockchain",
+          "paths": "/",
+          "imagePath": "/media/images/about-us/blockchain.webp"
+        },
+        {
+          "name": "Cloud",
+          "paths": "/",
+          "imagePath": "/media/images/about-us/cloud.webp"
+        },
+        {
+          "name": "Data",
+          "paths": "/",
+          "imagePath": "/media/images/about-us/data.webp"
+        }
+      ]
+    },
+    "whychoose":{
+      "title":"Why Choose Us",
+      "whyChooseList":[
+        {
+          "title":"Certified Laravel Experts",
+          "description":"Laravel Certified company and developers delivering robust, scalable solutions with proven expertise. "
+        },
+        {
+          "title":"Global Team Across 4 Nations",
+          "description":"210+ software engineers collaborating across 4 countries for seamless project execution.  "
+        },
+        {
+          "title":"13+ Years Serving EU & US Markets",
+          "description":"We have been working with cultural awareness for EU and US markets for 13+ years.  "
+        },
+        {
+          "title":"50+ Laravel Products & Solutions",
+          "description":"We have delivered 50+ products & solutions using the Laravel ecosystem for diverse industry needs.  "
+        },
+        {
+          "title":"Expertise in Emerging Technologies",
+          "description":"Expertise in AI, Blockchain, Cloud, and Big Data for innovative digital transformation.  "
+        }
+      ]
+    },
+    "products":{
+      "title": "Products and Platforms",
+      "productList": [
+        {
+          "imgPath": "/media/images/about-us/everycred.svg",
+          "imgAlt": "Everycred",
+          "description": "Decentralized Identity and Digital Trust Ecosystem with Blockchain"
+        },
+        {
+          "imgPath": "/media/images/about-us/haxi-ai.svg",
+          "imgAlt": "Haxi AI",
+          "description": "Agentic AI Conversation Engine"
+        },
+        {
+          "imgPath": "/media/images/about-us/everyticket.svg",
+          "imgAlt": "EveryTicket",
+          "description": "A Ticketing Ecosystem for the Museums"
+        },
+        {
+          "imgPath": "/media/images/about-us/everygive.svg",
+          "imgAlt": "EveryGive",
+          "description": "Faith-Based Management Software for Communities"
+        },
+        {
+          "imgPath": "/media/images/about-us/cuenect.svg",
+          "imgAlt": "Cuenect",
+          "description": "Interactive Content Distribution Platform"
+        },
+        {
+          "imgPath": "/media/images/about-us/soreal.svg",
+          "imgAlt": "SoReal",
+          "description": "Accelerate Real Estate Sales Effortlessly "
+        },
+        {
+          "imgPath": "/media/images/about-us/nexthold.svg",
+          "imgAlt": "NextHold",
+          "description": "Simplifying Private Fund Operations, From Start to Success"
+        }
+      ]
+    },
+    "capabilities":{
+      "title": "Our Capabilities ",
+      "capabilitiesList": [
+        {
+          "imgPath": "/media/images/about-us/capabilities-1.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-2.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-3.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-4.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-5.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-6.png",
+          "imgAlt": "capabilities"
+        },
+        {
+          "imgPath": "/media/images/about-us/capabilities-7.png",
+          "imgAlt": "capabilities"
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "MANAGED IMPACT TEAM OF ARTISANS "
+      },
+      "button": "Let’s Collaborate",
+      "content": "Delivering excellence with a global Laravel certified full-stack talent.",
+      "subContent":"",
+      "chatWithUs": "/onboard-managed-impact-teams",
+      "img": "/media/images/about-us/ready-to-start-banner.webp"
+    }
+  }
+}

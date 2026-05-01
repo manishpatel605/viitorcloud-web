@@ -1,0 +1,226 @@
+{
+  "head": {
+    "title": " Content distribution | ViitorCloud",
+    "content": " Engage and connect with your audience through interactive chatbots. Personalize content and gain insights for optimized distribution ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/solutions/content-distribution",
+    "ogTitle": " Content distribution | ViitorCloud",
+    "ogUrl": " https://viitorcloud.com/solutions/content-distribution",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " Engage and connect with your audience through interactive chatbots. Personalize content and gain insights for optimized distribution ",
+    "twitterCard": "twittercard",
+    "twitterTitle": " Content distribution | ViitorCloud ",
+    "twitterDescription": " Engage and connect with your audience through interactive chatbots. Personalize content and gain insights for optimized distribution ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Content Distribution | ViitorCloud",
+      "ratingValue": "4.7",
+      "ratingCount": 1444
+    },
+    "hero": {
+      "title": "Content distribution",
+      "description": "Engage, Connect, and Innovate with conversational AI ",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "bgImage": "/media/images/solutions/content-distribution.webp",
+      "bgImageMobile": "/media/images/solutions/content-distribution.webp",
+      "alt": "Logistics"
+    },
+    "pageHeader": {
+      "title": "Solutions",
+      "subTitle": "Interactive holograms",
+      "button": {
+        "text": "Request a quote",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Introduction"
+        },
+        {
+          "path": "#features",
+          "label": "Features"
+        },
+        {
+          "path": "#advantages",
+          "label": "Advantages"
+        },
+        {
+          "path": "#innovation",
+          "label": "Innovation"
+        },
+        {
+          "path": "#solutions",
+          "label": "Solutions"
+        }
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Seamless sharing in digital landscape  ",
+        "second": ""
+      },
+      "content": [
+        "Unlock the power of conversational AI with our products, your interactive chatbot companion. Powered by advanced natural language processing (NLP) algorithms and machine learning. ",
+        "You can transform the way you communicate, collaborate, and connect with your audience."
+      ]
+    },
+    "realLifeApp": {
+      "title": "Real life applications",
+
+      "accordionData": [
+        {
+          "title": "Customer Support",
+          "content": "Get instant assistance and answers to customer queries with ChatGPT, a virtual support agent.  ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Content Generation",
+          "content": " Generate quality content effortlessly with ChatGPT, helping with writing articles, blog posts, and social media updates. ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Personal Assistant",
+          "content": "Simplify your life with ChatGPT as a virtual personal assistant, managing schedules, providing recommendations, and handling tasks.  ",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        },
+        {
+          "title": "Language Learning",
+          "content": " Improve language skills through interactive conversations and feedback with ChatGPT, an effective language learning tool.",
+          "img": "/media/images/solutions/3d-hologram-table.webp"
+        }
+      ]
+    },
+    "hiringProcess": {
+      "title": "Key Components",
+      "subTitle": "AI Content Management and chatbot features",
+      "steps": [
+        {
+          "icon": "SolutionsIssuer",
+          "title": "Custom Model",
+          "content": "Train on domain-specific data, fine-tuning options, integration with existing models.  "
+        },
+        {
+          "icon": "SolutionsHolder",
+          "title": "Data Security ",
+          "content": "Ensure confidentiality and integrity of data, robust security measures."
+        },
+        {
+          "icon": "SolutionsVerifier",
+          "title": "Chat Bot",
+          "content": "Create an interactive and user-friendly chat bot with NLP capabilities, integration with external messaging platforms."
+        },
+        {
+          "icon": "SolutionsResolver",
+          "title": "Data Processing",
+          "content": "Process data in multiple formats (text, PDF), text extraction, PDF parsing, data normalization."
+        }
+      ]
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "advantagesSlider": {
+      "title": "Advantages of verifiable credentials",
+      "card": [
+        {
+          "title": "Educational Content Enhancement",
+          "description": "Process lecture notes, identify key concepts, and generate relevant questions and answers for interactive quizzes and study materials. ",
+          "path": "/media/images/solutions/detail/portability.svg"
+        },
+        {
+          "title": "Customer Support Knowledge Base",
+          "description": "Analyze support documents, identify common queries, and generate accurate answers to automate responses and improve customer support. ",
+          "path": "/media/images/solutions/detail/versatility.svg"
+        },
+        {
+          "title": "Legal Document Analysis",
+          "description": "Extract relevant information, identify legal clauses, and generate questions related to legal implications for efficient review and summarization of legal documents.  ",
+          "path": "/media/images/solutions/detail/security.svg"
+        },
+        {
+          "title": "Multilingual Content Understanding",
+          "description": "Extract and analyze content in multiple languages, enabling users to understand and interact with content in their preferred language. ",
+          "path": "/media/images/solutions/detail/security.svg"
+        },
+        {
+          "title": "Social Media Sentiment Analysis",
+          "description": "Perform sentiment analysis on social media comments, categorize them, and generate insights to gauge public sentiment and adjust marketing strategies accordingly. ",
+          "path": "/media/images/solutions/detail/security.svg"
+        }
+      ]
+    },
+    "goals": {
+      "title": "Your challenges are our goals ",
+      "description": "Explore the tailored solutions designed for your industry. Uncover the transformative impact of our services on businesses ",
+      "list": [
+        {
+          "listTitle": "Industry-Specific AI Chatbot & Advanced Data Processing ",
+          "path": "#lallanai"
+        }
+      ],
+      "outerButton": "Let's discuss your project",
+      "outerButtonPath": "/",
+      "listDetails": [
+        {
+          "id": "lallanai",
+          "card": {
+            "listTitle": "Industry-Specific AI Chatbot & Advanced Data Processing",
+            "img": "/media/images/our-b-7.webp",
+            "alt": "card-1",
+            "title": "Lallan AI",
+            "description": "Unlock industry insights with Lallan AI's custom-trained chatbot, real-time question answering, data processing, and flexible model selection for optimal performance ",
+            "button": "Learn more",
+            "buttonPath": "/"
+          }
+        }
+      ]
+    },
+    "globalEnterprise": {
+      "title": "Trusted by global enterprises",
+      "description": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success.",
+      "logos": [
+        { "imgPath": "/media/images/brands/l-17.svg", "alt": "brand-17" },
+        { "imgPath": "/media/images/brands/l-30.svg", "alt": "brand-30" },
+        { "imgPath": "/media/images/brands/l-14.svg", "alt": "brand-14" },
+        { "imgPath": "/media/images/brands/l-22.svg", "alt": "brand-22" }
+      ]
+    },
+    "exploreSolutions": {
+      "title": "Innovative solutions to grow your business ",
+      "description": "Offering a range of solutions for diverse requirements. ",
+      "card": [
+        {
+          "title": "Interactive Holograms",
+          "description": "Interactive holographic experiences that engage and amaze. ",
+          "img": "/media/images/solutions/verifiable-credentials.webp"
+        },
+        {
+          "title": "Content Distributions",
+          "description": "Reach across multiple platforms through our expert content distribution strategies.  ",
+          "img": "/media/images/solutions/content-distribution.webp"
+        },
+        {
+          "title": "Support and maintenance",
+          "description": "Reliable software support, updates, and bug fixes to ensure seamless operations ",
+          "img": "/media/images/solutions/support-and-maintenance.webp"
+        },
+        {
+          "title": "Customer engagement",
+          "description": "Engage and captivate your audience with interactive content",
+          "img": "/media/images/solutions/customer-engagement.webp"
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "Embark on a journey of technological excellence with us, where every step towards innovation leads to your business success."
+  }
+}

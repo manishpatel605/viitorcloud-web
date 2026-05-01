@@ -1,0 +1,1146 @@
+{
+  "head": {
+    "title": "Data Analytics Consulting Services | ViitorCloud Solutions",
+    "content": " ViitorCloud is a top data analytics company offering expert data analytics consulting services and smart data analytics solutions to boost business growth.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/capabilities/data-analytics",
+    "ogTitle": "Data Analytics Consulting Services | ViitorCloud Solutions ",
+    "ogUrl": "https://viitorcloud.com/capabilities/data-analytics",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": " ViitorCloud is a top data analytics company offering expert data analytics consulting services and smart data analytics solutions to boost business growth. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Data Analytics Consulting Services | ViitorCloud Solutions ",
+    "twitterDescription": " ViitorCloud is a top data analytics company offering expert data analytics consulting services and smart data analytics solutions to boost business growth. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Data Analytics Consulting Services | Data Analytics Company",
+      "ratingValue": "4.7",
+      "ratingCount": 1028
+    },
+    "hero": {
+      "title": "Data Analytics Consulting Services ",
+      "description": "With our comprehensive data analytics consulting services and solutions, we help organizations leverage available data for strategic business growth and operational optimization. we provide end-to-end expert data engineering services and advanced data analytics solutions.",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "img": "/media/images/capabilities-detail/big-data-analytics/new-banner.webp",
+      "imgM": "/media/images/capabilities-detail/big-data-analytics/new-banner-m.webp",
+      "alt": "cloud services"
+    },
+    "pageHeader": {
+      "title": "Capabilities",
+      "subTitle": "Data and analytics",
+      "button": {
+        "text": "Contact",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "popupTitle": "Talk to our data and analytics expert",
+      "sectionHeader": [
+        {
+          "path": "#introduction",
+          "label": "Overview"
+        },
+        {
+          "path": "#successStory",
+          "label": "Success story"
+        },
+        {
+          "path": "#offerings",
+          "label": "Offerings"
+        },
+
+        {
+          "path": "#latest-thinking",
+          "label": "Latest Thinking"
+        }
+      ]
+    },
+
+    "requestQuote": {
+      "title": {
+        "first": "Trusted Data Analytics Company  ",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud’s data analytics services and solutions empower businesses to take advantage of available data for business growth and value. Our data analytics services expert team develops custom data analytics solutions for organizations according to their challenges and goals. To get valuable insights from data, we use artificial intelligence, machine learning, big data analytics tools, and other technologies to get valuable insights from data. ",
+        "Being a trusted and experienced data analytics company, we offer various data analytics services and solutions such as data strategy consulting, data management and integration, modeling, predictive and real-time analytics, advanced analytics, data visualization and reporting, data engineering, compliance, and data governance. ",
+        "With our data analytics consulting services, we cover the entire data lifecycle – from data collection and storing to analysis and getting insights out of it. Our experiences allow us to manage complex data and help businesses to use their full potential. Partner with ViitorCloud and achieve your goals with our expert data analytics services and solutions. "
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "Marketing and sales analytics with the power of data",
+      "description": "The transformative power of data and analytics in marketing and sales emphasizes how businesses can leverage these tools to gain a competitive edge.",
+      "button": "Read the report",
+      "path": "/report/marketing-and-sales-analytics-with-the-power-of-data",
+      "img": "/media/images/capabilities-detail/big-data-analytics/marketing-and-sales-analytics-with-the-power-of-data-mobile.webp"
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-b-1.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-b-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-b-3.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-b-4.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-b-5.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-b-6.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-b-7.svg", "alt": "brand-33" }
+    ],
+    "downloadReport": {
+      "content": "Ready to transform your tech landscape? Let’s embark on this journey together.",
+      "link": "Start Your Consultation"
+    },
+    "video": {
+      "path": "/video/hire-banner.mp4"
+    },
+    "leadersBlog": {
+      "img": "/media/images/leadership/neil.webp",
+      "alt": "cto",
+      "description": "As the leader in data and analytics, I empower businesses to unlock the true value of their data. With actionable insights and predictive analytics, we can drive informed decision-making and optimize your performance. Let's harness the power of data to fuel your success.",
+      "leadersName": "- Neil Patel"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "Integrated IoT devices and data analytics to result into making building energy efficient and secure. ",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "Specialized device designed for low powered long distance Data transmission and support integration with existing solutions.",
+          "subTitle": "Streamlining B2B sales with a user-friendly portal",
+          "img": "/media/images/case-study/calopad-cards.webp",
+          "path": "/case-studies/calopad"
+        },
+        {
+          "title": "To help users get all the details of a cow's health such as body temperature, lifecycle, and disease alert, Cow Monitor is the perfect solution. ",
+          "subTitle": "Cow health monitoring with IoT technology  ",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "/case-studies/cow-monitor"
+        }
+      ]
+    },
+    "offerings": {
+      "title": "Services We Provide as a Data Analytics Consulting Services Company",
+      "tabs": [
+        {
+          "tabTitle": "Data Management & Integration",
+          "title": "Data Management & Integration",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/technology-product-engineering.webp",
+              "alt": "card-1",
+              "title": "Data Management & Integration",
+              "description": "With our data analytics solutions, we make the processes of data collection, organization, and integration of data from various sources smooth. We implement a solid data governance framework and quality management systems to maintain consistency, accuracy, and security of data. Our team of data analysts builds a centralized data ecosystem that works as the foundation for advanced big data analytics capabilities. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Modeling",
+          "title": "Modeling",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/blockchain-solutions.webp",
+              "alt": "card-1",
+              "title": "Modeling",
+              "description": "Under our data analytics services and solutions, we provide modeling services. With statistical modeling and ML algorithms, we find hidden patterns to create custom analytical models. This helps a business to make decisions with proper strategies for innovation and growth. Such practices help businesses to invest money in the right things. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Data Visualization & Reporting",
+          "title": "Data Visualization & Reporting",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/digital-offering/next-gen-applications.webp",
+              "alt": "card-1",
+              "title": "Data Visualization & Reporting",
+              "description": "Raw data is not readable. We design dashboards and interactive visualization to make complex data easy for decision makers to understand. Our data analytics consulting services also include creating automated reporting systems that provide real-time insights so that decisions can be made faster and stay focused on what is important.  ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Predictive | Real-time Analytics",
+          "title": "Predictive | Real-time Analytics",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Predictive | Real-time Analytics",
+              "description": "To provide modern data analytics solutions to modern problems, we use AI and ML to predict future trends. It is also useful in finding out potential risks as well as opportunities. By providing real-time analytics capabilities, we support immediate response to changing trends, patterns, customer behavior, or market conditions. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Data Engineering ",
+          "title": "Data Engineering ",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Data Engineering ",
+              "description": "Our expert data engineers and data analysts build and incorporate scalable data architectures for high volume processing systems. As an experienced data analytics company, we provide data engineering solutions for efficient data flow throughout your business and maintain data quality and security. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        },
+        {
+          "tabTitle": "Modern Data Architecture  ",
+          "title": "Modern Data Architecture  ",
+          "details": {
+            "blockTitle": "Harness the power of data analytics with our tailored solutions.",
+            "card": {
+              "img": "/media/images/capabilities-detail/technology-consulting/cyber-security.webp",
+              "alt": "card-1",
+              "title": "Modern Data Architecture  ",
+              "description": "We architect future-ready data platforms that support your growing business needs of the future. Our data analytics services include designing cloud-native solutions, implementing data lakes, and building cloud-based modern data warehouses with flexibility and scalability required for advanced analytics initiatives according to needs. ",
+              "button": "Talk to expert",
+              "buttonPath": "/",
+              "popupTitle": "Talk to our data and analytics expert"
+            }
+          }
+        }
+      ]
+    },
+    "cloudServices": {
+      "title": "Transform Data into actionable intelligence with big data analytics insights",
+      "tabs": [
+        {
+          "tabTitle": "Retail",
+          "title": "Retail",
+          "details": {
+            "title": "Reduced excess inventory by 30% through data-driven stock optimization.",
+            "percentage": "60",
+            "sign": "%",
+            "description": "of retail companies use Big Data to make informed merchandising decisions, enhancing customer satisfaction.",
+            "button": "Learn More",
+            "link": "https://www.bcg.com/publications/2023/first-party-data-leads-next-growth-engine-in-retail ",
+            "bottomTitle": "Source:",
+            "bottomDescription": "BCG"
+          }
+        },
+        {
+          "tabTitle": "Media & entertainment",
+          "title": "Media & entertainment",
+          "details": {
+            "title": "Seamless content delivery and hyper-personalized recommendations boosted subscriber viewership by 40%.",
+            "percentage": "80",
+            "sign": "%",
+            "description": "and over of leading media companies leverage Big Data analytics for audience-driven content creation and personalized marketing.",
+            "button": "Learn More",
+            "link": "https://www2.deloitte.com/us/en/insights/industry/technology/media-industry-trends-2023.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Deloitte & PwC"
+          }
+        },
+        {
+          "tabTitle": "Healthcare",
+          "title": "Healthcare",
+          "details": {
+            "title": "Data-driven patient flow management and efficient resource allocation boosted treatment success by 30%.",
+            "percentage": "15",
+            "sign": "%",
+            "description": "decrease in patient readmission rates reported by healthcare institutions leveraging Big Data analytics.",
+            "button": "Learn More",
+            "link": "https://www.ahadata.com/aha-hospital-statistics",
+            "bottomTitle": "Source:",
+            "bottomDescription": " AHA Data"
+          }
+        },
+        {
+          "tabTitle": "Manufacturing",
+          "title": "Manufacturing",
+          "details": {
+            "title": "Predictive maintenance powered by Big Data has reduced downtime by 40% in factories worldwide.",
+            "percentage": "60",
+            "sign": "%",
+            "description": "of leading manufacturers are embracing Big Data solutions to enhance quality control and optimize supply chain operations. ",
+            "button": "Learn More",
+            "link": "https://www.mckinsey.com/~/media/mckinsey/industries/automotive%20and%20assembly/our%20insights/is%20industrial%20automation%20headed%20for%20a%20tipping%20point/is-industrial-automation-headed-for-a-tipping-point-vf.pdf",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Mckinsey"
+          }
+        },
+        {
+          "tabTitle": "Education",
+          "title": "Education",
+          "details": {
+            "title": "Data-driven curriculum adjustments have resulted in a 15% increase in student performance metrics.",
+            "percentage": "70",
+            "sign": "%",
+            "signWord": "",
+            "description": "of educational institutions have started implementing Big Data to personalize learning experiences.",
+            "button": "Learn More",
+            "link": "https://www.nature.com/articles/s41599-023-02176-x",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Nature"
+          }
+        },
+        {
+          "tabTitle": "Government",
+          "title": "Government",
+          "details": {
+            "title": "Improved service delivery and policy-making efficacy by 40% through the integration of Big Data insights.",
+            "percentage": "65",
+            "sign": "%",
+            "description": "of government agencies report that Big Data has significantly enhanced their decision-making capabilities.",
+            "button": "Learn More",
+            "link": "https://www2.deloitte.com/us/en/insights/industry/public-sector/chief-data-officer-government-playbook/2023/data-ecosystem.html",
+            "bottomTitle": "Source:",
+            "bottomDescription": "Deloitte"
+          }
+        }
+      ]
+    },
+    "ourPartners": {
+      "title": "Our Partners",
+      "content": "At ViitorCloud, we foster synergies by partnering with industry-leading innovators. Our digital ecosystem is a testament to strategic alliances that elevate your business to new heights, delivering scalable and fully integrated solutions for unparalleled success. ",
+      "logos": [
+        {
+          "altName": "microsoft",
+          "path": "/media/images/partner/partner-6.svg",
+          "link": "/partners/microsoft"
+        },
+        {
+          "altName": "aws",
+          "path": "/media/images/partner/partner-1.svg",
+          "link": "/partners/aws"
+        },
+        {
+          "altName": "ibm",
+          "path": "/media/images/partner/partner-55.svg"
+        },
+        {
+          "altName": "e merchant pay",
+          "path": "/media/images/partner/partner-8.svg"
+        },
+        {
+          "altName": "sap",
+          "path": "/media/images/partner/partner-3.svg"
+        },
+        {
+          "altName": "fotoware ",
+          "path": "/media/images/partner/partner-4.svg",
+          "link": "/partners/fotoware"
+        }
+      ]
+    },
+    "talkToExpert": {
+      "title": "What Cloud can do for your organization?",
+      "content": "",
+      "button": "Talk to a ViitorCloud Expert"
+    },
+    "platformAndSolutions": {
+      "title": "Platforms",
+      "content": "From optimizing user experience to amplifying your reach, our platforms are customized to transform your online presence into a dynamic, engaging, and results driven.",
+      "logos": [
+        {
+          "altName": "googlecloud",
+          "path": "/media/images/platform/google_cloud.svg",
+          "link": "/googlecloud"
+        },
+        {
+          "altName": "aws ",
+          "path": "/media/images/platform/aws.svg",
+          "link": "/aws"
+        },
+        {
+          "altName": "kpmg ",
+          "path": "/media/images/platform/digitalocean.svg",
+          "link": "/kpmg"
+        },
+        {
+          "altName": "github",
+          "path": "/media/images/platform/github.svg",
+          "link": "/github"
+        },
+        {
+          "altName": "gitlab ",
+          "path": "/media/images/platform/gitlab.svg",
+          "link": "/gitlab"
+        },
+        {
+          "altName": "bitbucket",
+          "path": "/media/images/platform/bitbucket.svg",
+          "link": "/bitbucket"
+        },
+
+        {
+          "altName": "vercel",
+          "path": "/media/images/platform/vercel.svg",
+          "link": "/vercel"
+        },
+        {
+          "altName": "netlify ",
+          "path": "/media/images/platform/netlify.svg",
+          "link": "/netlify"
+        },
+        {
+          "altName": "supabase",
+          "path": "/media/images/platform/supabase.svg",
+          "link": "/supabase"
+        },
+        {
+          "altName": "docker",
+          "path": "/media/images/platform/docker.svg",
+          "link": "/docker"
+        },
+        {
+          "altName": "microsoft-azure",
+          "path": "/media/images/platform/microsoft-azure.svg",
+          "link": "/microsoft-azure"
+        }
+      ]
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "storyCards": [
+        {
+          "subTitle": "Blog",
+          "title": "Know the role of AI in data analytics: unlocking insights",
+          "description": "AI and Big Data have a symbolic relationship; maximize the potential of AI in big data analytics how they help one another to unlock new insights.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/13155216/AI-in-Big-Data-Analytics.webp",
+          "path": "https://viitorcloud.com/blog/how-ai-in-big-data-analytics-transform-business/",
+          "label": "Read more",
+          "imgAlt": "Role of AI in Creating Immersive and Engaging Video Games"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "ML and AI for the revolution of tech companies",
+          "description": "Understand how these technologies streamline business processes and revolutionize customer engagement.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2023/10/09160855/How-Machine-Learning-and-Ai-for-Revolution.webp",
+          "path": "https://viitorcloud.com/blog/how-machine-learning-and-ai-for-revolution/",
+          "label": "Read more",
+          "imgAlt": "ML and AI for the revolution of tech companies"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "Data-Driven marketing for B2B: The key to business success",
+          "description": "You can learn how to collect, organize, and analyze data to improve your marketing results.",
+          "img": "https://viitorcloud.com/blog/wp-content/uploads/2023/11/B2B-Data-Driven-Marketing.webp",
+          "path": "https://viitorcloud.com/blog/data-driven-marketing-for-b2b/",
+          "label": "Read more",
+          "imgAlt": "Data-Driven Marketing for B2B: The Key to Business Success"
+        }
+      ]
+    },
+    "modernBusiness": {
+      "title": "Core capabilities",
+      "description": "Explore our diverse range of services; ready accelerate the growth of your business ",
+      "businessCard": [
+        {
+          "title": "Technology consulting",
+          "subTitle": "Simplify complexities. Let expert guidance pave the way for tech-driven success.",
+          "img": "/media/images/capabilities/technology-consulting.webp",
+          "path": "/capabilities/technology-consulting",
+          "imgAlt": "Technology Consulting"
+        },
+        {
+          "title": "Digital transformation",
+          "subTitle": "Comprehensive solutions for a digital-first business landscape",
+          "img": "/media/images/capabilities/digital-transformation.webp",
+          "path": "/capabilities/digital-transformation",
+          "imgAlt": "Digital Transformation"
+        },
+        {
+          "title": "Artificial intelligence",
+          "subTitle": "Turn data into your competitive edge with AI-driven insights.",
+          "img": "/media/images/capabilities/ai.webp",
+          "path": "/capabilities/artificial-intelligence",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Cloud services",
+          "subTitle": "Unleash the full potential of cloud solutions or Cloud-first strategy for a future-first business.",
+          "img": "/media/images/capabilities/cloud.webp",
+          "path": "/capabilities/cloud-service",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Digital experiences",
+          "subTitle": "Elevate your brand by designing compelling user journeys across all digital touch points.",
+          "img": "/media/images/capabilities/customer-experience.webp",
+          "path": "/capabilities/digital-experiences",
+          "imgAlt": "Cloud"
+        },
+        {
+          "title": "Metaverse",
+          "subTitle": "Unfold Your brand's limitless potential in Metaverse.",
+          "img": "/media/images/capabilities/metaverse.webp",
+          "path": "/capabilities/metaverse",
+          "imgAlt": "Cloud"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore more",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Transform your business with our capabilities",
+          "link": {
+            "name": "Explore",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to transform your business towards success with us?",
+          "link": {
+            "name": "Contact us",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to our data and analytics expert"
+        }
+      ]
+    },
+    "businessTransform": {
+      "content": "Start your transformation journey with expert-led AI solutions designed for your industry.",
+      "popupTitle": "Talk to our data and analytics expert"
+    },
+    "footerText": "Unlock the Power of Insights: Data Analytics to drive intelligent business decisions.",
+
+    "vittorcloudPlayBook": {
+      "title": "Roadmap for a Successful Data Analytics Consulting Services ",
+      "description": "ViitorCloud is a leading data analytics company that provides comprehensive data analytics consulting services with a strategic roadmap. Our approach guarantees the best results from data analytics solutions.  ",
+      "storyCards": [
+        {
+          "title": "Our data analytics services start with a proper understanding of your business goals and the purpose of data analysis. We find KPIs and establish clear metrics to measure success in your data analytics journey. ",
+          "subTitle": "Define Objectives ",
+          "img": "/media/images/projects/explore.webp",
+          "points": [
+            "Align analytics initiatives",
+            "Measurable KPIs and success metrics ",
+            "Create stakeholder buy-in "
+          ]
+        },
+        {
+          "title": "Our data analytics solutions experts conduct assessments of your existing data infrastructure, its sources, and its quality. We find gaps and opportunities while ensuring compliance with regularities. ",
+          "subTitle": "Assess Data Requirements ",
+          "img": "/media/images/projects/design.webp",
+          "points": [
+            "Evaluate data sources and quality  ",
+            "Data collection and storage requirements ",
+            "Data governance frameworks "
+          ]
+        },
+        {
+          "title": "As an experienced data analytics company, we know what analytics tools or, approach, or technologies would be the best for business requirements. We select the right tools so that we get high ROI. ",
+          "subTitle": "Select the Right Tools ",
+          "img": "/media/images/projects/analyse.webp",
+          "points": [
+            "Scalable analytics platforms",
+            "Data visualization tools",
+            "Deploy ML solutions"
+          ]
+        },
+        {
+          "title": "Our data analytics consulting services follow an agile methodology for continuous refinement and optimization of analytics solutions as business needs increase over time. ",
+          "subTitle": "Iterative Approach ",
+          "img": "/media/images/projects/empower-and-optimize.webp",
+          "points": [
+            "Analytics solutions in phases  ",
+            "Get feedback & adjust strategies ",
+            "Scale successful implementations "
+          ]
+        },
+
+        {
+          "title": "We make sure that the deployed data analytics solutions can be used to get actionable insights with proper testing. Our data analysts provide training and support adoption. ",
+          "subTitle": "Verify and Deploy Results ",
+          "img": "/media/images/capabilities-detail/big-data-analytics/verify-and-deploy.webp",
+          "points": [
+            "Validate analytics results",
+            "Train and support ",
+            "Monitor & optimize performance "
+          ]
+        }
+      ]
+    },
+    "partnersAndTechnologies": {
+      "title": "Platforms and Technologies",
+      "platforms": [
+        {
+          "title": "Data Management & Integration",
+          "logos": [
+            {
+              "altName": "nifi",
+              "path": "/images/ai/nifi.svg"
+            },
+            {
+              "altName": "informatica",
+              "path": "/images/ai/informatica.svg"
+            },
+            {
+              "altName": "talend",
+              "path": "/images/ai/talend.svg"
+            },
+            {
+              "altName": "matillion",
+              "path": "/images/ai/matillion.svg"
+            },
+            {
+              "altName": "kafkas",
+              "path": "/images/ai/kafkas.svg"
+            },
+            {
+              "altName": "pandas",
+              "path": "/images/ai/pandas.svg"
+            },
+            {
+              "altName": "sql-alchemy",
+              "path": "/images/ai/sql-alchemy.svg"
+            }
+          ]
+        },
+        {
+          "title": "Modelling Data & Advanced Analytics",
+          "logos": [
+            {
+              "altName": "tensor",
+              "path": "/images/ai/tensor.svg"
+            },
+            {
+              "altName": "pytorch",
+              "path": "/images/ai/pytorch.svg"
+            },
+            {
+              "altName": "scikit-learn",
+              "path": "/images/ai/scikit-learn.svg"
+            },
+            {
+              "altName": "keras",
+              "path": "/images/ai/keras.svg"
+            },
+            {
+              "altName": "saas",
+              "path": "/images/ai/saas.svg"
+            },
+            {
+              "altName": "rapidminer",
+              "path": "/images/ai/rapidminer.svg"
+            },
+            {
+              "altName": "knime",
+              "path": "/images/ai/knime.svg"
+            },
+            {
+              "altName": "h2o-ai",
+              "path": "/images/ai/h2o-ai.svg"
+            },
+
+            {
+              "altName": "numpy",
+              "path": "/images/ai/numpy.svg"
+            },
+            {
+              "altName": "pandas",
+              "path": "/images/ai/pandas.svg"
+            },
+            {
+              "altName": "statsmodels",
+              "path": "/images/ai/statsmodels.svg"
+            }
+          ]
+        },
+        {
+          "title": "Visualization & Reporting",
+          "logos": [
+            {
+              "altName": "d-tabelu",
+              "path": "/images/ai/d-tabelu.svg"
+            },
+            {
+              "altName": "qlik",
+              "path": "/images/ai/qlik.svg"
+            },
+            {
+              "altName": "locker",
+              "path": "/images/ai/locker.svg"
+            },
+            {
+              "altName": "google-data-studio",
+              "path": "/images/ai/google-data-studio.svg"
+            },
+            {
+              "altName": "plotly-dash",
+              "path": "/images/ai/plotly-dash.svg"
+            },
+            {
+              "altName": "bokesh",
+              "path": "/images/ai/bokesh.svg"
+            },
+            {
+              "altName": "ggplot2",
+              "path": "/images/ai/ggplot2.svg"
+            },
+            {
+              "altName": "highcharts",
+              "path": "/images/ai/highcharts.svg"
+            },
+            {
+              "altName": "matpolib",
+              "path": "/images/ai/matpolib.svg"
+            },
+            {
+              "altName": "db",
+              "path": "/images/ai/db.svg"
+            },
+            {
+              "altName": "t-seaborn",
+              "path": "/images/ai/t-seaborn.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/piotly.svg"
+            },
+            {
+              "altName": "power-bi",
+              "path": "/images/ai/power-bi.svg"
+            }
+          ]
+        },
+        {
+          "title": "Real-Time Analytics & Streaming",
+          "logos": [
+            {
+              "altName": "d-spark",
+              "path": "/images/ai/d-spark.svg"
+            },
+            {
+              "altName": "d-flink",
+              "path": "/images/ai/d-flink.svg"
+            },
+            {
+              "altName": "apache-storm",
+              "path": "/images/ai/apache-storm.svg"
+            },
+            {
+              "altName": "ibm-streams",
+              "path": "/images/ai/ibm-streams.svg"
+            },
+            {
+              "altName": "confluent",
+              "path": "/images/ai/confluent.svg"
+            },
+            {
+              "altName": "amazon-kinesis",
+              "path": "/images/ai/amazon-kinesis.svg"
+            },
+            {
+              "altName": "google-cloud-data-flow",
+              "path": "/images/ai/google-cloud-data-flow.svg"
+            }
+          ]
+        },
+        {
+          "title": "Data Strategy & Governance",
+          "logos": [
+            {
+              "altName": "informatica",
+              "path": "/images/ai/informatica.svg"
+            },
+            {
+              "altName": "collibra",
+              "path": "/images/ai/collibra.svg"
+            },
+
+            {
+              "altName": "alation",
+              "path": "/images/ai/alation.svg"
+            },
+            {
+              "altName": "ibm",
+              "path": "/images/ai/ibm.svg"
+            }
+          ]
+        },
+        {
+          "title": "Data Engineering & Orchestration",
+          "logos": [
+            {
+              "altName": "apache-airflow",
+              "path": "/images/ai/apache-airflow.svg"
+            },
+            {
+              "altName": "amazon-glue",
+              "path": "/images/ai/amazon-glue.svg"
+            },
+            {
+              "altName": "google-data-flow",
+              "path": "/images/ai/google-data-flow.svg"
+            },
+            {
+              "altName": "beam",
+              "path": "/images/ai/beam.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "techConsulting": {
+      "title": "Industry-Specific Data Analytics Services and Solutions ",
+      "tabs": [
+        {
+          "tabTitle": "Logistic",
+          "title": "Logistic",
+          "description": [
+            {
+              "paragraph": "With big data analytics services, logistic firms can revolutionize how goods are moved. They can optimize their operations by analyzing shipment inventory datasets and drivers' routes."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Logistics companies using data analytics consulting services see up to a 10% reduction in costs.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Route optimization for fleet management"
+              },
+              {
+                "title": "Predictive maintenance for vehicles"
+              },
+              {
+                "title": "Supply chain visibility and transparency"
+              },
+              {
+                "title": "Demand forecasting and inventory optimization"
+              },
+              {
+                "title": "Real-time shipment tracking and monitoring"
+              },
+              {
+                "title": "Warehouse automation and robotics"
+              },
+              {
+                "title": "Last-mile delivery optimization"
+              },
+              {
+                "title": "Risk management and compliance tracking"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Oil & Gas",
+          "title": "Oil & Gas",
+          "description": [
+            {
+              "paragraph": "A data analytics company helps oil and gas companies use analytics and make intelligent decisions. By analyzing insights derived from exploration, drilling, and production data, such companies can increase efficiency and profitability.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Oil & gas giants are slashing drilling times by 20% with data's big assist.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Predictive maintenance for drilling equipment"
+              },
+              {
+                "title": "Reservoir analysis and production optimization"
+              },
+              {
+                "title": "Asset performance monitoring and management"
+              },
+              {
+                "title": "Energy consumption monitoring and optimization"
+              },
+              {
+                "title": "Real-time well monitoring and control"
+              },
+              {
+                "title": "Predictive analytics for equipment failure prediction"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Mining",
+          "title": "Mining",
+          "description": [
+            {
+              "paragraph": "With data analytics service providers by their side, mining companies can capitalize on valuable insights. Geological, operational, and market data aids mining firms in improving productivity, safety, and sustainability.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Data analysis can mine a 20% productivity boost for mining operations.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Predictive maintenance for heavy machinery"
+              },
+              {
+                "title": "Geological data analysis for exploration"
+              },
+              {
+                "title": "Mine planning and optimization"
+              },
+              {
+                "title": "Asset tracking and management in mines"
+              },
+              {
+                "title": "Safety monitoring and incident prediction"
+              },
+              {
+                "title": "Energy efficiency monitoring and optimization"
+              },
+              {
+                "title": "Tailings management and environmental monitoring "
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Heathcare",
+          "title": "Heathcare",
+          "description": [
+            {
+              "paragraph": "Data analytics consulting services can help healthcare organizations deliver better patient outcomes. By using electronic health records, claims, and research data, they can improve care quality and efficiency."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Data-driven healthcare cuts hospital readmissions by 15%. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Patient health monitoring and remote care"
+              },
+              {
+                "title": "Predictive analytics for disease outbreak prediction"
+              },
+              {
+                "title": "Electronic Health Record (EHR) management and analysis"
+              },
+              {
+                "title": "Fraud detection and prevention in healthcare claims"
+              },
+              {
+                "title": "Predictive modeling for patient admission rates"
+              },
+              {
+                "title": "Healthcare resource allocation optimization"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Public Sector",
+          "title": "Public Sector",
+          "description": [
+            {
+              "paragraph": "A data analytics company helps government bodies to serve citizens more effectively. The public sector can analyze demographic, economic, and operational data to enhance services, improve efficiency, create policies, and implement budgetary determinations.  "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Data-driven government can squeeze 20% more efficiency out of public services.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Smart city infrastructure monitoring and management"
+              },
+              {
+                "title": "Traffic flow optimization and congestion management"
+              },
+              {
+                "title": "Crime prediction and prevention"
+              },
+              {
+                "title": "Environmental monitoring and pollution control"
+              },
+              {
+                "title": "Emergency response planning and management"
+              },
+              {
+                "title": "Social services resource allocation optimization"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Real Estate",
+          "title": "Real Estate",
+          "description": [
+            {
+              "paragraph": "Data analytics companies allow real estate companies to establish a more substantial, resilient business. With property, market, and customer data, data analytics consulting services help real estate firms make wise investment and operational decisions. "
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Real estate deals get 10% sharper with data-driven insights. ",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Property valuation and market analysis "
+              },
+              {
+                "title": "Predictive maintenance for building systems "
+              },
+              {
+                "title": "Energy consumption monitoring and optimization in buildings"
+              },
+              {
+                "title": "Smart building automation and management"
+              },
+              {
+                "title": "Real-time property portfolio management "
+              },
+              {
+                "title": "Risk assessment and insurance underwriting"
+              }
+            ]
+          }
+        },
+        {
+          "tabTitle": "Insurance",
+          "title": "Insurance",
+          "description": [
+            {
+              "paragraph": "Data analytics can help insurance companies reduce risks and offer personalized offerings. Insurance firms can improve underwriting, services, and pricing by analyzing claims, customer behavior, and the market."
+            }
+          ],
+          "details": {
+            "card": {
+              "title": "Data-driven insurance cuts fraud by 40% and speeds up claims by 20%.",
+              "buttonLabel": "Get started today",
+              "imgPath": "/media/images/data-analytics-industry-evolution.webp"
+            },
+            "relatedInfo": [
+              {
+                "title": "Risk assessment and underwriting automation"
+              },
+              {
+                "title": "Claims fraud detection and prevention"
+              },
+              {
+                "title": "Customer churn prediction and retention strategies"
+              },
+              {
+                "title": "Predictive modeling for pricing and reserving"
+              },
+              {
+                "title": "Telematics data analysis for usage-based insurance "
+              },
+              {
+                "title": "Customer sentiment analysis and feedback management"
+              },
+              {
+                "title": "Health and life insurance risk prediction"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "findSolutions": {
+      "title": "Find The Right Solution",
+      "storyCards": [
+        {
+          "subTitle": "PowerBI",
+          "title": "Visualize and analyze data with interactive dashboards.",
+          "img": "/media/images/projects/powerbi.webp"
+        },
+        {
+          "title": "Scale data warehousing with a cloud-built SQL platform.",
+          "subTitle": "Snowflake",
+          "img": "/media/images/projects/snowflak.webp"
+        },
+        {
+          "title": "Unify analytics with an end-to-end data platform.",
+          "subTitle": "Azure Data Fabric",
+          "img": "/media/images/projects/azure-data-fabric.webp"
+        },
+        {
+          "title": "Automate data flows between systems with visual tools.",
+          "subTitle": "Apache NiFi",
+          "img": "/media/images/projects/apache-nifi.webp"
+        },
+        {
+          "title": "Analyze real-time streaming data for actionable insights.",
+          "subTitle": "Azure Stream Analytics",
+          "img": "/media/images/projects/azure-stream-analytics.webp"
+        },
+        {
+          "title": "Deploy ML models for real-time predictions.",
+          "subTitle": "AWS Sagemaker inference endpoint service ",
+          "img": "/media/images/projects/aws-sagemaker-inference-endpoint-service.webp"
+        },
+        {
+          "title": "Integrate data from multiple sources with powerful ETL. ",
+          "subTitle": "Talend ",
+          "img": "/media/images/projects/ibm-watson-x.webp"
+        }
+      ]
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is data analytics? ",
+          "content": "Data analytics examines raw data to reveal trends, patterns, and insights. Our data analytics services & solutions utilize various techniques and tools to process and analyze data, helping businesses improve their operations and strategies. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "Why is data analytics important?",
+          "content": "Data analytics is crucial because it helps businesses enhance operations and reduce costs. Through our data analytics consulting services, companies can optimize processes and better meet customer needs by leveraging effective data utilization. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What is big data analytics? ",
+          "content": "Big data analytics refers to analyzing large and complex data sets, often from multiple sources, to extract meaningful insights. Big data analytics solutions involve advanced tools and techniques to handle the volume, variety, and velocity of big data. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How does big data analytics work? ",
+          "content": "Big data analytics works by collecting and processing massive amounts of data from various sources. It employs algorithms, machine learning, and statistical models to analyze this data, revealing patterns and correlations not evident in smaller data sets. ",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "How can ViitorCloud help you with data and analytics? ",
+          "content": "ViitorCloud provides comprehensive data analytics services & solutions customized to your business needs. We assist in building scalable analytics platforms, integrating big data technologies, and offering insights that drive better decision-making.",
+          "icon": "AccordionCollapse"
+        }
+      ]
+    }
+  }
+}

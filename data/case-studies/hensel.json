@@ -1,0 +1,225 @@
+{
+  "head": {
+    "title": "Hensel Digital Solution | ViitorCloud",
+    "content": "Discover how Hensel's digital solution simplifies distributor orders, syncing seamlessly with ERP for accurate, real-time updates. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/newfaith",
+    "ogTitle": "Hensel Digital Solution | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/newfaith",
+    "ogDescription": "Discover how Hensel's digital solution simplifies distributor orders, syncing seamlessly with ERP for accurate, real-time updates. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Hensel Digital Solution | ViitorCloud",
+    "twitterDescription": "Discover how Hensel's digital solution simplifies distributor orders, syncing seamlessly with ERP for accurate, real-time updates. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Streamlining Distributor Orders with Hensel Digital Solution ",
+      "bgImage": "/media/images/case-study/hensel.webp",
+      "bgImageMobile": "/media/images/case-study/hensel.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Hensel Distributor Digital Solution was developed to address inefficiencies in the distributor ordering process, which previously relied on manual purchase orders submitted via email through Microsoft Dynamics NAV 2016. This process was prone to errors and time delays, resulting in a need for a more streamlined, automated system. ViitorCloud developed a custom digital solution to allow distributors to generate and sync purchase orders directly with their ERP system, eliminating human errors and improving efficiency. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The primary objectives for the Hensel Distributor Digital Solution were",
+              "points": [
+                {
+                  "title": "Automating Purchase Orders: ",
+                  "description": "Distributors should be able to generate purchase orders through the portal, eliminating manual data entry."
+                },
+                {
+                  "title": "Order Management: ",
+                  "description": "Distributors should have access to view and manage their orders in real-time."
+                },
+                {
+                  "title": "Invoice Management: ",
+                  "description": "Distributors should be able to view and download invoices through the platform."
+                },
+                {
+                  "title": "Warehouse Product Details: ",
+                  "description": "Distributors should have the ability to check warehouse stock availability through the portal."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges were encountered during the development and implementation of the Hensel Distributor Digital Solution:",
+              "points": [
+                {
+                  "title": "Third-Party API Integration: ",
+                  "description": "The system had to integrate with Microsoft Dynamics NAV through its API, which sometimes returned non-standard responses, making error handling and troubleshooting difficult. "
+                },
+                {
+                  "title": "Streamlining Data Syncing: ",
+                  "description": "Ensuring smooth and timely syncing between the distributor's orders and the ERP system to prevent delays or glitches in the order processing workflow."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed a custom web portal to enhance the distributor ordering process and integrate it seamlessly with the Microsoft Dynamics NAV system. Key features and solutions include: ",
+              "points": [
+                {
+                  "title": "Custom Web Portal: ",
+                  "description": "A user-friendly portal was designed for distributors to place orders, download invoices, and check warehouse stock information."
+                },
+                {
+                  "title": "ERP Integration: ",
+                  "description": " The system was integrated with Dynamics NAV through SOAP API and web services, enabling real-time syncing of purchase orders without human intervention."
+                },
+                {
+                  "title": "Order and Invoice Management: ",
+                  "description": " Distributors can manage their orders, view order details, and download invoices directly through the portal, improving overall user experience."
+                },
+                {
+                  "title": "Automation: ",
+                  "description": " The automation of the ordering process reduced the risk of manual errors, making supply chain management more efficient and improving productivity for managers."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Hensel Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Hensel selected ViitorCloud for their proven ability to design and implement complex digital solutions. With extensive experience in platform development, API integrations, and streamlining processes through automation, ViitorCloud’s expertise ensured that the project was delivered with precision and efficiency.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, Vue.js"
+                },
+                { "title": "Backend: ", "description": " Laravel" },
+                { "title": "Integration: ", "description": " Microsoft Dynamics NAV (SOAP API), Twilio" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Hensel now has a fully automated, error-free ordering process for distributors:",
+              "points": [
+                {
+                  "title": "Increased Efficiency: ",
+                  "description": " Automation reduced manual intervention, significantly improving order processing time."
+                },
+                {
+                  "title": "Error Reduction: ",
+                  "description": "  The digital system minimized human errors in data entry, improving the accuracy of orders and invoices."
+                },
+                {
+                  "title": "Enhanced Productivity: ",
+                  "description": " The streamlined process allowed managers to focus on more strategic tasks, increasing overall productivity."
+                },
+                {
+                  "title": "Improved User Experience: ",
+                  "description": " Distributors found it easier to place orders, download invoices, and check stock availability through the portal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Hensel Distributor Digital Solution transformed how distributors interact with the company’s ERP system, providing a seamless, automated process that reduced manual errors and improved efficiency. ViitorCloud’s expertise in system integration and custom portal development enabled Hensel to streamline their operations, resulting in a more productive and reliable supply chain."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Technology Consulting  " },
+            { "title": "DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Manufacturing, Information Technology  " }]
+        }
+      ]
+    }
+  }
+}

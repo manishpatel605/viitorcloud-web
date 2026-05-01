@@ -1,0 +1,852 @@
+{
+  "head": {
+    "title": "Case Studies | Innovative Solutions by ViitorCloud",
+    "content": "Discover ViitorCloud's case studies showcasing innovative solutions and success stories across industries. See how we help businesses thrive. Explore now!",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/hire-ai-developer",
+    "ogTitle": "Case Studies | Innovative Solutions by ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/hire-ai-developer",
+    "ogDescription": "Discover ViitorCloud's case studies showcasing innovative solutions and success stories across industries. See how we help businesses thrive. Explore now!",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Case Studies | Innovative Solutions by ViitorCloud",
+    "twitterDescription": "Discover ViitorCloud's case studies showcasing innovative solutions and success stories across industries. See how we help businesses thrive. Explore now!"
+  },
+  "body": {
+    "schema": {
+      "name": "Case Studies",
+      "ratingValue": "4.6",
+      "ratingCount": 967
+    },
+    "museumOfArt": {
+      "subTitle": "Real Estate",
+      "title": "Transforming Real Estate Transactions with AI-Powered Automation",
+      "description": "Klaviss proudly stands as the first platform in the USA to fully automate traditional real estate processes, integrating e-signature technology to redefine industry standards."
+    },
+    "hero": {
+      "date": "",
+      "title": "Innovating Solutions, Delivering Success",
+      "bgImage": "/media/images/case-study/case-study-banner.webp",
+      "bgImageMobile": "/media/images/case-study/case-study-banner-mobile.webp",
+      "description": "Our portfolio highlights innovative solutions we provide to businesses to make them future-ready today. Each project reflects our commitment to delivering transformative enterprise solutions and services that drive measurable results. "
+    },
+    "winningDigital": {
+      "filterTab": {
+        "offeringsList": [
+          {
+            "value": "Artificial Intelligence",
+            "label": "Artificial Intelligence"
+          },
+          {
+            "value": "AI Integration",
+            "label": "AI Integration"
+          },
+          {
+            "value": "Cloud",
+            "label": "Cloud"
+          },
+          {
+            "value": "Cutting-edge Games",
+            "label": "Cutting-edge Games"
+          },
+          {
+            "value": "Data and Analytics",
+            "label": "Data and Analytics"
+          },
+          {
+            "value": "Digital Experiences",
+            "label": "Digital Experiences"
+          },
+          {
+            "value": "Digital Transformation",
+            "label": "Digital Transformation"
+          },
+          {
+            "value": "DevOps & Cloud Automation",
+            "label": "DevOps & Cloud Automation"
+          },
+          {
+            "value": "Full Stack Development",
+            "label": "Full Stack Development"
+          },
+          {
+            "value": "Immersive Experiences",
+            "label": "Immersive Experiences"
+          },
+          {
+            "value": "Metaverse",
+            "label": "Metaverse"
+          },
+          {
+            "value": "MVP Development",
+            "label": "MVP Development"
+          },
+          {
+            "value": "Microsoft Development",
+            "label": "Microsoft Development"
+          },
+          {
+            "value": "Product Engineering & Delivery",
+            "label": "Product Engineering & Delivery"
+          },
+          {
+            "value": "Technology Consulting",
+            "label": "Technology Consulting"
+          }
+        ],
+        "industryList": [
+          {
+            "value": "Art & Culture",
+            "label": "Art & Culture"
+          },
+          {
+            "value": "Aviation",
+            "label": "Aviation"
+          },
+          {
+            "value": "Civil Engineering",
+            "label": "Civil Engineering"
+          },
+          {
+            "value": "Ecommerce, FMCG & Retail",
+            "label": "Ecommerce, FMCG & Retail"
+          },
+          {
+            "value": "Education",
+            "label": "Education"
+          },
+          {
+            "value": "Energy Sector",
+            "label": "Energy Sector"
+          },
+          {
+            "value": "Entertainment",
+            "label": "Entertainment"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Gaming",
+            "label": "Gaming"
+          },
+          {
+            "value": "Healthcare, Fitness & Sports",
+            "label": "Healthcare, Fitness & Sports"
+          },
+          {
+            "value": "Information Technology",
+            "label": "Information Technology"
+          },
+          {
+            "value": "Logistics",
+            "label": "Logistics"
+          },
+          {
+            "value": "Manufacturing",
+            "label": "Manufacturing"
+          },
+          {
+            "value": "Mining",
+            "label": "Mining"
+          },
+          {
+            "value": "News & Media",
+            "label": "News & Media"
+          },
+          {
+            "value": "Non-Profit/Philanthropy/CSR",
+            "label": "Non-Profit/Philanthropy/CSR"
+          },
+          {
+            "value": "Professional Services/Human Capital",
+            "label": "Professional Services/Human Capital"
+          },
+          {
+            "value": "Public Sector",
+            "label": "Public Sector"
+          },
+          {
+            "value": "Real Estate",
+            "label": "Real Estate"
+          },
+          {
+            "value": "Social Media/Community Platform",
+            "label": "Social Media/Community Platform"
+          },
+          {
+            "value": "Travel and Hospitality",
+            "label": "Travel and Hospitality"
+          },
+          {
+            "value": "Telecom",
+            "label": "Telecom"
+          }
+        ]
+      },
+      "title": "Turning Digital Challenges into Competitive Advantages",
+      "storyCards": [
+        {
+          "title": "ABC Talkies - Innovating Independent Film Distribution",
+          "imgPath": "/media/images/case-study/abc-talkies.webp",
+          "path": "/case-studies/abc-talkies",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Entertainment"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "ALKMY – A Mobile Application for Trading, Swapping & Bartering ",
+          "imgPath": "/media/images/case-study/alkmy.webp",
+          "path": "/case-studies/alkmy",
+          "category": [
+            "Digital Transformation, Digital Experiences, Product Engineering & Delivery, Ecommerce, FMCG & Retail"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Bridging the Gap – How a User-Friendly B2B Portal Boosted Sales and Enhanced Tracking ",
+          "imgPath": "/media/images/case-study/bridging-the-gap.webp",
+          "path": "/case-studies/bridging-the-gap",
+          "category": ["Digital Experiences", "Healthcare", "Fitness & Sports"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Business Dashboard – Analytics for Your Business",
+          "imgPath": "/media/images/case-study/business-dashboard.webp",
+          "path": "/case-studies/business-dashboard",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Ecommerce",
+            "FMCG & Retail"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Calenso – A Case Study on Boosting Efficiency with Appointment Booking Software",
+          "imgPath": "/media/images/case-study/calenso.webp",
+          "path": "/case-studies/calenso",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Information Technology"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Calopad Therapy App - Enhancing Remote Physical Therapy Management ",
+          "imgPath": "/media/images/case-study/calopad-cards.webp",
+          "path": "/case-studies/calopad",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Healthcare, Fitness & Sports"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "CareMonitor – Connecting People to Their Healthcare Experts",
+          "imgPath": "/media/images/case-study/care-monitor-app.webp",
+          "path": "/case-studies/care-monitor",
+          "category": [
+            "Digital Transformation, Cloud, Product Engineering & Delivery",
+            "Healthcare",
+            "Fitness & Sports"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Civy – Connecting Communities and Local Governments ",
+          "imgPath": "/media/images/case-study/civy.webp",
+          "path": "/case-studies/civy",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Public Sector"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Smart Energy Management Solutions",
+          "imgPath": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Energy Sector"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Cow Monitor – Tracking Cow Health and Temperature in Real-Time",
+          "imgPath": "/media/images/case-study/cow-monitor.webp",
+          "path": "/case-studies/cow-monitor",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Healthcare",
+            "Fitness & Sports"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "TalkAI-Based Content Management System – Creaitor.AIies",
+          "imgPath": "/media/images/case-study/creaitor-ai-app.webp",
+          "path": "/case-studies/creaitor-ai",
+          "category": [
+            "Artificial Intelligence, Product Engineering & Delivery, Technology Consulting",
+            "Information Technology",
+            "Marketing"
+          ],
+          "displayCategory": "Artificial Intelligence"
+        },
+        {
+          "title": "CSCL - Interactive Water Management Experience in Coimbatore",
+          "imgPath": "/media/images/case-study/cscl.webp",
+          "path": "/case-studies/cscl",
+          "category": [
+            "Public Sector"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Seamless Data Sharing Between Ecommerce Platform and CRM Portal – Eventiz CRM ",
+          "imgPath": "/media/images/case-study/eventiz-crm.webp",
+          "path": "/case-studies/eventiz-crm",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Ecommerce",
+            "FMCG & Retail"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Flash90 - Streamlining Asset Management with FotoWare DAM ",
+          "imgPath": "/media/images/case-study/flash90.webp",
+          "path": "/case-studies/flash90",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "News & Media"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "G20 Khajuraho Holographic Experience",
+          "imgPath": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Cultural Heritage",
+            "Digital Experiences"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "HomeFinch – Empowering Home Service Management with an Integrated Digital Platform",
+          "imgPath": "/media/images/case-study/home-finch.webp",
+          "path": "/case-studies/homefinch",
+          "category": ["Professional Services/Human Capital", "Digital Transformation"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Klaviss - Automate Your Real Estate Transaction",
+          "imgPath": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Real Estate"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "KPMG - SFDB Platform Development project",
+          "imgPath": "/media/images/case-study/kpmg.webp",
+          "path": "/case-studies/kpmg-sfdb",
+          "category": ["Information Technology", "Digital Transformation"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Lighting Up the Museum – The Success of the 'Lighting of a Lamp' Project",
+          "imgPath": "/media/images/case-study/lighting-of-a-lamp.webp",
+          "path": "/case-studies/lighting-up-the-museum",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Entertainment"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Partners with Insights",
+          "imgPath": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Travel and Hospitality"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Match-Me – Your Digital Social Brand",
+          "imgPath": "/media/images/case-study/gopib.webp",
+          "path": "/case-studies/match-me",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Social Media/Community Platform"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Improving Patient Outcomes with CPMate – A Case Study on MBCT Patient Classification and Exercise Subgrouping",
+          "imgPath": "/media/images/case-study/civy.webp",
+          "path": "/case-studies/mbct-patient",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Healthcare",
+            "Fitness & Sports"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Milestone – A Smoother Experience for Civil Lab Tests",
+          "imgPath": "/media/images/case-study/milestone.webp",
+          "path": "/case-studies/milestone",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Civil Engineering"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Morven Park's Virtual Classroom for Students and Teachers",
+          "imgPath": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Education"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "To Be Updated with the Latest Current Affairs in the World – News picking",
+          "imgPath": "/media/images/case-study/newspicking-app.webp",
+          "path": "/case-studies/news-picking",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "News & Media"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Interactive Futuristic Holographic Masterplan Simulation for NIA",
+          "imgPath": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience",
+          "category": [
+            "Public Sector"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "TSecuring Your Business Operations – Prowatch Enterprise Cloud  lkies",
+          "imgPath": "/media/images/case-study/prowatch-enterprise-cloud.webp",
+          "path": "/case-studies/prowatch-enterprise-cloud",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Manufacturing"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": " Royal Navy with Fotoware DAM Integration and New UI Experience ",
+          "imgPath": "/media/images/case-study/royal-navy.webp",
+          "path": "/case-studies/royal-navy",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Defense and Military"
+          ],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "Verify Chain - One-Stop Locker to Share Confidential Credentials Digitally",
+          "imgPath": "/media/images/case-study/verifychain.webp",
+          "path": "/case-studies/verify-chain",
+          "category": [
+            "Information Technology",
+            "Digital Transformation",
+            "Information Technology"
+          ],
+          "displayCategory": "Information Technology"
+        },  
+        {
+          "title": "Wellbase – The Future of Workplace Wellbeing ",
+          "imgPath": "/media/images/case-study/wellbase-app.webp",
+          "path": "/case-studies/wellbase",
+          "category": ["Information Technology", "Digital Transformation"],
+          "displayCategory": "Information Technology"
+        },
+        {
+          "title": "MAP Collection Experience – Enabling Access to a Vast Digital Artifact Collection ",
+          "imgPath": "/media/images/case-study/cumulus-collection-experience.webp",
+          "path": "/case-studies/cumulus-collection-experience",
+          "category": ["Digital Transformation", "Cultural Heritage","Museums & Art"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "How Live Track IoT Solution Transformed Waste Management",
+          "imgPath": "/media/images/case-study/live-track.webp",
+          "path": "/case-studies/live-track",
+          "category": [
+            "Digital Transformation",
+            "Data and Analytics",
+            "Logistics",
+            "Information Technology"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Newfaith Church Website: Connect, Donate, and Engage",
+          "imgPath": "/media/images/case-study/newfaith.webp",
+          "path": "/case-studies/newfaith",
+          "category": [
+            "Digital Experiences",
+            "Non-Profit / Philanthropy / CSR"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "LCFS Website: Enhanced Digital Presence & Engagement",
+          "imgPath": "/media/images/case-study/lcfs.webp",
+          "path": "/case-studies/lcfs",
+          "category": [
+            "Digital Experiences",
+            "Non-Profit / Philanthropy / CSR"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Wazir – Real-Time Project Performance for Businesses",
+          "imgPath": "/media/images/case-study/wazir.webp",
+          "path": "/case-studies/wazir",
+          "category": [
+            "Product Engineering & Delivery",
+            "Information Technology"
+          ],
+          "displayCategory": "Product Engineering & Delivery"
+        },
+        {
+          "title": "Streamlining Distributor Orders with Hensel Digital Solution",
+          "imgPath": "/media/images/case-study/hensel.webp",
+          "path": "/case-studies/hensel",
+          "category": [
+            "Digital Transformation",
+            "Microsoft Development",
+            "Manufacturing",
+            "Information Technology"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Sports Tour App - Seamless Travel Guide for Athletes",
+          "imgPath": "/media/images/case-study/sports-tour-app.webp",
+          "path": "/case-studies/sports-tour-app",
+          "category": [
+            "Digital Experiences",
+            "Full Stack Development",
+            "Travel and Hospitality",
+            "Healthcare",
+            "Fitness & Sports"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "PwC Holo-Selfiee Project – Engaging Employees with Holographic Experiences",
+          "imgPath": "/media/images/case-study/pwc-holo-selfiee.webp",
+          "path": "/case-studies/pwc-holo-selfiee",
+          "category": [
+            "Digital Experiences",
+            "Digital Transformation",
+            "Entertainment",
+            "Professional Services/Human Capital"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Drop Your Image – Empowering Creativity through a Dynamic Image Variation Portal",
+          "imgPath": "/media/images/case-study/drop-your-image.webp",
+          "path": "/case-studies/drop-your-image",
+          "category": [
+            "Ecommerce"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Mr. Blue - SMS Chatbot for Dealership Automation",
+          "imgPath": "/media/images/case-study/mr-blue.webp",
+          "path": "/case-studies/mr-blue",
+          "category": [
+            "Artificial Intelligence, AI Integration, Digital Transformation, Public Sector"
+          ],
+          "displayCategory": "Artificial Intelligence"
+        },
+        {
+          "title": "Smart School - Comprehensive School Management System",
+          "imgPath": "/media/images/case-study/smart-school.webp",
+          "path": "/case-studies/smart-school",
+          "category": ["Digital Transformation", "Education"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Dune C360 Machine Learning Solution",
+          "imgPath": "/media/images/case-study/dune-c360.webp",
+          "path": "/case-studies/dune-c360",
+          "category": [
+            "Artificial Intelligence",
+            "Information Technology",
+            "Ecommerce",
+            "FMCG & Retail",
+            "Marketing"
+          ],
+          "displayCategory": "Artificial Intelligence"
+        },
+        {
+          "title": "JNI Immersive Experiences to Promote Health and Wellness",
+          "imgPath": "/media/images/case-study/jni-immersive-experiences.webp",
+          "path": "/case-studies/jni-immersive-experiences",
+          "category": [
+            "Digital Experiences,Healthcare, Fitness & Sports, Public Sector, Entertainment, Gaming"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "SoReal - Enhancing Real Estate Buying Experience with 3D Views",
+          "imgPath": "/media/images/case-study/soreal.webp",
+          "path": "/case-studies/soreal",
+          "category": ["Digital Experiences", "Real Estate"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "MR Solution for Real-Estate Insurance Adjuster Training",
+          "imgPath": "/media/images/case-study/plrb-mr-solution-for-real-estate-insurance.webp",
+          "path": "/case-studies/plrb-mr-solution-for-real-estate-insurance",
+          "category": [
+            "Digital Experiences",
+            "Real Estate",
+            "Information Technology",
+            "Education"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Gwalior Airport HoloExp - Immersive Digital Twin Solution for Gwalior Airport",
+          "imgPath": "/media/images/case-study/gwalior-airport-holoexp.webp",
+          "path": "/case-studies/gwalior-airport-holoexp",
+          "category": ["Digital Experiences", "Public Sector"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Holographic Solution for Dholera Smart City Planning",
+          "imgPath": "/media/images/case-study/holographic-solution-for-smart-city.webp",
+          "path": "/case-studies/holographic-solution-for-smart-city",
+          "category": ["Digital Experiences", "Public Sector", "Real Estate"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "The Museum of Art and Photography (MAP) - Revolutionizing Art Discovery with Interactive Pattern Search",
+          "imgPath": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography",
+          "category": ["Digital Experiences, Arts & Culture "],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Interactive LED Screen App for MAP Museum Exhibits",
+          "imgPath": "/media/images/case-study/revolutionizing-museum-experiences.webp",
+          "path": "/case-studies/revolutionizing-museum-experiences",
+          "category": ["Digital Experiences", "Entertainment"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Transforming Museums with Interactive Digital Greetings: A ViitorCloud Success Story",
+          "imgPath": "/media/images/case-study/transforming-museums-with-interactive-digital-greetings.webp",
+          "path": "/case-studies/transforming-museums-with-interactive-digital-greetings",
+          "category": [
+            "Digital Experiences",
+            "Entertainment",
+            "Culture and Heritage"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Immersive Holographic Experience for Signature Global 37D",
+          "imgPath": "/media/images/case-study/signature-global-37d-holographic-experience.webp",
+          "path": "/case-studies/signature-global-37d-holographic-experience",
+          "category": ["Digital Experiences", "Real Estate"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Stanford Event Holographic Experience for SAPA",
+          "imgPath": "/media/images/case-study/sapa.webp",
+          "path": "/case-studies/sapa",
+          "category": [
+            "Digital Experiences",
+            "Entertainment",
+            "Culture, and Heritage"
+          ],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "SBM Holographic Experience - Transforming Sanitation Awareness with Mixed Reality",
+          "imgPath": "/media/images/case-study/sbm-holographic-experience.webp",
+          "path": "/case-studies/sbm-holographic-experience",
+          "category": ["Digital Experiences", "Public Sector"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Streamlining Energy Management with Co4 Cloud Portal",
+          "imgPath": "/media/images/case-study/co4-cloud.webp",
+          "path": "/case-studies/co4-cloud",
+          "category": [
+            "Digital Transformation",
+            "Energy Sector",
+            "Information Technology",
+            "Real Estate Sustainability Solutions"
+          ],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Buy Any Flowers - Designing and Developing an Integrated E-commerce and Operations Management Web Platform",
+          "imgPath": "/media/images/case-study/buy-any-flowers.webp",
+          "path": "/case-studies/buy-any-flowers",
+          "category": ["Digital Experiences,Ecommerce, FMCG & Retail"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Connecting the Jain Community with the Global Jain App ",
+          "imgPath": "/media/images/case-study/global-jain-app.webp",
+          "path": "/case-studies/global-jain-app",
+          "category": ["Digital Experiences, Social Networking / Community Platforms"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "MeriRegistry – Modern Wedding Gift Registry App ",
+          "imgPath": "/media/images/case-study/meriregistry.webp",
+          "path": "/case-studies/meriregistry",
+          "category": ["Digital Experiences, Ecommerce, FMCG & Retail"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Shitcoin Graveyard – Explore Dead Crypto Coins on the Moon ",
+          "imgPath": "/media/images/case-study/shitcoin-graveyard.webp",
+          "path": "/case-studies/shitcoin-graveyard",
+          "category": ["Digital Experiences, News & Media"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Globe 24-7 - Streamlining Recruitment Processes with Digital Solutions ",
+          "imgPath": "/media/images/case-study/globe-24-7.webp",
+          "path": "/case-studies/globe-24-7",
+          "category": ["Digital Transformation, Full Stack Development, Product Engineering & Delivery, Professional Services/Human Capital"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "GC Home - Enhancing Home Automation Experience with Integrated Smart Devices",
+          "imgPath": "/media/images/case-study/gc-home.webp",
+          "path": "/case-studies/gc-home",
+          "category": ["Digital Experiences, Product Engineering & Delivery,Manufacturing"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Tavelio - Designing and Developing a Travel Experience Sharing Platform",
+          "imgPath": "/media/images/case-study/tavelio.webp",
+          "path": "/case-studies/tavelio",
+          "category": ["Digital Experiences, Full Stack Development, Travel and Hospitality"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Bag2Bag - Enhancing Hotel Booking Experience with a Flexible Web Platform",
+          "imgPath": "/media/images/case-study/bag2bag.webp",
+          "path": "/case-studies/bag2bag",
+          "category": ["Digital Experiences, Product Engineering & Delivery, Travel and Hospitality"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Streamlining Charitable Impact with Kipaki’s Web and Mobile Platform",
+          "imgPath": "/media/images/case-study/streamlining-charitable-impact.webp",
+          "path": "/case-studies/streamlining-charitable-impact",
+          "category": ["Digital Transformation, Non-Profit/Philanthropy/CSR"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Kita Marli School - A Fairy Tale-Inspired Website Design for a Kindergarten ",
+          "imgPath": "/media/images/case-study/kita-marli-school.webp",
+          "path": "/case-studies/kita-marli-school",
+          "category": ["Digital Experiences, Education"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Atulniya Virasat Manyata Sansthan (AVMS) - Preserving India's Cultural Legacy Online ",
+          "imgPath": "/media/images/case-study/avms.webp",
+          "path": "/case-studies/avms",
+          "category": ["Digital Experiences, Public Sector, Non-Profit/Philanthropy/CSR"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Website Revamp for INTAS Pharmaceuticals",
+          "imgPath": "/media/images/case-study/intas-pharmaceuticals.webp",
+          "path": "/case-studies/intas-pharmaceuticals",
+          "category": ["Digital Transformation, Healthcare, Fitness & Sports"],
+          "displayCategory": "Digital Transformation"
+        },
+        {
+          "title": "Crafting Digital Success for Digital Impact",
+          "imgPath": "/media/images/case-study/digital-impact.webp",
+          "path": "/case-studies/digital-impact",
+          "category": ["Digital Experiences, Information Technology"],
+          "displayCategory": "Digital Experiences"
+        },
+        {
+          "title": "Appetite Unleashed - Transforming Dining Experiences with Dine Up ",
+          "imgPath": "/media/images/case-study/dine-up.webp",
+          "path": "/case-studies/dine-up",
+          "category": ["Digital Transformation , Ecommerce, FMCG & Retail"],
+          "displayCategory": "Digital Transformation "
+        },
+        {
+          "title": "BIZB - Empowering the Gig Economy in the Fashion Industry",
+          "imgPath": "/media/images/case-study/bizb.webp",
+          "path": "/case-studies/bizb",
+          "category": ["Digital Experiences , Ecommerce, FMCG & Retail"],
+          "displayCategory": "Digital Experiences "
+        },
+        {
+          "title": "Be Mobile ",
+          "imgPath": "/media/images/case-study/be-mobile.webp",
+          "path": "/case-studies/be-mobile",
+          "category": ["Digital Experiences , Telecom, Information Technology"],
+          "displayCategory": "Digital Experiences "
+        },
+        {
+          "title": "Weekly Hotels – Streamlining Extended Hotel Booking Business",
+          "imgPath": "/media/images/case-study/weekly-hotels.webp",
+          "path": "/case-studies/weekly-hotels",
+          "category": ["Digital Experiences , Hospitality & Travel"],
+          "displayCategory": "Digital Experiences "
+        }
+      ]
+    }
+  }
+}

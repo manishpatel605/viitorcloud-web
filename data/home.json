@@ -1,0 +1,730 @@
+{
+  "head": {
+    "title": "AI-First Software and Platforms | ViitorCloud AI Solutions",
+    "content": "Build future-ready businesses with ViitorCloud’s AI-First Software and Platforms. Discover AI solutions to automate, scale, and transform your operations.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/",
+    "ogTitle": "AI-First Software and Platforms | ViitorCloud AI Solutions",
+    "ogUrl": "https://viitorcloud.com/",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Build future-ready businesses with ViitorCloud’s AI-First Software and Platforms. Discover AI solutions to automate, scale, and transform your operations.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "AI-First Software and Platforms | ViitorCloud AI Solutions",
+    "twitterDescription": "Build future-ready businesses with ViitorCloud’s AI-First Software and Platforms. Discover AI solutions to automate, scale, and transform your operations.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "ViitorCloud technologies",
+      "ratingValue": "4.8",
+      "ratingCount": 1200
+    },
+    "hero": {
+      "title": "EMPOWERING businesses to become future-ready, TODAY!",
+      "titleHighlight1": "",
+      "titleSubstance": "",
+      "titleHighlight2": "",
+      "videoPath": "/media/video/home-video-banner.mp4",
+      "mobileVideoPath": "/media/video/home-video-banner-mobile.mp4"
+    },
+
+    "sliderHero": {
+      "hero": [
+        {
+          "title": "We Engineer AI-First Software and Platforms",
+          "button": "Get started",
+          "path": "https://viitorcloud.com/capabilities",
+          "alt": "Empowering Businesses to Become Future-Ready, Today! ",
+          "bgImage": "/media/images/home-page/home-banner.png",
+          "bgImageMobile": "/media/images/home/banner-04-mobile.webp",
+          "detailsLinkContent": "As a leading software development company, we have helped 500+ startups, SMBs, and enterprises from various industries to transform their operations. Transform your business with our cutting-edge AI solutions designed to automate, scale, and keep you future-ready in the ever-evolving world.",
+          "detailsLink": "/capabilities",
+          "topContent": "Pioneering the AI Revolution",
+          "buttonLabelFirst": {
+            "buttonLabel": "Explore Services",
+            "buttonPath": "/capabilities"
+          },
+          "buttonLabelSecond": {
+            "buttonLabel": "Start Your Project",
+            "buttonPath": "/partners",
+            "smallTitle": "Have a query, an idea, or just want to connect? We're all ears!",
+            "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+          }
+        }
+      ],
+      "buttonImg": "/media/images/scroll-icon.svg"
+    },
+    "approachOfBrand": {
+      "title": "We are a global team delivering results with",
+      "title1": "integrity, quality, and creativity.",
+      "description": [
+        "Adaptability, innovation, and long-term relationships are our motto to create value.",
+        "We offer technology consulting services, AI solutions, cloud security solutions, digital experience solutions, metaverse services, data analytics, and digital transformation services that help businesses to be future-ready. "
+      ],
+      "button": "Learn more",
+      "path": "/about-us"
+    },
+    "brands": [
+      {
+        "imgPath": "/media/images/KPMG.svg",
+        "alt": "kpmg"
+      },
+      {
+        "imgPath": "/media/images/adnoc.svg",
+        "alt": "adnoc"
+      },
+      {
+        "imgPath": "/media/images/dp-world.svg",
+        "alt": "dp-world"
+      },
+      {
+        "imgPath": "/media/images/brands/adani-bg-white.svg",
+        "alt": "adani-group"
+      },
+
+      {
+        "imgPath": "/media/images/airports-authority-of-india.svg",
+        "alt": "airports-authority-of-india"
+      },
+      {
+        "imgPath": "/media/images/royalnavy.svg",
+        "alt": "royalnavy"
+      },
+      { "imgPath": "/media/images/marideal.svg", "alt": "marideal" },
+      {
+        "imgPath": "/media/images/palladium.svg",
+        "alt": "palladium"
+      },
+      {
+        "imgPath": "/media/images/brands/biocon-bg-white.svg",
+        "alt": "brand-33"
+      },
+      {
+        "imgPath": "/media/images/hindustan-times-logo.svg",
+        "alt": "brand-33"
+      },
+      {
+        "imgPath": "/media/images/logix-health.svg",
+        "alt": "brand-33"
+      },
+      {
+        "imgPath": "/media/images/gameforce.svg",
+        "alt": "brand-33"
+      }
+    ],
+
+    "technologyServices": {
+      "title": "Transform Your Business with Our AI-First Services",
+      "description": "We build intelligent platforms that help businesses automate processes, uncover insights, and create exceptional digital experiences",
+      "subtitle": "AI-driven solutions for every industry, customized for your unique challenges",
+      "topButton": "Our Services",
+      "technologyDetails": [
+        {
+          "titleFirst": "Custom AI Solutions ",
+          "titleSecond": "Design and deploy custom AI solutions to tackle complex challenges and enhance decision-making.",
+          "button": "Know more",
+          "imgPath": "/media/images/home-page/custom-ai-solutions .svg",
+          "alt": "AR",
+          "path": "/capabilities/artificial-intelligence"
+        },
+        {
+          "titleFirst": "SaaS Product Engineering",
+          "titleSecond": "Build scalable SaaS platforms that boost efficiency and deliver seamless user experiences.",
+          "button": "Know more",
+          "imgPath": "/media/images/home-page/saas-product-engineering.svg",
+          "alt": "Digital",
+          "path": "/capabilities/saas-product-engineering"
+        },
+        {
+          "titleFirst": "Al-Driven Automation",
+          "titleSecond": "Employ GenAI, Agentic AI, RPA, and low-code tools to automate workflows and boost productivity of startups and SMBs.",
+          "button": "Know more",
+          "imgPath": "/media/images/home-page/system-integration-and-modernization.svg",
+          "alt": "Data - analytics",
+          "path": "/capabilities/ai-driven-automation"
+        },
+        {
+          "titleFirst": "System Integration & Modernization",
+          "titleSecond": "Upgrade legacy systems and create cloud-native architectures for future operations.",
+          "button": "Know more",
+          "imgPath": "/media/images/home-page/SVG-3.svg",
+          "alt": "experiences",
+          "path": "/capabilities/system-integration-and-modernization"
+        }
+      ],
+      "button": "Explore Our AI Capabilities ",
+      "path": "/capabilities"
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Pioneering AI Innovation Since 2011",
+        "second": ""
+      },
+      "content": [
+        "ViitorCloud delivers cutting-edge AI solutions that transform businesses across industries. Our unique approach combines deep technical expertise with creative innovation to build intelligent solutions that deliver results and real business value."
+      ]
+    },
+
+    "aIInnovationStoriesdata": {
+      "title": "AI Innovation Stories",
+      "subtitle": "Enabling Innovation with AI",
+      "viewAll": "VIEW ALL CASE STUDIES",
+      "viewAllPath": "/case-studies",
+      "ReadytoTransformYourBusiness": {
+        "title": "Start your AI journey today—see how intelligent solutions can future-proof your business.",
+        "button": "Let’s Build With AI",
+        "path": "/contact-us"
+      },
+      "content": [
+        "See how we've transformed businesses with our cutting-edge AI solutions and creative approaches."
+      ],
+      "storyCards": [
+        {
+          "title": "Driving Sustainability Through Real-Time Energy Monitoring",
+          "img": "/media/images/home-page/aI-innovation-stories-1.png",
+          "path": "/case-studies/co4-cloud"
+        },
+        {
+          "title": "Proactive Cattle Health Management Using AI and IoT",
+          "img": "/media/images/home-page/aI-innovation-stories-2.png",
+          "path": "/case-studies/cow-monitor"
+        },
+        {
+          "title": "Automation in Transaction Management Using AI",
+          "img": "/media/images/home-page/aI-innovation-stories-3.png",
+          "path": "/case-studies/klaviss"
+        }
+      ]
+    },
+    "reportsAndWhitepapers": {
+      "title": "Reports & Whitepapers",
+      "subtitle": "Knowledge Resources",
+      "viewAll": "VIEW ALL RESOURCES",
+      "form": {
+        "title": "Download",
+        "description": "Please fill in your details to download the report",
+        "button": "Download Report",
+        "path": "/contact-us",
+        "name": "Name",
+        "email": "Email"
+      },
+      "content": [
+        "Expert research and thought leadership on the latest AI trends and technologies"
+      ],
+      "storyCards": [
+        {
+          "title": "AI Will Not Replace Human Jobs: The Future of Human-AI Coexistence in the Workplace",
+          "description": "Explores how AI will transform, not replace, human jobs, fostering collaboration and augmenting human capabilities. It highlights AI's limitations and the emergence of new roles.",
+          "readTime": "15 min read",
+          "download": "Download PDF",
+          "path": "#"
+        },
+        {
+          "title": "AI in Mid-Size Enterprises: How AI Can Organize the Digital Mayhem in Your Mid-Size Enterprise",
+          "description": "Discover how AI can transform mid-size enterprises by optimizing operations, boosting revenue, and cutting costs. Learn strategies to overcome adoption barriers.",
+          "readTime": "20 min read",
+          "download": "Download PDF",
+          "path": "#"
+        },
+        {
+          "title": "What Europe's Mid-Sized Firms Want from Their Tech Stack (And Why Most Vendors Don't Get It)",
+          "description": "Reveals what European mid-sized firms truly need from tech: scalability, cost-effectiveness, and integration. Uncovers why vendors often fail and how to bridge the gap.",
+          "readTime": "18 min read",
+          "download": "Download PDF",
+          "path": "#"
+        }
+      ]
+    },
+    "transformingIndustrieswithAI": {
+      "title": "Transforming Industries with AI",
+      "description": "Our custom AI services and solutions address unique challenges across key industries, using deep domain expertise to deliver transformative results tailored to your sector.",
+      "topButton": "AI Across Industries",
+      "leftImage": "/media/images/home-page/ai-across-industries-image.png",
+      "industriesDetails": [
+        {
+          "titleFirst": "Logistics ",
+          "description": "Predictive maintenance, automated route optimization, inventory forecasting",
+          "path": "/industries/logistics",
+          "img": "/images/ai/logistics.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Healthcare ",
+          "description": "AI diagnostics, predictive patient care, medical imaging analysis",
+          "path": "/industries/healthcare",
+          "img": "/images/ai/health.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Technology ",
+          "description": "Computer vision, NLP solutions, automation, agentic AI, generative AI",
+          "path": "/industries/information-technology",
+          "img": "/images/ai/technology.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Retail ",
+          "description": "Personalized recommendations, demand forecasting, visual search technology",
+          "path": "/industries/retail",
+          "img": "/images/ai/retail.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Finance ",
+          "description": "AI-powered fraud detection, automation in documentation, and, compliance monitoring",
+          "path": "/industries/bfsi",
+          "img": "/images/ai/finance.svg",
+          "button": "know more"
+        }
+      ]
+    },
+    "businessLeaders": {
+      "label": "Report",
+      "title": "The impact of AI on different industries: A comprehensive research",
+      "description": "From vision to innovation: a guide on generative AI for business leaders",
+      "button": "Read the report",
+      "path": "/report/the-impact-of-ai-on-different-industries",
+      "img": "/media/images/business-leaders.webp"
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal's Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        },
+        {
+          "title": "Delivered Interactive holographic experience for Noida International Airport, revolutionizing architectural presentations.  ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "  AI-powered real estate platform automates transactions, saves time, costs, boosts transparency and security. ",
+          "subTitle": "Automate your real estate transaction ",
+          "img": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Virtual classroom for students and teachers",
+          "img": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park"
+        },
+        {
+          "title": "A cutting-edge livestock health management system to help farmers ensure well-being of their livestock, mainly cows.",
+          "subTitle": "Cow health monitoring with IoT technology  ",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "/case-studies/cow-monitor"
+        },
+        {
+          "title": "Reviving the past: using holographic technology to showcase india's cultural heritage and the importance of repatriation",
+          "subTitle": "G20 Khajuraho holographic experience",
+          "img": "/media/images/case-study/the-g20-khajuraho.webp",
+          "path": "/case-studies/g20-khajuraho"
+        }
+      ]
+    },
+    "ourFocus": {
+      "title": "Our Focus",
+      "subtitle": "Enabling Innovation with AI",
+      "tag": [
+        {
+          "tagTitle": "Agentic AI"
+        },
+        {
+          "tagTitle": "AI-First Software"
+        },
+        {
+          "tagTitle": "Vertical AI Agents"
+        },
+        {
+          "tagTitle": "Automation Workflows"
+        },
+        {
+          "tagTitle": "Generative AI"
+        },
+        {
+          "tagTitle": "Machine Learning"
+        },
+        {
+          "tagTitle": "NLP"
+        }
+      ],
+      "ReadytoTransformYourBusiness": {
+        "title": "Are you ready to dominate your industry with AI integration?",
+        "description": "",
+        "button": " Let's talk AI",
+        "path": "/contact-us"
+      },
+      "content": [
+        "Transforming industries with tailored AI solutions for startups, enterprises, and innovation hubs worldwide."
+      ],
+      "storyCards": [
+        {
+          "title": "North America",
+          "description": "SaaS startups and enterprise AI initiatives"
+        },
+        {
+          "title": "Europe",
+          "description": "Responsible AI and digital transformation"
+        },
+        {
+          "title": "APAC",
+          "description": "AI innovation hubs and emerging tech"
+        }
+      ]
+    },
+
+    "clientTestimonialsAndImpact": {
+      "testimonialsSection": {
+        "title": "See What Our Clients Say",
+        "subtitle": "We partner with you to understand your unique challenges and deliver customized solutions that drive measurable business outcomes",
+        "testimonials": [
+          {
+            "quote": "Working with ViitorCloud was a game-changer. Their team demonstrated exceptional expertise. The end product exceeded our expectations and received positive feedback.",
+            "role": "Co-Founder",
+            "name": "Wellbase"
+          },
+          {
+            "quote": "They executed our designs and improved what we had. Their thoughtful collaboration makes ViitorCloud an indispensable partner, not a typical vendor.",
+            "role": "Co-Founder",
+            "name": "ALKMY"
+          },
+          {
+            "quote": "ViitorCloud is our trusted tech partner. They built us a scalable partners' platform, which is being used by 1000+ hotels. Their expertise brings thousands of orders monthly.",
+            "role": "CTO",
+            "name": "MariDeal"
+          }
+        ]
+      },
+      "impactSection": {
+        "title": "Delivering Measurable Impact That Transforms Industries and Propels Businesses Forward",
+        "metrics": [
+          {
+            "value": "$46M",
+            "description": "Revenue generated through a scalable hospitality partnership and property management platform."
+          },
+          {
+            "value": "100K+",
+            "description": "Tickets booked via an AI-powered visitor system built for national museums."
+          },
+          {
+            "value": "10K+",
+            "description": "Monthly users supported on a high-performance rental and leasing management platform."
+          },
+          {
+            "value": "90%",
+            "description": "Accuracy achieved in livestock health monitoring using AI-driven detection technology."
+          },
+          {
+            "value": "$6.2M",
+            "description": "Annual revenue enabled through intelligent product recommendations for a global eCommerce brand."
+          },
+          {
+            "value": "2.2M+",
+            "description": "Freight tons handled through automated scheduling in a port management platform."
+          }
+        ]
+      }
+    },
+    "turnningInnovation": {
+      "title": "Turning Innovation into Impact",
+      "description": "Beyond implementation, we deliver transformation. Our team of innovators and technologists craft solutions that redefine what's possible for your business.",
+      "button": "Start Your Innovation Journey",
+      "path": "/turning-innovation",
+      "buttonLabelFirst": {
+        "buttonLabel": "Start Your Innovation Journey",
+        "buttonPath": "/contact-us"
+      },
+      "buttonLabelSecond": {
+        "buttonLabel": "See Success Stories",
+        "buttonPath": "/case-studies"
+      },
+      "innovationList": [
+        {
+          "title": "Generative AI",
+          "description": "Lead the future of intelligent automation and creation",
+          "path": "/capabilities/artificial-intelligence"
+        },
+        {
+          "title": "Blockchain Development",
+          "description": "Build digital trust through our decentralized innovations",
+          "path": "/capabilities/blockchain-development"
+        },
+        {
+          "title": "Digital Product Engineering",
+          "description": "Craft innovative solutions that transform user experiences",
+          "path": "/technologies/product-engineering"
+        },
+        {
+          "title": "Cloud Enablement",
+          "description": "Scale your business with powerful cloud infrastructure",
+          "path": "/capabilities/cloud-service"
+        },
+        {
+          "title": "System Integration",
+          "description": "Seamlessly connect your enterprise ecosystem",
+          "path": "/capabilities/system-integration"
+        },
+        {
+          "title": "Legacy Application Modernization",
+          "description": "Transform outdated systems into future-ready platforms",
+          "path": "/capabilities/legacy-application-modernization"
+        },
+        {
+          "title": "Managed IT Software Services",
+          "description": "Ensure continuous optimization and reliable performance",
+          "path": "/capabilities/managed-it-software-services"
+        }
+      ]
+    },
+    "stayUpdatedwithAIInnovationData": {
+      "title": "Stay Updated with AI Innovation",
+      "subtitle": "Join our newsletter to receive the latest insights on AI trends, tech innovations, and industry best practices.",
+      "placeholder": "Enter your email",
+      "subscribeBtn": "Subscribe",
+      "unsubscribeBtn": "Unsubscribe"
+    },
+    "collaborate": {
+      "title": "ViitorCloud's Approach for Client Success",
+      "cardsContent": [
+        {
+          "img": "/media/images/home/strategy-new.svg",
+          "alt": "strategy",
+          "title": "Think big, Start small",
+          "description": "Embrace ambitious visions while starting with manageable steps. Our development framework creates a roadmap that begins with achievable milestones and evolves into a comprehensive solution. "
+        },
+        {
+          "img": "/media/images/home/circle-new.svg",
+          "alt": "circle",
+          "title": "Iterate, Adapt, Excel",
+          "description": "We operate with an iterative operational model to ensure continuous improvement, fine- tuning solutions based on feedback and changing market dynamics."
+        },
+        {
+          "img": "/media/images/home/contract-new.svg",
+          "alt": "contract",
+          "title": "Long-term partnerships",
+          "description": "We focus on long-term success, and we ensure that our collaboration extends beyond the immediate solution and adapts to your evolving needs."
+        },
+        {
+          "img": "/media/images/home/active-new.svg",
+          "alt": "active",
+          "title": "Innovate together",
+          "description": "Collaborate closely with clients to co-create innovative solutions that address their unique challenges and work as one team to turn bold ideas into reality."
+        }
+      ],
+
+      "button": "Request a Custom Proposal",
+      "path": "/contact-us",
+      "smallTitle": "Have a query, an idea, or just want to connect? We're all ears!",
+      "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+    },
+    "insights": {
+      "title": "Insights",
+      "button": "View all",
+      "path": "/insights",
+      "largeBlockContent": [
+        {
+          "subtitle": "Blog",
+          "title": "How AI-Powered Logistics Is Revolutionizing Global Supply Chains",
+          "description": "Technology consulting services drive business growth and innovation. Learn why your business needs expert guidance to stay competitive today. ",
+          "count": {
+            "number": "35% ",
+            "word": "",
+            "description": "Companies could perform digital transformation successfully (A study by BCG) "
+          },
+          "button": "Read more",
+          "path": "https://viitorcloud.com/blog/ai-in-supply-chains-and-logistics/",
+          "img": "/media/images/home-page/blog-1.png",
+          "alt": ""
+        },
+        {
+          "subtitle": "Blog",
+          "title": "What is SaaS Product Engineering and Why is it Crucial for Business Success?",
+          "img": "/media/images/home-page/blog-2.png",
+          "alt": "",
+          "count": {
+            "number": "$665",
+            "word": "Billion",
+            "description": "Is expected big data and business analytics market value by 2033 (AlliedMarketResearch) "
+          },
+          "path": "https://viitorcloud.com/blog/saas-product-engineering-for-business-success/",
+          "button": "Read more",
+          "description": "Discover how ViitorCloud's Data Analytics Consulting can propel small business growth with customized data-driven insights and strategies.  "
+        },
+        {
+          "subtitle": "Blog",
+          "title": "This is How AI and Automation in Healthcare Heal Medical Systems",
+          "img": "/media/images/home-page/blog-3.png",
+          "alt": "",
+          "count": {
+            "number": "$188",
+            "word": "Billion",
+            "description": "is projected global AI healthcare market value by 2030 (Statista) "
+          },
+          "button": "Read more",
+          "path": "https://viitorcloud.com/blog/ai-and-automation-in-healthcare/",
+          "description": "Check how AI is transforming healthcare services with applications in diagnostics, treatment, and patient care.   "
+        }
+      ]
+    },
+    "pressRelease": {
+      "chipTitle": "Press release",
+      "title": "Innovate and lead with ViitorCloud's pioneering technology solutions.",
+      "description": "We drive digital excellence, transforming businesses with advanced IT strategies and impactful digital transformations.",
+      "content": [
+        {
+          "title": "Best enterprise of the year (Technology) 2022 MSME india business convention 2022",
+          "path": "https://www.einpresswire.com/article/595866941/viitorcloud-technologies-wins-best-enterprise-of-the-year-technology-award-during-msme-india-business-convention-2022"
+        },
+        {
+          "title": "ViitorCloud partnered with airport authority of india for digital transformation and 3D holographic solutions at gwalior airport. groundbreaking: october 2022.",
+          "path": "https://www.einpresswire.com/article/557360196/viitorcloud-delivered-interactive-holographic-digital-twin-of-airport-in-partnership-with-noida-international-airport-in"
+        },
+        {
+          "title": "ViitorCloud partnered with NIA to simulate the airport's master plan, showcasing core features in an interactive hologram at the 2021 groundbreaking ceremony.",
+          "path": "https://www.thefreelibrary.com/ViitorCloud+partners+with+Noida+International+Airport+to+deliver...-a0685660794"
+        }
+      ],
+      "button": "See more",
+      "path": "https://pressroom.prlog.org/viitorcloud_comm/  "
+    },
+
+    "innovateSection": {
+      "title": "Find Your Right Solution",
+      "storyCards": [
+        {
+          "title": "Enabling on-ground sales using immersive storytelling for leading premium real estate companies in a revolutionary way through realistic 3D visualization of in-progress and future projects.",
+          "subTitle": "Immersive real estate selling",
+          "img": "/media/images/case-study/soreal.webp"
+        },
+        {
+          "title": "Backend systems leveraging asset warranties and guarantees with traceability to establish trust in record management with public blockchain networks using robust and scalable APIs.",
+          "subTitle": "Verifiable credentials",
+          "img": "/media/images/case-study/everycred.webp"
+        },
+        {
+          "title": "A cloud-based ideal solution for a wide range of industries and use cases, that allows users to manage and distribute experiential content through digital avatars through a variety of devices.",
+          "subTitle": "Interactive experiences",
+          "img": "/media/images/case-study/cuenect.webp"
+        },
+        {
+          "title": "A holistic solution for businesses to digitize sales through a multiplatform solution platform giving clients easy and fast access to avail tickets.",
+          "subTitle": "Museum revenue management",
+          "img": "/media/images/case-study/museume-revene-management.webp"
+        }
+      ]
+    },
+    "seehowWeCanHelpYouReachYourGoals": {
+      "title": "Answer 3 questions to discover the right ViitorCloud service for your business.",
+      "description": "See how we can help you reach your goals",
+      "questions": [
+        {
+          "id": "q1",
+          "title": "1 What stage is your project in?",
+          "options": [
+            "Idea/Concept Stage",
+            "MVP/Prototype Ready",
+            "Live Product with Scalability Needs",
+            "Legacy System Needing Modernization",
+            "Business Process Needing Automation"
+          ]
+        },
+        {
+          "id": "q2",
+          "title": "2 What's your primary goal?",
+          "options": {
+            "Idea/Concept Stage": [
+              "Define product roadmap",
+              "Build a PoC with AI",
+              "Validate concept feasibility",
+              "Explore suitable technology stack"
+            ],
+            "MVP/Prototype Ready": [
+              "Accelerate go-to-market",
+              "Add AI capabilities",
+              "Ensure scalable backend",
+              "Prepare for product launch"
+            ],
+            "Live Product with Scalability Needs": [
+              "Optimize system performance",
+              "Enable AI-driven features",
+              "Integrate backend systems",
+              "Automate key workflows"
+            ],
+            "Legacy System Needing Modernization": [
+              "Modernize architecture",
+              "Migrate to cloud",
+              "Enable system interoperability",
+              "Integrate analytics layer"
+            ],
+            "Business Process Needing Automation": [
+              "Automate business workflows",
+              "Use AI-powered process bots",
+              "Unify disconnected systems",
+              "Reduce human dependency"
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "title": "3 What type of solution are you looking for?",
+          "options": [
+            "Need a Custom AI Solution (e.g. GenAI, NLP)",
+            "Require SaaS Engineering Support",
+            "Need Legacy System Modernization",
+            "Looking for Process Automation",
+            "Require Scalable Cloud Architecture"
+          ]
+        }
+      ],
+      "services": [
+        {
+          "title": "Custom AI Solutions",
+          "description": "Implement GenAI, NLP, and Vision solutions tailored to your product vision.",
+          "isRecommended": true,
+          "button": "Know more",
+          "path": "/capabilities/artificial-intelligence"
+        },
+        {
+          "title": "SaaS Product Engineering",
+          "description": "Design, develop, and scale SaaS products with robust architecture.",
+          "isRecommended": true,
+          "button": "Know more",
+          "path": "/capabilities/saas-product-engineering"
+        },
+        {
+          "title": "System Integration and Modernization",
+          "description": "Rebuild, migrate, and integrate outdated systems for future-readiness.",
+          "isRecommended": true,
+          "button": "Know more",
+          "path": "/capabilities/system-integration-and-modernization"
+        },
+        {
+          "title": "AI-Driven Automation",
+          "description": "Streamline operations with AI-driven process automation and bots.",
+          "isRecommended": true,
+          "button": "Know more",
+          "path": "/capabilities/ai-driven-automation"
+        }
+      ],
+      "button": "Get Started",
+      "path": "/contact-us"
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Talk to our expert",
+      "path": "/contact-us"
+    },
+    "footerText": "We're an AI-powered software company, engineering intelligent solutions that shape tomorrow's success—today."
+  }
+}

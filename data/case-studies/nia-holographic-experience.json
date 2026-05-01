@@ -1,0 +1,211 @@
+{
+  "head": {
+    "title": "NIA Holographic Experience | Case Study",
+    "content": "Explore Noida Airport’s masterplan with ViitorCloud’s holographic solution—an interactive 3D experience offering real-time insights for architectural design.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/nia-holographic-experience",
+    "ogTitle": "NIA Holographic Experience | Case Study",
+    "ogUrl": "https://viitorcloud.com/case-studies/nia-holographic-experience",
+    "ogDescription": "Explore Noida Airport’s masterplan with ViitorCloud’s holographic solution—an interactive 3D experience offering real-time insights for architectural design.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "NIA Holographic Experience | Case Study",
+    "twitterDescription": "Explore Noida Airport’s masterplan with ViitorCloud’s holographic solution—an interactive 3D experience offering real-time insights for architectural design."
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "NIA Holographic Experience – Interactive Holographic Simulation for Noida International Airport Masterplan",
+      "bgImage": "/media/images/case-study/nia-holographic-experience.webp",
+      "bgImageMobile": "/media/images/case-study/nia-holographic-experience.webp"
+    },
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud collaborated with the Noida International Airport Ltd. and Zurich Airport to develop an immersive digital twin solution that leverages holographic technology to bring the Noida International Airport masterplan to life. Designed for high-profile presentations and architectural visualization, the holographic simulation allows decision-makers to navigate the airport design interactively, evaluating internal and external design elements, development phases, and construction progress within a visually striking, 3D holographic environment. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The objective was to create a groundbreaking visual experience for Noida International Airport Ltd., going beyond conventional architectural design presentations. By leveraging holographic technology, the goal was to provide a solution that enables real-time interaction with the airport masterplan, presenting the future outcomes of the development in a captivating format. This was a key component of the airport’s ground-breaking ceremony, attended by notable dignitaries, including Prime Minister Narendra Modi and Chief Minister Yogi Adityanath. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several technical and logistical challenges were encountered in creating the holographic simulation:   ",
+              "points": [
+                {
+                  "title": "Large CAD Data Management: ",
+                  "description": "Architectural designs, typically rendered in CAD formats, require high processing power, and large files demand efficient handling for real-time interactions."
+                },
+                {
+                  "title": "Real-Time Data Visualization: ",
+                  "description": "Integrating live construction planning and progress data into the model required a flexible design to adapt and update with ongoing changes."
+                },
+                {
+                  "title": "Legacy Presentation Methods: ",
+                  "description": "Standard promotional approaches, such as video and physical models, were insufficient for showcasing the intricate details of a large-scale project like the Noida International Airport."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud designed an innovative, interactive holographic solution that transformed the airport masterplan into an accessible, immersive experience: ",
+              "points": [
+                {
+                  "title": "Optimized 3D Holographic Model: ",
+                  "description": "Developed a lightweight yet detailed 3D holographic model of the airport masterplan, inclusive of the surrounding areas, offering seamless navigation and visual accuracy."
+                },
+                {
+                  "title": "Interactive Holographic Simulation: ",
+                  "description": " The simulation was rendered on Axiom Holographics, enabling users to interact with the model via 3D glasses. View options included first-person, bird's eye, and cross-sectional views of the infrastructure."
+                },
+                {
+                  "title": "Data-Driven Design:  ",
+                  "description": "Integrated real-time construction data and polygon models (CAD, BIM) into the platform, allowing for on-demand insights into the progress and future visualizations of the airport."
+                },
+                {
+                  "title": "Enhanced User Accessibility: ",
+                  "description": " The system was designed to allow decision-makers to detect and correct design errors that might not be apparent on traditional 2D layouts."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why NIA Chose ViitorCloud  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Noida International Airport Ltd. selected ViitorCloud due to its extensive experience in immersive technology and ability to meet ambitious timelines. ViitorCloud’s innovative holographic solutions provided an unparalleled medium for showcasing large-scale infrastructure projects, aligning with the airport’s vision to redefine architectural presentations. ",
+              "points": []
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " Axiom Holographics"
+                },
+                {
+                  "title": "Design: ",
+                  "description": " 3D Design, Real-Time CAD and BIM Model Integration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The holographic experience provided invaluable benefits: ",
+              "points": [
+                {
+                  "title": "Enhanced Decision-Making:  ",
+                  "description": " Empowered stakeholders to visualize and modify designs interactively, detecting potential issues early. "
+                },
+                {
+                  "title": "Immersive Experience: ",
+                  "description": " Offered a unique, first-of-its-kind experience for dignitaries, setting a new standard for airport design presentations."
+                },
+                {
+                  "title": "Seamless Data Integration:",
+                  "description": " Enabled real-time insights into construction phases, providing comprehensive visibility into ongoing development."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s holographic solution for Noida International Airport established a new paradigm in architectural presentations, combining interactive design with cutting-edge technology to foster an engaging, immersive experience. This digital twin solution has set a precedent for how future large-scale projects can leverage holography for impactful presentations and data visualization. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " 3D Design " },
+            { "title": " Holographic Technology Development " },
+            { "title": " User Experience Design " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": " Public Sector  "
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

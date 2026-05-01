@@ -1,0 +1,295 @@
+{
+  "head": {
+    "title": "Establish & Enhance your Career at ViitorCloud Technologies",
+    "content": "Career at ViitorCloud allows you to explore, learn, and grow with new age culture and creativity involved | Right place for Tech enthusiasts.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/current-openings",
+    "ogTitle": "Establish & Enhance your Career at ViitorCloud Technologies",
+    "ogUrl": "https://viitorcloud.com/current-openings",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Career at ViitorCloud allows you to explore, learn, and grow with new age culture and creativity involved | Right place for Tech enthusiasts",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Establish & Enhance your Career at ViitorCloud Technologies",
+    "twitterDescription": "Career at ViitorCloud allows you to explore, learn, and grow with new age culture and creativity involved | Right place for Tech enthusiasts.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Establish & Enhance your Career at ViitorCloud Technologies",
+      "ratingValue": "4.9",
+      "ratingCount": 1108
+    },
+    "hero": {
+      "title": "Build Your Future, Innovate the World ",
+      "description": "Take Your Ambitions to Power Global Innovations ",
+      "button": "",
+      "bannerImg": "/media/images/career/new-banner.webp",
+      "alt": "current opening",
+      "bannerImgMobile": "/media/images/career/new-banner-m.webp"
+    },
+    "ctoSpeaks": {
+      "title": "“ViitorCloud isn't just a workplace but a family. Here, open communication, mutual respect, and a shared passion for technology unite us. We celebrate our triumphs and learn together from our challenges, creating a supportive and dynamic environment for all.”",
+      "description": "CTO at ViitorCloud",
+      "name": "Vishal",
+      "ctoImg": "/media/images/leadership/vishalr.webp"
+    },
+    "lifeAtViitorCloud": {
+      "title": "Life at Viitorcloud",
+      "blog": [
+        {
+          "number": "01",
+          "title": "Growth Mindset ",
+          "subTitle": "",
+          "content": "Continuous learning opportunities and mentorship empower employees to reach their full potential. ",
+          "img": "/media/images/career/growth-mindset.webp",
+          "path": ""
+        },
+        {
+          "number": "02",
+          "title": "Culture",
+          "subTitle": "",
+          "content": "Innovative, collaborative environment to promote creativity and personal growth through shared values and goals. ",
+          "img": "/media/images/culture.webp",
+          "path": ""
+        },
+        {
+          "number": "03",
+          "title": "Diversity and inclusion",
+          "subTitle": " May 17, 2021   | By Vishal Shukla",
+          "content": "Embracing people with different perspectives and backgrounds to create a workplace rich in unique experiences. ",
+          "img": "/media/images/diversity.webp",
+          "path": ""
+        },
+        {
+          "number": "04",
+          "title": "Work-Life Harmony ",
+          "subTitle": "",
+          "content": "Flexible policies and supportive practices promoting harmony between professional and personal commitments. ",
+          "img": "/media/images/flexible-work.webp",
+          "path": ""
+        }
+      ]
+    },
+    "whyHire": {
+      "title": {
+        "first": "Empowering Your Career with Exceptional Perks",
+        "second": ""
+      },
+      "subTitle": "Experience a wide range of benefits that are designed to support your well-being and work-life harmony. Join us NOW!",
+      "contentList": [
+        {
+          "title": "Hybrid Work",
+          "content": "Flexible work culture for better productivity and personal life. Choose your schedule without strict time constraints. "
+        },
+        {
+          "title": "Wellness PRogram",
+          "content": "Health insurance and wellness initiatives for your physical and mental well-being throughout your career. "
+        },
+        {
+          "title": "Annual Trip ",
+          "content": "Company-wide excursion for better team bonding and to create memories at new destinations annually. "
+        },
+        {
+          "title": "Team Outings & Dinners",
+          "content": "Regular social gatherings strengthen relationships, celebrate successes, and promote a positive work environment. "
+        }
+      ],
+      "imagesSrc": {
+        "centerImg": "images/hire-inner/why-vc-info.svg",
+        "man": "images/hire-inner/man.svg",
+        "codeIcon1": "images/hire-inner/pink-box.svg",
+        "codeIcon2": "images/hire-inner/blue-box.svg",
+        "leavesPlant": "images/hire-inner/plant.svg",
+        "rightHand": "images/hire-inner/right-hand.svg",
+        "leftHand": "images/hire-inner/left-hand.svg"
+      },
+      "information": [
+        {
+          "number": "10+",
+          "titleFirst": "years of ",
+          "titleSecond": "success"
+        },
+        {
+          "number": "80+",
+          "titleFirst": "Happy",
+          "titleSecond": "Client"
+        },
+        {
+          "number": "100+",
+          "titleFirst": "Creative ",
+          "titleSecond": "Experts"
+        },
+        {
+          "number": "400+",
+          "titleFirst": "Project ",
+          "titleSecond": "Accomplished"
+        }
+      ],
+      "informationBackground": "images/hire-inner/statistic-pattern.svg"
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Campus Program",
+        "second": ""
+      },
+      "button": "Register your institute",
+      "content": "We are committed to nurturing tomorrow's tech leaders. empower your institute to nurture tech leaders of tomorrow through our hands-on learning experiences, industry expertise, and cutting-edge technologies.",
+      "chatWithUs": "https://viitorcloud.com/contact-us",
+      "background": "images/hire-inner/ready-to-go-banner.svg",
+      "img": "/media/images/career-ready-section.webp"
+    },
+    "lookingFor": {
+      "title": "Can't find what you're looking for?",
+      "content": "Elevate your job search by connecting with us on LinkedIn and stay updated on new openings!",
+      "button": "Easy Apply on Linkedin",
+      "btnLink": "https://in.linkedin.com/company/viitorcloud",
+      "information": {
+        "mailInfo": "Mail your resume to",
+        "mailId": "careers@viitorcloud.com",
+        "whatsappInfo": "call/whatsapp",
+        "whatsappNumber": "+91-878-0205625"
+      }
+    },
+    "employeeSpeaks": {
+      "title": "ViitorCloud Voices: What It's Like to Work with Us",
+      "employeeInfo": [
+        {
+          "name": "Vishal Shukla",
+          "role": "VP, Technology",
+          "content": "The strong sense of teamwork and mutual respect has made it a pleasure to come to work every day. the camaraderie among colleagues has contributed to a supportive and collaborative atmosphere.",
+          "img": "/media/images/leadership/vishals.webp" 
+        },
+        {
+          "name": "Niketan Shah",
+          "role": "Project Manager",
+          "content": "I have had the privilege of being a part of the team for several years now. the emphasis on innovation and collaboration has made it a truly inspiring place to work. diversity and inclusivity are greatly valued.",
+          "img": "/media/images/career/niketan-shah.webp"
+        },
+        {
+          "name": "Krupali Gangani",
+          "role": "HR Manager",
+          "content": "The leadership team's vision and the company's commitment to excellence have created a culture of success and achievement. VC’s investment in its employees' growth sets it apart as an employer of choice.",
+          "img": "/media/images/career/krupali-gangani.webp"
+        },
+        {
+          "name": "Jalpa Rajpurohit",
+          "role": "Project Manager",
+          "content": "The dedication of the management at ViitorCloud Technologies to employee well-being is commendable. The company's focus on work-life balance has had a positive impact on my professional and personal life.",
+          "img": "/media/images/career/jalpa-rajpurohit.webp"
+        },
+        {
+          "name": "Palak Trivedi",
+          "role": "Team Lead",
+          "content": "Working at ViitorCloud, has made me feel valued and respected as a core team player. I have found a workplace that values transparency and develops the sense of trust leading towards a positive work environment. ",
+          "img": "/media/images/career/palak-trivedi.webp"
+        },
+        {
+          "name": "Mit Shah",
+          "role": "Team Lead",
+          "content": "I appreciate the opportunities for skill development and training I've received here. The supportive work environment and opportunities for professional growth have been active in my career development.",
+          "img": "/media/images/career/mit-shah.webp"
+        }
+      ]
+    },
+    "filterInfo": {
+      "title": "Embark on Your Journey with Viitorcloud to Unlock Your Full Potential",
+      "filterData": [
+        {
+          "title": "Experience",
+          "list": [
+            {
+              "name": "0 - 3"
+            },
+            {
+              "name": "3 - 6"
+            },
+            {
+              "name": "6 - 9"
+            },
+            {
+              "name": "9 - 12"
+            }
+          ]
+        },
+        {
+          "title": "Skills",
+          "list": [
+            {
+              "name": "Artist",
+              "number": "01"
+            },
+            {
+              "name": "Development",
+              "number": "02"
+            },
+            {
+              "name": "Digital Marketing",
+              "number": "02"
+            },
+            {
+              "name": "Project Management",
+              "number": "03"
+            },
+            {
+              "name": "Sales",
+              "number": "03"
+            }
+          ]
+        }
+      ],
+      "filterLocation": {
+        "title": "Location",
+        "list": [
+          {
+            "name": "Ahmedabad, India",
+            "number": "04"
+          }
+        ]
+      },
+      "openings": [
+        {
+          "skills": "Sales",
+          "name": "Business Development Specialist",
+          "location": "Ahmedabad, India",
+          "experience": "0 - 3",
+          "applyLink": "careers@viitorcloud.com",
+          "buttonName": "Apply"
+        },
+        {
+          "skills": "Development",
+          "name": "React Js Engineer",
+          "location": "Ahmedabad, India",
+          "experience": "3 - 6",
+          "applyLink": "careers@viitorcloud.com",
+          "buttonName": "Apply"
+        },
+        {
+          "skills": "Development",
+          "name": "Cake PHP Engineer",
+          "location": "Ahmedabad, India",
+          "experience": "6 - 9",
+          "applyLink": "careers@viitorcloud.com",
+          "buttonName": "Apply"
+        },
+        {
+          "skills": "Development",
+          "name": "Laravel Engineer",
+          "location": "Ahmedabad, India",
+          "experience": "3 - 6",
+          "applyLink": "careers@viitorcloud.com",
+          "buttonName": "Apply"
+        }
+      ]
+    },
+    "exploreCareer": {
+      "imagePath": "images/career/explore-viitorcloud-more.webp",
+      "alt": "alt",
+      "title": "Your career's next chapter starts here.",
+      "description": "Unlock Your Potential and Design the Career You Deserve.",
+      "buttonLabel": "Know more about us",
+      "path": "/services"
+    },
+    "footerText": "Launch your journey with us and become part of a team shaping the future of technology—your path to an exceptional career starts here."
+  }
+}

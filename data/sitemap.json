@@ -1,0 +1,193 @@
+{
+  "head": {
+    "title": "Sitemap | HTML Sitemap | ViitorCloud",
+    "content": "This is the HTML sitemap of ViitorCloud for users and search engine to get better understanding about website structure.",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/sitemap",
+    "canonicalLink": "https://viitorcloud.com/sitemap"
+  },
+  "body": {
+    "hero": {
+      "title": "Sitemap",
+      "description": "This page, providing an overview of the entire site structure.",
+      "button": "Talk to a viitorcloud expert",
+      "bgImage": "/media/images/sitemap/banner.webp",
+      "alt": "about us",
+      "bgImageMobile": "/media/images/sitemap/banner-m.webp"
+    },
+    "pageLinks": {
+      "linksContent": [
+        {
+          "name": "Capabilities",
+          "pagesLink": [
+            {
+              "name": "Capabilities home",
+              "path": "/capabilities"
+            },
+            {
+              "name": "Technology consulting",
+              "path": "/capabilities/technology-consulting"
+            },
+            {
+              "name": "Digital transformation",
+              "path": "/capabilities/digital-transformation"
+            },
+            {
+              "name": "Artificial intelligence",
+              "path": "/capabilities/artificial-intelligence"
+            },
+            {
+              "name": "Data and analytics",
+              "path": "/capabilities/data-analytics"
+            },
+            {
+              "name": "Cloud services",
+              "path": "/capabilities/cloud-service"
+            },
+            {
+              "name": "Digital experience",
+              "path": "/capabilities/digital-experiences"
+            },
+            {
+              "name": "Metaverse",
+              "path": "/capabilities/metaverse"
+            }
+          ]
+        },
+        {
+          "name": "Solutions",
+          "pagesLink": [
+            {
+              "name": "Solutions home",
+              "path": "https://viitorcloud.com/sitemap"
+            },
+            {
+              "name": "Verifiable credentials",
+              "path": "https://viitorcloud.com/sitemap"
+            },
+            {
+              "name": "Content distribution",
+              "path": "https://viitorcloud.com/sitemap"
+            },
+            {
+              "name": "Customer engagement",
+              "path": "https://viitorcloud.com/sitemap"
+            },
+            {
+              "name": "Interactive holograms",
+              "path": "https://viitorcloud.com/sitemap"
+            },
+            {
+              "name": "Support and maintenance",
+              "path": "https://viitorcloud.com/sitemap"
+            }
+          ]
+        },
+        {
+          "name": "Industries",
+          "pagesLink": [
+            {
+              "name": "Industries home",
+              "path": "/industries"
+            },
+            {
+              "name": "Information technology",
+              "path": "industries/information-technology"
+            },
+            {
+              "name": "Logistics",
+              "path": "industries/logistics"
+            },
+            {
+              "name": "Energy and utilities",
+              "path": "industries/energy-and-utilities"
+            },
+            {
+              "name": "Real estate",
+              "path": "industries/real-estate"
+            },
+            {
+              "name": "Public sector",
+              "path": "industries/public-sector"
+            },
+            {
+              "name": "Media and entertainment",
+              "path": "industries/media-and-entertainment"
+            },
+            {
+              "name": "Travel and hospitality",
+              "path": "industries/travel-and-hospitality"
+            },
+            {
+              "name": "Art and culture",
+              "path": "industries/art-and-culture"
+            }
+          ]
+        },
+        {
+          "name": "Insights",
+          "pagesLink": [
+            {
+              "name": "Insights home",
+              "path": "/insights"
+            }
+          ]
+        },
+        {
+          "name": "Partners",
+          "pagesLink": [
+            {
+              "name": "Partners home",
+              "path": "/partners"
+            },
+            {
+              "name": "Microsoft",
+              "path": "/partners/microsoft"
+            },
+            {
+              "name": "SAP",
+              "path": "/partners/sap"
+            },
+            {
+              "name": "Fotoware",
+              "path": "/partners/fotoware"
+            },
+            {
+              "name": "AWS",
+              "path": "/partners/aws"
+            }
+          ]
+        },
+        {
+          "name": "Company",
+          "pagesLink": [
+            {
+              "name": "About",
+              "path": "/about-us"
+            },
+            {
+              "name": "Careers",
+              "path": "/current-openings"
+            },
+            {
+              "name": "Leadership",
+              "path": "/leadership"
+            },
+            {
+              "name": "CSR",
+              "path": "/csr"
+            },
+            {
+              "name": "Partners",
+              "path": "/partners"
+            },
+            {
+              "name": "Contact",
+              "path": "/contact-us"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "head": {
+    "title": "Industries | Industry specific Solutions | ViitorCloud",
+    "content": "Our Industry-specific tech solutions bring reliability & innovation for Logistics, Healthcare, Finance, IT, Energy and utilities, Media, and Public Sector.",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/industries",
+    "ogTitle": "Industries | Industry specific Solutions | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/industries",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico",
+    "ogDescription": "Our Industry-specific tech solutions bring reliability & innovation for Logistics, Healthcare, Finance, IT, Energy and utilities, Media, and Public Sector.",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Industries | Industry specific Solutions | ViitorCloud",
+    "twitterDescription": "Our Industry-specific tech solutions bring reliability & innovation for Logistics, Healthcare, Finance, IT, Energy and utilities, Media, and Public Sector.",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/header/favicon.ico"
+  },
+
+  "body": {
+    "schema": {
+      "name": "Industries | Industry specific Solutions | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1341
+    },
+    "hero": {
+      "title": "MAKING meaningful difference ACROSS INDUSTRIES",
+      "description": "Our solutions are deeply positioned to specific industry challenges.",
+      "alt": "video-1",
+      "videoPath": "/media/video/industry-banner-video.mp4",
+      "button": "Talk to expert",
+      "path": "/contact-us",
+      "mobileVideoPath": "/media/video/industry-banner-video-mobile.mp4",
+      "bgImage": "/media/images/industry-solution/new-banner.webp",
+      "bgImageMobile": "/media/images/industry-solution/new-banner-m.webp",
+      "buttonLabelSecond": {
+        "buttonLabel": "Talk to Expert",
+        "buttonPath": "/contact-us",
+        "smallTitle": "Have a query, an idea, or just want to connect? We're all ears!",
+        "smallDescription": "Fill out this form to drop us an email, and we will reach out to shape something extraordinary. "
+      },
+      "buttonImg": "/media/images/scroll-icon.svg"
+    },
+    "lifeAtViitorCloud": {
+      "title": "Featured success stories",
+      "blog": [
+        {
+          "number": "01",
+          "title": "Public sector",
+          "subTitle": "",
+          "content": "Real-time patient tracking via Cloud & Edge improved...",
+          "img": "/media/images/benefits.webp",
+          "path": ""
+        },
+        {
+          "number": "02",
+          "title": "Health care",
+          "subTitle": "",
+          "content": "Our immersive solution enabled Airport stakeho...",
+          "img": "/media/images/culture.webp",
+          "path": ""
+        },
+        {
+          "number": "03",
+          "title": "Perspectives",
+          "subTitle": " May 17, 2021   | By Vishal Shukla",
+          "content": "Real-time patient tracking via Cloud & Edge improved...",
+          "img": "/media/images/diversity.webp",
+          "path": ""
+        },
+        {
+          "number": "04",
+          "title": "Whitepapers",
+          "subTitle": "",
+          "content": "Cloud & Edge combo revolutionized gaming, mi... ",
+          "img": "/media/images/flexible-work.webp",
+          "path": ""
+        }
+      ]
+    },
+    "transformingIndustrieswithAI": {
+      "title": "Transforming Industries with AI",
+      "description": "Our custom AI services and solutions address unique challenges across key industries, using deep domain expertise to deliver transformative results tailored to your sector.",
+      "topButton": "AI Across Industries",
+      "leftImage": "/media/images/home-page/ai-across-industries-image.png",
+      "industriesDetails": [
+        {
+          "titleFirst": "Logistics ",
+          "description": "Predictive maintenance, automated route optimization, inventory forecasting",
+          "path": "/industries/logistics",
+          "img": "/images/ai/logistics.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Healthcare ",
+          "description": "AI diagnostics, predictive patient care, medical imaging analysis",
+          "path": "/industries/healthcare",
+          "img": "/images/ai/health.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Technology ",
+          "description": "Computer vision, NLP solutions, automation, agentic AI, generative AI",
+          "path": "/industries/information-technology",
+          "img": "/images/ai/technology.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Retail ",
+          "description": "Personalized recommendations, demand forecasting, visual search technology",
+          "path": "/industries/retail",
+          "img": "/images/ai/retail.svg",
+          "button": "know more"
+        },
+        {
+          "titleFirst": "Finance ",
+          "description": "AI-powered fraud detection, automation in documentation, and, compliance monitoring",
+          "path": "/industries/bfsi",
+          "img": "/images/ai/finance.svg",
+          "button": "know more"
+        }
+      ]
+    },
+    "nicheTechnology": {
+      "title": "Innovative Solutions for Industries",
+      "description": "Transforming tomorrow, Today - We are at the forefront of delivering custom industry solutions that redefine innovation. From custom software development to advanced digital transformations, our solutions are designed to put your business ahead of the curve.",
+      "firm": {
+        "firmTitle": "IT services and solutions",
+        "firmDescription": "As a leading tech consulting firm, we don't just understand technology; we master it to craft solutions that drive industry advancement. Our global presence empowers us to deliver innovative strategies tailored to your unique needs, ensuring success in this consistently evolving digital landscape.",
+        "button": "Explore Services",
+        "path": "/capabilities",
+        "img": "/media/images/industry-solution/global.webp",
+        "imgalt": "nicheTechnologyImage"
+      }
+    },
+    "approachOfBrand": {
+      "title": "Forward Thinking, Innovative and Future-oriented approach of the brand",
+      "description": "We stand at the forefront of digital innovation, embodying a forward-thinking and future-oriented ethos. As a beacon in the realm of technology, we relentlessly push the boundaries of the possible, shaping the digital solutions of tomorrow. Join us on a transformative journey where every step is a leap towards a Digital-First, Cloud-First, and AI-First future.",
+      "button": "Who we are?",
+      "path": "https://viitorcloud.com/corporate"
+    },
+    "innovateSection": {
+      "title": "Showcase of Our Innovations",
+      "storyCards": [
+        {
+          "title": "Explore over 20,000 artworks at MAP with an interactive AI-driven search. Draw shapes to discover art in an engaging, innovative way.",
+          "subTitle": "MAP: Revolutionizing Art Discovery with AI Pattern Search",
+          "img": "/media/images/case-study/the-museum-of-art-and-photography.webp",
+          "path": "/case-studies/the-museum-of-art-and-photography"
+        },
+        {
+          "title": "AI-powered platform revolutionizes US real estate transaction automation and transparency.",
+          "subTitle": "Automation in Transaction Management Using AI.",
+          "img": "https://d3nnlutfh0tw4t.cloudfront.net/media/images/home-page/aI-innovation-stories-3.png",
+          "path": "https://viitorcloud.com/case-studies/klaviss"
+        },
+        {
+          "title": "AI-driven IoT monitors cow health, temperature, birth, revolutionizing farm management",
+          "subTitle": "Proactive Cattle Health Management Using AI and IoT",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "https://viitorcloud.com/case-studies/cow-monitor"
+        },
+        {
+          "title": "Advanced booking platform streamlines scheduling, customizes widgets, integrates services, and enhances efficiency.",
+          "subTitle": "Customizable Appointment Booking Platform for Businesses.",
+          "img": "/media/images/case-study/calenso.webp",
+          "path": "/case-studies/calenso"
+        },
+        {
+          "title": "Smart energy management platform uses IoT, analytics to improve building efficiency, security",
+          "subTitle": "IoT & Analytics Powering Smart Energy Management for Buildings",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "subTitle": "A Mobile Application for Trading, Swapping & Bartering",
+          "title": "Mobile platform enables bartering, trading used items, reducing waste, building safe community.",
+          "img": "/media/images/case-study/klaviss.webp",
+          "path": "/case-studies/klaviss"
+        }
+      ]
+    },
+    "capabilities": {
+      "title": "A Leader in Tech Innovation",
+      "description": "Founded in 2011, ViitorCloud delivers exceptional digital solutions using technology and creativity for its clients and partners all around the world. Partnering with us means engaging with a leader dedicated to transforming technological challenges into opportunities for growth and innovation. Here's why ViitorCloud is the partner of choice for forward-thinking enterprises:",
+      "tabs": [
+        {
+          "title": "Global Expertise at Your Fingertips",
+          "descriptionBlock": {
+            "title": "Global Expertise at Your Fingertips",
+            "description": "Our team of over 220 skilled professionals, including software engineers, creative artisans, and functional experts, is diverse and internationally experienced. They are committed to taking your business to new heights with global insights and innovative solutions.",
+            "buttonLabel": "Know more",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "title": "End-to-end Digital Journey Experience",
+          "descriptionBlock": {
+            "title": "End-to-end Digital Journey Experience",
+            "description": "Navigate the digital landscape with confidence as our experts tailor a comprehensive journey from strategy to execution. Our 360-degree approach ensures seamless integration of cutting-edge technologies into your business ecosystem. Experience the synergy of innovative processes and bespoke solutions that propel your digital transformation.",
+            "buttonLabel": "Know more",
+            "path": "/capabilities"
+          }
+        },
+        {
+          "title": "International Best Practices",
+          "descriptionBlock": {
+            "title": "Global Expertise at Your Fingertips",
+            "description": "Embrace top-tier quality as we integrate world-class standards and practices into every solution. Our dedication to excellence ensures that your projects meet global benchmarks, establishing a foundation of reliability and trust for your digital ventures.",
+            "buttonLabel": "Know more",
+            "path": "/capabilities"
+          }
+        }
+      ]
+    },
+    "readyToGetStarted": {
+      "title": {
+        "first": "Is Your Business Ready to Surpass The Ordinary?"
+      },
+      "button": "Let's talk",
+      "content": " Get in touch with us and take advantage of the latest technology customized for your industry. Don't miss out on the digital revolution.",
+      "chatWithUs": "/contact-us",
+      "img": "/media/images/readytoget.webp"
+    },
+    "latestThinking": {
+      "title": "Latest Thinking",
+      "latestThinkingCards": [
+        {
+          "subTitle": "Blog",
+          "title": "How AI-Powered Logistics Is Revolutionizing Global Supply Chains",
+          "description": "AI in supply chains and logistics is revolutionizing global operations, enhancing efficiency, and driving innovation for businesses worldwide.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/04/02152920/ai-in-supply-chains-and-logistics-global-operations.webp",
+          "path": "https://viitorcloud.com/blog/ai-in-supply-chains-and-logistics/",
+          "label": "Read more",
+          "imgAlt": "How AI-Powered Logistics Is Revolutionizing Global Supply Chains"
+        },
+        {
+          "subTitle": "Blog",
+          "title": "This is How AI and Automation in Healthcare Heal Medical Systems",
+          "description": "Discover how AI and automation in healthcare are revolutionizing medical systems, boosting efficiency, and improving patient outcomes.",
+          "img": "https://viitorcloudblog.s3.ap-south-1.amazonaws.com/blog/wp-content/uploads/2025/06/06141006/AI-and-Automation-in-Healthcare-Heal-Medical-Systems.webp",
+          "path": "https://viitorcloud.com/blog/ai-and-automation-in-healthcare/",
+          "label": "Read more",
+          "imgAlt": "Real Estate 3D Rendering Development"
+        }
+      ]
+    },
+    "exploreMore": {
+      "title": "Explore More",
+      "exploreBlock": [
+        {
+          "videoPath": "/video/explore-1.mp4",
+          "alt": "video-1",
+          "link": { "name": "Capabilities", "path": "/capabilities" }
+        },
+        {
+          "videoPath": "/video/explore-2.mp4",
+          "alt": "video-2",
+          "link": { "name": "Solutions", "path": "/contact-us" }
+        }
+      ]
+    },
+    "footerText": "Connect with us - where your ideas meet our innovative solutions for a brighter tomorrow. "
+  }
+}

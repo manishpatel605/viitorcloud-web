@@ -1,0 +1,214 @@
+{
+  "head": {
+    "title": "Newfaith | ViitorCloud ",
+    "content": "Explore how Newfaith's custom WordPress site enables event updates, donations, and e-commerce, connecting the church community online seamlessly. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/newfaith",
+    "ogTitle": "Newfaith | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/newfaith",
+    "ogDescription": "Explore how Newfaith's custom WordPress site enables event updates, donations, and e-commerce, connecting the church community online seamlessly. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Newfaith | ViitorCloud ",
+    "twitterDescription": "Explore how Newfaith's custom WordPress site enables event updates, donations, and e-commerce, connecting the church community online seamlessly. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Newfaith Church Website: Connect, Donate, and Engage",
+      "bgImage": "/media/images/case-study/newfaith.webp",
+      "bgImageMobile": "/media/images/case-study/newfaith.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Newfaith is a Baptist church that approached ViitorCloud to develop a custom website that would bridge the gap between the church and its devotees. The website provides comprehensive information about the pastors, ministries, events, media, and more. In addition, the site includes an online store where users can purchase CDs and DVDs of Newfaith sermons via PayPal. It also allows people to submit their offerings online, providing a seamless digital experience for both the church and its followers. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client’s primary objective was to move from scattered offline newsletters to a single online platform that would include features for online donations, an e-commerce platform, and an event booking system. The goal was to create a website that could serve as a centralized hub for church activities, media, and commerce.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main challenge was transitioning the client’s offline newsletters and scattered information into a robust, centralized online platform. ViitorCloud successfully addressed all requirements and delivered a fully customized, scalable, and dynamic web solution that facilitated the client's need for seamless communication and transaction capabilities. "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a fully customized WordPress CMS with the following key features: ",
+              "points": [
+                {
+                  "title": "Order Management: ",
+                  "description": "A complete e-commerce solution that allows users to purchase CDs and DVDs through a secure PayPal integration."
+                },
+                {
+                  "title": "Event Booking: ",
+                  "description": " A system for booking church events directly from the website."
+                },
+                {
+                  "title": "Content Management: ",
+                  "description": "  A streamlined way for the client to manage their online content, including newsletters, media, and updates about pastors and ministries."
+                },
+                {
+                  "title": "Woo-commerce Integration: ",
+                  "description": "Developed an online store for the purchase of CDs and DVDs, with secure PayPal integration for seamless transactions."
+                },
+                {
+                  "title": "Online Donations: ",
+                  "description": "Implemented a feature that allows users to submit their offerings online, providing a convenient way for devotees to contribute to the church."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The client, based in the USA, runs multiple NGOs and provides valuable support to communities throughout the region. Their goal with the Newfaith website was to create an accessible, credible source of information for the church while providing digital donation, event booking, and media purchase options for devotees.",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Newfaith Chose ViitorCloud",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Newfaith selected ViitorCloud for its proven experience in delivering customized WordPress solutions. The team’s attention to detail, ability to build robust e-commerce and event management features, and seamless PayPal integration made ViitorCloud an ideal partner for this project. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS"
+                },
+                { "title": "Backend: ", "description": " Wordpress" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Newfaith’s custom WordPress website has delivered significant benefits to the church and its community:",
+              "points": [
+                {
+                  "title": "Centralized Information:  ",
+                  "description": " The website serves as a reliable and accessible source of information about the church, keeping devotees informed about pastors, ministries, and upcoming events."
+                },
+                {
+                  "title": "Seamless Donations and Purchases: ",
+                  "description": " The PayPal integration has enabled the church to receive secure online donations and process CD/DVD purchases with ease. "
+                },
+                {
+                  "title": "Event Booking: ",
+                  "description": " Devotees can now book events directly through the website, streamlining church operations and enhancing user engagement."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Newfaith website has successfully transitioned from offline newsletters to a modern, centralized online platform. With features like online donations, event booking, and e-commerce capabilities, the website has greatly enhanced the church’s ability to engage with its community. ViitorCloud’s custom solution has provided the church with the tools needed to manage their operations more effectively."
+            }
+          ]
+        }
+      ],
+      "clientTestimonial": {
+        "description": "\"ViitorCloud has exceeded our expectations in delivering a custom WordPress website for our NGO, NewFaith. The team's expertise and attention to detail have resulted in a professional and user-friendly website that perfectly represents our organization. Thank you for your outstanding work!\"",
+        "clientName": "",
+        "clientPosition": ""
+      },
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " UI/UX Design " },
+            { "title": " Web Development  " },
+            { "title": " Quality Assurance " },
+            { "title": " E-commerce Integration  " },
+            { "title": "DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Non-Profit / Philanthropy / CSR " }]
+        }
+      ]
+    }
+  }
+}

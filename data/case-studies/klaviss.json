@@ -1,0 +1,297 @@
+{
+  "head": {
+    "title": "Klaviss | ViitorCloud",
+    "content": "Discover how Klaviss automates real estate transactions, reducing time and errors with AI solutions. Learn about its seamless, digital, and paperless process. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/klaviss",
+    "ogTitle": "Klaviss | ViitorCloud",
+    "ogUrl": "https://viitorcloud.com/case-studies/klaviss",
+    "ogDescription": "Discover how Klaviss automates real estate transactions, reducing time and errors with AI solutions. Learn about its seamless, digital, and paperless process. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Klaviss | ViitorCloud",
+    "twitterDescription": "Discover how Klaviss automates real estate transactions, reducing time and errors with AI solutions. Learn about its seamless, digital, and paperless process. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Klaviss - Automate Your Real Estate Transaction ",
+      "bgImage": "/media/images/our-b-2.webp",
+      "bgImageMobile": "/media/images/our-b-2.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "Klaviss is a real estate transaction platform that uses AI and blockchain to automate the coordination of transactions between agents, buyers, and sellers. This reduces the time and cost of transactions while increasing transparency and security.",
+        "The platform was built by a team of experienced developers and architects who wanted to revolutionize the US real estate industry and disrupt traditional transaction processes",
+        ""
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "To revolutionize the US real estate industry by providing a blockchain-powered transaction platform that automates the coordination of transactions between multiple parties, reduces the time taken to execute transactions, and offers transparency, immutability, and traceability to real estate transactions.",
+        "The objective is to provide complete insight and control over all transactions on the platform, make the transactions paperless, and enhance benefits such as reducing time, costs, and errors."
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "The real estate industry in the US is highly complex and involves several parties, including agents, buyers, and sellers.",
+        "The transaction process is time-consuming and tedious, with multiple documents and contracts involved.",
+        "Klaviss has already disrupted traditional transaction processes, reducing the time taken to execute transactions and automating the coordination of transactions between multiple parties."
+      ],
+      "details": [
+        {
+          "title": "Automated Document Processing",
+          "description": "Computer vision technology and Optical Character Recognition (OCR) extracts information from uploaded documents, such as contracts and agreements, and automates the transaction process reducing manual data entry, streamlines document processing, and minimizes the risk of errors."
+        },
+        {
+          "title": "Digital Signature Management",
+          "description": "DocuSign, enables users to assign documents to respective parties for digital signatures and facilitates the secure and efficient signing of contracts, agreements, and other essential documents, eliminating the need for physical paperwork and enabling remote transactions."
+        },
+        {
+          "title": "Blockchain-Powered Transparency",
+          "description": "Leveraging blockchain technology, Klaviss provides complete transparency, traceability, and immutability to real estate transactions. This ensures that all transaction records are securely stored and tamper-proof, enhancing trust and accountability among all parties involved."
+        },
+        {
+          "title": "User Role-Based Access and Control",
+          "description": "Klaviss offers multiple user roles, including agents, buyers, and sellers, with specific permissions and visibility over the transaction process. This allows each user to perform their activities on the platform while maintaining control and oversight of their respective transactions."
+        },
+        {
+          "title": "Paperless Transaction Management",
+          "description": "The platform allows users to view and manage documents related to their transactions in a paperless environment. By digitizing the entire transaction process, Klaviss reduces the reliance on physical paperwork, leading to increased efficiency and environmental sustainability."
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "Klaviss has transformed the way we handle real estate transactions. It's saved us countless hours, eliminated errors, and given us complete control over the process. Our clients are also thrilled with the transparency and efficiency.",
+      "clientName": "Amar",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Increased Efficiency",
+        "Enhanced Transparency",
+        "Improved Security",
+        "Superior Customer Experience",
+        "Reduced Costs"
+      ],
+      "description": [
+        "The Klaviss platform is the first of its kind to use blockchain technology to power real estate transactions in the US.",
+        "The Klaviss platform has provided complete transparency, traceability, and immutability, and with its blockchain technology, it has set a benchmark in revolutionizing the real estate industry."
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "The Klaviss platform was built using the latest technologies and frameworks. The platform utilizes computer vision technology, powered by Optical Character Recognition, to extract information from uploaded documents and automate the transaction process.",
+        "The platform provides multiple user roles, including agents, buyers, and sellers, who can perform their activities on the platform while having complete control and visibility over the transaction process.",
+        "The platform is also integrated with DocuSign, allowing users to assign documents to respective parties for digital signatures.",
+        "The platform has been a resounding success, providing complete transparency, traceability, and immutability to real estate transactions, offering benefits such as a reduction in time, costs, and errors, making the platform one of the best choices for conducting real estate transactions.",
+        "The platform allows users to view and manage documents related to their transactions, making the transactions paperless. The Klaviss platform also provides complete insight and control over all transactions on the platform."
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Klaviss is a groundbreaking real estate transaction platform designed to automate the coordination of transactions between multiple parties, significantly reducing the time required to complete these transactions. Developed by a team of expert developers and architects, Klaviss aims to revolutionize the US real estate industry by disrupting traditional, paper-heavy transaction processes. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Klaviss set out to revolutionize the US real estate industry with an AI-powered platform that automates the coordination of transactions between multiple parties. The primary goals were to reduce the time and cost of transactions, provide transparency and traceability, and give users complete insight and control over their real estate transactions. The platform also aimed to make the process paperless, reducing errors and improving efficiency.",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The US real estate industry is notoriously complex, involving multiple parties such as agents, buyers, and sellers. The transaction process is often time-consuming, with numerous documents and contracts involved. The key challenges were: ",
+              "points": [
+                {
+                  "title": "Automating Complex Transactions:",
+                  "description": " Simplifying a traditionally manual, document-heavy process. "
+                },
+                {
+                  "title": "Providing Transparency: ",
+                  "description": " We ensure transparency and traceability for every transaction through digitalization and live tracking of documents."
+                },
+                {
+                  "title": "Reducing Time and Errors:",
+                  "description": " Streamlining processes to minimize the time taken and errors encountered during transactions."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud worked closely with Klaviss to develop a platform leveraging cutting-edge technology. The solution involved: ",
+              "points": [
+                {
+                  "title": "Document Automation: ",
+                  "description": "Utilizing computer vision technology, powered by Optical Character Recognition (OCR), to extract data from uploaded documents, significantly reducing manual work."
+                },
+                {
+                  "title": "User Roles and Controls: ",
+                  "description": " Providing multiple user roles, such as agents, buyers, and sellers, to allow each party complete control and visibility over their respective transactions. "
+                },
+                {
+                  "title": "Digital Signatures: ",
+                  "description": "Integrating HelloSign, enabling users to easily assign documents for digital signatures."
+                },
+                {
+                  "title": "Paperless Transactions: ",
+                  "description": " Creating a paperless process where users can view, manage, and control transaction documents digitally."
+                },
+                {
+                  "title": "Advanced Features:",
+                  "description": " Providing complete control and insight over transactions and automating the coordination between different parties involved in real estate deals."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Klaviss Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "description": "Klaviss selected ViitorCloud for our proven expertise in web development and experience with advanced technologies, including blockchain, OCR, and digital signatures. ViitorCloud’s ability to deliver a robust, user-centric platform on time helped Klaviss achieve their mission of transforming real estate transactions. "
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack ",
+          "innerDetail": [
+            {
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "React, HTML, CSS, JavaScript "
+                },
+                { "title": "Backend: ", "description": "Node.js" },
+                {
+                  "title": "Integrations: ",
+                  "description": "HelloSign, Stripe, AWS Textract"
+                },
+                { "title": "Computer Vision: ", "description": "Python" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "description": "Klaviss has successfully disrupted traditional real estate transaction processes with computer vision technology. Key outcomes include: ",
+              "points": [
+                {
+                  "title": "Efficient Transactions: ",
+                  "description": "Automation of complex transactions, reducing execution time significantly. "
+                },
+                {
+                  "title": "Paperless Processes: ",
+                  "description": "Digital document management and automated extraction, making the entire process paperless."
+                },
+                {
+                  "title": "Complete Transparency: ",
+                  "description": "Blockchain ensured transparent and traceable transactions, minimizing errors and increasing user trust. "
+                },
+                {
+                  "title": "User Control: ",
+                  "description": "Users enjoy complete insight and control over their transactions, enhancing overall satisfaction."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "description": "Klaviss has revolutionized the real estate transaction process by introducing automation, offering significant reductions in time, cost, and errors. By choosing ViitorCloud as their technology partner, Klaviss has positioned itself as a leading player in the real estate industry. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "Web Development" },
+            { "title": "Data and Analytics" },
+            { "title": "DevOps Services" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Real Estate" }]
+        }
+      ]
+    }
+  }
+}

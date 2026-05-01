@@ -1,0 +1,550 @@
+{
+  "head": {
+    "title": " Digital Product Engineering Solutions | ViitorCloud ",
+    "content": "ViitorCloud is a top digital product engineering company offering digital product engineering services and solutions to accelerate your business growth. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/technologies/product-engineering",
+    "ogTitle": "Digital Product Engineering Solutions | ViitorCloud",
+    "ogUrl": " https://viitorcloud.com/technologies/product-engineering ",
+    "ogImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico",
+    "ogDescription": "ViitorCloud is a top digital product engineering company offering digital product engineering services and solutions to accelerate your business growth. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": " Digital Product Engineering Solutions | ViitorCloud ",
+    "twitterDescription": "ViitorCloud is a top digital product engineering company offering digital product engineering services and solutions to accelerate your business growth. ",
+    "twitterImage": "https://d3nnlutfh0tw4t.cloudfront.net/images/header/favicon.ico"
+  },
+  "body": {
+    "schema": {
+      "name": "Custom Software Digital Product Engineering & Development  | ViitorCloud",
+      "ratingValue": "4.8",
+      "ratingCount": 1932
+    },
+    "hero": {
+      "title": "Digital Product Engineering",
+      "description": "ViitorCloud delivers scalable digital product engineering solutions through agile development teams, dedicated engineering Pods, and user-centric UI/UX design.",
+      "button": "Schedule a Consultation Today",
+      "path": "/contact-us",
+      "img": "/media/images/technologies/product/banner.svg",
+      "alt": "technology-consulting",
+      "popupTitle": "Start Your Product Engineering Now!"
+    },
+    "overviewSection": {
+      "title": "Transform Your Ideas Into Successful Digital Products",
+      "description": [
+        "At ViitorCloud, we turn business ideas into powerful digital solutions. As a leading product engineering company in India, we make complex software development simple and successful.",
+        "What makes us different? Our Pod system. Think of it as your dedicated dream team - experienced product managers, skilled engineers, and creative designers all working together on your product. This means faster development, better results, and no headaches for you.",
+        "Starting a startup? Looking to modernize your enterprise software? We've got you covered. Our team specializes in building custom software customized to your unique needs, creating apps that people love to use, and enhancing the performance of existing systems.",
+        "We understand today's business challenges because we've helped companies like yours overcome them. Our approach is simple: we combine smart technology choices with proven development methods to build products that drive your business forward.",
+        "Ready to bring your idea to life? Let's build your product together."
+      ],
+      "multipleFactors": [
+        {
+          "counter": 95,
+          "sign": "%",
+          "text": "",
+          "iconPosition": "end",
+          "description": "of our clients recommend our services"
+        },
+        {
+          "counter": 5,
+          "sign": "+",
+          "description": "Average 5+ years of experience",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 500,
+          "description": "Successful Projects",
+          "sign": "+",
+          "iconPosition": "end"
+        },
+        {
+          "counter": 10,
+          "sign": "+",
+          "description": "Innovative Solutions",
+          "iconPosition": "end"
+        }
+      ]
+    },
+    "benefit": {
+      "title": "Why Digital Product Engineering Matters for Your Business",
+      "description": [
+        "Transform your business with digital product engineering services that deliver real results. See how partnering with the right digital product engineering company can drive your success."
+      ],
+      "steps": [
+        {
+          "title": "Faster Market Entry & Innovation",
+          "step": "1",
+          "content": "Modern digital product engineering solutions help you launch faster and smarter. We study market trends and customer needs to create unique digital products that stand out in today's competitive market."
+        },
+        {
+          "title": "Smart Resource Optimization",
+          "step": "2",
+          "content": "Custom digital product engineering services streamline your development process, maximizing efficiency while reducing costs. Our product engineering consulting expertise ensures you get the most value from your investment. "
+        },
+        {
+          "title": "Quality That Builds Trust",
+          "step": "3",
+          "content": "Our scalable digital product design and development approach catches issues early, creating reliable solutions that last. We follow a proven digital product development lifecycle that ensures quality at every step."
+        },
+        {
+          "title": "Enhanced Customer Experience",
+          "step": "4",
+          "content": "By focusing on user needs throughout the product engineering process, we help you build digital solutions your customers will love. Our cloud-based solutions ensure your products are always accessible and performing at their best"
+        }
+      ],
+      "popup": {
+        "buttonLabel": "Schedule a Free Consultation",
+        "popupTitle": "Start Your Product Engineering Now!"
+      }
+    },
+    "expertise": {
+      "title": "Digital Product Engineering Capabilities That Drive Innovation",
+      "description": [
+        "As a leading digital product engineering company, we transform businesses through scalable solutions and strategic innovation. Our comprehensive digital product engineering services ensure quality delivery, streamlined operations, and exceptional customer experiences."
+      ],
+      "cards": [
+        {
+          "title": "Strategic Agile Development ",
+          "content": "Our digital product engineering services embrace agile methodologies to accelerate your success. Through smart sprint planning, strategic prioritization, and efficient backlog management, we help you adapt quickly to market changes and user needs. This modern approach to digital product engineering ensures faster iterations and better outcomes.",
+          "img": "/media/images/technologies/product/agile.svg",
+          "link": "/"
+        },
+        {
+          "title": "Digital Product Development Lifecycle",
+          "content": "We optimize your product journey with a proven lifecycle: strategic planning, user-centered design, agile development, seamless deployment, and continuous improvement for scaling and efficiency.",
+          "img": "/media/images/technologies/product/product-development.svg",
+          "link": "/"
+        },
+        {
+          "title": "UI/UX Design for Digital Products",
+          "content": "Our digital product engineering services integrate user-centric design principles to create intuitive, engaging experiences. We transform your vision into scalable digital product design and development solutions that users love.",
+          "img": "/media/images/technologies/product/ui-ux.svg",
+          "link": "/"
+        },
+        {
+          "title": "AI-Enhanced Development Pods",
+          "content": "Experience faster delivery through our innovative approach to digital product engineering. Our specialized Pods combine AI automation with expert teams to accelerate development, enhance collaboration, and deliver predictive insights that drive product success.",
+          "img": "/media/images/technologies/product/product-release.svg",
+          "link": "/"
+        },
+        {
+          "title": "Comprehensive Quality Assurance ",
+          "content": "As a trusted digital product engineering company, we implement rigorous testing methodologies throughout the digital product development lifecycle. Our quality-first approach ensures reliable, high-performing solutions that meet enterprise standards.",
+          "img": "/media/images/technologies/product/qa.svg",
+          "link": "/"
+        },
+        {
+          "title": "Smart Release Management ",
+          "content": "Our custom digital product engineering services include sophisticated release management, ensuring smooth deployments and feature rollouts. We optimize your product engineering process for consistent, problem-free updates and continuous improvement.",
+          "img": "/media/images/technologies/product/release-management.svg",
+          "link": "/"
+        }
+      ],
+      "connect": {
+        "title": "Ready to Transform Your Digital Product Vision? Partner with one of the best digital product engineering companies for enterprises. Let's build something exceptional together.",
+        "buttonLabel": "Start Your Digital Journey",
+        "popupTitle": "Talk to Product Engineering Experts"
+      }
+    },
+    "ourSuccessStory": {
+      "title": "Success Stories",
+      "storyCards": [
+        {
+          "title": "MariDeal Partners Portal – Empowering Hotel Management",
+          "subTitle": "MariDeal’s Partners Portal helps hotel partners in Mauritius manage properties, track performance, and optimize operations with real-time data insights.",
+          "img": "/media/images/case-study/marideal.webp",
+          "path": "/case-studies/marideal"
+        },
+        {
+          "title": "Delivered Interactive holographic experience for Noida International Airport, revolutionizing architectural presentations.  ",
+          "subTitle": "Interactive futuristic holographic masterplan simulation",
+          "img": "/media/images/case-study/nia-holographic-experience.webp",
+          "path": "/case-studies/nia-holographic-experience"
+        },
+        {
+          "title": "  AI-powered real estate platform automates transactions, saves time, costs, boosts transparency and security. ",
+          "subTitle": "Automate your real estate transaction ",
+          "img": "/media/images/our-b-2.webp",
+          "path": "/case-studies/klaviss"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.",
+          "subTitle": "Smart energy management solutions",
+          "img": "/media/images/case-study/colibird.webp",
+          "path": "/case-studies/colibird"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Virtual classroom for students and teachers",
+          "img": "/media/images/our-b-4.webp",
+          "path": "/case-studies/morven-park"
+        },
+        {
+          "title": "A cutting-edge livestock health management system to help farmers ensure well-being of their livestock, mainly cows.",
+          "subTitle": "Cow health monitoring with IoT technology  ",
+          "img": "/media/images/case-study/cow-monitor.webp",
+          "path": "/case-studies/cow-monitor"
+        },
+
+        {
+          "title": "A serverless digital platform integrating geo-spatial data and enterprise data to boost operational efficiency.",
+          "subTitle": "A digital platform to increase revenue and operational efficiency ",
+          "img": "/media/images/case-study/the-palladium.webp",
+          "path": "/case-studies/the-palladium-group"
+        }
+      ]
+    },
+    "techService": {
+      "title": "Digital Product Engineering Methodologies & Tools",
+
+      "tabs": [
+        {
+          "title": "Agile + Jira",
+          "descriptionBlock": {
+            "description": "Agile is a flexible way to develop software through collaboration and adaptability. Jira helps Agile teams manage projects with features like sprint planning and tracking user stories. Together, they make digital product engineering services more efficient by streamlining teamwork and project management.",
+            "img": "/media/images/technologies/product/agile-jira.svg",
+            "title": "Agile + Jira"
+          }
+        },
+        {
+          "title": "Scrum + Trello",
+          "descriptionBlock": {
+            "description": "Scrum divides work into short, focused sprints for faster progress. Trello adds a visual way to organize tasks using boards and cards. This pairing simplifies scalable digital product design and development by keeping work structured and easy to track.",
+            "img": "/media/images/technologies/product/scrum-trello.svg",
+            "title": "Scrum + Trello"
+          }
+        },
+        {
+          "title": "Lean Startup + Asana",
+          "descriptionBlock": {
+            "description": "Lean Startup focuses on testing ideas quickly to create better products. Asana helps teams manage tasks and collaborate effectively. By combining the two, teams can enhance the digital product development lifecycle while staying agile and customer-focused.",
+            "img": "/media/images/technologies/product/lean-startu-asana.svg",
+            "title": "Lean Startup + Asana"
+          }
+        },
+        {
+          "title": "Kanban + Monday.com",
+          "descriptionBlock": {
+            "description": "Kanban visualizes tasks and limits work-in-progress for better flow. Monday.com complements this by offering a flexible tool to track progress and collaborate. This duo supports digital product engineering for cloud-based solutions by making workflows smooth and transparent.",
+            "img": "/media/images/technologies/product/kanban-monday.svg",
+            "title": "Kanban + Monday.com"
+          }
+        },
+        {
+          "title": "Waterfall + Basecamp",
+          "descriptionBlock": {
+            "description": "Waterfall is a step-by-step approach to project management. Basecamp enhances this by organizing tasks and communication in one place. This combination helps with product engineering consulting services by keeping projects on track and teams aligned.",
+            "img": "/media/images/technologies/product/waterfall-base-camp.svg",
+            "title": "Waterfall + Basecamp"
+          }
+        }
+      ]
+    },
+
+    "pricingModel": {
+      "hiringModels": {
+        "title": {
+          "first": "Flexible Digital Product Engineering Engagement Models",
+          "second": ""
+        },
+        "content": [
+          "At our digital product engineering company, we understand that each business has unique challenges and objectives. Choose the engagement model that best aligns with your digital product development lifecycle solutions:"
+        ]
+      },
+      "popupTitle": "Start Your Product Engineering Now!",
+      "sliderContent": {
+        "backgroundImg": "/images/hire-inner/dot-lines-new.svg",
+        "slide": [
+          {
+            "icon": "People",
+            "title": "Dedicated Team",
+            "list": [
+              "No hidden pricing",
+              "Monthly costing",
+              "Transparent approach",
+              "Pay only for evaluated work"
+            ],
+            "buttonLabel": "Schedule a Call"
+          },
+          {
+            "icon": "FixedPrice",
+            "title": "Fixed Price",
+            "list": [
+              "No hidden pricing",
+              "No set up charges",
+              "Milestone based payments",
+              "Fixed costing & deadlines"
+            ],
+            "buttonLabel": "Schedule a Call"
+          },
+          {
+            "icon": "BigWatch",
+            "title": "Hourly Pricing Model",
+            "list": [
+              "No hidden pricing",
+              "Monthly costing",
+              "Demand-based working hours",
+              "Pay only for evaluated work"
+            ],
+            "buttonLabel": "Schedule a Call"
+          }
+        ]
+      },
+      "button": "Get engaged now"
+    },
+    "faqData": {
+      "title": "Frequently Asked Questions",
+      "img": "/media/images/solutions/3d-hologram-table.webp",
+      "accordionData": [
+        {
+          "title": "What is Digital Product Engineering?",
+          "content": "Digital product engineering services encompass the end-to-end process of conceptualizing, designing, developing, and deploying digital products. We help you to transform ideas into market-ready solutions using proven methodologies and modern technologies.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Does Digital Product Engineering Include?",
+          "content": "Our services cover product strategy, UX/UI design, core development, quality assurance, and deployment, ensuring a comprehensive approach to product development.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Types of Products Can Be Engineered?",
+          "content": "We specialize in developing enterprise software, mobile applications, cloud platforms, IoT solutions, and AI/ML-powered systems customized to business needs.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Technologies Drive Modern Product Engineering?",
+          "content": "We use cloud platforms, microservices, DevOps tools, advanced testing frameworks, and modern development stacks to deliver scalable and high-performance solutions.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Makes ViitorCloud Different?",
+          "content": "We offer proven industry expertise, flexible engagement models, an innovation-driven approach, scalable solutions, and dedicated product teams for each project.",
+          "icon": "AccordionCollapse"
+        },
+        {
+          "title": "What Are the Costs of Product Engineering? ",
+          "content": "Costs depend on project scope, complexity, technology needs, timeline, and team size. We work with clients to create cost-effective, customized solutions."
+        }
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "Utilize ViitorCloud's expertise to boost your digital presence ",
+      "button": "Start now",
+      "path": "/contact-us"
+    },
+
+    "partnersAndTechnologies": {
+      "title": "Digital Technologies & Platforms",
+      "content": "Our digital product engineering services leverage cutting-edge technologies to deliver robust, scalable solutions. We utilize comprehensive tech stacks to create innovative products.",
+      "platforms": [
+        {
+          "title": "Languages",
+          "logos": [
+            {
+              "altName": "python",
+              "path": "/images/ai/l-python.svg"
+            },
+            {
+              "altName": "java",
+              "path": "/images/ai/l-java.svg"
+            },
+            {
+              "altName": "php",
+              "path": "/images/ai/l-node.svg"
+            }
+          ]
+        },
+        {
+          "title": "Framework",
+          "logos": [
+            {
+              "altName": "django",
+              "path": "/images/ai/f-django.svg"
+            },
+            {
+              "altName": "spring-boot",
+              "path": "/images/ai/f-spring-boot.svg"
+            },
+            {
+              "altName": "express",
+              "path": "/images/ai/f-express.svg"
+            }
+          ]
+        },
+        {
+          "title": "Database",
+          "logos": [
+            {
+              "altName": "open-ai",
+              "path": "/images/ai/d-mysql.svg"
+            },
+
+            {
+              "altName": "liama",
+              "path": "/images/ai/d-postgrey-sql.svg"
+            },
+            {
+              "altName": "langchain",
+              "path": "/images/ai/d-mongo.svg"
+            }
+          ]
+        },
+        {
+          "title": "Tools",
+          "logos": [
+            {
+              "altName": "numpy",
+              "path": "/images/ai/t-jira.svg"
+            },
+            {
+              "altName": "pandas",
+              "path": "/images/ai/t-asana.svg"
+            },
+            {
+              "altName": "scikit-learn",
+              "path": "/images/ai/t-jenkins.svg"
+            },
+            {
+              "altName": "xcgboost",
+              "path": "/images/ai/t-gitlab.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-azure-devops.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-prometheus.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-grafna.svg"
+            },
+            {
+              "altName": "piotly",
+              "path": "/images/ai/t-confluence.svg"
+            }
+          ]
+        }
+      ]
+    },
+    "brands": [
+      { "imgPath": "/media/images/brands/l-2.svg", "alt": "brand-2" },
+      { "imgPath": "/media/images/brands/l-15.svg", "alt": "brand-15" },
+      { "imgPath": "/media/images/brands/l-37.svg", "alt": "brand-37" },
+      { "imgPath": "/media/images/brands/l-18.svg", "alt": "brand-18" },
+      { "imgPath": "/media/images/brands/l-28.svg", "alt": "brand-28" },
+      { "imgPath": "/media/images/brands/l-36.svg", "alt": "brand-36" },
+      { "imgPath": "/media/images/brands/l-33.svg", "alt": "brand-33" }
+    ],
+    "fullyCommittedTeam": {
+      "title": "Digital Product Engineering Team Structure",
+      "description": "Right sized team of experts for the right needs.",
+      "card": {
+        "img": "/images/fully-committed.webp",
+        "title": "Core Development Team",
+        "developer": [
+          "Software Developers",
+          "System Architects",
+          "UI/UX Designers"
+        ],
+        "description": "Building robust core functionalities, implementing engineering best practices, and maintaining superior code quality.",
+        "buttonLabel": "Let's Work Together",
+        "buttonPath": ""
+      },
+      "detailCards": {
+        "title": "Supporting Specialist Teams",
+        "smallCards": [
+          {
+            "teamName": "Product Strategy Team",
+            "teamInclude": "Product Managers, Business Analysts, Scrum Masters",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "Drives product vision, feature prioritization, and agile delivery."
+            }
+          },
+          {
+            "teamName": "DevOps Engineering",
+            "teamInclude": "DevOps Engineers, System Administrators",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "Manages CI/CD, infrastructure, and deployment automation."
+            }
+          },
+          {
+            "teamName": "Quality Assurance",
+            "teamInclude": "QA Analysts, Test Engineers",
+            "responsibilities": {
+              "title": "Responsibility:",
+              "description": "Ensures product quality through comprehensive testing."
+            }
+          }
+        ]
+      }
+    },
+    "exploreMore": {
+      "title": "Explore More",
+      "exploreBlock": [
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-1.webp",
+          "title": "Unlock Growth with the Right Technology",
+          "link": {
+            "name": "See How We Can Help",
+            "path": "/technologies"
+          }
+        },
+        {
+          "alt": "video-1",
+          "img": "/media/images/case-study/frame-2.webp",
+          "title": "Ready to take your business to the next level?",
+          "link": {
+            "name": "Reach Out Today",
+            "path": "/https://viitorcloud.com/services"
+          },
+          "contactUsButton": "true",
+          "popupTitle": "Talk to Product Engineering Experts"
+        }
+      ]
+    },
+    "technologyDevelopment": {
+      "title": "Related Services",
+      "description": [
+        "As an innovative technology service expert, we create stunning software solutions that build future."
+      ],
+      "technology": [
+        {
+          "img": "/media/images/technologies/development/fullstack.webp",
+          "alt": "Full stack development",
+          "button": "Full Stack Development",
+          "path": "/technologies/full-stack-development"
+        },
+        {
+          "img": "/media/images/technologies/development/microsoft.webp",
+          "alt": "Microsoft development",
+          "button": "Microsoft Development",
+          "path": "/technologies/microsoft-development"
+        },
+        {
+          "img": "/media/images/technologies/development/deveops.webp",
+          "alt": "DevOps & Cloud Automation",
+          "button": "DevOps & Cloud Automation",
+          "path": "/technologies/devops-cloud-automation"
+        },
+        {
+          "img": "/media/images/technologies/development/mvp.webp",
+          "alt": "MVP Development",
+          "button": "MVP Development",
+          "path": "/technologies/mvp-development"
+        },
+        {
+          "img": "/media/images/technologies/development/ai-integration.webp",
+          "alt": "AI integration",
+          "button": "AI Integration",
+          "path": "/technologies/ai-integration"
+        }
+      ]
+    },
+    "footerText": "We focus on creating the future, from concept to launch we deliver innovative products at the forefront of technology."
+  }
+}

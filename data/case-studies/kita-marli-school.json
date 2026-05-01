@@ -1,0 +1,241 @@
+{
+  "head": {
+    "title": "Fairy Tale-Themed Website for Kita Marli Kindergarten",
+    "content": "Discover Kita Marli's fairy tale-inspired website with custom animations and characters, creating a magical online experience for kids and parents alike. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/kita-marli-school",
+    "ogTitle": "Fairy Tale-Themed Website for Kita Marli Kindergarten",
+    "ogUrl": "https://viitorcloud.com/case-studies/kita-marli-school",
+    "ogDescription": "Discover Kita Marli's fairy tale-inspired website with custom animations and characters, creating a magical online experience for kids and parents alike. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Fairy Tale-Themed Website for Kita Marli Kindergarten",
+    "twitterDescription": "Discover Kita Marli's fairy tale-inspired website with custom animations and characters, creating a magical online experience for kids and parents alike. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Kita Marli School - A Fairy Tale-Inspired Website Design for a Kindergarten",
+      "bgImage": "/media/images/case-study/kita-marli-school.webp",
+      "bgImageMobile": "/media/images/case-study/kita-marli-school.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud partnered with Kita Marli School to design and develop an enchanting website that captures the magic of fairy tales. The project aimed to create an immersive online experience that reflected the nurturing environment of the kindergarten, appealing to both young children and their parents. By incorporating custom characters and themed elements, the website brought the school's values to life with captivating animations and interactive features. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The main objectives of the project were: ",
+              "points": [
+                {
+                  "title": "Create a Fairy Tale-Themed Website: ",
+                  "description": "Design a visually stunning site that evokes the charm of fairy tales, appealing to young children and engaging parents. "
+                },
+                {
+                  "title": "Custom Illustrations & Animation: ",
+                  "description": "Develop unique characters, backgrounds, and elements aligned with the fairy tale theme. Integrate canvas, JavaScript (JS), and CSS animations to enhance interactivity."
+                },
+                {
+                  "title": "Showcase School Values & Curriculum: ",
+                  "description": "Provide an appealing online platform to present the school's nurturing environment, curriculum, and offerings."
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Several challenges were encountered during the project: ",
+              "points": [
+                {
+                  "title": "Theme Execution: ",  
+                  "description": "Translating the client’s vision into a cohesive fairy tale-inspired design required careful attention to detail, ensuring consistency in all visual elements."
+                },
+                {
+                  "title": "Custom Illustrations: ",  
+                  "description": "Creating captivating and age-appropriate characters and graphics that maintained a professional educational tone while being appealing to children."
+                },
+                {
+                  "title": "Animation Integration: ",  
+                  "description": "Developing seamless animations using canvas, JS, and CSS while ensuring optimal performance and compatibility across various devices and browsers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a website that captured the enchanting essence of fairy tales:",
+              "points": [
+                {
+                  "title": "Custom Characters & Elements: ",
+                  "description": "Designed unique illustrations to bring the fairy tale theme to life, including characters and backgrounds that resonated with young visitors."
+                },
+                {
+                  "title": "Animated Experience: ",
+                  "description": "Incorporated interactive animations across all pages using canvas, JS, and CSS. Each page featured distinct animated elements that enhanced user engagement. "
+                },
+                {
+                  "title": "Performance Optimization: ",
+                  "description": "Ensured that animations were optimized for speed and responsiveness, providing a seamless browsing experience on different devices. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description":"Kita Marli School wanted a website that embodied the magic of fairy tales, appealing to children and parents alike. The goal was to create an enchanting online experience that showcased the school's curriculum and nurturing atmosphere, making the website both informative and delightful to explore."
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The website provided Kita Marli School with several key benefits: ",
+              "points": [
+                {
+                  "title": "Captivating Online Experience: ",
+                  "description": "Created an engaging platform for young children to explore, fostering interest in the school."
+                },
+                {
+                  "title": "Custom Visuals: ",
+                  "description": "The unique illustrations and themed elements reflected the school’s values and charm."
+                },
+                {
+                  "title": "Interactive Animations: ",
+                  "description": "Enhanced user experience through animations that made browsing the site a memorable experience."
+                },
+                {
+                  "title": "Showcased Curriculum & Values: ",
+                  "description": "Visually communicated the nurturing environment and educational programs, appealing to parents."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "HTML, CSS, JavaScript, Canvas"
+                },
+                { "title": "Backend: ", "description": "WordPress" }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The fairy tale-inspired website for Kita Marli School achieved its goals: ",
+              "points": [
+                {
+                  "title": "Enhanced Engagement: ",
+                  "description": "The visually appealing and interactive design captivated young visitors and encouraged parents to explore the school's offerings. "
+                },
+                {
+                  "title": "Increased User Interaction: ",
+                  "description": "Custom animations and interactive elements boosted visitor engagement, making the browsing experience memorable."
+                },
+                {
+                  "title": "Reflected School's Values: ",
+                  "description": "The enchanting design and content effectively conveyed the nurturing and educational atmosphere of the kindergarten. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud's collaboration with Kita Marli School resulted in a magical online presence that captured the spirit of fairy tales. The website not only showcased the school's offerings but also provided an interactive and delightful experience for both children and parents."
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": "UI/UX Design " },
+            { "title": "Web Development" },
+            { "title": "Animation Development" },
+            { "title": "Graphic Design" },
+            { "title": "Custom Illustrations" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": "Education" }]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "head": {
+    "title": "MariDeal Partners Portal | ViitorCloud ",
+    "content": "Discover how MariDeal Partners Portal streamlines booking, revenue, and insights management. Learn how we built a seamless, data-driven platform for businesses. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/marideal",
+    "ogTitle": "MariDeal Partners Portal | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/marideal",
+    "ogDescription": "Discover how MariDeal Partners Portal streamlines booking, revenue, and insights management. Learn how we built a seamless, data-driven platform for businesses. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "MariDeal Partners Portal | ViitorCloud ",
+    "twitterDescription": "Discover how MariDeal Partners Portal streamlines booking, revenue, and insights management. Learn how we built a seamless, data-driven platform for businesses. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "MariDeal Partners Portal – Empowering Hotel Partners with Insights ",
+      "bgImage": "/media/images/case-study/marideal.webp",
+      "bgImageMobile": "/media/images/case-study/marideal.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "ABC Talkies is India's pioneering film tech company aiming to revolutionize the film industry by providing a free trade market for independent, amateur, and new filmmakers to showcase their work and monetize their creations.  ",
+        "The company was founded by a team of professionals with extensive experience in the film industry, business, technology, and finance, with the vision of empowering filmmakers and providing equal opportunities in the industry. ",
+        "Our client is an experienced professional with a remarkable 22-year career in creative communication and design. They've worked with various industries and even collaborated with government bodies, including the Prime Minister's Office.   "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The team at ABC Talkies set out with a simple yet ambitious goal – to create a platform that would enable independent filmmakers to showcase their work to a global audience and earn from their art.  ",
+        "They aimed to bring about a revolution in the film industry, where all filmmakers would have an equal chance to showcase their work and thrive.  ",
+        "They were in search of a company that could help turn their vision into reality, a partner capable of developing a cutting-edge OTT platform that could cater to various web and mobile devices, support multiple user roles, provide usage analytics and insights, and ensure scalability and security. "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "The web OTT platform was developed to enable filmmakers to upload and showcase their work globally. The platform was built from scratch using modern technological frameworks and architecture. ",
+        "The ABC Talkies platform has been a resounding success. Since its launch, the platform has attracted over 100,000 filmmakers and has generated over $1 million in revenue. The platform has also been featured in publications such as The Hindu, The Indian Express, and Variety. "
+      ],
+      "details": [
+        {
+          "title": "Content Upload and Management ",
+          "description": "The platform allows filmmakers to upload their content, manage metadata, and organize their portfolios effectively by providing a user-friendly interface. "
+        },
+        {
+          "title": "Monetization Channels ",
+          "description": "The platform supports various monetization channels such as subscription-based models, pay-per-view, and ad-based revenue streams. It facilitates the seamless integration of payment gateways and advertising networks to enable filmmakers to monetize their creations. "
+        },
+        {
+          "title": "Security Features ",
+          "description": "Implementing DRM (Digital Rights Management) and content protection technologies to safeguard films from piracy and unauthorized distribution. It ensures that filmmakers' intellectual property rights are protected, and their content is securely distributed.  "
+        },
+        {
+          "title": "User Analytics and Insights  ",
+          "description": "The platform offers comprehensive analytics and insights into user behavior, viewership patterns, and engagement metrics. This data empowers filmmakers to make informed decisions about content distribution, audience targeting, and monetization strategies. "
+        },
+        {
+          "title": "Personalized User Experience ",
+          "description": "Providing personalized recommendations, content curation, and user guidance based on viewers' preferences and viewing history. This enhances user engagement and satisfaction, leading to increased content consumption and revenue generation.  "
+        },
+        {
+          "title": "Multi-Device Compatibility  ",
+          "description": "Ensuring that the platform is accessible across a wide range of devices, including web browsers, smartphones, tablets, smart TVs, and other connected devices. This maximizes the reach and accessibility of filmmakers' content to a global audience.  "
+        },
+        {
+          "title": "Unbiased Reviews  ",
+          "description": "The ratings for the films are done by curators who are not from the film industry. ABC Talkies has carefully chosen curators from all walks of life to review films that are uploaded on the platform. Once a film is uploaded on the platform, these curators review the film within the next 24-72 hours. "
+        }
+      ]
+    },
+
+    "clientTestimonials": {
+      "description": "The team at Viitorcloud has shown dedication, professionalism, and a deep understanding of our industry, which has resulted in a platform that is empowering independent filmmakers like never before. ",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Empowering independent filmmakers to showcase their work and monetize their creations ",
+        "Providing a free trade market for independent, amateur, and new filmmakers ",
+        "Revolutionizing the film industry by offering equal opportunities to filmmakers ",
+        "Enabling filmmakers to succeed in the industry through a next-generation OTT platform ",
+        "Facilitating a seamless user experience across different web and mobile browsers ",
+        "Offering personalized guidance and support to enhance the user experience ",
+        "Providing insightful analytics and usage data for successful monetization of creative work  "
+      ],
+      "description": [
+        "The platform has been revolutionizing the film industry and offering multiple benefits: "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "ABC Talkies successfully achieved its goal of revolutionizing independent film distribution by providing a robust OTT platform that has empowered filmmakers, transformed the industry, and facilitated the transition into the digital era. ",
+        "The platform's cutting-edge features and user-friendly interface facilitated a seamless experience for both filmmakers and viewers, leading to a significant increase in the visibility and success of independent films.  ",
+        "The platform's success has led to increased opportunities for independent, amateur, and new filmmakers, marking a significant transition into the digital world and setting a new standard for film distribution. "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MariDeal, a leading travel and hospitality platform in Mauritius, offers last-minute deals on hotels, villas, spas, and more, exclusively to Mauritian Citizens and Residents. To enhance collaboration with its hotel partners, MariDeal sought a solution that would allow its partners to manage and optimize their properties more efficiently. The MariDeal Partners Portal was developed to give hotel partners detailed insights into their business performance, enabling them to analyze data, manage day-to-day operations, and make profitable decisions.",
+              "points": [],
+              "video": "",
+              "image": ""
+            },
+            {
+              "title": "",
+              "description": "The Partners Portal serves as an extension of the main MariDeal platform, allowing partners to monitor their online presence, manage properties, update deals, review revenue, and more, from a single dashboard. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The key objective of the Partners Portal was to provide MariDeal's partners with an easy-to-use platform that could give them full visibility into their property performance. The platform was designed to streamline operations, provide valuable insights through data analytics, and support decision-making processes that could drive long-term growth. Partners needed a portal that would not only help them manage their business but also allow them to plan for future expansions based on real-time insights. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Before the development of the MariDeal Partners Portal, hotel partners faced difficulties managing their properties across multiple tools. They lacked a consolidated view of their revenue streams, reservations, and ongoing deals, which made decision-making more complicated. The absence of a centralized communication system between partners and MariDeal further slowed down the business processes. "
+            },
+            {
+              "description": "The main challenges were: "
+            },
+            {
+              "title": "",
+              "description": "",
+              "points": [
+                {
+                  "title": "Centralized Data Access: ",
+                  "description": " Partners needed a dashboard that would consolidate key metrics like revenue, bookings, and customer ratings across all their properties. "
+                },
+                {
+                  "title": "Communication Ease: ",
+                  "description": " A seamless communication channel between MariDeal and its partners was required for handling day-to-day inquiries and resolving issues quickly."
+                },
+                {
+                  "title": "Efficient Deal Management: ",
+                  "description": " The platform needed to offer partners a way to easily update deals, manage coupons, stop sales, and make other time-sensitive adjustments based on current occupancy or booking status."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why MariDeal Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "MariDeal chose ViitorCloud for the development of their Partners Portal due to their experience in building scalable web platforms tailored for the travel and hospitality industry. ViitorCloud's expertise in Laravel development and third-party API integration, such as the Sabre Sync API, ensured that the portal would be capable of handling large datasets and real-time updates. Additionally, the team’s ability to deliver customized solutions that could evolve with the business made ViitorCloud the ideal partner for this project. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud developed the MariDeal Partners Portal with a user-friendly design, providing a seamless interface for partners to access all key business metrics and management tools in one place. The platform was equipped with several critical features: ",
+              "points": [
+                {
+                  "title": "Comprehensive Dashboard: ",
+                  "description": " ViitorCloud designed multiple dashboards that provide detailed insights into various aspects of the business, such as revenue, bookings, and customer ratings. This allows partners to track their property’s performance with ease and plan for future growth."
+                },
+                {
+                  "title": "Performance Metrics & Forecasting: ",
+                  "description": " The portal includes features for reviewing revenue, forecasting growth, and benchmarking performance against industry standards. This helps partners make informed decisions based on data-driven insights. "
+                },
+                {
+                  "title": "Deal and Coupon Management: ",
+                  "description": " Partners can now update deals, manage coupons, and review current bookings with just a few clicks. The Stop Sales feature enables partners to quickly halt the sales of rooms or services during peak occupancy periods. "
+                },
+                {
+                  "title": "Communication Panel: ",
+                  "description": " To ensure efficient communication, ViitorCloud integrated a Conversation Panel that allows partners to communicate directly with MariDeal’s administration team. This feature simplifies the resolution of issues and inquiries, improving overall response times."
+                },
+                {
+                  "title": "Robust Data Handling: ",
+                  "description": " The platform was built to handle large datasets and real-time updates, ensuring smooth performance even with high traffic volumes and large amounts of transactional data. "
+                },
+                {
+                  "title": "Third-Party API Integration: ",
+                  "description": " The platform integrated with multiple APIs, including Magento for eCommerce, Calendar Integration, and Sabre Sync API for synchronized bookings and availability updates."
+                },
+                {
+                  "title": "Operational Migration: ",
+                  "description": " ViitorCloud successfully migrated all operational components from Magento to Laravel, ensuring better scalability, performance, and flexibility for the platform."
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": " HTML, CSS, JavaScript"
+                },
+                { "title": "Backend: ", "description": " Laravel, Livewire" },
+                {
+                  "title": "Database: ",
+                  "description": " MYSQL AWS RDS "
+                },
+                {
+                  "title": "Cloud Architecture: ",
+                  "description": " Micro level service with ECS Farget, SNS, RDS, Lambda, SES, ECR, ECS, Amplify, S3"
+                },
+                {
+                  "title": "APIs: ",
+                  "description": " Scala JVM Integration, Python Lambda Function "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MariDeal Partners Portal successfully transformed how hotel partners manage their properties. With the platform now fully operational across the Mauritian region, partners have seen significant improvements in operational efficiency and business insights. ",
+              "points": [
+                {
+                  "title": "Improved Decision-Making: ",
+                  "description": " The dashboard’s detailed insights into revenue, bookings, and customer ratings enabled partners to make better, data-driven decisions, resulting in improved deal management efficiency."
+                },
+                {
+                  "title": "Enhanced Communication: ",
+                  "description": " The Conversation Panel feature reduced the average response time to partner inquiries, leading to smoother day-to-day operations."
+                },
+                {
+                  "title": "Streamlined Operations: ",
+                  "description": " By consolidating multiple management tools into one platform, partners saved valuable time on administrative tasks, significantly boosting productivity."
+                },
+                {
+                  "title": "Partner Growth: ",
+                  "description": " MariDeal onboarded over 1,000+ partners, further enhancing its network and offerings."
+                },
+                {
+                  "title": "Global Expansion: ",
+                  "description": " Following the success of the Partners Portal, MariDeal is now planning to launch its MariDeal Global platform, expanding beyond Mauritius to offer services worldwide."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Next Steps ",
+          "innerDetail": [
+            {
+              "description": "With the Partners Portal fully operational in Mauritius, MariDeal is now preparing to expand its services globally with the launch of MariDeal Global. ViitorCloud will continue to support the development of new features and functionalities as MariDeal grows into international markets.  "
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The MariDeal Partners Portal exemplifies how digital transformation can simplify operations and provide actionable insights in the travel and hospitality industry. With comprehensive dashboards, real-time updates, and a streamlined communication system, the platform is now an integral tool for MariDeal’s hotel partners. "
+            }
+          ]
+        }
+      ],
+      "clientTestimonial": {
+        "description": "\"ViitorCloud is our trusted tech partner. They built us a scalable \"partners platform\", which is used by 1000+ hotels. Viitorcloud's Laravel team migrated our legacy application into an enterprise-grade performance platform. This platform now brings thousands of orders monthly. As we scale our services beyond Mauritius, their expertise is important in building MariDeal's international booking platform. \"",
+        "clientName": "MariDeal Team",
+        "clientPosition": ""
+      },
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " DevOps Services" },
+            { "title": " UI/UX Design" }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [{ "title": " Travel and Hospitality" }]
+        }
+      ]
+    }
+  }
+}

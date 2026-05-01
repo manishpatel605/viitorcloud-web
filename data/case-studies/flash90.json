@@ -1,0 +1,293 @@
+{
+  "head": {
+    "title": "Flash90 | ViitorCloud  ",
+    "content": "Learn how Flash90 simplifies asset management with Fotoware DAM, providing powerful search, sorting, and download tools for photographers and businesses alike. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/flash90",
+    "ogTitle": "Flash90 | ViitorCloud  ",
+    "ogUrl": "https://viitorcloud.com/case-studies/flash90",
+    "ogDescription": "Learn how Flash90 simplifies asset management with Fotoware DAM, providing powerful search, sorting, and download tools for photographers and businesses alike. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Flash90 | ViitorCloud  ",
+    "twitterDescription": "Learn how Flash90 simplifies asset management with Fotoware DAM, providing powerful search, sorting, and download tools for photographers and businesses alike. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case Studies",
+      "date": "",
+      "title": "Flash90 - Streamlining Asset Management with FotoWare DAM ",
+      "bgImage": "/media/images/case-study/flash90.webp",
+      "bgImageMobile": "/media/images/case-study/flash90.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "overview": {
+      "title": "Overview",
+      "description": [
+        "Physiotherapy App is a health-care mobile application that helps users get rid of body pain by suggesting exercises based on their pain areas. ",
+        "Users can register and input information about the specific areas of their body experiencing pain and receive personalized exercise therapy recommendations. ",
+        "Users can also access healthcare blogs or newsletters, community groups, and products through the app. ",
+        "The app aims to enhance the physiotherapy experience for end-users by offering superior exercise recommendations, raising awareness about healthcare, selling products, and fostering engagement. "
+      ]
+    },
+    "objective": {
+      "title": "Objective",
+      "description": [
+        "The primary objective of the client was to create a user-friendly and effective mobile application that provides remote physiotherapy services and products to users suffering from various body pain issues.   "
+      ]
+    },
+    "exhibit": {
+      "title": "Exhibit",
+      "description": [
+        "We provided with the two plans for the users: the standard plan and the service plan ",
+        "The standard plan works well for people who feel confident managing their pain and fitness on their own. With this plan, you can create your own pain diary, get exercises in the app based on the provided pain details, and access blog posts, community groups, and products. It's more affordable and flexible because you don't have to pay for a therapist or schedule appointments. ",
+        "The service-based plan is better for those who need more help managing their pain and fitness. You can consult with a therapist, chat with them anytime, and receive personalized therapy plans tailored to your specific needs and goals. This plan offers more guidance and support to help you succeed."
+      ],
+      "details": [
+        {
+          "title": "Personalized Exercise Recommendations ",
+          "description": "Providing personalized exercise therapy suggestions based on the user’s profile, specific areas of body pain, using digital technology to customize the user experience and improve health outcomes "
+        },
+        {
+          "title": "Remote Physiotherapy Services ",
+          "description": "The webapp allows users to access different therapy and exercise plans, advice from therapists by engaging in chat-based support by offering remote physiotherapy services "
+        },
+        {
+          "title": "Community Engagement ",
+          "description": "Facilitating community interaction through group forums, enabling users to share experiences, interact with health experts, and receive healthcare advice, to foster engagement and knowledge sharing. "
+        },
+        {
+          "title": "eCommerce Integration  ",
+          "description": "To provide easy access and convenient purchase options to products; the webapp portal integrates with Shopify and enhances the user experience  "
+        },
+        {
+          "title": "Chatbot Integration ",
+          "description": "The integration of ChatGPT will demonstrate the use of artificial intelligence and natural language processing to enhance the user support and interactions within the portal. "
+        }
+      ]
+    },
+    "clientTestimonials": {
+      "description": "Physiotherapy App has been a game-changer for our business and our customers. We have seen a significant change in our sales, as well as a positive impact on our brand reputation and awareness. Our customers appreciate the personalized and convenient service, the quality, and the supportive and engaging community. It has truly revolutionized the way people access and experience physiotherapy.",
+      "imgPath": "/media/images/client-testimonial.webp",
+      "alt": "client-image",
+      "clientName": "- Michael Breiter, CEO of Physiotherapy App"
+    },
+    "valueProposition": {
+      "title": "Value Proposition",
+      "contentList": [
+        "Specifically designed registration setup questionnaire to get final pain relief exercise suggestions.   ",
+        "User-friendly design to easy understanding of exercise sessions and track their progress of it. ",
+        "Easy access to Physiotherapy Shopify products to create a better purchase experience.   ",
+        "Blog section to make users aware of some health and pain-related information.   ",
+        "Community groups connect with Health experts and people with the same pain area where users can share their experience, interact by posting/commenting their thoughts and get health care advice. "
+      ],
+      "description": [
+        "We provided good logic building through backend development solutions with NodeJS technology. Along with it our frontend solution is enhancing the app view and making the application user-friendly with React & ionic technology.   "
+      ]
+    },
+    "requestQuote": {
+      "title": {
+        "first": "Outcome",
+        "second": ""
+      },
+      "content": [
+        "The app successfully delivered its objective of enhancing the physiotherapy experience for end-users by offering superior exercise recommendations, raising awareness about healthcare, selling products, and fostering engagement.  ",
+        "The app also generated significant revenue and growth for the client, as well as positive feedback and loyalty from the customers.",
+        "The app demonstrated the potential of remote physical therapy as a viable and beneficial alternative to traditional physiotherapy methods.   "
+      ]
+    },
+    "connectWithViitorcloud": {
+      "title": "If you intend to act, we are ready to help!",
+      "button": "Connect with ViitorCloud",
+      "path": "/contact-us"
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Flash90 is a dynamic platform employing both staff and freelance photographers to manage and distribute digital assets efficiently. Utilizing the FotoWare Digital Asset Management (DAM) system, Flash90 enables users to access, view, and manage assets based on keywords and tags added by the end-user, making it easier to locate and segregate files.  ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Flash90 aimed to create a streamlined system where all assets added to the FotoWare DAM could be easily searched, sorted, and filtered based on metadata and keywords. The goal was to develop a platform that provides comprehensive access to asset information such as file name, size, and photographer details, ensuring an intuitive experience for users to manage and retrieve digital assets effectively. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Integrating the FotoWare DAM as per the client's requirements was a complex task, particularly with: ",
+              "points": [
+                {
+                  "title": "Customized Integration: ",
+                  "description": " Adapting FotoWare’s DAM to align with Flash90's unique needs and ensuring seamless functionality. "
+                },
+                {
+                  "title": "Download Issues: ",
+                  "description": " Addressing user login and download issues to facilitate hassle-free access to digital assets."
+                },
+                {
+                  "title": "Advanced Search & Sorting: ",
+                  "description": "  Implementing robust search and sorting functionalities based on various criteria such as keywords, date, and asset type, while maintaining an intuitive user interface. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "description": "ViitorCloud developed a comprehensive solution that transformed Flash90’s digital asset management process: ",
+              "points": [
+                {
+                  "title": "Web Portal & Admin Panel:  ",
+                  "description": " Designed and developed a user-friendly web portal and admin panel, providing streamlined access to assets stored in the FotoWare DAM. "
+                },
+                {
+                  "title": "Search & Filter Functionality:  ",
+                  "description": "  Implemented advanced search capabilities that allowed users to filter and sort assets based on keywords, time, date, and other metadata."
+                },
+                {
+                  "title": "Pinning Assets: ",
+                  "description": " Enabled users to pin their desired assets for quick access and reference."
+                },
+                {
+                  "title": "Custom Downloads: ",
+                  "description": " Integrated a feature allowing users to download assets in different predefined sizes."
+                },
+                {
+                  "title": "Sorting Options: ",
+                  "description": " Added functionality for sorting archives by time, date, and other parameters, making it easier for users to find relevant assets."
+                },
+                {
+                  "title": "Enhanced User Experience:  ",
+                  "description": " Created an intuitive and responsive interface with robust performance to support high user engagement."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Why Flash90 Chose ViitorCloud ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Flash90 partnered with ViitorCloud for their proven expertise in developing customized digital solutions and experience with FotoWare integrations. ViitorCloud's ability to deliver a robust, user-centric platform within a tight timeline was pivotal in bringing Flash90's vision to life.  ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+
+        {
+          "sectionTitle": "Technology Stack ",
+          "innerDetail": [
+            {
+              "points": [
+                { "title": "Frontend:", "description": " Angular, HTML, CSS" },
+                { "title": "Backend:", "description": " Node.js " },
+                {
+                  "title": "Integrations: ",
+                  "description": "FotoWare DAM "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "description": " Flash90 now offers a highly efficient platform for managing digital assets, enabling users to: ",
+              "points": [
+                {
+                  "title": "Efficient Asset Management:  ",
+                  "description": "  Easily search, filter, and sort assets based on various criteria, improving productivity and user experience."
+                },
+                {
+                  "title": "Custom Download Options:  ",
+                  "description": " Download assets in predefined sizes, catering to diverse user needs."
+                },
+                {
+                  "title": "Increased User Engagement: ",
+                  "description": " The intuitive interface and enhanced functionality have led to a significant increase in user satisfaction and engagement. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion",
+          "innerDetail": [
+            {
+              "description": "Flash90 has successfully streamlined its digital asset management process, providing a user-friendly platform that meets the complex needs of its staff and freelance photographers. ViitorCloud's tailored solution, coupled with the integration of FotoWare DAM, has transformed how Flash90 manages and distributes digital assets. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services",
+          "services": [
+            { "title": " Web Development" },
+            { "title": " UI/UX Design" },
+            { "title": " DevOps Services" },
+            { "title": " Technical Consulting" }
+          ]
+        },
+        {
+          "title": "Industry",
+          "services": [{ "title": " News & Media" }]
+        }
+      ]
+    }
+  }
+}

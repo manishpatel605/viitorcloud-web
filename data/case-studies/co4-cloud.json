@@ -1,0 +1,295 @@
+{
+  "head": {
+    "title": "Co4 Cloud Portal | ViitorCloud ",
+    "content": "Discover how Co4 Cloud's web portal enhances energy efficiency, real-time monitoring, and sustainability for Liechtenstein's energy management organization. ",
+    "keywords": "",
+    "canonicalLink": "https://viitorcloud.com/case-studies/cscl",
+    "ogTitle": "Co4 Cloud Portal | ViitorCloud ",
+    "ogUrl": "https://viitorcloud.com/case-studies/cscl",
+    "ogDescription": "Discover how Co4 Cloud's web portal enhances energy efficiency, real-time monitoring, and sustainability for Liechtenstein's energy management organization. ",
+    "twitterCard": "twittercard",
+    "twitterTitle": "Co4 Cloud Portal | ViitorCloud ",
+    "twitterDescription": "Discover how Co4 Cloud's web portal enhances energy efficiency, real-time monitoring, and sustainability for Liechtenstein's energy management organization. "
+  },
+  "body": {
+    "hero": {
+      "category": "Case study",
+      "date": "",
+      "title": "Streamlining Energy Management with Co4 Cloud Portal ",
+      "bgImage": "/media/images/case-study/co4-cloud.webp",
+      "bgImageMobile": "/media/images/case-study/co4-cloud.webp"
+    },
+
+    "pageHeader": {
+      "title": "Where innovation meets immersion.",
+      "subTitle": "",
+      "button": {
+        "text": "Contact us",
+        "link": "https://viitorcloud.com/contact-us"
+      },
+      "sectionHeader": [
+        {
+          "path": "#overview",
+          "label": "Overview"
+        },
+        {
+          "path": "#objective",
+          "label": "Objective"
+        },
+        {
+          "path": "#exhibit",
+          "label": "Exhibit"
+        },
+        {
+          "path": "#valueProposition",
+          "label": "Value Proposition"
+        },
+        {
+          "path": "#theOutcome",
+          "label": "Outcome"
+        }
+      ]
+    },
+    "content": {
+      "details": [
+        {
+          "sectionTitle": "Project Overview",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Co4 Cloud, an energy management organization in Liechtenstein partnered with ViitorCloud to create a sophisticated web portal that consolidates energy and resource management. The platform integrates services for dynamic object creation, multi-application registration, real-time monitoring, billing, notifications, occupant timeline management, and user role management. Built using a Microfrontend and Microservices architecture, the solution ensures scalability and maintainability while addressing the organization's need for efficient resource management and sustainability. ",
+              "points": [],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Objective",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The key objectives for the project were to:",
+              "points": [
+                {
+                  "title": "Centralize Energy and Resource Management: ",
+                  "description": "Develop a web portal that serves as a comprehensive hub for monitoring and managing resources. "
+                },
+                {
+                  "title": "Real-Time Monitoring and Reporting: ",
+                  "description": "Provide live updates on gas, electricity, EV usage, and carbon emissions. "
+                },
+                {
+                  "title": "Enable Dynamic Object Creation and Multi-Application Registration: ",
+                  "description": "Support flexible resource management and app integration. "
+                },
+                {
+                  "title": "Precise Billing and Invoicing: ",
+                  "description": "Facilitate accurate billing based on resource usage."
+                },
+                {
+                  "title": "App Store for Subscribing to Applications: ",
+                  "description": "Allow users to subscribe to or add new applications through the platform. "
+                },
+                {
+                  "title": "Occupant Timeline and Room Comfort Management: ",
+                  "description": "Track resource usage and monitor room temperature, humidity, and air quality to optimize both energy management and occupant comfort."
+                },
+                {
+                  "title": "User Role Management: ",
+                  "description": "Implement a role-based access system for various user types. "
+                },
+                {
+                  "title": "Carbon Emissions Tracking: ",
+                  "description": "Monitor and report carbon emissions to support sustainability initiatives. "
+                }
+              ],
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Challenges",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The project faced several challenges: ",
+              "points": [
+                {
+                  "title": "Data Integration: ",
+                  "description": "Aggregating data from various sources, such as sensors, meters, and devices, while ensuring accuracy and consistency."
+                },
+                {
+                  "title": "Resource Heterogeneity: ",
+                  "description": "Managing different resource types with unique characteristics and data channels."
+                },
+                {
+                  "title": "User Roles and Permissions: ",
+                  "description": "Creating a user role management system to cater to different platform users, such as owners, managers, customers, technicians, and operators."
+                },
+                {
+                  "title": "Real-Time Carbon Emissions Tracking: ",
+                  "description": "Accurately monitoring and reporting emissions data in real-time. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Solutions",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud delivered a comprehensive solution to meet the client's requirements and overcome project challenges: ",
+              "points": [
+                {
+                  "title": "Data Integration and Real-Time Monitoring: ",
+                  "description": "Implemented robust data integration techniques to collect data from diverse sources, enabling real-time monitoring and reporting of gas, electricity, EV usage, and carbon emissions. Provided a flexible architecture to accommodate dynamic object creation and multi-application registration. "
+                },
+                {
+                  "title": "Carbon Emission and Room Comfort Tracking: ",
+                  "description": "Integrated sensors, including wireless LoRa sensors for monitoring CO2 levels, temperature, and humidity, enabling real-time tracking for sustainable energy management and enhanced room comfort. "
+                },
+                {
+                  "title": "User Role Management:  ",
+                  "description": "Developed a comprehensive user role management system to provide different access levels for owners, managers, customers, technicians, and operators."
+                },
+                {
+                  "title": "Billing, Notifications, and App Store Integration: ",
+                  "description": " Facilitated precise billing based on resource usage and implemented notifications for user updates. Created an app store for users to subscribe to or add new applications to the platform. "
+                }
+              ],
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Client Brief  ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "Co4 Cloud, an energy management organization based in Liechtenstein, sought to enhance energy efficiency and sustainability. The organization needed a platform that would provide real-time insights into various resources, such as gas, electricity, EV charging, and carbon emissions, while facilitating accurate billing and user management. ViitorCloud developed a centralized web portal for energy management to address these needs. ",
+              "video": "",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Value Proposition ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Co4 Cloud platform delivers several key benefits: ",
+              "points": [
+                {
+                  "title": "Centralized Resource Management: ",
+                  "description": "The platform optimizes resource usage, enabling efficient energy management and sustainability efforts. "
+                },
+                {
+                  "title": "Real-Time Insights: ",
+                  "description": "Users can access live data on resource usage and carbon emissions, enabling informed decision-making."
+                },
+                {
+                  "title": "Scalability and Maintainability: ",
+                  "description": "The Microfrontend and Microservices architecture ensures the platform's scalability and ease of maintenance."
+                },
+                {
+                  "title": "Sustainability Initiatives: ",
+                  "description": "The platform supports eco-friendly practices by tracking and reducing carbon emissions. "
+                },
+                {
+                  "title": "Flexible User Management: ",
+                  "description": "The role-based access system caters to different user needs and responsibilities."
+                },
+                {
+                  "title": "Energy Monitoring and Optimization: ",
+                  "description": "The Co4 Cloud platform enables efficient energy monitoring and self-consumption optimization, helping organizations reduce costs and environmental impact. "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Technology Stack",
+          "innerDetail": [
+            {
+              "title": "",
+              "points": [
+                {
+                  "title": "Frontend: ",
+                  "description": "React, Sass, TypeScript, Piral, Shoelace UI "
+                },
+                {
+                  "title": "Backend: ",
+                  "description": "Python, Fast API, Wundergraph BFF, PostgreSQL, GraphQL"
+                },
+                {
+                  "title": "Integrations: ",
+                  "description": "Microservices, Microfrontend, Monorepo, Web Components, Charts, Maps, Role Management, Data exporting"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Results",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "The Co4 Cloud platform delivered significant benefits: ",
+              "points": [
+                {
+                  "title": "Optimized Resource Management:  ",
+                  "description": "The platform provided a centralized hub for managing various resources, leading to more efficient operations. "
+                },
+                {
+                  "title": "Increased Sustainability Efforts: ",
+                  "description": "Real-time tracking of carbon emissions empowered users to reduce their environmental footprint. "
+                },
+                {
+                  "title": "Enhanced User Access Control: ",
+                  "description": " The role-based access system ensured the appropriate allocation of permissions and improved data security."
+                },
+                {
+                  "title": "Modular and Future-Proof Design: ",
+                  "description": "The platform’s modular architecture supports easy integration with additional systems, enabling seamless future expansions and partner applications."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sectionTitle": "Conclusion ",
+          "innerDetail": [
+            {
+              "title": "",
+              "description": "ViitorCloud’s development of the Co4 Cloud platform demonstrates our ability to deliver comprehensive digital solutions for energy management. By combining cutting-edge technology with a user-centric approach, the platform facilitates resource optimization and promotes sustainability. "
+            }
+          ]
+        }
+      ],
+      "allServices": [
+        {
+          "title": "Services ",
+          "services": [
+            { "title": " Web Development " },
+            { "title": " UI/UX Design  " },
+            { "title": " Technology Consulting " },
+            { "title": " DevOps Services " }
+          ]
+        },
+        {
+          "title": "Industry ",
+          "services": [
+            {
+              "title": "Energy & Utilities"
+            },
+            { "title": "Information Technology" },
+            { "title": "Real Estate Sustainability Solutions" }
+          ]
+        }
+      ]
+    }
+  }
+}

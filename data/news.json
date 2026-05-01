@@ -1,0 +1,155 @@
+{
+  "head": {
+    "title": "SAP Development Consulting Services Company India",
+    "content": "ViitorCloud is one of the best SAP development companywhich provides best SAP software &amp; SAP Consultingservices. Hire SAP developers for your project today!",
+    "keywords": "",
+    "ogContent": "https://viitorcloud.com/services/sap",
+    "canonicalLink": "https://viitorcloud.com/services/sap"
+  },
+  "body": {
+    "schema": {
+      "name": "News Of ViitorCloud Technologies",
+      "ratingValue": "4.8",
+      "ratingCount": 1267
+    },
+    "hero": {
+      "category": "NEWS",
+      "date": "Jul 28, 2023",
+      "title": "Laracon India 2024 Announced",
+      "bgImage": "/media/images/news/banner.webp",
+      "bgImageMobile": "/media/images/news/banner-m.webp",
+      "detailsArea": [
+        {
+          "detailpoints": [
+            {
+              "description": "The moment everyone has been waiting for is here – Laracon India 2024 Announcement at the LaraconUS 2023. Calling out every Laravel Enthusiast, web developer, tech expert and entrepreneur! The annual display celebrating all things Laravel is announced for 2024 and is promised to be bigger, better, and even more inspiring than before."
+            }
+          ]
+        },
+        {
+          "detailTitle": "What is Laracon India?",
+          "detailpoints": [
+            {
+              "description": "For those who are new to the scene, Laravel Event India is the ultimate annual conference for the Laravel community in India. As a highly anticipated event organized by the vibrant Laravel community, it brings together like-minded individuals in the realm of web development."
+            },
+            {
+              "description": "With a diverse range of talks, Laracon India promises to deliver valuable insights and knowledge on various topics in the world of the PHP framework."
+            }
+          ]
+        },
+        {
+          "detailTitle": "A Quick Recap of Previous Laracon India",
+          "detailpoints": [
+            {
+              "description": "Laracon India 2023 was the first-ever event held in India, and it provided a platform for learning, networking, and celebrating the vibrant Laravel community."
+            },
+            {
+              "description": "Laracon India 2023 was hosted by Vishal Rajpurohit, our CTO and a core committee member of the Laracon India Community. With over 1200 attendees, the event was the biggest Laravel Event. Laracon India garnered the highest number of participants ever recorded in any Laracon event."
+            },
+            {
+              "description": "ViitorCloud has been connected by active participation in Laravel Meetups since 2017. Along with that, we have been Community Sponsor in Laracon US 2019 and Laracon US 2023, and Gold Sponsor in Laracon India 2023."
+            },
+            {
+              "description": "Moreover, we have attended events such as Laracon EU 2017 and Laravel Live Indian in 2017, 2018, and 2019. Our talented lead developers from the team have also shared their expertise as speakers at city-level meetups."
+            },
+            {
+              "description": "In addition to our active involvement in physical events, we have also hosted Laracon Online viewing parties in 2019 and 2020 and sponsored Laracon Online in 2020, cementing our commitment to supporting the Laravel community on both offline and online platforms."
+            },
+            {
+              "description": "Laracon India Conference 2023 created an environment that fostered learning and collaboration, allowing attendees to gain valuable insights from industry experts and leading Laravel developers."
+            }
+          ]
+        },
+        {
+          "detailTitle": "Laracon India 2024 Announcement",
+          "detailpoints": [
+            {
+              "description": "During the talk, Vishal Rajpurohit announced the next Laracon India 2024. The event which brings together developers, designers, and business professionals will take place in the most beautiful city of Rajasthan, Udaipur."
+            },
+            {
+              "description": "Laravel Event India offers a platform for attendees to learn from industry experts, gain valuable insights, and network with like-minded individuals. With its engaging talks, workshops, and interactive sessions, Laravel Event 2024 India promises to be a must-attend event for anyone passionate about Laravel and web development."
+            },
+            {
+              "description": "Stay tuned for more updates on the exciting lineup of speakers and topics that will be covered at Laravel India 2024."
+            }
+          ]
+        },
+        {
+          "detailTitle": "Dates and Location",
+          "detailpoints": [
+            {
+              "description": "Mark your calendars for the much-awaited event! Laracon Event 2024 is scheduled for the 23rd and 24th of March 2024 at Udaipur. Udaipur is mainly known for its history, culture, scenic locations, and also as a Love and Lake City because the entire city is set around seven different lakes."
+            },
+            {
+              "description": "Besides lakes, Udaipur is also known for its historic forts and palaces, museums, galleries, natural locations and gardens, architectural temples, as well as traditional fairs, festivals and structures."
+            },
+            {
+              "description": "The venue chosen for this event is The Mewar Banquet, one of the largest banquets in Rajasthan, and it is well-equipped to accommodate the growing number of attendees, ensuring a comfortable and immersive experience for all participants."
+            },
+            {
+              "description": "The next laracon is also culturally significant as the festival of colors, Holi, is followed by the conference. Holi is celebrated as the festival of colors, love and springs and it also signifies the win of good over evil."
+            }
+          ]
+        },
+        {
+          "detailTitle": "Community and Networking",
+          "detailpoints": [
+            {
+              "description": "Laracon India is not just about attending talks; it’s also about forging connections and being part of a vibrant community. The conference provides ample opportunities for attendees to network with like-minded individuals, industry experts, and potential collaborators."
+            },
+            {
+              "description": "Don’t miss the chance to expand your professional circle, share experiences, and make lasting connections that can shape your career."
+            },
+            {
+              "description": "Many experts from ViitorCloud are actively participating in the community and dedicating their time and efforts. Their expertise and valuable contribution reflect ViitorCloud’s dedication to creating a collaborative environment and continuous learning."
+            },
+            {
+              "description": "Laravel Event India 2024 promises to be an unforgettable experience for anyone passionate about Laravel and web development. With a chance to be part of a thriving community, this conference is not to be missed."
+            },
+            {
+              "description": "Whether you’re a seasoned Laravel developer or just starting your web development journey, Laracon India offers something for everyone. So, gear up for this exciting event, and let’s make Laracon India 2024 the most memorable conference ever!"
+            }
+          ]
+        }
+      ]
+    },
+    "ourSuccessStory": {
+      "title": "ViitorCloud News",
+      "storyCards": [
+        {
+          "title": "Our immersive solution enabled Airport stakeholders to simulate master plan of the Airport.",
+          "subTitle": "Case Study | 17 Aug 2023",
+          "img": "/media/images/case-study/nia-holographic-experience.webp"
+        },
+        {
+          "title": "A smart energy management solution that integrates IoT devices and data analytics to make energy management efficient.Real-time patient tracking via Cloud & Edge improved diagnoses and care strategies.",
+          "subTitle": "Blog | 17 Aug 2023",
+          "img": "/media/images/case-study/colibird.webp"
+        },
+        {
+          "title": "Cloud & Edge combo revolutionized gaming, minimizing delays and attracting a larger player base.",
+          "subTitle": "Report | 17 Aug 2023",
+          "img": "/media/images/our-b-2.webp"
+        },
+        {
+          "title": "A software with User friendly interface to upload and share confidential credentials to verify your identity and keep it secure.",
+          "subTitle": "VerifyChain",
+          "img": "/media/images/our-b-3.webp"
+        },
+        {
+          "title": "An integrated virtual classroom platform enhancing educational experiences for administrators, instructors, and students.",
+          "subTitle": "Morven Park",
+          "img": "/media/images/our-b-4.webp"
+        }
+      ]
+    },
+    "stayInKnow": {
+      "img": "/media/images/case-study/colibird.webp",
+      "title": "Stay in the know",
+      "description": "Register for our email newsletter to get the freshest takes, straight to your inbox.",
+      "furtherData": "For further details on how your personal data will be processed and how your consent can be managed, refer to the",
+      "consent": "I consent to processing of my personal data entered above for the purpose of receiving newsletter. refer to the "
+    },
+    "footerText": "ViitorCloud is up for all vital technology events and has a space for innovation and participation. Stay engaged!"
+  }
+}
